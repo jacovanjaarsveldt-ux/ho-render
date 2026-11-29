@@ -64,8 +64,8 @@ const Label: React.FC<{ t: string; dx: number; dy: number; fs?: number; until?: 
 // 30 Nov new rules: a red hand-drawn arrow on frame 1 (drawn on over 0.1-0.6 s) and tiny tags (date, name, round counter).
 const Arrow: React.FC<{ d: string; tip: number[] }> = ({ d, tip }) => {
   const fr = useCurrentFrame();
-  const p = interpolate(fr, [2, 17], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
-  const head = interpolate(fr, [15, 19], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const p = interpolate(fr, [0, 9], [0.55, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) }); // visible at frame 0 (rule 2), finishes drawing by 0.3 s
+  const head = interpolate(fr, [8, 10], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const st = { fill: "none", stroke: C.gold, strokeWidth: 15, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ filter: "drop-shadow(0 4px 3px rgba(0,0,0,.55))" }}>
