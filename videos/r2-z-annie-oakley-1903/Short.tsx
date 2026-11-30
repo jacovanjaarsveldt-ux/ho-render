@@ -43,7 +43,7 @@ const Big: React.FC<{ t: string; c: string; dur: number; instant?: boolean; last
   const fr = useCurrentFrame() + (instant ? 30 : 0);
   const sp = spring({ frame: fr, fps: FPS, config: { damping: 11, stiffness: 240 } });
   const out = last ? 1 : interpolate(fr - (instant ? 30 : 0), [dur - 6, dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }); // the last label holds to the final frame
-  return <AbsoluteFill style={{ alignItems: "center", paddingTop: 400 }}>
+  return <AbsoluteFill style={{ alignItems: "center", paddingTop: 1150 }}> {/* 30 Nov critic: big labels in the lower third, never over faces */}
     <div style={{ ...DISPLAY, fontSize: 118, lineHeight: 0.95, textAlign: "center", maxWidth: 900, color: c === "gold" ? C.gold : "#fff", opacity: Math.min(1, fr / 3) * out, transform: `scale(${interpolate(sp, [0, 1], [1.8, 1])}) rotate(${interpolate(sp, [0, 1], [-6, -2])}deg)`, WebkitTextStroke: "7px #15110C", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.5)" }}>{t}</div>
   </AbsoluteFill>;
 };
