@@ -31,7 +31,7 @@ const Marks: React.FC<{ ms: Mark[]; shotA: number }> = ({ ms, shotA }) => {
       const p = interpolate(fr, [st, st + 13], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
       if (k.type === "circle") {
         const rx = (k.w ?? 200) / 2, ry = (k.h ?? 140) / 2, L = 2 * Math.PI * Math.sqrt((rx * rx + ry * ry) / 2) * 1.12;
-        const d = `M ${k.x + rx} ${k.y} A ${rx} ${ry} 0 1 1 ${k.x + rx * 0.98} ${k.y - ry * 0.22} L ${k.x + rx * 0.9} ${k.y - ry * 0.45}`;
+        const d = `M ${k.x + rx} ${k.y} A ${rx} ${ry} 0 1 1 ${k.x - rx} ${k.y} A ${rx} ${ry} 0 1 1 ${k.x + rx} ${k.y} A ${rx} ${ry} 0 0 1 ${k.x + rx * 0.7} ${k.y + ry * 0.71}`;  // closed ellipse plus a short overlap
         return <g key={i} transform={`rotate(-4 ${k.x} ${k.y})`}>
           <path d={d} fill="none" stroke="#000" strokeOpacity={0.45} strokeWidth={17} strokeLinecap="round" strokeDasharray={L} strokeDashoffset={L * (1 - p)} />
           <path d={d} fill="none" stroke="#DD1118" strokeWidth={11} strokeLinecap="round" strokeDasharray={L} strokeDashoffset={L * (1 - p)} />
@@ -83,7 +83,7 @@ const Ticker: React.FC = () => {
   if (cur < 0) return null;
   const since = fr - f(tk[cur].a);
   const pop = cur === 0 ? 1 : interpolate(since, [0, 4, 10], [1.35, 1.35, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const flash = cur > 0 && since < 18;
+  const flash = cur > 0 && (since < 18 || cur === tk.length - 1);  // the final score stays red to the end
   return <AbsoluteFill><div style={{ position: "absolute", right: 110, top: 230, transformOrigin: "100% 0%", transform: `scale(${pop})`, fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: 40, letterSpacing: "0.06em", whiteSpace: "pre", color: flash ? "#FFFFFF" : "#F4EFE4", background: flash ? "rgba(221,17,24,.92)" : "rgba(10,8,5,.70)", padding: "8px 18px", borderRadius: 6, opacity: cur === 0 ? Math.min(1, since / 6) : 1 }}>{tk[cur].t}</div></AbsoluteFill>;
 };
 const Clip: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background: C.ink }}>
@@ -120,7 +120,7 @@ const Captions: React.FC = () => {
   if (!g) return null;
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 430 }}>
     <div style={{ ...DISPLAY, fontSize: 58, textAlign: "center", maxWidth: 780, lineHeight: 1.1 }}>
-      {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? C.gold : "#fff", textShadow: "0 4px 0 #000, 0 0 16px rgba(0,0,0,.85)", marginRight: 16 }}>{w.w}</span>)}
+      {g.map((w, i) => { const on = t >= w.s - 0.03 && t < w.e + 0.05; return <span key={i} style={{ color: on ? C.gold : "#fff", WebkitTextStroke: on ? "7px #FFFFFF" : "0px", paintOrder: "stroke fill", textShadow: "0 4px 0 #000, 0 0 16px rgba(0,0,0,.85)", marginRight: 16 }}>{w.w}</span>; })}
     </div>
   </AbsoluteFill>;
 };
