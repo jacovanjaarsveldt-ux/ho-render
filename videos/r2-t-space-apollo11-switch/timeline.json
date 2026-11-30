@@ -820,11 +820,11 @@
   {
    "a": 24.7,
    "b": 27.6,
-   "kind": "film",
-   "src": "clips/s11.mp4",
-   "from": 0,
-   "seg": "clips/walk.mp4",
-   "segfrom": 26.0
+   "kind": "img",
+   "src": "img/footpad.jpg",
+   "mv": "push",
+   "ox": 40,
+   "oy": 40
   },
   {
    "a": 27.6,
@@ -841,33 +841,30 @@
    "src": "clips/s13.mp4",
    "from": 0,
    "seg": "clips/mcc1.mp4",
-   "segfrom": 21.0
+   "segfrom": 31.0
   },
   {
    "a": 31.62,
+   "b": 34.38,
+   "kind": "img",
+   "src": "img/consoles.jpg",
+   "mv": "left"
+  },
+  {
+   "a": 34.38,
    "b": 35.86,
    "kind": "film",
-   "src": "clips/s14.mp4",
+   "src": "clips/s15.mp4",
    "from": 0,
    "seg": "clips/mcc2.mp4",
    "segfrom": 27.4
   },
   {
    "a": 35.86,
-   "b": 37.14,
-   "kind": "film",
-   "src": "clips/s15.mp4",
-   "from": 0,
-   "cx": 0.55,
-   "seg": "clips/walk.mp4",
-   "segfrom": 33.0
-  },
-  {
-   "a": 37.14,
    "b": 40.22,
    "kind": "img",
    "src": "img/cb_close.jpg",
-   "mv": "push",
+   "mv": "left",
    "ox": 45,
    "oy": 50
   },
@@ -882,19 +879,19 @@
   {
    "a": 42.68,
    "b": 45.34,
-   "kind": "film",
-   "src": "clips/s18.mp4",
-   "from": 0,
-   "seg": "clips/flag.mp4",
-   "segfrom": 14.0
+   "kind": "img",
+   "src": "img/cockpit.jpg",
+   "mv": "push",
+   "oy": 45
   },
   {
    "a": 45.34,
    "b": 48.14,
    "kind": "img",
-   "src": "img/cockpit.jpg",
+   "src": "img/pen_base.jpg",
    "mv": "push",
-   "oy": 45
+   "ox": 43,
+   "oy": 30
   },
   {
    "a": 48.14,
@@ -1003,12 +1000,29 @@
    "fs": 84,
    "seed": 14,
    "ringFrom": 0,
-   "arrow": "M 600 440 C 580 500, 560 540, 525 590 M 525 590 C 545 578, 558 574, 578 574 M 525 590 C 528 566, 528 550, 524 530",
+   "arrow": "M 600 440 C 620 500, 640 540, 648 596 M 648 596 C 636 576, 628 566, 616 552 M 648 596 C 654 572, 660 560, 672 546",
    "ring": [
-    513,
-    650,
-    70,
-    55
+    640,
+    655,
+    60,
+    50
+   ]
+  },
+  {
+   "a": 45.34,
+   "b": 49.62,
+   "label": "Something else",
+   "lx": 560,
+   "ly": 150,
+   "fs": 84,
+   "seed": 17,
+   "ringFrom": 0,
+   "arrow": "M 600 300 C 590 400, 540 470, 488 528 M 488 528 C 494 504, 504 492, 520 482 M 488 528 C 508 522, 522 520, 540 522",
+   "ring": [
+    464,
+    568,
+    60,
+    50
    ]
   },
   {
@@ -1016,12 +1030,12 @@
    "b": 51.68,
    "label": "Felt-tip pen",
    "lx": 560,
-   "ly": 300,
+   "ly": 150,
    "fs": 96,
    "seed": 21,
    "ringFrom": -30,
    "fadeOut": false,
-   "arrow": "M 340 470 C 360 600, 390 680, 420 760 M 420 760 C 404 740, 396 728, 386 712 M 420 760 C 426 736, 432 722, 444 708",
+   "arrow": "M 470 300 C 440 380, 440 460, 456 540 M 456 540 C 444 518, 438 504, 434 486 M 456 540 C 462 516, 468 502, 478 488",
    "ring": [
     0,
     0,
@@ -1036,6 +1050,12 @@
    "b": 1.4,
    "top": "The Moon",
    "bottom": "July 1969"
+  },
+  {
+   "a": 1.5499999999999998,
+   "b": 2.7,
+   "top": "LM panel",
+   "bottom": "museum replica"
   },
   {
    "a": 6.2,
@@ -1077,8 +1097,8 @@
    "a": 49.919999999999995,
    "b": 51.68,
    "top": "The fix",
-   "bottom": "re-created",
-   "y": 1600
+   "bottom": "re-created on a replica",
+   "y": 1560
   }
  ],
  "sfx": []
