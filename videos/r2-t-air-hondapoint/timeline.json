@@ -691,33 +691,54 @@
   },
   {
    "a": 8.82,
-   "b": 10.16,
+   "b": 10.2,
    "kind": "img",
    "src": "img/sandiego.jpg",
    "mv": "pan",
    "dir": -1
   },
   {
-   "a": 10.16,
-   "b": 16.4,
+   "a": 10.2,
+   "b": 13.36,
    "kind": "img",
    "src": "img/brooks.jpg",
    "mv": "push"
   },
   {
+   "a": 13.36,
+   "b": 16.4,
+   "kind": "img",
+   "src": "img/brooks_b.jpg",
+   "mv": "push"
+  },
+  {
    "a": 16.4,
-   "b": 22.9,
+   "b": 19.86,
    "kind": "img",
    "src": "img/radford.jpg",
    "mv": "push"
   },
   {
+   "a": 19.86,
+   "b": 22.9,
+   "kind": "img",
+   "src": "img/radford_b.jpg",
+   "mv": "push"
+  },
+  {
    "a": 22.9,
-   "b": 29.4,
+   "b": 26.22,
    "kind": "img",
    "src": "img/aerial_west.jpg",
    "mv": "pan",
    "dir": 1
+  },
+  {
+   "a": 26.22,
+   "b": 29.4,
+   "kind": "img",
+   "src": "img/aerial_b.jpg",
+   "mv": "push"
   },
   {
    "a": 29.4,
@@ -773,7 +794,7 @@
  "text": [
   {
    "a": 8.82,
-   "b": 10.32,
+   "b": 10.12,
    "t": "14 DESTROYERS",
    "c": "white"
   },
