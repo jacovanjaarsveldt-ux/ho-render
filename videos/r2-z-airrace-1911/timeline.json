@@ -923,7 +923,7 @@
  "sfx": [],
  "label": {
   "t": "HIT THE GOVERNMENT",
-  "dx": -25,
+  "dx": 0,
   "dy": 0,
   "fs": 58
  },
