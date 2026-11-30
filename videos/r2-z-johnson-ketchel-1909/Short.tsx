@@ -74,14 +74,24 @@ const Arrow: React.FC<{ d: string; tip: number[] }> = ({ d, tip }) => {
     </svg>
   </AbsoluteFill>;
 };
-const Tag: React.FC<{ t: string; pos: string }> = ({ t, pos }) => {
+// v4 (30 Nov midday, critic fix): a red ring drawn round the named thing (the glove) on the payoff.
+const Ring: React.FC<{ cx: number; cy: number; rx: number; ry: number }> = ({ cx, cy, rx, ry }) => {
   const fr = useCurrentFrame();
-  const op = interpolate(fr, [0, 4], [0, 1], { extrapolateRight: "clamp" });
+  const p = interpolate(fr, [0, 9], [0, 1], { extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) });
+  return <AbsoluteFill style={{ pointerEvents: "none" }}>
+    <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ filter: "drop-shadow(0 4px 3px rgba(0,0,0,.55))" }}>
+      <ellipse cx={cx} cy={cy} rx={rx} ry={ry} transform={`rotate(-8 ${cx} ${cy})`} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} fill="none" stroke={C.gold} strokeWidth={12} strokeLinecap="round" />
+    </svg>
+  </AbsoluteFill>;
+};
+const Tag: React.FC<{ t: string; pos: string; c?: string; instant?: boolean }> = ({ t, pos, c, instant }) => {
+  const fr = useCurrentFrame();
+  const op = instant ? 1 : interpolate(fr, [0, 4], [0, 1], { extrapolateRight: "clamp" });
   const tr = pos === "tr";
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
     <div style={{ position: "absolute", ...(tr ? { top: 318, right: 120 } : { bottom: 560, left: 120 }), opacity: tr ? 1 : op,
       fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: tr ? 58 : 34, letterSpacing: "0.04em", color: "#fff",
-      background: tr ? C.gold : "rgba(21,17,12,.72)", padding: "6px 14px", borderRadius: 6 }}>{t}</div>
+      background: tr && c !== "white" ? C.gold : "rgba(21,17,12,.78)", padding: "6px 14px", borderRadius: 6 }}>{t}</div>
   </AbsoluteFill>;
 };
 const Captions: React.FC = () => {
@@ -95,7 +105,7 @@ const Captions: React.FC = () => {
   if (!g) return null;
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 430 }}>
     <div style={{ ...DISPLAY, fontSize: 66, textAlign: "center", maxWidth: 860, WebkitTextStroke: "3px #000", paintOrder: "stroke fill", lineHeight: 1.1 }}>
-      {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? C.gold : "#fff", textShadow: "0 4px 0 #000, 0 0 16px rgba(0,0,0,.85)", marginRight: 16 }}>{w.w}</span>)}
+      {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? C.gold : "#fff", textShadow: "0 4px 0 #000, 0 0 16px rgba(0,0,0,.85)", marginRight: 16, whiteSpace: "nowrap", display: "inline-block" }}>{w.w}</span>)}
     </div>
   </AbsoluteFill>;
 };
@@ -109,8 +119,9 @@ const Reel: React.FC = () => {
       <AbsoluteFill style={{ pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 60%, rgba(8,6,2,.30) 100%)" }} />
       {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} c={x.c} dur={f(x.b) - f(x.a)} instant={x.a === 0} y={x.y} /></Sequence>)}
       <Captions />
-      {(tl.tags ?? []).map((x: any, i: number) => <Sequence key={`g${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Tag t={x.t} pos={x.pos} /></Sequence>)}
+      {(tl.tags ?? []).map((x: any, i: number) => <Sequence key={`g${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Tag t={x.t} pos={x.pos} c={x.c} instant={x.a === 0} /></Sequence>)}
       {tl.arrow && <Sequence from={f(tl.arrow.a)} durationInFrames={f(tl.arrow.b) - f(tl.arrow.a)}><Arrow d={tl.arrow.d} tip={tl.arrow.tip} /></Sequence>}
+      {(tl.rings ?? []).map((x: any, i: number) => <Sequence key={`r${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Ring cx={x.cx} cy={x.cy} rx={x.rx} ry={x.ry} /></Sequence>)}
       {tl.label && <Sequence from={0} durationInFrames={tl.label.until ? f(tl.label.until) : 90}><Label t={tl.label.t} dx={tl.label.dx} dy={tl.label.dy} fs={tl.label.fs} until={tl.label.until} /></Sequence>}
     </Sequence>
   </AbsoluteFill>;
