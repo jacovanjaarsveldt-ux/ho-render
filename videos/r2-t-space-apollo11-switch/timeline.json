@@ -745,10 +745,8 @@
    "a": 2.7,
    "b": 3.94,
    "kind": "film",
-   "src": "clips/s02.mp4",
-   "from": 0,
-   "seg": "clips/walk.mp4",
-   "segfrom": 12.0
+   "src": "clips/walk.mp4",
+   "from": 12.0
   },
   {
    "a": 3.94,
@@ -761,22 +759,11 @@
    "a": 6.0,
    "b": 7.98,
    "kind": "film",
-   "src": "clips/s04.mp4",
-   "from": 0,
-   "seg": "clips/mcc1.mp4",
-   "segfrom": 2.0
+   "src": "clips/mcc1.mp4",
+   "from": 2.0
   },
   {
    "a": 7.98,
-   "b": 10.18,
-   "kind": "film",
-   "src": "clips/s05.mp4",
-   "from": 0,
-   "seg": "clips/flag.mp4",
-   "segfrom": 2.0
-  },
-  {
-   "a": 10.18,
    "b": 12.02,
    "kind": "img",
    "src": "img/aldrin_lm.jpg",
@@ -788,9 +775,9 @@
    "b": 15.5,
    "kind": "img",
    "src": "img/eagle_cb.jpg",
-   "mv": "pull",
-   "ox": 30,
-   "oy": 45
+   "mv": "push",
+   "ox": 15,
+   "oy": 36
   },
   {
    "a": 15.5,
@@ -828,20 +815,11 @@
   },
   {
    "a": 27.6,
-   "b": 29.46,
+   "b": 31.62,
    "kind": "img",
    "src": "img/mocr_tv.jpg",
    "mv": "push",
    "oy": 35
-  },
-  {
-   "a": 29.46,
-   "b": 31.62,
-   "kind": "film",
-   "src": "clips/s13.mp4",
-   "from": 0,
-   "seg": "clips/mcc1.mp4",
-   "segfrom": 31.0
   },
   {
    "a": 31.62,
@@ -854,10 +832,8 @@
    "a": 34.38,
    "b": 35.86,
    "kind": "film",
-   "src": "clips/s15.mp4",
-   "from": 0,
-   "seg": "clips/mcc2.mp4",
-   "segfrom": 27.4
+   "src": "clips/mcc2.mp4",
+   "from": 27.4
   },
   {
    "a": 35.86,
@@ -865,8 +841,8 @@
    "kind": "img",
    "src": "img/cb_close.jpg",
    "mv": "left",
-   "ox": 45,
-   "oy": 50
+   "ox": 59,
+   "oy": 36
   },
   {
    "a": 40.22,
@@ -908,8 +884,8 @@
    "kind": "img",
    "src": "img/pen.jpg",
    "mv": "push",
-   "ox": 40,
-   "oy": 42
+   "ox": 43,
+   "oy": 30
   }
  ],
  "text": [
@@ -943,7 +919,7 @@
   {
    "a": 0.0,
    "b": 1.4,
-   "label": "Broken switch",
+   "label": "Only way home",
    "lx": 500,
    "ly": 40,
    "fs": 92,
@@ -983,12 +959,12 @@
    "fs": 84,
    "seed": 12,
    "ringFrom": -30,
-   "arrow": "M 560 450 C 480 500, 400 520, 330 560 M 330 560 C 354 562, 368 566, 386 574 M 330 560 C 346 542, 356 532, 372 520",
+   "arrow": "M 540 450 C 440 520, 330 590, 240 640 M 240 640 C 262 638, 276 640, 294 646 M 240 640 C 252 622, 260 610, 274 598",
    "ring": [
-    270,
-    620,
-    90,
-    70
+    166,
+    689,
+    72,
+    56
    ]
   },
   {
@@ -1000,12 +976,12 @@
    "fs": 84,
    "seed": 14,
    "ringFrom": 0,
-   "arrow": "M 600 440 C 620 500, 640 540, 648 596 M 648 596 C 636 576, 628 566, 616 552 M 648 596 C 654 572, 660 560, 672 546",
+   "arrow": "M 600 440 C 620 520, 640 570, 646 634 M 646 634 C 634 614, 626 604, 614 590 M 646 634 C 652 610, 658 598, 670 584",
    "ring": [
-    640,
-    655,
-    60,
-    50
+    642,
+    688,
+    44,
+    40
    ]
   },
   {
@@ -1029,13 +1005,13 @@
    "a": 49.62,
    "b": 51.68,
    "label": "Felt-tip pen",
-   "lx": 560,
-   "ly": 150,
+   "lx": 480,
+   "ly": 880,
    "fs": 96,
    "seed": 21,
    "ringFrom": -30,
    "fadeOut": false,
-   "arrow": "M 470 300 C 440 380, 440 460, 456 540 M 456 540 C 444 518, 438 504, 434 486 M 456 540 C 462 516, 468 502, 478 488",
+   "arrow": "M 440 870 C 420 790, 430 700, 458 610 M 458 610 C 444 630, 436 642, 428 660 M 458 610 C 462 634, 466 648, 476 664",
    "ring": [
     0,
     0,
@@ -1055,7 +1031,7 @@
    "a": 1.5499999999999998,
    "b": 2.7,
    "top": "LM panel",
-   "bottom": "museum replica"
+   "bottom": "replica"
   },
   {
    "a": 6.2,
@@ -1064,7 +1040,7 @@
    "bottom": "Houston"
   },
   {
-   "a": 10.379999999999999,
+   "a": 9.78,
    "b": 12.02,
    "top": "Buzz Aldrin",
    "bottom": "inside Eagle"
@@ -1096,9 +1072,10 @@
   {
    "a": 49.919999999999995,
    "b": 51.68,
-   "top": "The fix",
-   "bottom": "re-created on a replica",
-   "y": 1560
+   "top": "Re-created",
+   "bottom": "not the real pen",
+   "y": 1180,
+   "k": 1.5
   }
  ],
  "sfx": []

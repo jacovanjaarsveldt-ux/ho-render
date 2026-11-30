@@ -124,16 +124,16 @@ const HookArrow: React.FC<{ h: Hook }> = ({ h }) => {
 };
 
 // tiny typewriter tag (dates, names, sources): first line in spaced capitals, then the second line; types on, holds, fades.
-type Tag = { a: number; b: number; top: string; bottom: string; x?: number; y?: number };
+type Tag = { a: number; b: number; top: string; bottom: string; x?: number; y?: number; k?: number };
 const TagC: React.FC<{ g: Tag }> = ({ g }) => {
-  const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = Math.floor(fr * 1.4);
+  const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = Math.floor(fr * 1.4); const k = g.k ?? 1;
   const p = g.top.slice(0, a); const w = g.bottom.slice(0, Math.max(0, a - g.top.length - 2));
   const op = interpolate(fr, [0, 3, dur - 8, dur], [0, 1, 1, 0], clamp);
   const sh = "0 1px 1px rgba(0,0,0,.95), 0 0 8px rgba(0,0,0,.8)";
   return <div style={{ position: "absolute", left: g.x ?? 80, top: g.y ?? 1270, opacity: op, fontFamily: TYPE, color: "rgba(250,244,230,1)", textShadow: sh, background: "rgba(10,8,5,.86)", padding: "10px 16px 12px", borderRadius: 6 }}>
-    <div style={{ fontSize: 28, letterSpacing: "0.16em", textTransform: "uppercase" }}>{p}</div>
+    <div style={{ fontSize: 28 * k, letterSpacing: "0.16em", textTransform: "uppercase" }}>{p}</div>
     <div style={{ width: Math.min(1, a / Math.max(1, g.top.length)) * 56, height: 3, background: BLUE, margin: "8px 0 7px", boxShadow: "0 1px 1px rgba(0,0,0,.6)" }} />
-    <div style={{ fontSize: 40 }}>{w}</div>
+    <div style={{ fontSize: 40 * k }}>{w}</div>
   </div>;
 };
 
