@@ -745,8 +745,10 @@
    "a": 2.7,
    "b": 3.94,
    "kind": "film",
-   "src": "clips/walk.mp4",
-   "from": 12.0
+   "src": "clips/s02.mp4",
+   "from": 0,
+   "seg": "clips/walk.mp4",
+   "segfrom": 12.0
   },
   {
    "a": 3.94,
@@ -759,8 +761,10 @@
    "a": 6.0,
    "b": 7.98,
    "kind": "film",
-   "src": "clips/mcc1.mp4",
-   "from": 2.0
+   "src": "clips/s04.mp4",
+   "from": 0,
+   "seg": "clips/mcc1.mp4",
+   "segfrom": 2.0
   },
   {
    "a": 7.98,
@@ -832,8 +836,10 @@
    "a": 34.38,
    "b": 35.86,
    "kind": "film",
-   "src": "clips/mcc2.mp4",
-   "from": 27.4
+   "src": "clips/s13.mp4",
+   "from": 0,
+   "seg": "clips/mcc2.mp4",
+   "segfrom": 27.4
   },
   {
    "a": 35.86,
