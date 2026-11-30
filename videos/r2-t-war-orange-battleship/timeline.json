@@ -553,6 +553,7 @@
    "kind": "film",
    "src": "clips/s02.mp4",
    "from": 0,
+   "zoom": 2.3,
    "seg": "clips/burst.mp4",
    "segfrom": 8.5
   },
@@ -567,12 +568,24 @@
   },
   {
    "a": 8.28,
-   "b": 11.42,
+   "b": 9.72,
    "kind": "film",
    "src": "clips/s04.mp4",
    "from": 0,
+   "zoom": 2.2,
    "seg": "clips/b29a.mp4",
    "segfrom": 0.0
+  },
+  {
+   "a": 9.72,
+   "b": 11.42,
+   "kind": "film",
+   "src": "clips/s05.mp4",
+   "from": 0,
+   "zoom": 2.6,
+   "cx": 0.45,
+   "seg": "clips/b29a.mp4",
+   "segfrom": 1.6
   },
   {
    "a": 11.42,
@@ -594,7 +607,7 @@
    "a": 16.24,
    "b": 17.92,
    "kind": "film",
-   "src": "clips/s07.mp4",
+   "src": "clips/s08.mp4",
    "from": 0,
    "seg": "clips/fleet.mp4",
    "segfrom": 4.5
@@ -603,25 +616,36 @@
    "a": 17.92,
    "b": 19.24,
    "kind": "film",
-   "src": "clips/s08.mp4",
+   "src": "clips/s09.mp4",
    "from": 0,
    "seg": "clips/fleet.mp4",
    "segfrom": 0.3
   },
   {
    "a": 19.24,
-   "b": 21.92,
+   "b": 20.64,
    "kind": "film",
-   "src": "clips/s09.mp4",
+   "src": "clips/s10.mp4",
    "from": 0,
+   "zoom": 2.2,
    "seg": "clips/fleet.mp4",
    "segfrom": 11.2
+  },
+  {
+   "a": 20.64,
+   "b": 21.92,
+   "kind": "film",
+   "src": "clips/s11.mp4",
+   "from": 0,
+   "zoom": 2.2,
+   "seg": "clips/fleet.mp4",
+   "segfrom": 7.6
   },
   {
    "a": 21.92,
    "b": 23.78,
    "kind": "film",
-   "src": "clips/s10.mp4",
+   "src": "clips/s12.mp4",
    "from": 0,
    "seg": "clips/b29a.mp4",
    "segfrom": 12.6
@@ -630,7 +654,7 @@
    "a": 23.78,
    "b": 25.32,
    "kind": "film",
-   "src": "clips/s11.mp4",
+   "src": "clips/s13.mp4",
    "from": 0,
    "seg": "clips/b29b.mp4",
    "segfrom": 11.4
@@ -639,7 +663,7 @@
    "a": 25.32,
    "b": 29.18,
    "kind": "film",
-   "src": "clips/s12.mp4",
+   "src": "clips/s14.mp4",
    "from": 0,
    "seg": "clips/cloud.mp4",
    "segfrom": 4.5
@@ -648,7 +672,7 @@
    "a": 29.18,
    "b": 30.94,
    "kind": "film",
-   "src": "clips/s13.mp4",
+   "src": "clips/s15.mp4",
    "from": 0,
    "seg": "clips/burn.mp4",
    "segfrom": 7.0
@@ -657,16 +681,16 @@
    "a": 30.94,
    "b": 32.4,
    "kind": "img",
-   "src": "img/after.jpg",
-   "mv": "right"
+   "src": "img/aboard.jpg",
+   "mv": "push",
+   "oy": 45
   },
   {
    "a": 32.4,
    "b": 34.8,
    "kind": "img",
-   "src": "img/aboard.jpg",
-   "mv": "push",
-   "oy": 45
+   "src": "img/after.jpg",
+   "mv": "right"
   },
   {
    "a": 34.8,
@@ -712,10 +736,10 @@
   {
    "a": 0.0,
    "b": 1.54,
-   "label": "Painted orange",
+   "label": "The bomb's\nbullseye",
    "lx": 540,
    "ly": 110,
-   "fs": 100,
+   "fs": 92,
    "seed": 5,
    "ringFrom": -30,
    "arrow": "M 560 300 C 600 380, 600 460, 560 540 M 560 540 C 566 514, 574 500, 588 486 M 560 540 C 552 516, 548 500, 540 482",
@@ -789,10 +813,10 @@
    "fadeOut": false,
    "arrow": "M 640 300 C 700 520, 720 700, 690 900 M 690 900 C 688 874, 692 858, 702 842 M 690 900 C 678 878, 672 864, 668 846",
    "ring": [
-    685,
-    963,
-    90,
-    50
+    0,
+    0,
+    0,
+    0
    ]
   }
  ],
@@ -828,10 +852,17 @@
    "bottom": "1 July 1946"
   },
   {
-   "a": 32.6,
-   "b": 34.8,
+   "a": 31.14,
+   "b": 32.4,
    "top": "Aboard the Nevada",
    "bottom": "after the blast"
+  },
+  {
+   "a": 37.24,
+   "b": 39.64,
+   "top": "Ship 32",
+   "bottom": "USS Nevada",
+   "y": 1420
   }
  ],
  "sfx": []

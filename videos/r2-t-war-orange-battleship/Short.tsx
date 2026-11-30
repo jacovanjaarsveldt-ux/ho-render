@@ -57,7 +57,7 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
   if (mv === "left" || mv === "right" || mv === "up" || mv === "down") { scl = 1.1; const d = (t - 0.5) * 0.07 * 1080;
     if (mv === "left") tx = -d; if (mv === "right") tx = d; if (mv === "up") ty = -d; if (mv === "down") ty = d; }
   let rot = 0; if (mv === "spin") { scl = 1.32; rot = interpolate(t, [0, 1], [-14, 16]); }
-  if (mv === "tilt") { scl = 1.3; rot = interpolate(t, [0, 1], [0, -18]); }
+  if (mv === "tilt") { scl = 1.32; rot = interpolate(t, [0, 1], [0, -22]); ty = interpolate(t, [0, 1], [-30, 70]); }
   const ox = (s as any).ox ?? 50, oy = (s as any).oy ?? 47;
   return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
     <Img src={staticFile(s.src)} style={{ width: "100%", height: "100%", objectFit: "cover", transformOrigin: `${ox}% ${oy}%`, transform: `translate(${tx}px, ${ty}px) scale(${scl}) rotate(${rot}deg)` }} />
@@ -130,7 +130,7 @@ const TagC: React.FC<{ g: Tag }> = ({ g }) => {
   const p = g.top.slice(0, a); const w = g.bottom.slice(0, Math.max(0, a - g.top.length - 2));
   const op = interpolate(fr, [0, 3, dur - 8, dur], [0, 1, 1, 0], clamp);
   const sh = "0 1px 1px rgba(0,0,0,.95), 0 0 8px rgba(0,0,0,.8)";
-  return <div style={{ position: "absolute", left: g.x ?? 80, top: g.y ?? 1270, opacity: op, fontFamily: TYPE, color: "rgba(250,244,230,1)", textShadow: sh, background: "rgba(10,8,5,.62)", padding: "10px 16px 12px", borderRadius: 4 }}>
+  return <div style={{ position: "absolute", left: g.x ?? 80, top: g.y ?? 1270, opacity: op, fontFamily: TYPE, color: "rgba(250,244,230,1)", textShadow: sh, background: "rgba(10,8,5,.86)", padding: "10px 16px 12px", borderRadius: 6 }}>
     <div style={{ fontSize: 28, letterSpacing: "0.16em", textTransform: "uppercase" }}>{p}</div>
     <div style={{ width: Math.min(1, a / Math.max(1, g.top.length)) * 56, height: 3, background: BLUE, margin: "8px 0 7px", boxShadow: "0 1px 1px rgba(0,0,0,.6)" }} />
     <div style={{ fontSize: 40 }}>{w}</div>
