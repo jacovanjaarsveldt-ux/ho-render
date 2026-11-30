@@ -1132,7 +1132,7 @@
  "sfx": [],
  "label": {
   "t": "ILLEGAL FIGHT",
-  "dx": 0,
+  "dx": 2,
   "dy": 0,
   "fs": 70,
   "until": 1.82
