@@ -553,9 +553,8 @@
    "kind": "film",
    "src": "clips/s02.mp4",
    "from": 0,
-   "zoom": 2.3,
-   "seg": "clips/burst.mp4",
-   "segfrom": 8.5
+   "seg": "clips/cloud.mp4",
+   "segfrom": 13.0
   },
   {
    "a": 5.2,
@@ -623,29 +622,19 @@
   },
   {
    "a": 19.24,
-   "b": 20.64,
+   "b": 21.92,
    "kind": "film",
    "src": "clips/s10.mp4",
    "from": 0,
    "zoom": 2.2,
    "seg": "clips/fleet.mp4",
-   "segfrom": 11.2
-  },
-  {
-   "a": 20.64,
-   "b": 21.92,
-   "kind": "film",
-   "src": "clips/s11.mp4",
-   "from": 0,
-   "zoom": 2.2,
-   "seg": "clips/fleet.mp4",
-   "segfrom": 7.6
+   "segfrom": 6.5
   },
   {
    "a": 21.92,
    "b": 23.78,
    "kind": "film",
-   "src": "clips/s12.mp4",
+   "src": "clips/s11.mp4",
    "from": 0,
    "seg": "clips/b29a.mp4",
    "segfrom": 12.6
@@ -654,7 +643,7 @@
    "a": 23.78,
    "b": 25.32,
    "kind": "film",
-   "src": "clips/s13.mp4",
+   "src": "clips/s12.mp4",
    "from": 0,
    "seg": "clips/b29b.mp4",
    "segfrom": 11.4
@@ -663,7 +652,7 @@
    "a": 25.32,
    "b": 29.18,
    "kind": "film",
-   "src": "clips/s14.mp4",
+   "src": "clips/s13.mp4",
    "from": 0,
    "seg": "clips/cloud.mp4",
    "segfrom": 4.5
@@ -672,7 +661,7 @@
    "a": 29.18,
    "b": 30.94,
    "kind": "film",
-   "src": "clips/s15.mp4",
+   "src": "clips/s14.mp4",
    "from": 0,
    "seg": "clips/burn.mp4",
    "segfrom": 7.0
@@ -865,10 +854,16 @@
    "bottom": "1 July 1946"
   },
   {
+   "a": 19.439999999999998,
+   "b": 21.92,
+   "top": "Target ship, Bikini",
+   "bottom": "1946 colour film"
+  },
+  {
    "a": 32.6,
    "b": 34.8,
-   "top": "Aboard the Nevada",
-   "bottom": "after the blast"
+   "top": "USS Nevada",
+   "bottom": "after the blast, July 1946"
   },
   {
    "a": 37.24,
