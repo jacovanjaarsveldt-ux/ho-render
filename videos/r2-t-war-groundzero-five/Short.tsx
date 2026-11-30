@@ -1,0 +1,161 @@
+import React from "react";
+import {
+  AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, interpolate, spring,
+  Easing, continueRender, delayRender, registerRoot, Composition,
+} from "remotion";
+import TL from "./timeline.json";
+
+// History Outscaled Short, new rules (30 Nov 2026): frame-1 paper label + hand-drawn arrow + ring from 0.0 s, small captions from the first word,
+// heavy 1-3 word labels about every 6-8 s, tiny typewriter date/name tags, no end card, no pop-up, ends 0.3 s after the last word.
+// Overlay kit (HookArrow, Boil, DateTag) inlined from experiments/toolkit-tests/src/kit (29 Nov toolkit test).
+const FPS = 30;
+const f = (s: number) => Math.round(s * FPS);
+const INK = "#15110C", BLUE = "#168AFF";
+const ANTON = "Anton, Impact, sans-serif", TYPE = "'Special Elite', 'Courier New', monospace";
+const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+const hf = delayRender("fonts");
+Promise.all([
+  ["Anton", "Anton.woff2", "400"], ["Special Elite", "SpecialElite-Regular.ttf", "400"], ["Archivo", "Archivo-900.woff2", "900"],
+].map(([n, file, w]) => new FontFace(n, `url(${staticFile(file)})`, { weight: w }).load().then((ff) => (document.fonts as any).add(ff)))).then(() => continueRender(hf));
+
+const rnd = (seed: number) => { let t = seed >>> 0; return () => { t += 0x6d2b79f5; let r = Math.imul(t ^ (t >>> 15), 1 | t); r ^= r + Math.imul(r ^ (r >>> 7), 61 | r); return ((r ^ (r >>> 14)) >>> 0) / 4294967296; }; };
+const raggedRect = (w: number, h: number, seed: number, amp = 2.5, step = 6, low = 0) => {
+  const r = rnd(seed); const pts: string[] = []; const ph = r() * 6.28;
+  const j = (i: number) => r() * amp + (low ? low * (0.5 + 0.5 * Math.sin(i * 0.05 + ph)) : 0);
+  for (let x = 0; x <= w; x += step) pts.push(`${x.toFixed(1)}px ${j(x).toFixed(1)}px`);
+  for (let y = 0; y <= h; y += step) pts.push(`${(w - j(y + 99)).toFixed(1)}px ${y.toFixed(1)}px`);
+  for (let x = w; x >= 0; x -= step) pts.push(`${x.toFixed(1)}px ${(h - j(x + 333)).toFixed(1)}px`);
+  for (let y = h; y >= 0; y -= step) pts.push(`${j(y + 777).toFixed(1)}px ${y.toFixed(1)}px`);
+  return `polygon(${pts.join(",")})`;
+};
+let bn = 0;
+const Boil: React.FC<{ children: React.ReactNode; strength?: number }> = ({ children, strength = 1.6 }) => {
+  const fr = useCurrentFrame(); const id = React.useMemo(() => `boil${bn++}`, []);
+  const seed = Math.floor(fr / 3) % 9;
+  return <div style={{ position: "absolute", inset: 0 }}>
+    <svg width="0" height="0" style={{ position: "absolute" }}><filter id={id} x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves={2} seed={seed} />
+      <feDisplacementMap in="SourceGraphic" scale={strength * 2} xChannelSelector="R" yChannelSelector="G" />
+    </filter></svg>
+    <div style={{ position: "absolute", inset: 0, filter: `url(#${id})` }}>{children}</div>
+  </div>;
+};
+
+type Shot = { a: number; b: number; kind: string; src: string; mv?: string };
+type Wd = { w: string; s: number; e: number };
+const tl = TL as any;
+const words = tl.words as Wd[];
+const END = tl.end as number;
+
+const Still: React.FC<{ s: Shot }> = ({ s }) => {
+  const fr = useCurrentFrame();
+  const t = interpolate(fr, [0, f(s.b - s.a)], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
+  // moves (critic lesson 30 Nov: no static hold): push in, pull out, pan up/down/left/right, always with a slow scale
+  const mv = s.mv ?? "push";
+  const scl = mv === "pull" ? 1.10 - 0.07 * t : 1.03 + 0.07 * t;
+  const dx = mv === "left" ? 30 - 60 * t : mv === "right" ? -30 + 60 * t : 0;
+  const dy = mv === "up" ? 40 - 80 * t : mv === "down" ? -40 + 80 * t : 0;
+  return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
+    <Img src={staticFile(s.src)} style={{ width: "100%", height: "100%", objectFit: "cover", transformOrigin: "50% 47%", transform: `translate(${dx}px, ${dy}px) scale(${scl})` }} />
+  </AbsoluteFill>;
+};
+const Clip: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background: INK }}>
+  <OffthreadVideo src={staticFile(s.src)} muted style={{ width: "100%", height: "100%", objectFit: "cover", filter: "contrast(1.05)" }} />
+</AbsoluteFill>;
+
+// heavy label: 1-3 words, Anton with a dark stroke, lands with a short spring, top zone (y >= 300)
+const Big: React.FC<{ t: string; dur: number }> = ({ t, dur }) => {
+  const fr = useCurrentFrame();
+  const sp = spring({ frame: fr, fps: FPS, config: { damping: 12, stiffness: 220 } });
+  const out = interpolate(fr, [dur - 6, dur], [1, 0], clamp);
+  return <AbsoluteFill style={{ alignItems: "center", paddingTop: 320 }}>
+    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 112, lineHeight: 0.95, textAlign: "center", maxWidth: 860, color: "#fff", opacity: Math.min(1, fr / 3) * out, transform: `scale(${interpolate(sp, [0, 1], [1.5, 1])}) rotate(-2deg)`, WebkitTextStroke: "7px #15110C", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.5)" }}>{t}</div>
+  </AbsoluteFill>;
+};
+
+// paper label + hand-drawn arrow + ring on the odd thing (toolkit technique 7). Visible on its first frame (no fade in).
+type Hook = { a: number; b: number; label: string; lx: number; ly: number; arrow: string; ring: number[]; fs?: number; seed?: number; ringFrom?: number; fadeOut?: boolean };
+const HookArrow: React.FC<{ h: Hook }> = ({ h }) => {
+  const fr = useCurrentFrame(); const dur = f(h.b - h.a); const fs = h.fs ?? 88; const seed = h.seed ?? 5;
+  const out = h.fadeOut === false ? 1 : interpolate(fr, [dur - 8, dur], [1, 0], clamp);
+  const r0 = h.ringFrom ?? 3;
+  const ringK = interpolate(fr, [r0, r0 + 14], [0, 1], { ...clamp, easing: Easing.out(Easing.quad) });
+  const lines = h.label.split("\n"); const w = Math.max(...lines.map((l) => l.length)) * fs * 0.5 + 90; const ht = lines.length * fs * 1.04 + 50;
+  const clip = raggedRect(w, ht, seed, 5, 6, 6);
+  const [cx, cy, rx, ry] = h.ring;
+  const ring = `M ${cx - rx} ${cy} a ${rx} ${ry} 0 1 0 ${rx * 2} ${-4} a ${rx} ${ry * 1.02} 0 1 0 ${-rx * 2.08} ${6}`;
+  return <AbsoluteFill style={{ opacity: out }}>
+    <Boil strength={1.3}>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+        <g fill="none" strokeLinecap="round" strokeLinejoin="round">
+          <path d={h.arrow} stroke="rgba(0,0,0,.55)" strokeWidth={17} />
+          <path d={h.arrow} stroke="#fbf7ee" strokeWidth={9} />
+          {rx > 0 && <path d={ring} pathLength={1} strokeDasharray={`${ringK} 1`} stroke="rgba(0,0,0,.5)" strokeWidth={15} />}
+          {rx > 0 && <path d={ring} pathLength={1} strokeDasharray={`${ringK} 1`} stroke={BLUE} strokeWidth={8} />}
+        </g>
+      </svg>
+    </Boil>
+    <div style={{ position: "absolute", left: h.lx - w / 2, top: h.ly, width: w, height: ht, transform: `rotate(${(rnd(seed)() - 0.5) * 4}deg)`, filter: "drop-shadow(0 8px 10px rgba(0,0,0,.55))" }}>
+      <div style={{ position: "absolute", inset: 0, clipPath: clip, backgroundImage: `url(${staticFile("tex/paper.jpg")})`, backgroundSize: "900px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", boxShadow: "inset 0 0 20px rgba(90,60,20,.3)" }}>
+        {lines.map((l, i) => <div key={i} style={{ fontFamily: ANTON, fontSize: fs, lineHeight: 1.04, color: "#17120c", textTransform: "uppercase", letterSpacing: "0.01em" }}>{l}</div>)}
+      </div>
+    </div>
+  </AbsoluteFill>;
+};
+
+// tiny typewriter tag (dates, names, sources): first line in spaced capitals, then the second line; types on, holds, fades.
+type Tag = { a: number; b: number; top: string; bottom: string; x?: number; y?: number };
+const TagC: React.FC<{ g: Tag }> = ({ g }) => {
+  const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = Math.floor(fr * 1.4);
+  const p = g.top.slice(0, a); const w = g.bottom.slice(0, Math.max(0, a - g.top.length - 2));
+  const op = interpolate(fr, [0, 3, dur - 8, dur], [0, 1, 1, 0], clamp);
+  const sh = "0 1px 1px rgba(0,0,0,.95), 0 0 8px rgba(0,0,0,.8)";
+  return <div style={{ position: "absolute", left: g.x ?? 96, top: g.y ?? 1290, opacity: op, fontFamily: TYPE, color: "rgba(246,239,222,.96)", textShadow: sh }}>
+    <div style={{ fontSize: 22, letterSpacing: "0.2em", textTransform: "uppercase" }}>{p}</div>
+    <div style={{ width: Math.min(1, a / Math.max(1, g.top.length)) * 46, height: 2, background: BLUE, margin: "8px 0 7px", boxShadow: "0 1px 1px rgba(0,0,0,.6)" }} />
+    <div style={{ fontSize: 30 }}>{w}</div>
+  </div>;
+};
+
+// small captions: 1-3 words, Anton 56, spoken word in channel blue, from the first word (0.1 s)
+const Captions: React.FC = () => {
+  const t = useCurrentFrame() / FPS;
+  const groups: Wd[][] = []; let cur: Wd[] = [];
+  for (const w of words) { cur.push(w); if (cur.length >= 3 || /[.,!?…:]$/.test(w.w)) { groups.push(cur); cur = []; } }
+  if (cur.length) groups.push(cur);
+  const g = groups.find((gr, i) => t >= gr[0].s - 0.08 && t < Math.min(groups[i + 1]?.[0].s ?? 1e9, gr[gr.length - 1].e + 0.5));
+  if (!g) return null;
+  return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 440 }}>
+    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 56, textAlign: "center", maxWidth: 800, lineHeight: 1.1 }}>
+      {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? BLUE : "#fff", WebkitTextStroke: "6px #000", paintOrder: "stroke fill", textShadow: "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)", marginRight: 14 }}>{w.w}</span>)}
+    </div>
+  </AbsoluteFill>;
+};
+
+// payoff viewfinder (v2, critic r1): corner brackets + REC dot, so the viewer sees the frame as the cameraman's own view
+const VF: React.FC = () => {
+  const fr = useCurrentFrame(); const k = interpolate(fr, [0, 6], [1.06, 1], clamp); const blink = Math.floor(fr / 15) % 2 === 0;
+  const L = 120, T = 10, m = 70, top = 170, bot = 1750;
+  const c = (x: number, y: number, sx: number, sy: number) => `M ${x} ${y + sy * L} L ${x} ${y} L ${x + sx * L} ${y}`;
+  const d = [c(m, top, 1, 1), c(1080 - m, top, -1, 1), c(m, bot, 1, -1), c(1080 - m, bot, -1, -1)].join(" ");
+  return <AbsoluteFill style={{ transform: `scale(${k})`, opacity: Math.min(1, fr / 4) }}>
+    <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+      <path d={d} fill="none" stroke="rgba(0,0,0,.5)" strokeWidth={T + 6} strokeLinecap="square" />
+      <path d={d} fill="none" stroke="#fbf7ee" strokeWidth={T} strokeLinecap="square" />
+      {blink && <circle cx={m + 46} cy={top + 196} r={16} fill="#e02a1b" stroke="#000" strokeWidth={3} />}
+    </svg>
+    <div style={{ position: "absolute", left: m + 76, top: top + 172, fontFamily: TYPE, fontSize: 40, color: "#fbf7ee", textShadow: "0 2px 3px #000, 0 0 10px rgba(0,0,0,.8)" }}>REC</div>
+  </AbsoluteFill>;
+};
+
+const Reel: React.FC = () => <AbsoluteFill style={{ background: INK }}>
+  {(tl.shots as Shot[]).map((s, i) => <Sequence key={i} from={f(s.a)} durationInFrames={f(s.b) - f(s.a)}>{s.kind === "clip" ? <Clip s={s} /> : <Still s={s} />}</Sequence>)}
+  <AbsoluteFill style={{ pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 60%, rgba(8,6,2,.30) 100%)" }} />
+  {(tl.tags as Tag[]).map((g, i) => <Sequence key={`g${i}`} from={f(g.a)} durationInFrames={f(g.b) - f(g.a)}><TagC g={g} /></Sequence>)}
+  {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} dur={f(x.b) - f(x.a)} /></Sequence>)}
+  {(tl.hooks as Hook[]).map((h, i) => <Sequence key={`h${i}`} from={f(h.a)} durationInFrames={f(h.b) - f(h.a)}><HookArrow h={h} /></Sequence>)}
+  {((tl.vf ?? []) as any[]).map((v, i) => <Sequence key={`v${i}`} from={f(v.a)} durationInFrames={f(v.b) - f(v.a)}><VF /></Sequence>)}
+  <Captions />
+</AbsoluteFill>;
+
+registerRoot(() => <Composition id="Short" component={Reel} durationInFrames={f(END)} fps={FPS} width={1080} height={1920} />);
