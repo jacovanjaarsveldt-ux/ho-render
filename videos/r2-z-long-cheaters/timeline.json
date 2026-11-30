@@ -17,7 +17,7 @@
 {
 "a": 5.96,
 "b": 8.16,
-"kind": "comp",
+"kind": "img",
 "src": "img/e1/p44.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -39,7 +39,7 @@
 {
 "a": 12.2,
 "b": 14.36,
-"kind": "comp",
+"kind": "img",
 "src": "img/e1/p27.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -61,7 +61,7 @@
 {
 "a": 17.18,
 "b": 20.84,
-"kind": "comp",
+"kind": "img",
 "src": "img/crop/e6_p9_000_008_072_092.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -106,8 +106,8 @@
 "b": 27.2,
 "kind": "film",
 "src": "https://archive.org/download/worlds-fair-films-720-web-share-name/Worlds%20Fair%20films%20-%20720WebShareName.mp4",
-"clip": "f745",
-"fst": 745.0,
+"clip": "f940",
+"fst": 940.0,
 "fwin": 8.0,
 "crop": [
 530,
@@ -267,7 +267,7 @@
 {
 "a": 65.02,
 "b": 66.84,
-"kind": "comp",
+"kind": "img",
 "src": "img/e6/p9.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -565,12 +565,12 @@
 "a": 143.48,
 "b": 146.35,
 "kind": "img",
-"src": "img/crop/e4_p14_000_000_100_062.jpg",
+"src": "img/crop/e4_p4_000_020_100_075.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": 1,
 "line": "The next man did break one, a British one, in front of a full Olympic stadium, and for a few seconds he looked like the champion.",
-"pic": "e4/p14"
+"pic": "e4/p4"
 },
 {
 "a": 146.35,
@@ -719,7 +719,7 @@
 "a": 187.22,
 "b": 190.9,
 "kind": "img",
-"src": "img/crop/e4_p0_000_030_100_092.jpg",
+"src": "img/crop/e4_p0_000_012_100_062.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": -1,
@@ -763,12 +763,12 @@
 "a": 203.42,
 "b": 207.5,
 "kind": "img",
-"src": "img/crop/e4_p4_000_025_100_080.jpg",
+"src": "img/crop/e4_p9_030_015_100_100.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": -1,
 "line": "In American racing the man in front did that all the time.",
-"pic": "e4/p4"
+"pic": "e4/p9"
 },
 {
 "a": 207.5,
@@ -917,20 +917,20 @@
 "a": 249.02,
 "b": 254.08,
 "kind": "img",
-"src": "img/crop/e4_p22_000_000_100_055.jpg",
+"src": "img/crop/e4_p12_000_000_080_080.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": -1,
 "line": "That left three men to race for the gold.",
-"pic": "e4/p22"
+"pic": "e4/p12"
 },
 {
 "a": 254.08,
 "b": 256.32,
 "kind": "img",
-"src": "img/crop/e4_p7_015_005_062_095.jpg",
+"src": "img/crop/e4_p7_010_000_070_062.jpg",
 "cam": "push",
-"o": "50% 50%",
+"o": "50% 20%",
 "dir": 1,
 "line": "Two Americans were still in the final, and one of them was John Taylor.",
 "pic": "e4/p7"
@@ -951,7 +951,7 @@
 "a": 258.76,
 "b": 264.94,
 "kind": "img",
-"src": "img/crop/e4_p5_008_030_092_092.jpg",
+"src": "img/crop/e4_p5_010_000_090_045.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": 1,
@@ -973,19 +973,19 @@
 "a": 270.46,
 "b": 274.24,
 "kind": "img",
-"src": "img/crop/e4_p0_000_008_100_074.jpg",
+"src": "img/crop/e4_p20_000_000_062_100.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": 1,
 "line": "So at noon on the twenty-fifth of July, Wyndham Halswelle walked to the start of an Olympic final by himself.",
-"pic": "e4/p0",
+"pic": "e4/p20",
 "tag": "London | 25 July 1908"
 },
 {
 "a": 274.24,
 "b": 277.8,
 "kind": "img",
-"src": "img/crop/e4_p20_025_000_075_100.jpg",
+"src": "img/crop/e4_p20_038_000_100_100.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": -1,
@@ -1051,12 +1051,12 @@
 "a": 305.32,
 "b": 308.9,
 "kind": "img",
-"src": "img/crop/e4_p12_010_010_090_090.jpg",
+"src": "img/crop/e4_p19_020_000_080_100.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": -1,
 "line": "He'd done it in the open and lasted a few seconds.",
-"pic": "e4/p12"
+"pic": "e4/p19"
 },
 {
 "a": 308.9,
@@ -1347,7 +1347,7 @@
 "y": 760,
 "label": "BOX UNDER THE COACH'S BOX",
 "at": 0.68,
-"anchor": "b",
+"anchor": "l",
 "red": true,
 "plain": false
 },
@@ -1365,8 +1365,8 @@
 {
 "text": "THE WIRE, UNDER THE FIELD",
 "at": 0.3,
-"x": 1450,
-"y": 1000
+"x": 960,
+"y": 70
 }
 ]
 },
@@ -1408,7 +1408,7 @@
 "a": 392.2,
 "b": 395.08,
 "kind": "img",
-"src": "img/crop/e5_p3_004_040_096_066.jpg",
+"src": "img/crop/e5_p3_004_074_096_092.jpg",
 "cam": "pan",
 "o": "50% 50%",
 "dir": 1,
@@ -1598,19 +1598,19 @@
 "a": 458.92,
 "b": 461.2,
 "kind": "img",
-"src": "img/crop/e5_p3_004_008_096_034.jpg",
-"cam": "pan",
+"src": "img/crop/e5_p25_015_015_085_085.jpg",
+"cam": "push",
 "o": "50% 50%",
 "dir": -1,
 "line": "And the league did nothing.",
-"pic": "e5/p3"
+"pic": "e5/p25"
 },
 {
 "a": 461.2,
 "b": 465.16,
 "kind": "img",
-"src": "img/crop/e5_p3_004_066_096_092.jpg",
-"cam": "pan",
+"src": "img/crop/e5_p3_030_078_096_096.jpg",
+"cam": "push",
 "o": "50% 50%",
 "dir": 1,
 "line": "Nobody was fined or suspended, and no game was taken away, because nothing in the rule book said you couldn't do it.",
@@ -1619,13 +1619,13 @@
 {
 "a": 465.16,
 "b": 468.08,
-"kind": "comp",
-"src": "img/e5/p16.jpg",
+"kind": "img",
+"src": "img/e5/p18.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": -1,
 "line": "Nobody was fined or suspended, and no game was taken away, because nothing in the rule book said you couldn't do it.",
-"pic": "e5/p16"
+"pic": "e5/p18"
 },
 {
 "a": 468.08,
@@ -2404,7 +2404,7 @@
 "a": 616.2,
 "b": 622.46,
 "kind": "card",
-"text": "TEN THOUSAND DOLLARS ON DEMPSEY\nIN THE FIRST ROUND, AT TEN TO ONE",
+"text": "TEN THOUSAND DOLLARS\nON THE FIRST ROUND, AT TEN TO ONE",
 "line": "In it he said he'd bet ten thousand dollars on Dempsey to win in the first round, at ten to one."
 },
 {
@@ -2825,7 +2825,7 @@
 {
 "a": 703.28,
 "b": 706.02,
-"kind": "comp",
+"kind": "img",
 "src": "img/e2/p47.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -2847,7 +2847,7 @@
 {
 "a": 710.84,
 "b": 713.8,
-"kind": "comp",
+"kind": "img",
 "src": "img/e2/p8.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -2994,7 +2994,7 @@
 "a": 753.88,
 "b": 759.82,
 "kind": "img",
-"src": "img/crop/e2_p23_000_020_100_072.jpg",
+"src": "img/crop/e2_p23_000_005_100_042.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": 1,
@@ -3026,7 +3026,7 @@
 {
 "a": 767.36,
 "b": 772.5,
-"kind": "comp",
+"kind": "img",
 "src": "img/e2/p41.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -3038,12 +3038,12 @@
 "a": 772.5,
 "b": 777.06,
 "kind": "img",
-"src": "img/crop/e2_p4_010_000_090_045.jpg",
+"src": "img/crop/e2_p5_000_000_100_050.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": 1,
 "line": "All that autumn, Maurice Garin was still the winner of the Tour de France.",
-"pic": "e2/p4"
+"pic": "e2/p5"
 },
 {
 "a": 777.06,
@@ -3147,7 +3147,7 @@
 {
 "a": 794.92,
 "b": 798.22,
-"kind": "comp",
+"kind": "img",
 "src": "img/e2/p37.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -3159,12 +3159,12 @@
 "a": 798.22,
 "b": 801.2,
 "kind": "img",
-"src": "img/crop/e2_p5_000_000_100_050.jpg",
+"src": "img/crop/e2_p4_015_000_085_050.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": -1,
 "line": "Garin always said he'd done nothing wrong.",
-"pic": "e2/p5"
+"pic": "e2/p4"
 },
 {
 "a": 801.2,
@@ -3202,7 +3202,7 @@
 {
 "a": 812.2,
 "b": 816.2,
-"kind": "comp",
+"kind": "img",
 "src": "img/e2/p22.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -3226,8 +3226,8 @@
 "b": 824.55,
 "kind": "film",
 "src": "https://archive.org/download/worlds-fair-films-720-web-share-name/Worlds%20Fair%20films%20-%20720WebShareName.mp4",
-"clip": "f875",
-"fst": 875.0,
+"clip": "f605",
+"fst": 605.0,
 "fwin": 8.0,
 "crop": [
 530,
@@ -3254,7 +3254,7 @@
 {
 "a": 827.38,
 "b": 831.32,
-"kind": "comp",
+"kind": "img",
 "src": "img/e1/p19.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -3266,7 +3266,7 @@
 {
 "a": 831.32,
 "b": 834.72,
-"kind": "comp",
+"kind": "img",
 "src": "img/e1/p38.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -3288,7 +3288,7 @@
 {
 "a": 839.3,
 "b": 841.64,
-"kind": "comp",
+"kind": "img",
 "src": "img/e1/p36.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -3310,7 +3310,7 @@
 {
 "a": 845.58,
 "b": 848.52,
-"kind": "comp",
+"kind": "img",
 "src": "img/e1/p35.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -3452,7 +3452,7 @@
 {
 "a": 858.78,
 "b": 862.04,
-"kind": "comp",
+"kind": "img",
 "src": "img/e1/p15.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -3463,7 +3463,7 @@
 {
 "a": 862.04,
 "b": 864.58,
-"kind": "comp",
+"kind": "img",
 "src": "img/e1/p22.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -3474,7 +3474,7 @@
 {
 "a": 864.58,
 "b": 867.68,
-"kind": "comp",
+"kind": "img",
 "src": "img/e1/p32.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -3496,7 +3496,7 @@
 {
 "a": 871.44,
 "b": 876.78,
-"kind": "comp",
+"kind": "img",
 "src": "img/e1/p9.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -3541,28 +3541,28 @@
 "a": 885.66,
 "b": 890.12,
 "kind": "img",
-"src": "img/crop/e1_p30_000_010_100_068.jpg",
+"src": "img/crop/e1_p38_000_030_100_100.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": -1,
 "line": "Lorz was a bricklayer from New York who trained at night, after work.",
-"pic": "e1/p30"
+"pic": "e1/p38"
 },
 {
 "a": 890.12,
 "b": 894.86,
 "kind": "img",
-"src": "img/crop/e1_p5_000_005_100_050.jpg",
+"src": "img/crop/e1_p27_000_020_100_090.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": 1,
 "line": "He went off near the front, and around mile nine he cramped up and quit.",
-"pic": "e1/p5"
+"pic": "e1/p27"
 },
 {
 "a": 894.86,
 "b": 896.5,
-"kind": "comp",
+"kind": "img",
 "src": "img/e1/p46.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -3577,9 +3577,9 @@
 "eid": "lorz",
 "spec": {
 "base": {
-"src": "img/e1/p27.jpg",
+"src": "img/e1/p21.jpg",
 "dim": 0.68,
-"pic": "e1/p27",
+"pic": "e1/p21",
 "reuse": true
 },
 "paths": [
@@ -3795,7 +3795,7 @@
 ]
 },
 "pics": [
-"e1/p27"
+"e1/p21"
 ],
 "line": "He rode in it for about eleven miles and, by one account, waved at the runners as he went by."
 },
@@ -3846,7 +3846,7 @@
 {
 "a": 918.82,
 "b": 923.9,
-"kind": "comp",
+"kind": "img",
 "src": "img/e1/p43.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -3857,7 +3857,7 @@
 {
 "a": 923.9,
 "b": 927.38,
-"kind": "comp",
+"kind": "img",
 "src": "img/crop/e1_p44_015_010_085_085.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -3886,7 +3886,7 @@
 {
 "a": 933.28,
 "b": 939.58,
-"kind": "comp",
+"kind": "img",
 "src": "img/e1/p12.jpg",
 "cam": "push",
 "o": "50% 50%",
@@ -4039,7 +4039,7 @@
 },
 {
 "a": 987.4,
-"b": 994.1,
+"b": 990.55,
 "kind": "img",
 "src": "img/crop/e1_p13_000_040_100_100.jpg",
 "cam": "push",
@@ -4047,6 +4047,17 @@
 "dir": 1,
 "line": "His time was three hours and twenty-eight minutes, still the slowest ever to win an Olympic marathon.",
 "pic": "e1/p13"
+},
+{
+"a": 990.55,
+"b": 994.1,
+"kind": "img",
+"src": "img/crop/e1_p44_000_000_060_070.jpg",
+"cam": "push",
+"o": "50% 50%",
+"dir": -1,
+"line": "His time was three hours and twenty-eight minutes, still the slowest ever to win an Olympic marathon.",
+"pic": "e1/p44"
 },
 {
 "a": 994.1,
@@ -4094,7 +4105,7 @@
 "src": "img/e1/p20.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "The man in the car had his life ban lifted within six months.",
 "pic": "e1/p20"
 },
@@ -4112,7 +4123,7 @@
 "src": "img/crop/e1_p11_000_010_100_060.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "Hicks had a good deal more help than Lorz ever got, and nobody took his medal.",
 "pic": "e1/p11"
 },
@@ -4123,24 +4134,13 @@
 "src": "img/crop/e1_p23_000_010_100_055.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "Nothing he'd been given was against the rules, because there weren't any rules about it yet.",
 "pic": "e1/p23"
 },
 {
 "a": 1018.62,
 "b": 1022.52,
-"kind": "img",
-"src": "img/crop/e1_p39_000_045_100_100.jpg",
-"cam": "push",
-"o": "50% 50%",
-"dir": 1,
-"line": "We know what was in him because Charles Lucas wrote down every dose in a book the next year, and he was proud of it.",
-"pic": "e1/p39"
-},
-{
-"a": 1022.52,
-"b": 1025.84,
 "kind": "img",
 "src": "img/e1/p18.jpg",
 "cam": "push",
@@ -4149,6 +4149,17 @@
 "line": "We know what was in him because Charles Lucas wrote down every dose in a book the next year, and he was proud of it.",
 "pic": "e1/p18",
 "tag": "Charles Lucas | The Olympic Games 1904, 1905"
+},
+{
+"a": 1022.52,
+"b": 1025.84,
+"kind": "img",
+"src": "img/crop/e1_p18_030_000_100_100.jpg",
+"cam": "push",
+"o": "50% 50%",
+"dir": 1,
+"line": "We know what was in him because Charles Lucas wrote down every dose in a book the next year, and he was proud of it.",
+"pic": "e1/p18"
 },
 {
 "a": 1025.84,
@@ -4200,7 +4211,7 @@
 "src": "img/crop/e1_p11_000_000_100_050.jpg",
 "cam": "pull",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "The results still say Hicks first, in three twenty-eight, and there's no column for what he ran it on.",
 "pic": "e1/p11"
 },
@@ -4211,7 +4222,7 @@
 "src": "img/crop/e1_p14_008_004_092_096.jpg",
 "cam": "pull",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "The results still say Hicks first, in three twenty-eight, and there's no column for what he ran it on.",
 "pic": "e1/p14"
 }
