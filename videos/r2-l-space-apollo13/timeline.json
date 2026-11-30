@@ -1,0 +1,4402 @@
+{
+"end": 1146.3,
+"vo_end": 1140.3,
+"fps": 30,
+"shots": [
+{
+"a": 0.0,
+"b": 4.72,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1370.2,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 4.72,
+"b": 8.12,
+"kind": "img",
+"src": "img/i_4987468dd3.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": 1
+},
+{
+"a": 8.12,
+"b": 13.54,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 2296.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 13.54,
+"b": 16.9,
+"kind": "img",
+"src": "img/i_aff9f16a87.jpg",
+"mv": "pull",
+"o": "40% 50%",
+"dir": 1
+},
+{
+"a": 16.9,
+"b": 21.56,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 368.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 21.56,
+"b": 26.06,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 56.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 26.06,
+"b": 28.06,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1287.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 28.06,
+"b": 31.58,
+"kind": "img",
+"src": "img/i_e6925809d3.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": 1
+},
+{
+"a": 31.58,
+"b": 36.08,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1545.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 36.08,
+"b": 41.08,
+"kind": "img",
+"src": "img/i_a3428beb8f.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": 1
+},
+{
+"a": 41.08,
+"b": 43.56,
+"kind": "img",
+"src": "img/i_2012065a1f.jpg",
+"mv": "pan",
+"o": "50% 50%",
+"dir": -1
+},
+{
+"a": 43.56,
+"b": 47.5,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 157.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 47.5,
+"b": 52.68,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 162.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 52.68,
+"b": 55.06,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 172.3,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 55.06,
+"b": 57.74,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 187.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 57.74,
+"b": 62.06,
+"kind": "img",
+"src": "img/i_3eea505059.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": 1
+},
+{
+"a": 62.06,
+"b": 65.8,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 890.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 65.8,
+"b": 68.72,
+"kind": "img",
+"src": "img/i_969134863e.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": 1
+},
+{
+"a": 68.72,
+"b": 72.52,
+"kind": "img",
+"src": "img/i_358c6ca56a.jpg",
+"mv": "pull",
+"o": "40% 50%",
+"dir": -1
+},
+{
+"a": 72.52,
+"b": 77.42,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 103.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 77.42,
+"b": 80.58,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 146.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 80.58,
+"b": 82.9,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 150.2,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 82.9,
+"b": 88.36,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 100.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 88.36,
+"b": 93.06,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo_13_Part_C/Apollo_13_Part_C.mp4",
+"frm": 1150.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 93.06,
+"b": 99.22,
+"kind": "img",
+"src": "img/i_5c2f50ffe9.jpg",
+"mv": "pan",
+"o": "60% 45%",
+"dir": -1
+},
+{
+"a": 99.22,
+"b": 102.22,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 40.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 102.22,
+"b": 107.9,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1655.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 107.9,
+"b": 111.16,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1181.5,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 111.16,
+"b": 115.68,
+"kind": "img",
+"src": "img/i_a2f530a8cc.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": -1
+},
+{
+"a": 115.68,
+"b": 120.04,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 40.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 120.04,
+"b": 123.4,
+"kind": "img",
+"src": "img/i_837d366355.jpg",
+"mv": "pan",
+"o": "50% 50%",
+"dir": -1
+},
+{
+"a": 123.4,
+"b": 128.82,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1776.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 128.82,
+"b": 132.9,
+"kind": "card",
+"card": {
+"t": "...wishing everybody there a nice evening, and we're just about ready to close out our inspection of Aquarius and get back for a pleasant evening in Odyssey.",
+"sub": "Jim Lovell, 55 hours 46 minutes into the flight",
+"style": "quote"
+}
+},
+{
+"a": 132.9,
+"b": 136.78,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 706.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 136.78,
+"b": 140.9,
+"kind": "img",
+"src": "img/i_887d9b25e5.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": -1
+},
+{
+"a": 140.9,
+"b": 144.68,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 480.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 144.68,
+"b": 148.9,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 7.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 148.9,
+"b": 150.72,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1294.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 150.72,
+"b": 153.06,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 297.3,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 153.06,
+"b": 157.14,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 283.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 157.14,
+"b": 162.74,
+"kind": "img",
+"src": "img/i_7e3c2cf779.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": -1
+},
+{
+"a": 162.74,
+"b": 165.2,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 25.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 165.2,
+"b": 171.18,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 602.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 171.18,
+"b": 175.96,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3441.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 175.96,
+"b": 181.2,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1608.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 181.2,
+"b": 187.2,
+"kind": "card",
+"card": {
+"t": "DOWNEY, CALIFORNIA, OCTOBER 1968",
+"sub": "oxygen tank 2 slips and drops about two inches",
+"style": "doc"
+}
+},
+{
+"a": 187.2,
+"b": 190.24,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1247.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 190.24,
+"b": 193.6,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 428.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 193.6,
+"b": 198.14,
+"kind": "img",
+"src": "img/i_3dc428cfe5.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": -1
+},
+{
+"a": 198.14,
+"b": 201.62,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 140.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 201.62,
+"b": 204.54,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 966.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 204.54,
+"b": 208.22,
+"kind": "img",
+"src": "img/i_8ed96e3bae.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": 1
+},
+{
+"a": 208.22,
+"b": 214.34,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 504.2,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 214.34,
+"b": 218.64,
+"kind": "card",
+"card": {
+"t": "28 V | 65 V",
+"sub": "safety switches built for 28 volts; launch pad power: 65 volts",
+"style": "number"
+}
+},
+{
+"a": 218.64,
+"b": 224.86,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 216.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 224.86,
+"b": 229.18,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 208.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 229.18,
+"b": 232.4,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 152.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 232.4,
+"b": 237.78,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 223.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 237.78,
+"b": 241.42,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 228.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 241.42,
+"b": 244.12,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 446.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 244.12,
+"b": 249.08,
+"kind": "img",
+"src": "img/i_0541790fc7.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": -1
+},
+{
+"a": 249.08,
+"b": 251.02,
+"kind": "img",
+"src": "img/i_9a3d8be899.jpg",
+"mv": "pull",
+"o": "45% 40%",
+"dir": 1
+},
+{
+"a": 251.02,
+"b": 258.42,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 732.2,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 258.42,
+"b": 262.62,
+"kind": "card",
+"card": {
+"t": "1,000°F",
+"sub": "possible heat inside the tank. Highest the gauge could show: 80°F",
+"style": "number"
+}
+},
+{
+"a": 262.62,
+"b": 267.82,
+"kind": "img",
+"src": "img/i_fe6b084cb0.jpg",
+"mv": "pan",
+"o": "60% 45%",
+"dir": -1
+},
+{
+"a": 267.82,
+"b": 272.58,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1234.8,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 272.58,
+"b": 277.46,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3456.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 277.46,
+"b": 280.8,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 545.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 280.8,
+"b": 283.82,
+"kind": "img",
+"src": "img/i_a9ea25fb93.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": -1
+},
+{
+"a": 283.82,
+"b": 286.76,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1350.2,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 286.76,
+"b": 288.58,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1360.1,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 288.58,
+"b": 291.98,
+"kind": "img",
+"src": "img/i_41a146cd6d.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": 1
+},
+{
+"a": 291.98,
+"b": 294.78,
+"kind": "img",
+"src": "img/i_c80febc2f3.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": -1
+},
+{
+"a": 294.78,
+"b": 299.86,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1025.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 299.86,
+"b": 302.3,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1030.2,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 302.3,
+"b": 304.28,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3181.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 304.28,
+"b": 309.12,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 30.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 309.12,
+"b": 312.5,
+"kind": "card",
+"card": {
+"t": "OKAY, HOUSTON, WE'VE HAD A PROBLEM HERE.",
+"sub": "Jack Swigert, 55:55:20",
+"style": "doc"
+}
+},
+{
+"a": 312.5,
+"b": 317.2,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 65.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 317.2,
+"b": 319.86,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 472.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 319.86,
+"b": 325.56,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3229.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 325.56,
+"b": 334.24,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3266.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 334.24,
+"b": 339.2,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 329.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 339.2,
+"b": 343.2,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 701.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 343.2,
+"b": 350.44,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 355.8,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 350.44,
+"b": 355.86,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 365.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 355.86,
+"b": 360.7,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3591.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 360.7,
+"b": 362.6,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1112.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 362.6,
+"b": 368.35,
+"kind": "card",
+"card": {
+"t": "WE ARE VENTING SOMETHING OUT INTO THE, INTO SPACE.",
+"sub": "Jim Lovell, 56:09:07",
+"style": "doc"
+}
+},
+{
+"a": 368.35,
+"b": 371.61,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1748.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 371.61,
+"b": 375.57,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3888.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 375.57,
+"b": 381.73,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1017.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 381.73,
+"b": 384.41,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 35.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 384.41,
+"b": 389.35,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 421.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 389.35,
+"b": 394.93,
+"kind": "img",
+"src": "img/i_d33d325101.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": -1
+},
+{
+"a": 394.93,
+"b": 398.39,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 384.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 398.39,
+"b": 403.65,
+"kind": "img",
+"src": "img/i_cf83295f1b.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": -1
+},
+{
+"a": 403.65,
+"b": 407.25,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 309.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 407.25,
+"b": 413.39,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1783.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 413.39,
+"b": 418.87,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1297.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 418.87,
+"b": 422.97,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1303.2,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 422.97,
+"b": 426.05,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1316.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 426.05,
+"b": 428.37,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 2307.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 428.37,
+"b": 430.61,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1322.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 430.61,
+"b": 434.11,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 982.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 434.11,
+"b": 438.97,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 433.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 438.97,
+"b": 443.23,
+"kind": "card",
+"card": {
+"t": "THAT'S THE END, RIGHT THERE.",
+"sub": "Sy Liebergot, controllers' loop, 56:48:32",
+"style": "doc"
+}
+},
+{
+"a": 443.23,
+"b": 451.01,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 70.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 451.01,
+"b": 456.13,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1616.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 456.13,
+"b": 460.53,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3243.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 460.53,
+"b": 463.27,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1307.5,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 463.27,
+"b": 468.25,
+"kind": "card",
+"card": {
+"t": "WE FIGURE WE'VE GOT ABOUT 15 MINUTES WORTH OF POWER LEFT IN THE COMMAND MODULE.",
+"sub": "Houston, 57:36:12",
+"style": "doc"
+}
+},
+{
+"a": 468.25,
+"b": 472.55,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1640.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 472.55,
+"b": 476.63,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1191.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 476.63,
+"b": 478.91,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1652.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 478.91,
+"b": 481.93,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3374.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 481.93,
+"b": 485.69,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1168.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 485.69,
+"b": 488.13,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 241.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 488.13,
+"b": 493.03,
+"kind": "img",
+"src": "img/i_e739d05511.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": -1
+},
+{
+"a": 493.03,
+"b": 495.39,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 2500.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 495.39,
+"b": 499.63,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 642.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 499.63,
+"b": 503.77,
+"kind": "img",
+"src": "img/i_989ffe9449.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": 1
+},
+{
+"a": 503.77,
+"b": 510.63,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1040.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 510.63,
+"b": 514.89,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 918.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 514.89,
+"b": 518.71,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3608.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 518.71,
+"b": 524.51,
+"kind": "card",
+"card": {
+"t": "45 → 90",
+"sub": "hours: Aquarius was built for 2 men for about 45 hours; the trip home needed 3 men for about 90",
+"style": "number"
+}
+},
+{
+"a": 524.51,
+"b": 527.07,
+"kind": "img",
+"src": "img/i_239cda0bc1.jpg",
+"mv": "pull",
+"o": "45% 40%",
+"dir": -1
+},
+{
+"a": 527.07,
+"b": 533.87,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 272.2,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 533.87,
+"b": 535.67,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 456.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 535.67,
+"b": 539.57,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 2046.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 539.57,
+"b": 544.19,
+"kind": "img",
+"src": "img/i_20f87357cd.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": -1
+},
+{
+"a": 544.19,
+"b": 547.31,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1362.3,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 547.31,
+"b": 550.55,
+"kind": "img",
+"src": "img/i_bd6f1138f6.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": -1
+},
+{
+"a": 550.55,
+"b": 553.41,
+"kind": "img",
+"src": "img/i_c5fc3a50af.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": 1
+},
+{
+"a": 553.41,
+"b": 558.83,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 128.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 558.83,
+"b": 564.09,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1461.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 564.09,
+"b": 567.65,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 740.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 567.65,
+"b": 574.13,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo_13_Part_C/Apollo_13_Part_C.mp4",
+"frm": 15.5,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 574.13,
+"b": 579.63,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo_13_Part_C/Apollo_13_Part_C.mp4",
+"frm": 1072.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 579.63,
+"b": 587.53,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 896.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 587.53,
+"b": 592.81,
+"kind": "card",
+"card": {
+"t": "248,655",
+"sub": "miles from Earth, farther than anyone had ever been",
+"style": "number"
+}
+},
+{
+"a": 592.81,
+"b": 595.61,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3121.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 595.61,
+"b": 598.17,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1467.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 598.17,
+"b": 605.45,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1553.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 605.45,
+"b": 610.17,
+"kind": "img",
+"src": "img/i_51e8536704.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": -1
+},
+{
+"a": 610.17,
+"b": 612.51,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3126.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 612.51,
+"b": 617.63,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 916.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 617.63,
+"b": 622.83,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 256.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 622.83,
+"b": 627.57,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 938.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 627.57,
+"b": 631.99,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 957.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 631.99,
+"b": 636.41,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 646.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 636.41,
+"b": 639.21,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 547.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 639.21,
+"b": 648.53,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 2313.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 648.53,
+"b": 655.21,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1001.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 655.21,
+"b": 661.99,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1626.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 661.99,
+"b": 665.37,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1520.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 665.37,
+"b": 671.37,
+"kind": "img",
+"src": "img/i_e518f91c0c.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": -1
+},
+{
+"a": 671.37,
+"b": 677.77,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1661.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 677.77,
+"b": 682.29,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3624.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 682.29,
+"b": 687.51,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3646.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 687.51,
+"b": 693.03,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 1638.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 693.03,
+"b": 696.33,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 1648.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 696.33,
+"b": 700.61,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1240.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 700.61,
+"b": 704.99,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 970.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 704.99,
+"b": 710.13,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3661.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 710.13,
+"b": 717.29,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 4045.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 717.29,
+"b": 723.37,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3796.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 723.37,
+"b": 726.57,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1645.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 726.57,
+"b": 729.62,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1192.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 729.62,
+"b": 735.78,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1251.2,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 735.78,
+"b": 740.98,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1239.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 740.98,
+"b": 743.92,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1263.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 743.92,
+"b": 745.78,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1257.5,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 745.78,
+"b": 749.56,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 2361.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 749.56,
+"b": 752.6,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 843.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 752.6,
+"b": 754.4,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 1662.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 754.4,
+"b": 756.78,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1266.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 756.78,
+"b": 759.72,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 1671.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 759.72,
+"b": 766.14,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1391.2,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 766.14,
+"b": 770.96,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 836.5,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 770.96,
+"b": 773.64,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 851.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 773.64,
+"b": 779.66,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 2371.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 779.66,
+"b": 783.36,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 1666.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 783.36,
+"b": 788.1,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1524.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 788.1,
+"b": 794.24,
+"kind": "img",
+"src": "img/i_3d049924ac.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": -1
+},
+{
+"a": 794.24,
+"b": 799.94,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 4090.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 799.94,
+"b": 805.44,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 722.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 805.44,
+"b": 808.4,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1036.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 808.4,
+"b": 811.78,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1252.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 811.78,
+"b": 813.82,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3196.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 813.82,
+"b": 818.1,
+"kind": "card",
+"card": {
+"t": "38°F",
+"sub": "3°C: the cabin temperature in Odyssey",
+"style": "number"
+}
+},
+{
+"a": 818.1,
+"b": 820.26,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 389.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 820.26,
+"b": 827.36,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 885.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 827.36,
+"b": 833.52,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 283.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 833.52,
+"b": 836.56,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3922.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 836.56,
+"b": 840.94,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3940.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 840.94,
+"b": 846.42,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3962.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 846.42,
+"b": 852.72,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1245.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 852.72,
+"b": 854.94,
+"kind": "img",
+"src": "img/i_9139a0a082.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": -1
+},
+{
+"a": 854.94,
+"b": 859.14,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 910.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 859.14,
+"b": 862.86,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 900.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 862.86,
+"b": 866.92,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 2081.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 866.92,
+"b": 872.8,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 826.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 872.8,
+"b": 878.0,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 466.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 878.0,
+"b": 882.04,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 236.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 882.04,
+"b": 885.82,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo_13_Part_C/Apollo_13_Part_C.mp4",
+"frm": 250.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 885.82,
+"b": 892.52,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1633.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 892.52,
+"b": 896.44,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1008.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 896.44,
+"b": 903.76,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 459.2,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 903.76,
+"b": 908.44,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1098.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 908.44,
+"b": 913.34,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3463.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 913.34,
+"b": 916.04,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1561.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 916.04,
+"b": 918.86,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1325.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 918.86,
+"b": 925.16,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 2122.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 925.16,
+"b": 930.96,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1018.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 930.96,
+"b": 935.7,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 568.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 935.7,
+"b": 938.8,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1203.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 938.8,
+"b": 945.56,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1223.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 945.56,
+"b": 949.18,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 864.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 949.18,
+"b": 951.66,
+"kind": "img",
+"src": "img/i_e17d7be678.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": 1
+},
+{
+"a": 951.66,
+"b": 954.86,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1330.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 954.86,
+"b": 962.32,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1338.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 962.32,
+"b": 968.34,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 848.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 968.34,
+"b": 971.12,
+"kind": "img",
+"src": "img/i_36fb12316f.jpg",
+"mv": "pull",
+"o": "40% 50%",
+"dir": 1
+},
+{
+"a": 971.12,
+"b": 976.76,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1196.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 976.76,
+"b": 979.84,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3248.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 979.84,
+"b": 987.08,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 13.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 987.08,
+"b": 991.38,
+"kind": "img",
+"src": "img/i_4c5601d8e1.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": 1
+},
+{
+"a": 991.38,
+"b": 993.34,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1237.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 993.34,
+"b": 996.68,
+"kind": "img",
+"src": "img/i_072269451b.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": 1
+},
+{
+"a": 996.68,
+"b": 1000.94,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 2492.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 1000.94,
+"b": 1007.92,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 990.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1007.92,
+"b": 1012.46,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1146.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1012.46,
+"b": 1015.7,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1380.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1015.7,
+"b": 1018.26,
+"kind": "img",
+"src": "img/i_b100ffb6c8.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": -1
+},
+{
+"a": 1018.26,
+"b": 1023.8,
+"kind": "img",
+"src": "img/i_228582928e.jpg",
+"mv": "pull",
+"o": "50% 50%",
+"dir": 1
+},
+{
+"a": 1023.8,
+"b": 1027.18,
+"kind": "img",
+"src": "img/i_df741e7107.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": -1
+},
+{
+"a": 1027.18,
+"b": 1029.94,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1366.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1029.94,
+"b": 1034.16,
+"kind": "img",
+"src": "img/i_35ab75e751.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": -1
+},
+{
+"a": 1034.16,
+"b": 1038.24,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo_13_Part_C/Apollo_13_Part_C.mp4",
+"frm": 1296.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1038.24,
+"b": 1042.04,
+"kind": "img",
+"src": "img/i_fb11da77de.jpg",
+"mv": "pull",
+"o": "50% 50%",
+"dir": -1
+},
+{
+"a": 1042.04,
+"b": 1047.02,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 904.5,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 1047.02,
+"b": 1055.34,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 4241.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 1055.34,
+"b": 1058.26,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
+"frm": 3906.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 1058.26,
+"b": 1064.36,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
+"frm": 1470.0,
+"dar": 1.7778,
+"fit": "cover",
+"z": 1.36
+},
+{
+"a": 1064.36,
+"b": 1069.58,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1383.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1069.58,
+"b": 1073.14,
+"kind": "img",
+"src": "img/i_2c765e079f.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": -1
+},
+{
+"a": 1073.14,
+"b": 1077.32,
+"kind": "img",
+"src": "img/i_356dd172d0.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": 1
+},
+{
+"a": 1077.32,
+"b": 1082.4,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1399.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1082.4,
+"b": 1088.38,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1436.3,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1088.38,
+"b": 1094.08,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1442.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1094.08,
+"b": 1097.64,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1310.3,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1097.64,
+"b": 1099.14,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1448.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1099.14,
+"b": 1103.3,
+"kind": "img",
+"src": "img/i_c36c7616c2.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": 1
+},
+{
+"a": 1103.3,
+"b": 1107.88,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 744.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1107.88,
+"b": 1109.72,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1450.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1109.72,
+"b": 1114.68,
+"kind": "img",
+"src": "img/i_813bb306f6.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": -1
+},
+{
+"a": 1114.68,
+"b": 1117.86,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1452.3,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1117.86,
+"b": 1120.76,
+"kind": "img",
+"src": "img/i_e4727a063d.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": -1
+},
+{
+"a": 1120.76,
+"b": 1125.98,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1478.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1125.98,
+"b": 1128.88,
+"kind": "img",
+"src": "img/i_09447a409c.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": -1
+},
+{
+"a": 1128.88,
+"b": 1132.96,
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo_13_Part_C/Apollo_13_Part_C.mp4",
+"frm": 1325.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1132.96,
+"b": 1136.74,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1532.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1136.74,
+"b": 1141.3,
+"kind": "img",
+"src": "img/i_cd1cbd3731.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": 1
+}
+],
+"chapters": [
+{
+"a": 43.56,
+"b": 46.56,
+"n": "Chapter 1",
+"t": "Apollo 13, 13 April 1970: 200,000 miles from Earth"
+},
+{
+"a": 144.68,
+"b": 147.68,
+"n": "Chapter 2",
+"t": "Oxygen tank number 2 and the two-inch drop of 1968"
+},
+{
+"a": 277.46,
+"b": 280.46,
+"n": "Chapter 3",
+"t": "\"Houston, we've had a problem\": Mission Control, 9:08 PM"
+},
+{
+"a": 443.23,
+"b": 446.23,
+"n": "Chapter 4",
+"t": "Lunar module Aquarius becomes the lifeboat"
+},
+{
+"a": 579.63,
+"b": 582.63,
+"n": "Chapter 5",
+"t": "Behind the far side of the Moon, 14 April 1970"
+},
+{
+"a": 677.77,
+"b": 680.77,
+"n": "Chapter 6",
+"t": "The square filter and the round hole: Ed Smylie's mailbox"
+},
+{
+"a": 799.94,
+"b": 802.94,
+"n": "Chapter 7",
+"t": "38 degrees in Odyssey: the cold, the water and Fred Haise"
+},
+{
+"a": 925.16,
+"b": 928.16,
+"n": "Chapter 8",
+"t": "Ken Mattingly and the power-up checklist, 16 April 1970"
+},
+{
+"a": 1012.46,
+"b": 1015.46,
+"n": "Chapter 9",
+"t": "Re-entry and splashdown in the Pacific, 17 April 1970"
+}
+],
+"caps": [
+{
+"a": 0.07,
+"b": 2.99,
+"t": "Apollo 13's commander, Jim Lovell,"
+},
+{
+"a": 2.99,
+"b": 7.98,
+"t": "looked out of his window and saw his\nown spaceship leaking into space."
+},
+{
+"a": 8.15,
+"b": 12.23,
+"t": "The gas streaming out was the oxygen\nthree men needed to breathe and to make"
+},
+{
+"a": 12.23,
+"b": 16.84,
+"t": "electricity, and they were two\nhundred thousand miles from Earth."
+},
+{
+"a": 16.93,
+"b": 18.97,
+"t": "There was no checklist for this,"
+},
+{
+"a": 18.97,
+"b": 24.31,
+"t": "so for the next four days the crew and a\nroom full of engineers in Houston had to"
+},
+{
+"a": 24.31,
+"b": 27.98,
+"t": "invent a way home, one problem at a time."
+},
+{
+"a": 28.09,
+"b": 31.61,
+"t": "Later you'll see a box made\nof cardboard and grey tape,"
+},
+{
+"a": 31.61,
+"b": 36.02,
+"t": "and without it those three men\nsuffocate two days short of home."
+},
+{
+"a": 36.11,
+"b": 41.11,
+"t": "And the man who reads them the way home was\nthrown off this crew days before launch,"
+},
+{
+"a": 41.11,
+"b": 43.56,
+"t": "over measles he never caught."
+},
+{
+"a": 43.59,
+"b": 47.38,
+"t": "It began as the Moon flight\nalmost nobody was watching."
+},
+{
+"a": 47.53,
+"b": 52.4,
+"t": "Apollo 13 left Florida on\nthe eleventh of April 1970."
+},
+{
+"a": 52.71,
+"b": 55.09,
+"t": "It was going to be the third Moon landing,"
+},
+{
+"a": 55.09,
+"b": 57.66,
+"t": "and the country had already seen two."
+},
+{
+"a": 57.77,
+"b": 62.09,
+"t": "Beside Lovell sat Fred Haise, who\nwas going to walk on it with him,"
+},
+{
+"a": 62.09,
+"b": 65.74,
+"t": "and Jack Swigert, who would\nwait for them in orbit."
+},
+{
+"a": 65.83,
+"b": 68.66,
+"t": "Swigert had only just joined the crew."
+},
+{
+"a": 68.75,
+"b": 72.44,
+"t": "The seat he was sitting in\nhad belonged to Ken Mattingly."
+},
+{
+"a": 72.55,
+"b": 77.45,
+"t": "Days before launch a backup astronaut\nexposed the crew to German measles,"
+},
+{
+"a": 77.45,
+"b": 80.61,
+"t": "the doctors found Mattingly\nhad no immunity to it,"
+},
+{
+"a": 80.61,
+"b": 82.8,
+"t": "and NASA took him off the flight."
+},
+{
+"a": 82.93,
+"b": 88.22,
+"t": "The ship he should have been flying was\nreally two ships joined nose to nose."
+},
+{
+"a": 88.39,
+"b": 91.01,
+"t": "One was the command module, Odyssey,"
+},
+{
+"a": 91.01,
+"b": 93.09,
+"t": "the only part with a heat shield,"
+},
+{
+"a": 93.09,
+"b": 96.97,
+"t": "and bolted behind it was a service\nmodule holding the main engine,"
+},
+{
+"a": 96.97,
+"b": 99.12,
+"t": "the oxygen and the power."
+},
+{
+"a": 99.25,
+"b": 101.09,
+"t": "The other was the lunar module,"
+},
+{
+"a": 101.09,
+"b": 106.49,
+"t": "Aquarius, a thin-skinned lander built to\nkeep two men alive on the Moon for about"
+},
+{
+"a": 106.49,
+"b": 107.74,
+"t": "two days."
+},
+{
+"a": 107.93,
+"b": 111.08,
+"t": "For two days almost nothing went wrong."
+},
+{
+"a": 111.19,
+"b": 115.6,
+"t": "On the third evening the crew put\non a television show from space."
+},
+{
+"a": 115.71,
+"b": 119.96,
+"t": "Haise gave a tour of the lander\nwhile a tape recorder played music."
+},
+{
+"a": 120.07,
+"b": 123.3,
+"t": "None of the big American\nnetworks carried it live."
+},
+{
+"a": 123.43,
+"b": 127.85,
+"t": "Lovell signed off anyway, and told whoever\nwas watching that the crew were heading"
+},
+{
+"a": 127.85,
+"b": 132.8,
+"t": "back for, in his words, \"a\npleasant evening in Odyssey.\""
+},
+{
+"a": 132.93,
+"b": 136.7,
+"t": "They had less than nine minutes\nof pleasant evening left."
+},
+{
+"a": 136.81,
+"b": 140.93,
+"t": "The reason was an oxygen tank that\nsomebody had dropped two inches,"
+},
+{
+"a": 140.93,
+"b": 142.74,
+"t": "a year and a half earlier."
+},
+{
+"a": 144.71,
+"b": 148.78,
+"t": "Just before bedtime, Houston\nasked for one last chore."
+},
+{
+"a": 148.93,
+"b": 153.09,
+"t": "It came from Jack Lousma, the astronaut\non the radio in Mission Control."
+},
+{
+"a": 153.09,
+"b": 156.84,
+"t": "\"We'd like you to stir\nup your cryo tanks.\""
+},
+{
+"a": 157.17,
+"b": 162.77,
+"t": "The service module carried two tanks of\noxygen so cold and so tightly packed it was"
+},
+{
+"a": 162.77,
+"b": 168.99,
+"t": "neither quite liquid nor gas, and now and\nthen a fan inside each tank had to stir it"
+},
+{
+"a": 168.99,
+"b": 171.12,
+"t": "so the gauges would read true."
+},
+{
+"a": 171.21,
+"b": 172.99,
+"t": "Swigert said \"Okay."
+},
+{
+"a": 172.99,
+"b": 175.84,
+"t": "Stand by,\" and reached for the switches."
+},
+{
+"a": 175.99,
+"b": 181.08,
+"t": "He had no way of knowing that one of\nthose tanks had been a bomb for two weeks."
+},
+{
+"a": 181.23,
+"b": 183.45,
+"t": "The trouble went back\nto a factory in Downey,"
+},
+{
+"a": 183.45,
+"b": 187.08,
+"t": "California, in October 1968."
+},
+{
+"a": 187.23,
+"b": 191.41,
+"t": "Workers were lifting the tank out of a\ndifferent spacecraft when it slipped and"
+},
+{
+"a": 191.41,
+"b": 193.44,
+"t": "dropped about two inches."
+},
+{
+"a": 193.63,
+"b": 198.17,
+"t": "It was tested and it passed, but\nit was not quite the same tank,"
+},
+{
+"a": 198.17,
+"b": 201.54,
+"t": "and in time it was fitted to Apollo 13."
+},
+{
+"a": 201.65,
+"b": 204.5,
+"t": "No test was looking for the real fault."
+},
+{
+"a": 204.57,
+"b": 208.25,
+"t": "The heater inside the tank\nhad two small safety switches,"
+},
+{
+"a": 208.25,
+"b": 211.13,
+"t": "there to cut the power\nif it ever got too hot,"
+},
+{
+"a": 211.13,
+"b": 214.14,
+"t": "and those switches were\nbuilt for twenty-eight volts."
+},
+{
+"a": 214.37,
+"b": 218.58,
+"t": "The ground equipment at the launch\npad fed that heater sixty-five."
+},
+{
+"a": 218.67,
+"b": 223.77,
+"t": "For years nobody noticed, because in a\nnormal countdown the switches never had to"
+},
+{
+"a": 223.77,
+"b": 224.77,
+"t": "open."
+},
+{
+"a": 224.89,
+"b": 227.55,
+"t": "Then, about two weeks before launch,"
+},
+{
+"a": 227.55,
+"b": 228.96,
+"t": "it got worse."
+},
+{
+"a": 229.21,
+"b": 232.43,
+"t": "After a practice countdown\nthe tank wouldn't drain,"
+},
+{
+"a": 232.43,
+"b": 237.7,
+"t": "most likely because that two-inch drop had\nknocked a filling tube loose inside it."
+},
+{
+"a": 237.81,
+"b": 241.45,
+"t": "So the pad crew turned the\nheater on to boil the oxygen out,"
+},
+{
+"a": 241.45,
+"b": 244.04,
+"t": "and they left it on for eight hours."
+},
+{
+"a": 244.15,
+"b": 246.07,
+"t": "When the switches tried to open,"
+},
+{
+"a": 246.07,
+"b": 248.96,
+"t": "sixty-five volts welded them shut."
+},
+{
+"a": 249.11,
+"b": 253.81,
+"t": "The heater just kept going, and the\ninvestigators later worked out that parts of the"
+},
+{
+"a": 253.81,
+"b": 258.34,
+"t": "tank's insides may have passed\na thousand degrees Fahrenheit."
+},
+{
+"a": 258.45,
+"b": 262.52,
+"t": "The gauge the pad crew was watching\ncouldn't read higher than eighty."
+},
+{
+"a": 262.65,
+"b": 267.78,
+"t": "That heat baked the Teflon coating on\nthe wires that ran to the stirring fan."
+},
+{
+"a": 267.85,
+"b": 270.57,
+"t": "Now the tank was full\nof pure oxygen again,"
+},
+{
+"a": 270.57,
+"b": 272.61,
+"t": "the wires inside it were damaged,"
+},
+{
+"a": 272.61,
+"b": 275.46,
+"t": "and Swigert had just sent power down them."
+},
+{
+"a": 277.49,
+"b": 280.74,
+"t": "What came next took about\na minute and a half."
+},
+{
+"a": 280.83,
+"b": 283.85,
+"t": "A wire shorted, the Teflon caught fire,"
+},
+{
+"a": 283.85,
+"b": 286.68,
+"t": "and the pressure inside the tank climbed."
+},
+{
+"a": 286.79,
+"b": 291.92,
+"t": "Then the tank burst, and it blew a\nwhole side panel off the service module."
+},
+{
+"a": 292.01,
+"b": 294.81,
+"t": "A few feet from that\npanel sat the heat shield,"
+},
+{
+"a": 294.81,
+"b": 298.89,
+"t": "and nobody would know what the blast had\ndone to it until the last minutes of the"
+},
+{
+"a": 298.89,
+"b": 299.89,
+"t": "flight."
+},
+{
+"a": 299.89,
+"b": 304.2,
+"t": "The crew heard one loud bang\nand felt the ship shake."
+},
+{
+"a": 304.31,
+"b": 307.11,
+"t": "About twenty-six seconds after the bang,"
+},
+{
+"a": 307.11,
+"b": 309.0,
+"t": "Swigert got on the radio."
+},
+{
+"a": 309.15,
+"b": 312.18,
+"t": "\"Okay, Houston, we've had a problem here.\""
+},
+{
+"a": 312.53,
+"b": 314.71,
+"t": "Lousma asked him to say it again,"
+},
+{
+"a": 314.71,
+"b": 317.1,
+"t": "and this time Lovell answered."
+},
+{
+"a": 317.23,
+"b": 319.62,
+"t": "\"Houston, we've had a problem.\""
+},
+{
+"a": 319.89,
+"b": 323.97,
+"t": "The warning light in front of him meant\none of the ship's two main power lines was"
+},
+{
+"a": 323.97,
+"b": 325.48,
+"t": "losing voltage."
+},
+{
+"a": 325.59,
+"b": 328.63,
+"t": "For a minute it looked\nlike a scare and no more,"
+},
+{
+"a": 328.63,
+"b": 331.9,
+"t": "and Haise reported that the\nvoltage was looking good again."
+},
+{
+"a": 332.17,
+"b": 334.06,
+"t": "But it didn't last."
+},
+{
+"a": 334.27,
+"b": 339.23,
+"t": "In Houston the controller in charge\nof oxygen and power was Sy Liebergot,"
+},
+{
+"a": 339.23,
+"b": 343.08,
+"t": "and half the numbers on his\nscreen had gone wrong at once."
+},
+{
+"a": 343.23,
+"b": 347.27,
+"t": "When readings that have nothing to\ndo with each other all fail together,"
+},
+{
+"a": 347.27,
+"b": 350.34,
+"t": "the sensible guess is a broken instrument."
+},
+{
+"a": 350.47,
+"b": 352.69,
+"t": "So for the first quarter of an hour,"
+},
+{
+"a": 352.69,
+"b": 355.78,
+"t": "Mission Control went\nlooking for a faulty sensor."
+},
+{
+"a": 355.89,
+"b": 360.42,
+"t": "Then Lovell called down that\noxygen tank two was reading zero."
+},
+{
+"a": 360.73,
+"b": 362.63,
+"t": "Seconds later he was at the window."
+},
+{
+"a": 362.63,
+"b": 366.03,
+"t": "\"It looks to me, looking out the hatch,"
+},
+{
+"a": 366.03,
+"b": 368.12,
+"t": "that we are venting something.\""
+},
+{
+"a": 368.38,
+"b": 371.31,
+"t": "\"It's a gas of some sort,\" he added."
+},
+{
+"a": 371.64,
+"b": 375.47,
+"t": "No broken instrument puts\na cloud outside the window."
+},
+{
+"a": 375.6,
+"b": 378.44,
+"t": "The flight director that\nnight was Gene Kranz,"
+},
+{
+"a": 378.44,
+"b": 381.69,
+"t": "and what he told his\ncontrollers is on the tape."
+},
+{
+"a": 381.76,
+"b": 384.09,
+"t": "\"Let's everybody keep cool.\""
+},
+{
+"a": 384.44,
+"b": 389.09,
+"t": "\"Let's solve the problem, but let's\nnot make it any worse by guessing.\""
+},
+{
+"a": 389.38,
+"b": 394.96,
+"t": "Apollo made its electricity in three fuel\ncells that ran on oxygen and hydrogen,"
+},
+{
+"a": 394.96,
+"b": 398.31,
+"t": "and that same oxygen was\nthe air in the cabin."
+},
+{
+"a": 398.42,
+"b": 403.68,
+"t": "Tank two was gone, the blast had most\nlikely damaged the plumbing on tank one,"
+},
+{
+"a": 403.68,
+"b": 407.21,
+"t": "and two of the three fuel\ncells were already dead."
+},
+{
+"a": 407.28,
+"b": 411.98,
+"t": "To try to stop the leak, Houston had the\ncrew shut the valves that fed those dead"
+},
+{
+"a": 411.98,
+"b": 413.31,
+"t": "fuel cells."
+},
+{
+"a": 413.42,
+"b": 417.64,
+"t": "That couldn't be undone, because a fuel\ncell shut off that way can't be started"
+},
+{
+"a": 417.64,
+"b": 422.91,
+"t": "again in flight, and the mission rules\nsaid no Moon landing without all three."
+},
+{
+"a": 423.0,
+"b": 426.08,
+"t": "With the turn of a switch\nthe landing was over,"
+},
+{
+"a": 426.08,
+"b": 428.33,
+"t": "and the leak carried on anyway."
+},
+{
+"a": 428.4,
+"b": 430.64,
+"t": "Close to an hour after the bang,"
+},
+{
+"a": 430.64,
+"b": 434.07,
+"t": "Liebergot worked it out aloud\non the controllers' loop."
+},
+{
+"a": 434.14,
+"b": 438.87,
+"t": "The last tank, he said, would be\ndown to its limit in under two hours."
+},
+{
+"a": 439.0,
+"b": 441.17,
+"t": "\"That's the end, right there.\""
+},
+{
+"a": 443.26,
+"b": 446.36,
+"t": "There was one place on\nboard with its own oxygen,"
+},
+{
+"a": 446.36,
+"b": 449.1,
+"t": "its own batteries and its own engine,"
+},
+{
+"a": 449.1,
+"b": 450.89,
+"t": "and that was the lander."
+},
+{
+"a": 451.04,
+"b": 454.84,
+"t": "Lousma told the crew that Houston was\nstarting to think about using it as a"
+},
+{
+"a": 454.84,
+"b": 456.07,
+"t": "lifeboat."
+},
+{
+"a": 456.16,
+"b": 459.2,
+"t": "Waking up a lunar module\nwas supposed to be a slow,"
+},
+{
+"a": 459.2,
+"b": 463.19,
+"t": "careful job, and Houston\ntold them how long they had."
+},
+{
+"a": 463.3,
+"b": 467.0,
+"t": "\"We figure we've got about fifteen\nminutes worth of power left in the command"
+},
+{
+"a": 467.0,
+"b": 468.07,
+"t": "module.\""
+},
+{
+"a": 468.28,
+"b": 472.37,
+"t": "But there was one catch, and\nit had nothing to do with air."
+},
+{
+"a": 472.58,
+"b": 476.66,
+"t": "Odyssey's guidance system knew exactly\nwhich way the ship was pointing,"
+},
+{
+"a": 476.66,
+"b": 478.79,
+"t": "and the lander's knew nothing."
+},
+{
+"a": 478.94,
+"b": 481.96,
+"t": "If Odyssey died before\nthat was copied across,"
+},
+{
+"a": 481.96,
+"b": 485.69,
+"t": "they would be flying home\nwith no idea which way was up."
+},
+{
+"a": 485.72,
+"b": 488.16,
+"t": "The two ships sat at different angles,"
+},
+{
+"a": 488.16,
+"b": 493.4,
+"t": "so Lovell had to take three numbers off one\ncomputer and convert them by hand before"
+},
+{
+"a": 493.4,
+"b": 495.25,
+"t": "he typed them into the other."
+},
+{
+"a": 495.42,
+"b": 499.51,
+"t": "\"I want you to double check my\narithmetic,\" he told Houston."
+},
+{
+"a": 499.66,
+"b": 503.69,
+"t": "The engineers ran the sums\nand told him he had it right."
+},
+{
+"a": 503.8,
+"b": 506.6,
+"t": "Then Swigert shut Odyssey down completely,"
+},
+{
+"a": 506.6,
+"b": 510.59,
+"t": "to save its three small batteries\nfor the final hours of the flight."
+},
+{
+"a": 510.66,
+"b": 514.59,
+"t": "He said later that the command\nmodule \"was like a tomb.\""
+},
+{
+"a": 514.92,
+"b": 518.55,
+"t": "Now three men were living\nin a machine built for two."
+},
+{
+"a": 518.74,
+"b": 521.44,
+"t": "It was meant to last\nabout forty-five hours,"
+},
+{
+"a": 521.44,
+"b": 524.41,
+"t": "and the trip home was\ngoing to take about ninety."
+},
+{
+"a": 524.54,
+"b": 527.03,
+"t": "They weren't even pointed at home yet."
+},
+{
+"a": 527.1,
+"b": 529.82,
+"t": "The day before, to reach its landing site,"
+},
+{
+"a": 529.82,
+"b": 535.69,
+"t": "Apollo 13 had left the safe path that loops\nbehind the Moon and falls back to Earth,"
+},
+{
+"a": 535.7,
+"b": 539.49,
+"t": "and left alone it would not\ncome back into the atmosphere."
+},
+{
+"a": 539.6,
+"b": 544.22,
+"t": "The quick way home was to turn around and\nfire the big engine in the service module,"
+},
+{
+"a": 544.22,
+"b": 547.31,
+"t": "the one sitting next to\nwhatever had just blown up."
+},
+{
+"a": 547.34,
+"b": 550.49,
+"t": "Kranz and his team\ndecided not to touch it."
+},
+{
+"a": 550.58,
+"b": 553.44,
+"t": "They would go the long\nway, right round the Moon,"
+},
+{
+"a": 553.44,
+"b": 555.84,
+"t": "and steer with the lander's own engine,"
+},
+{
+"a": 555.84,
+"b": 558.79,
+"t": "which was built to set\ntwo men down on the Moon."
+},
+{
+"a": 558.86,
+"b": 561.32,
+"t": "Five and a half hours after the bang,"
+},
+{
+"a": 561.32,
+"b": 564.05,
+"t": "Lovell fired it for about half a minute."
+},
+{
+"a": 564.12,
+"b": 567.51,
+"t": "It worked, though not quite well enough."
+},
+{
+"a": 567.68,
+"b": 572.72,
+"t": "The new path took them home, but it took\nnearly four more days to do it and ended in"
+},
+{
+"a": 572.72,
+"b": 577.75,
+"t": "the Indian Ocean, a long way from the\nrecovery ships waiting in the Pacific."
+},
+{
+"a": 579.66,
+"b": 581.52,
+"t": "On the evening of the fourteenth,"
+},
+{
+"a": 581.52,
+"b": 586.44,
+"t": "Apollo 13 slid behind the Moon and the\nradio went quiet for about twenty-five"
+},
+{
+"a": 586.44,
+"b": 587.45,
+"t": "minutes."
+},
+{
+"a": 587.56,
+"b": 592.77,
+"t": "Around then the three of them were farther\nfrom Earth than anyone had ever been."
+},
+{
+"a": 592.84,
+"b": 595.51,
+"t": "Haise and Swigert grabbed their cameras."
+},
+{
+"a": 595.64,
+"b": 598.2,
+"t": "Lovell had an engine\nburn to get ready for,"
+},
+{
+"a": 598.2,
+"b": 602.92,
+"t": "and if that burn went wrong it could throw\naway the path home they had just won,"
+},
+{
+"a": 602.92,
+"b": 605.37,
+"t": "with nobody able to come and get them."
+},
+{
+"a": 605.48,
+"b": 607.4,
+"t": "He wrote later that he told them,"
+},
+{
+"a": 607.4,
+"b": 610.2,
+"t": "\"If we don't make this\nnext maneuver correctly,"
+},
+{
+"a": 610.2,
+"b": 612.43,
+"t": "you won't get your pictures developed.\""
+},
+{
+"a": 612.54,
+"b": 615.48,
+"t": "About half an hour after\nthe radio came back,"
+},
+{
+"a": 615.48,
+"b": 617.61,
+"t": "Houston had some news for them."
+},
+{
+"a": 617.66,
+"b": 621.9,
+"t": "The empty third stage of their own rocket\nhad just been crashed into the Moon on"
+},
+{
+"a": 621.9,
+"b": 627.47,
+"t": "purpose, to give a seismometer left\nthere by Apollo 12 something to measure."
+},
+{
+"a": 627.6,
+"b": 631.73,
+"t": "\"Well, at least something worked\non this flight,\" Lovell said."
+},
+{
+"a": 632.02,
+"b": 636.35,
+"t": "Before that burn they had to be\nsure the ship was aimed correctly."
+},
+{
+"a": 636.44,
+"b": 639.13,
+"t": "Normally they'd sight on the stars."
+},
+{
+"a": 639.24,
+"b": 643.3,
+"t": "But Apollo 13 was flying inside\na cloud of its own wreckage,"
+},
+{
+"a": 643.3,
+"b": 648.37,
+"t": "and through the window a glittering scrap\nof debris looked exactly like a star."
+},
+{
+"a": 648.56,
+"b": 653.0,
+"t": "So hours earlier they had checked their\naim against the one star nobody could"
+},
+{
+"a": 653.0,
+"b": 655.21,
+"t": "mistake, the Sun."
+},
+{
+"a": 655.24,
+"b": 657.62,
+"t": "Two hours after they passed the Moon,"
+},
+{
+"a": 657.62,
+"b": 661.97,
+"t": "Lovell ran the landing engine for\nfour minutes and twenty-four seconds."
+},
+{
+"a": 662.02,
+"b": 665.25,
+"t": "\"Good burn, Aquarius,\" Houston told him."
+},
+{
+"a": 665.4,
+"b": 669.86,
+"t": "It cut about ten hours off the trip\nand moved the landing to the Pacific,"
+},
+{
+"a": 669.86,
+"b": 671.33,
+"t": "where the ships were."
+},
+{
+"a": 671.4,
+"b": 675.85,
+"t": "And inside Aquarius, the\nair was slowly turning bad."
+},
+{
+"a": 677.8,
+"b": 682.23,
+"t": "It wasn't for lack of oxygen, because\nthe lander had plenty of that."
+},
+{
+"a": 682.32,
+"b": 686.58,
+"t": "What it couldn't do was get rid of the\ncarbon dioxide that three men were breathing"
+},
+{
+"a": 686.58,
+"b": 687.54,
+"t": "out."
+},
+{
+"a": 687.54,
+"b": 693.06,
+"t": "On Apollo that job was done by canisters\nof a chemical called lithium hydroxide,"
+},
+{
+"a": 693.06,
+"b": 696.21,
+"t": "and each canister could\nonly soak up so much."
+},
+{
+"a": 696.36,
+"b": 700.45,
+"t": "The lander carried enough of\nthem for two men for two days."
+},
+{
+"a": 700.64,
+"b": 705.02,
+"t": "Normally a canister was changed when the\ngauge reached about seven and a half,"
+},
+{
+"a": 705.02,
+"b": 710.09,
+"t": "and the crew let the first one run all\nthe way to fifteen to stretch the supply."
+},
+{
+"a": 710.16,
+"b": 713.2,
+"t": "Too much carbon dioxide\nmakes a person slow,"
+},
+{
+"a": 713.2,
+"b": 717.21,
+"t": "then confused, and after\nthat it puts him to sleep."
+},
+{
+"a": 717.32,
+"b": 721.86,
+"t": "The obvious fix was to bring over fresh\ncanisters from the dead command module,"
+},
+{
+"a": 721.86,
+"b": 723.31,
+"t": "which had plenty."
+},
+{
+"a": 723.4,
+"b": 727.84,
+"t": "But that didn't work, because the command\nmodule's canisters were square and the"
+},
+{
+"a": 727.84,
+"b": 729.57,
+"t": "lander's were round."
+},
+{
+"a": 729.65,
+"b": 732.55,
+"t": "In Houston the problem went to Ed Smylie,"
+},
+{
+"a": 732.55,
+"b": 735.76,
+"t": "who ran the division that looked\nafter the crew's equipment."
+},
+{
+"a": 735.81,
+"b": 740.9,
+"t": "His team laid out copies of the things the\ncrew had on board and started building."
+},
+{
+"a": 741.01,
+"b": 743.72,
+"t": "What they came up with was that box."
+},
+{
+"a": 743.95,
+"b": 748.85,
+"t": "It was a square canister, a plastic bag\nthat a spacesuit's underwear had been packed"
+},
+{
+"a": 748.85,
+"b": 752.63,
+"t": "in, a piece of cardboard\ncut from a checklist card,"
+},
+{
+"a": 752.63,
+"b": 756.8,
+"t": "a hose from a spacesuit, and\na great deal of grey tape."
+},
+{
+"a": 756.81,
+"b": 759.62,
+"t": "The controllers called it the mailbox."
+},
+{
+"a": 759.75,
+"b": 761.77,
+"t": "Then somebody had to describe it,"
+},
+{
+"a": 761.77,
+"b": 766.06,
+"t": "over the radio, to three tired\nmen who had never seen it."
+},
+{
+"a": 766.17,
+"b": 770.99,
+"t": "An astronaut named Joe Kerwin read the\ninstructions up one step at a time,"
+},
+{
+"a": 770.99,
+"b": 773.52,
+"t": "and it took close to fifty minutes."
+},
+{
+"a": 773.67,
+"b": 778.41,
+"t": "\"Our do-it-yourself lithium hydroxide\ncanister change is complete,\" Swigert"
+},
+{
+"a": 778.41,
+"b": 779.56,
+"t": "reported."
+},
+{
+"a": 779.69,
+"b": 783.28,
+"t": "They connected it to the\nlander's air system and waited."
+},
+{
+"a": 783.39,
+"b": 788.02,
+"t": "A few hours later the reading in\nHouston was down to almost nothing."
+},
+{
+"a": 788.13,
+"b": 791.25,
+"t": "The crew photographed the thing\nwhere it hung in Aquarius,"
+},
+{
+"a": 791.25,
+"b": 794.06,
+"t": "and it looks like\nsomething made in a garage."
+},
+{
+"a": 794.27,
+"b": 795.8,
+"t": "They could breathe."
+},
+{
+"a": 795.95,
+"b": 797.88,
+"t": "Now they were freezing."
+},
+{
+"a": 799.97,
+"b": 804.31,
+"t": "To make the batteries last, Houston had\nthe crew switch off nearly everything in"
+},
+{
+"a": 804.31,
+"b": 808.34,
+"t": "Aquarius, down to about a\nfifth of its normal power."
+},
+{
+"a": 808.43,
+"b": 811.7,
+"t": "The electronics had been\nthe only heating they had."
+},
+{
+"a": 811.81,
+"b": 816.13,
+"t": "The temperature in the dead command module\nfell to thirty-eight degrees Fahrenheit,"
+},
+{
+"a": 816.13,
+"b": 820.29,
+"t": "about three degrees Celsius, and\nwater began to bead on the walls."
+},
+{
+"a": 820.29,
+"b": 825.31,
+"t": "\"I'll tell you, Deke, it's cold up in\nthere,\" Swigert radioed to one of the"
+},
+{
+"a": 825.31,
+"b": 827.06,
+"t": "astronauts in Houston."
+},
+{
+"a": 827.39,
+"b": 830.83,
+"t": "Nobody had packed anything\nwarm for a trip to the Moon,"
+},
+{
+"a": 830.83,
+"b": 833.4,
+"t": "so they put on two sets of underwear."
+},
+{
+"a": 833.55,
+"b": 836.46,
+"t": "The water was a bigger\nworry than the cold."
+},
+{
+"a": 836.59,
+"b": 840.97,
+"t": "The lander cooled its electronics\nby boiling water away into space,"
+},
+{
+"a": 840.97,
+"b": 846.34,
+"t": "so every mouthful the crew drank was\nwater the machine needed to stay alive."
+},
+{
+"a": 846.45,
+"b": 849.65,
+"t": "They cut themselves to\nsix ounces a day each,"
+},
+{
+"a": 849.65,
+"b": 852.6,
+"t": "about a fifth of what a\nperson normally drinks."
+},
+{
+"a": 852.75,
+"b": 854.86,
+"t": "Fred Haise paid for that."
+},
+{
+"a": 854.97,
+"b": 857.05,
+"t": "He picked up a urinary infection,"
+},
+{
+"a": 857.05,
+"b": 859.17,
+"t": "most likely from the lack of water,"
+},
+{
+"a": 859.17,
+"b": 862.82,
+"t": "and he flew the last part of\nthe mission shaking with chills."
+},
+{
+"a": 862.89,
+"b": 866.74,
+"t": "And all this time, the ship\nwas drifting off course."
+},
+{
+"a": 866.95,
+"b": 870.31,
+"t": "The engineers later put it down\nto the lander's cooling system,"
+},
+{
+"a": 870.31,
+"b": 872.83,
+"t": "which let off a thin wisp of steam,"
+},
+{
+"a": 872.83,
+"b": 877.92,
+"t": "and over two days that tiny push\nbent their path home too shallow."
+},
+{
+"a": 878.03,
+"b": 882.07,
+"t": "A capsule that comes in too shallow\ndoesn't dig into the atmosphere,"
+},
+{
+"a": 882.07,
+"b": 885.7,
+"t": "and it can skip off the top\nand back out into space."
+},
+{
+"a": 885.85,
+"b": 888.39,
+"t": "Fixing it meant one more engine burn,"
+},
+{
+"a": 888.39,
+"b": 892.44,
+"t": "and the lander's guidance computer\nwas switched off to save power."
+},
+{
+"a": 892.55,
+"b": 896.4,
+"t": "What came next was flying\na spacecraft by eye."
+},
+{
+"a": 896.47,
+"b": 899.69,
+"t": "From where they were, the\nEarth was a bright crescent,"
+},
+{
+"a": 899.69,
+"b": 903.62,
+"t": "with a line down it where the\nday ends and the night begins."
+},
+{
+"a": 903.79,
+"b": 908.38,
+"t": "Lovell put the crosshairs in his window\non that line and held them there."
+},
+{
+"a": 908.47,
+"b": 913.37,
+"t": "Haise called the ignition, the two of\nthem steered by hand for fourteen seconds,"
+},
+{
+"a": 913.37,
+"b": 915.98,
+"t": "and then they shut the\nengine off themselves."
+},
+{
+"a": 916.07,
+"b": 918.62,
+"t": "\"Nice work,\" Lousma told them."
+},
+{
+"a": 918.89,
+"b": 923.1,
+"t": "They were back on a path that would\nhit the atmosphere at the right angle."
+},
+{
+"a": 925.19,
+"b": 929.89,
+"t": "The hardest job was left, and it was the\none that could still kill them in the last"
+},
+{
+"a": 929.89,
+"b": 930.89,
+"t": "hour."
+},
+{
+"a": 930.99,
+"b": 933.53,
+"t": "Odyssey had been dead for three days,"
+},
+{
+"a": 933.53,
+"b": 938.74,
+"t": "it was cold and wet inside, and it\nhad three small batteries to its name."
+},
+{
+"a": 938.83,
+"b": 942.77,
+"t": "No command module had ever been\nwoken up from that state in flight,"
+},
+{
+"a": 942.77,
+"b": 945.58,
+"t": "and no checklist existed for doing it."
+},
+{
+"a": 945.59,
+"b": 949.21,
+"t": "A checklist like that normally\ntook about three months to write,"
+},
+{
+"a": 949.21,
+"b": 951.58,
+"t": "and Houston had three days."
+},
+{
+"a": 951.69,
+"b": 954.89,
+"t": "It also had to fit inside\nwhat those batteries held,"
+},
+{
+"a": 954.89,
+"b": 957.59,
+"t": "because every switch used a little power,"
+},
+{
+"a": 957.59,
+"b": 962.2,
+"t": "and in the wrong order the batteries would\nbe flat before the parachutes opened."
+},
+{
+"a": 962.35,
+"b": 964.27,
+"t": "The engineers wrote the sequence,"
+},
+{
+"a": 964.27,
+"b": 968.24,
+"t": "with a controller named John Aaron\nholding it to the power budget."
+},
+{
+"a": 968.37,
+"b": 971.08,
+"t": "This is where Ken Mattingly comes back."
+},
+{
+"a": 971.15,
+"b": 975.83,
+"t": "He never got sick, and he spent those days\ninside the command module simulator in"
+},
+{
+"a": 975.83,
+"b": 979.8,
+"t": "Houston, testing their\nsequence one switch at a time."
+},
+{
+"a": 979.87,
+"b": 983.55,
+"t": "On the last night, the astronaut\non the radio told the crew,"
+},
+{
+"a": 983.55,
+"b": 984.63,
+"t": "\"Ken's back."
+},
+{
+"a": 984.63,
+"b": 986.92,
+"t": "He's a local expert on this now.\""
+},
+{
+"a": 987.11,
+"b": 990.19,
+"t": "So the man who had lost his\nseat read the checklist,"
+},
+{
+"a": 990.19,
+"b": 993.28,
+"t": "line by line, to the man who had taken it."
+},
+{
+"a": 993.37,
+"b": 996.71,
+"t": "Swigert wrote all of it\ndown by hand in the cold,"
+},
+{
+"a": 996.71,
+"b": 998.97,
+"t": "and early on he had to tell him,"
+},
+{
+"a": 998.97,
+"b": 1000.82,
+"t": "\"You're going too fast.\""
+},
+{
+"a": 1000.97,
+"b": 1005.53,
+"t": "\"I'll go line at a time and wait for your\nverification before I go on to the next"
+},
+{
+"a": 1005.53,
+"b": 1007.7,
+"t": "one,\" Mattingly answered."
+},
+{
+"a": 1007.95,
+"b": 1010.42,
+"t": "It took them well over an hour."
+},
+{
+"a": 1012.49,
+"b": 1015.73,
+"t": "On the last morning they cut\nthe service module loose,"
+},
+{
+"a": 1015.73,
+"b": 1018.29,
+"t": "and for the first time\nsomebody got a look at it."
+},
+{
+"a": 1018.29,
+"b": 1023.74,
+"t": "\"And there's one whole side of that\nspacecraft missing,\" Lovell said."
+},
+{
+"a": 1023.83,
+"b": 1026.86,
+"t": "\"It's really a mess,\" Haise said."
+},
+{
+"a": 1027.21,
+"b": 1029.97,
+"t": "You can see it in the film\nthey shot through the window,"
+},
+{
+"a": 1029.97,
+"b": 1034.1,
+"t": "a long dark gash down the side\nwhere the panel used to be."
+},
+{
+"a": 1034.19,
+"b": 1038.08,
+"t": "It left one question that\nnobody on board could answer."
+},
+{
+"a": 1038.27,
+"b": 1042.07,
+"t": "Odyssey's heat shield had been\nsitting a few feet from that blast,"
+},
+{
+"a": 1042.07,
+"b": 1044.81,
+"t": "and then it had spent\nthree days in the cold,"
+},
+{
+"a": 1044.81,
+"b": 1046.92,
+"t": "and there was no way to look at it."
+},
+{
+"a": 1047.05,
+"b": 1050.77,
+"t": "Swigert switched the command module\nback on from Mattingly's list,"
+},
+{
+"a": 1050.77,
+"b": 1053.57,
+"t": "with water beaded on the\npanels in front of him,"
+},
+{
+"a": 1053.57,
+"b": 1055.26,
+"t": "and nothing shorted."
+},
+{
+"a": 1055.37,
+"b": 1058.22,
+"t": "Then they closed the hatch on Aquarius."
+},
+{
+"a": 1058.29,
+"b": 1063.17,
+"t": "A lander built to keep two men alive for\ntwo days had kept three alive for three and"
+},
+{
+"a": 1063.17,
+"b": 1064.3,
+"t": "a half."
+},
+{
+"a": 1064.39,
+"b": 1069.48,
+"t": "\"Farewell, Aquarius, and we thank\nyou,\" Joe Kerwin said from Houston."
+},
+{
+"a": 1069.61,
+"b": 1073.17,
+"t": "In the crew's film it just\ngets smaller against the black,"
+},
+{
+"a": 1073.17,
+"b": 1075.11,
+"t": "and since it had no heat shield,"
+},
+{
+"a": 1075.11,
+"b": 1077.2,
+"t": "it burned up on the way down."
+},
+{
+"a": 1077.35,
+"b": 1082.26,
+"t": "Odyssey hit the atmosphere at close\nto twenty-five thousand miles an hour."
+},
+{
+"a": 1082.43,
+"b": 1087.55,
+"t": "During re-entry a capsule is wrapped\nin gas so hot that no radio signal gets"
+},
+{
+"a": 1087.55,
+"b": 1092.89,
+"t": "through, and for Apollo 13 that silence\nwas supposed to last a little over three"
+},
+{
+"a": 1092.89,
+"b": 1093.92,
+"t": "minutes."
+},
+{
+"a": 1094.11,
+"b": 1097.44,
+"t": "Three minutes passed with\nnothing on the radio."
+},
+{
+"a": 1097.67,
+"b": 1099.02,
+"t": "Then four."
+},
+{
+"a": 1099.17,
+"b": 1103.32,
+"t": "That was long enough for everyone in\nthe room to think about the heat shield."
+},
+{
+"a": 1103.33,
+"b": 1105.53,
+"t": "\"Odyssey, Houston standing by."
+},
+{
+"a": 1105.53,
+"b": 1107.58,
+"t": "Over,\" Kerwin called."
+},
+{
+"a": 1107.91,
+"b": 1109.4,
+"t": "\"Okay, Joe.\""
+},
+{
+"a": 1109.75,
+"b": 1114.64,
+"t": "It was Swigert's voice, well over a\nminute after the signal was due back."
+},
+{
+"a": 1114.71,
+"b": 1119.21,
+"t": "About four minutes later the cameras on\nthe recovery ship found three parachutes"
+},
+{
+"a": 1119.21,
+"b": 1120.66,
+"t": "under the clouds."
+},
+{
+"a": 1120.79,
+"b": 1126.01,
+"t": "Apollo 13 landed in the Pacific about\nfour miles from the carrier Iwo Jima,"
+},
+{
+"a": 1126.01,
+"b": 1128.82,
+"t": "almost six days after it left Florida."
+},
+{
+"a": 1128.91,
+"b": 1132.99,
+"t": "It took a two-inch drop and the\nwrong switch to break that ship,"
+},
+{
+"a": 1132.99,
+"b": 1135.33,
+"t": "and it took cardboard, grey tape,"
+},
+{
+"a": 1135.33,
+"b": 1140.9,
+"t": "sums done by hand and a room full of people\nwho refused to guess to bring it home."
+}
+],
+"subs": [],
+"grain": true,
+"grainOpacity": 0.07,
+"parts": 4,
+"tags": [
+{
+"a": 0.22,
+"t": "Apollo 13 | about 200,000 miles from Earth | 13 April 1970"
+},
+{
+"a": 47.88,
+"t": "Kennedy Space Center, Florida | 11 April 1970, 1:13 PM Houston time"
+},
+{
+"a": 111.54,
+"t": "TV broadcast from Apollo 13 | 13 April 1970, 8:27 PM Houston time"
+},
+{
+"a": 147.94,
+"t": "Mission Control, Houston | 13 April 1970, 9:05 PM"
+},
+{
+"a": 286.84,
+"t": "55 h 54 min 53 s into the flight | 9:08 PM Houston time"
+},
+{
+"a": 559.21,
+"t": "61 h 29 min into the flight | 2:43 AM Houston time, 14 April"
+},
+{
+"a": 655.59,
+"t": "79 h 27 min into the flight | 8:40 PM Houston time, 14 April"
+},
+{
+"a": 760.1,
+"t": "90 h 22 min into the flight | 7:35 AM Houston time, 15 April"
+},
+{
+"a": 908.82,
+"t": "105 h 18 min into the flight | 10:31 PM Houston time, 15 April"
+},
+{
+"a": 980.22,
+"t": "Mission Control, Houston | 16 April 1970, 7:27 PM"
+},
+{
+"a": 1015.78,
+"t": "138 h into the flight | 7:15 AM Houston time, 17 April"
+},
+{
+"a": 1064.74,
+"t": "141 h 30 min into the flight | 10:43 AM Houston time"
+},
+{
+"a": 1077.7,
+"t": "Re-entry begins | 11:53 AM Houston time, 17 April 1970"
+},
+{
+"a": 1121.14,
+"t": "Splashdown, South Pacific | 17 April 1970, 12:07 PM Houston time"
+}
+],
+"names": [
+{
+"a": 2.99,
+"t": "Jim Lovell",
+"sub": "commander, Apollo 13"
+},
+{
+"a": 60.05,
+"t": "Fred Haise and Jack Swigert",
+"sub": "lunar module pilot (right) and command module pilot (centre)"
+},
+{
+"a": 70.93,
+"t": "Ken Mattingly",
+"sub": "the original command module pilot"
+},
+{
+"a": 149.51,
+"t": "Jack Lousma",
+"sub": "capsule communicator, Mission Control"
+},
+{
+"a": 338.19,
+"t": "Sy Liebergot",
+"sub": "electrical and environmental controller, Mission Control"
+},
+{
+"a": 377.44,
+"t": "Gene Kranz",
+"sub": "flight director"
+},
+{
+"a": 731.69,
+"t": "Ed Smylie",
+"sub": "chief, Crew Systems Division, Houston"
+},
+{
+"a": 767.57,
+"t": "Joe Kerwin",
+"sub": "capsule communicator, Mission Control"
+}
+],
+"subkit": {
+"channel": "ho",
+"film_end": 1141.3,
+"pops": [
+194.28,
+564.57
+],
+"P": 52,
+"B": 90,
+"old_subs": [],
+"voice": "Thanks for watching. Subscribe for more history. It helps support the channel."
+}
+}
