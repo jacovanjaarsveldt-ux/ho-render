@@ -62,7 +62,7 @@ const Label: React.FC<{ t: string; dx: number; dy: number; fs?: number; until?: 
 };
 
 // 30 Nov new rules: a red hand-drawn arrow on frame 1 (drawn on over 0.1-0.6 s) and tiny tags (date, name, round counter).
-const Arrow: React.FC<{ d: string; tip: number[] }> = ({ d, tip }) => {
+const Arrow: React.FC<{ d: string; tip: number[]; ring?: boolean }> = ({ d, tip, ring: showRing = true }) => {
   const fr = useCurrentFrame();
   const p = 1; // whole arrow on screen from frame 0 (rule 2)
   const ring = interpolate(fr, [12, 27], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) }); // circle drawn round the man on the floor, 0.4-0.9 s (second change in the first 3 s)
@@ -72,7 +72,7 @@ const Arrow: React.FC<{ d: string; tip: number[] }> = ({ d, tip }) => {
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ filter: "drop-shadow(0 4px 3px rgba(0,0,0,.55))" }}>
       <path d={d} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} {...st} />
       <path d={`M ${tip[0] + 58} ${tip[1] - 34} L ${tip[0]} ${tip[1]} L ${tip[0] + 30} ${tip[1] - 70}`} opacity={head} {...st} />
-      <ellipse cx={520} cy={1172} rx={275} ry={135} transform="rotate(-8 520 1172)" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - ring} {...st} strokeWidth={11} />
+      {showRing && <ellipse cx={520} cy={1172} rx={275} ry={135} transform="rotate(-8 520 1172)" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - ring} {...st} strokeWidth={11} />}
     </svg>
   </AbsoluteFill>;
 };
@@ -112,7 +112,7 @@ const Reel: React.FC = () => {
       {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} c={x.c} dur={f(x.b) - f(x.a)} instant={x.a === 0} /></Sequence>)}
       <Captions />
       {(tl.tags ?? []).map((x: any, i: number) => <Sequence key={`g${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Tag t={x.t} pos={x.pos} /></Sequence>)}
-      {tl.arrow && <Sequence from={f(tl.arrow.a)} durationInFrames={f(tl.arrow.b) - f(tl.arrow.a)}><Arrow d={tl.arrow.d} tip={tl.arrow.tip} /></Sequence>}
+      {tl.arrow && <Sequence from={f(tl.arrow.a)} durationInFrames={f(tl.arrow.b) - f(tl.arrow.a)}><Arrow d={tl.arrow.d} tip={tl.arrow.tip} ring={tl.arrow.ring !== false} /></Sequence>}
       {tl.label && <Sequence from={0} durationInFrames={tl.label.until ? f(tl.label.until) : 90}><Label t={tl.label.t} dx={tl.label.dx} dy={tl.label.dy} fs={tl.label.fs} until={tl.label.until} /></Sequence>}
     </Sequence>
   </AbsoluteFill>;
