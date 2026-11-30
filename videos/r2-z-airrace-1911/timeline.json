@@ -914,12 +914,6 @@
    "c": "gold"
   },
   {
-   "a": 30.9,
-   "b": 31.9,
-   "t": "KILLED",
-   "c": "gold"
-  },
-  {
    "a": 35.06,
    "b": 36.36,
    "t": "RACE STOPPED",
@@ -929,9 +923,9 @@
  "sfx": [],
  "label": {
   "t": "HIT THE GOVERNMENT",
-  "dx": 0,
+  "dx": -25,
   "dy": 0,
-  "fs": 64
+  "fs": 58
  },
  "popup": {
   "a": 22.69,
