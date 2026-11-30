@@ -1484,7 +1484,7 @@
 },
 {
 "a": 338.62,
-"b": 342.18,
+"b": 345.56,
 "kind": "comp",
 "src": "img/p126.jpg",
 "cam": "push",
@@ -1496,24 +1496,13 @@
 "tag": "Philadelphia | September 27, 1920"
 },
 {
-"a": 342.18,
-"b": 345.56,
-"kind": "img",
-"src": "img/crop/p276_000_000_100_050.jpg",
-"cam": "push",
-"o": "50% 50%",
-"dir": 1,
-"line": "On September twenty-seventh, a gambler named Billy Maharg told the whole story to a Philadelphia newspaper.",
-"pic": "p276"
-},
-{
 "a": 345.56,
 "b": 349.94,
 "kind": "img",
 "src": "img/p28.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "The next morning Eddie Cicotte confessed in the office of Comiskey's lawyer, and then again in front of the grand jury.",
 "pic": "p28"
 },
@@ -1524,7 +1513,7 @@
 "src": "img/crop/p225_020_015_085_085.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "The next morning Eddie Cicotte confessed in the office of Comiskey's lawyer, and then again in front of the grand jury.",
 "pic": "p225"
 },
@@ -1535,7 +1524,7 @@
 "src": "img/crop/p2_025_005_075_045.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "Joe Jackson followed him the same day, and Lefty Williams the day after.",
 "pic": "p2"
 },
@@ -1590,20 +1579,26 @@
 "src": "img/p87.jpg",
 "cam": "push",
 "o": "50% 30%",
-"dir": -1,
+"dir": 1,
 "line": "Comiskey suspended every one of the eight who was still on his team.",
 "pic": "p87"
 },
 {
 "a": 361.42,
 "b": 366.64,
-"kind": "comp",
-"src": "img/p210.jpg",
-"cam": "pan",
-"o": "50% 50%",
-"dir": 1,
+"kind": "film",
+"src": "film/ws1919.webm",
+"clip": "w189",
+"fst": 189.5,
+"fwin": 5.0,
+"crop": [
+1000,
+562,
+460,
+259
+],
 "line": "The White Sox had three games left in a pennant race, and they finished second.",
-"pic": "p210"
+"rate": 0.9058
 },
 {
 "a": 366.64,
@@ -1612,7 +1607,7 @@
 "src": "img/crop/p9_010_005_090_045.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "The papers said a small boy stopped Jackson outside the courthouse and begged him, say it ain't so, Joe.",
 "pic": "p9"
 },
@@ -1630,7 +1625,7 @@
 "src": "img/crop/p3_015_005_085_050.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "Jackson said for the rest of his life that it never did, and that a sportswriter dreamed it up.",
 "pic": "p3"
 },
@@ -1641,7 +1636,7 @@
 "src": "img/crop/p274_040_000_100_045.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "Jackson said for the rest of his life that it never did, and that a sportswriter dreamed it up.",
 "pic": "p274"
 },
@@ -1652,20 +1647,37 @@
 "src": "img/crop/p66_015_020_085_080.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "For the eight, it got worse from there.",
 "pic": "p66"
 },
 {
 "a": 384.52,
-"b": 389.68,
+"b": 386.78,
 "kind": "comp",
 "src": "img/p93.jpg",
 "cam": "pan",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "The owners were frightened now, because nobody pays to watch a game that's been bought.",
 "pic": "p93"
+},
+{
+"a": 386.78,
+"b": 389.68,
+"kind": "film",
+"src": "film/ws1919.webm",
+"clip": "w128",
+"fst": 128.0,
+"fwin": 7.5,
+"crop": [
+1000,
+562,
+460,
+259
+],
+"line": "The owners were frightened now, because nobody pays to watch a game that's been bought.",
+"rate": 1.0
 },
 {
 "a": 389.68,
@@ -2034,14 +2046,25 @@
 },
 {
 "a": 495.4,
-"b": 501.98,
+"b": 498.12,
 "kind": "comp",
-"src": "img/crop/p0_010_005_090_050.jpg",
+"src": "img/p5.jpg",
 "cam": "push",
-"o": "50% 50%",
+"o": "30% 25%",
 "dir": 1,
 "line": "Newspapers reported that jurors lifted Jackson and Williams onto their shoulders and carried them around the room.",
-"pic": "p0"
+"pic": "p5"
+},
+{
+"a": 498.12,
+"b": 501.98,
+"kind": "comp",
+"src": "img/p30.jpg",
+"cam": "push",
+"o": "50% 25%",
+"dir": -1,
+"line": "Newspapers reported that jurors lifted Jackson and Williams onto their shoulders and carried them around the room.",
+"pic": "p30"
 },
 {
 "a": 501.98,
@@ -2050,7 +2073,7 @@
 "src": "img/p224.png",
 "cam": "pan",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "That night the players held a party at an Italian restaurant, and the story goes that the jurors turned up at the same place.",
 "pic": "p224"
 },
@@ -2061,7 +2084,7 @@
 "src": "img/p219.jpg",
 "cam": "pan",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "That night the players held a party at an Italian restaurant, and the story goes that the jurors turned up at the same place.",
 "pic": "p219"
 },
@@ -2072,7 +2095,7 @@
 "src": "img/crop/p273_000_040_060_090.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "One juror told a reporter the state's case was weak.",
 "pic": "p273"
 },
@@ -2083,7 +2106,7 @@
 "src": "img/p99.jpg",
 "cam": "push",
 "o": "50% 25%",
-"dir": 1,
+"dir": -1,
 "line": "That wasn't the end of it.",
 "pic": "p99"
 },
@@ -2094,7 +2117,7 @@
 "src": "img/p111.jpg",
 "cam": "push",
 "o": "50% 30%",
-"dir": -1,
+"dir": 1,
 "line": "The next day, August third, Landis put out a statement.",
 "pic": "p111",
 "tag": "Chicago | August 3, 1921"
@@ -2113,7 +2136,7 @@
 "src": "img/p103.jpg",
 "cam": "push",
 "o": "50% 25%",
-"dir": -1,
+"dir": 1,
 "line": "No player that entertains proposals or promises to throw a game.",
 "pic": "p103"
 },
@@ -2124,7 +2147,7 @@
 "src": "img/p102.jpg",
 "cam": "push",
 "o": "50% 30%",
-"dir": 1,
+"dir": -1,
 "line": "No player that sits in a conference with a bunch of crooked players and gamblers where the ways and means of throwing games are discussed, and does not promptly tell his club about it.",
 "pic": "p102"
 },
@@ -2135,7 +2158,7 @@
 "src": "img/crop/p77_020_020_080_090.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "No player that sits in a conference with a bunch of crooked players and gamblers where the ways and means of throwing games are discussed, and does not promptly tell his club about it.",
 "pic": "p77"
 },
@@ -2146,7 +2169,7 @@
 "src": "img/p56.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "No player that sits in a conference with a bunch of crooked players and gamblers where the ways and means of throwing games are discussed, and does not promptly tell his club about it.",
 "pic": "p56"
 },
@@ -2164,20 +2187,26 @@
 "src": "img/p59.jpg",
 "cam": "push",
 "o": "50% 40%",
-"dir": 1,
+"dir": -1,
 "line": "That third kind of player was Buck Weaver, who'd taken no money at all.",
 "pic": "p59"
 },
 {
 "a": 547.04,
 "b": 550.37,
-"kind": "comp",
-"src": "img/crop/p70_000_050_100_100.jpg",
-"cam": "push",
-"o": "50% 50%",
-"dir": -1,
+"kind": "film",
+"src": "film/ws1919.webm",
+"clip": "w153",
+"fst": 153.2,
+"fwin": 4.5,
+"crop": [
+1000,
+562,
+460,
+250
+],
 "line": "All eight were out for life, McMullin included.",
-"pic": "p70"
+"rate": 1.0
 },
 {
 "a": 550.37,
@@ -2245,7 +2274,7 @@
 "src": "img/crop/p95_010_000_090_060.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "Comiskey had stopped paying him on a three-year contract, so Jackson sued for his money, in Milwaukee, in 1924.",
 "pic": "p95"
 },
@@ -2256,7 +2285,7 @@
 "src": "img/p239.jpg",
 "cam": "pan",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "Comiskey had stopped paying him on a three-year contract, so Jackson sued for his money, in Milwaukee, in 1924.",
 "pic": "p239",
 "tag": "Milwaukee | 1924"
@@ -2268,7 +2297,7 @@
 "src": "img/p242.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "On the stand, Jackson now said the five thousand only reached him after the Series, and that he'd never told the grand jury anything different.",
 "pic": "p242"
 },
@@ -2279,7 +2308,7 @@
 "src": "img/crop/p4_025_000_075_045.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "On the stand, Jackson now said the five thousand only reached him after the Series, and that he'd never told the grand jury anything different.",
 "pic": "p4"
 },
@@ -2290,42 +2319,59 @@
 "src": "img/crop/p14_020_000_080_050.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "Then came his answers from 1920.",
 "pic": "p14"
 },
 {
 "a": 574.02,
-"b": 576.46,
-"kind": "card",
-"text": "GEORGE HUDNALL,\nCOMISKEY'S LAWYER",
-"line": "Comiskey's lawyer, George Hudnall, had the grand jury testimony in front of him, the same words that had vanished from the files and been typed up again."
+"b": 578.96,
+"kind": "expl",
+"eid": "hudnall",
+"spec": {
+"timeline": {
+"nodes": [
+{
+"top": "1920",
+"bot": "GRAND JURY ANSWERS",
+"at": 0.0,
+"x": 330
 },
 {
-"a": 576.46,
-"b": 578.96,
-"kind": "comp",
-"src": "img/crop/p273_040_000_100_050.jpg",
-"cam": "push",
-"o": "50% 50%",
-"dir": -1,
-"line": "Comiskey's lawyer, George Hudnall, had the grand jury testimony in front of him, the same words that had vanished from the files and been typed up again.",
-"pic": "p273"
+"top": "1921",
+"bot": "TYPED PAGES VANISH",
+"at": 0.2,
+"x": 960
+},
+{
+"top": "1924",
+"bot": "HUDNALL READS THEM",
+"at": 0.45,
+"x": 1590,
+"hl": true
+}
+],
+"line_at": 0.0,
+"line_dur": 0.55
+}
+},
+"pics": [],
+"line": "Comiskey's lawyer, George Hudnall, had the grand jury testimony in front of him, the same words that had vanished from the files and been typed up again."
 },
 {
 "a": 578.96,
 "b": 583.14,
-"kind": "img",
-"src": "img/crop/p118_000_050_100_100.jpg",
+"kind": "comp",
+"src": "img/p90.jpg",
 "cam": "push",
-"o": "50% 50%",
+"o": "50% 30%",
 "dir": 1,
 "line": "Comiskey's lawyer, George Hudnall, had the grand jury testimony in front of him, the same words that had vanished from the files and been typed up again.",
-"pic": "p118"
+"pic": "p90"
 },
 {
 "a": 583.14,
-"b": 585.98,
+"b": 589.52,
 "kind": "comp",
 "src": "img/crop/p2_020_000_080_060.jpg",
 "cam": "push",
@@ -2335,24 +2381,13 @@
 "pic": "p2"
 },
 {
-"a": 585.98,
-"b": 589.52,
-"kind": "comp",
-"src": "img/crop/p1_020_000_080_050.jpg",
-"cam": "push",
-"o": "50% 50%",
-"dir": 1,
-"line": "He read Jackson his answers one at a time, the twenty thousand promised and the five thousand paid.",
-"pic": "p1"
-},
-{
 "a": 589.52,
 "b": 593.78,
 "kind": "comp",
 "src": "img/crop/p7_015_000_085_055.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "More than a hundred times, Jackson said he'd never said it.",
 "pic": "p7"
 },
@@ -2363,7 +2398,7 @@
 "src": "img/crop/p3_010_000_090_045.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "The jury sided with Jackson anyway, and awarded him sixteen thousand seven hundred and eleven dollars.",
 "pic": "p3"
 },
@@ -2409,7 +2444,7 @@
 "src": "img/crop/p13_010_000_090_055.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "The foreman said later they hadn't thought he was innocent, only that Comiskey knew and kept him on anyway.",
 "pic": "p13"
 },
@@ -2420,7 +2455,7 @@
 "src": "img/crop/p89_015_000_085_045.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "The foreman said later they hadn't thought he was innocent, only that Comiskey knew and kept him on anyway.",
 "pic": "p89"
 },
@@ -2431,7 +2466,7 @@
 "src": "img/crop/p242_010_040_090_100.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "The judge, John Gregory, wasn't having it, and threw their verdict out.",
 "pic": "p242"
 },
@@ -2442,7 +2477,7 @@
 "src": "img/crop/p6_000_000_100_080.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "He said Jackson stood there self-convicted of perjury, and had him taken into custody.",
 "pic": "p6"
 },
@@ -2453,7 +2488,7 @@
 "src": "img/crop/p12_015_000_085_050.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "He said Jackson stood there self-convicted of perjury, and had him taken into custody.",
 "pic": "p12"
 },
@@ -2481,7 +2516,7 @@
 "src": "img/crop/p67_010_010_090_090.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "In 2025 baseball ruled that a lifetime ban ends at death, and took all eight off its banned list.",
 "pic": "p67"
 },
@@ -2492,7 +2527,7 @@
 "src": "img/crop/p70_000_000_100_100.jpg",
 "cam": "pull",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "In 2025 baseball ruled that a lifetime ban ends at death, and took all eight off its banned list.",
 "pic": "p70"
 },
@@ -2503,7 +2538,7 @@
 "src": "img/crop/p12_000_000_100_085.jpg",
 "cam": "pull",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "Joe Jackson still isn't in the Hall of Fame.",
 "pic": "p12"
 },
@@ -2514,7 +2549,7 @@
 "src": "img/crop/p68_000_000_060_090.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": -1,
+"dir": 1,
 "line": "Twice a jury heard Joe Jackson's story, and twice the jury took his side.",
 "pic": "p68"
 },
@@ -2525,7 +2560,7 @@
 "src": "img/p98.jpg",
 "cam": "push",
 "o": "50% 25%",
-"dir": 1,
+"dir": -1,
 "line": "Both times, a judge had the last word.",
 "pic": "p98"
 },
@@ -2553,7 +2588,7 @@
 "src": "img/crop/p11_050_000_100_050.jpg",
 "cam": "push",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "The box scores still say twelve hits and no errors, and his own sworn words still say five thousand dollars.",
 "pic": "p11"
 },
@@ -2581,7 +2616,7 @@
 "src": "img/t0.jpg",
 "cam": "pan",
 "o": "50% 50%",
-"dir": 1,
+"dir": -1,
 "line": "Fifteen years before that World Series, the top four in the Tour de France were all thrown out and a teenager who'd come fifth got the win.",
 "pic": "t0"
 },
@@ -2592,7 +2627,7 @@
 "src": "img/t35.jpg",
 "cam": "push",
 "o": "50% 30%",
-"dir": -1,
+"dir": 1,
 "line": "Fifteen years before that World Series, the top four in the Tour de France were all thrown out and a teenager who'd come fifth got the win.",
 "pic": "t35"
 },
@@ -11604,7 +11639,7 @@
 "film_end": 664.26,
 "pops": [
 157.5,
-428.0
+389.8
 ],
 "P": 52,
 "B": 86,
