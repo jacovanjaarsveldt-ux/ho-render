@@ -1,0 +1,1493 @@
+{
+ "tail": 1.0,
+ "grain": true,
+ "grainOpacity": 0.07,
+ "parts": 4,
+ "tags": [
+  {
+   "word": "An Air Force bomber",
+   "after": 0.0,
+   "t": "Mars Bluff, South Carolina | 11 March 1958"
+  },
+  {
+   "word": "The plane was a",
+   "after": 46.34,
+   "t": "Hunter Air Force Base, Georgia | 11 March 1958"
+  },
+  {
+   "word": "In May 1957",
+   "after": 169.72,
+   "t": "Kirtland AFB, New Mexico | 22 May 1957"
+  },
+  {
+   "word": "Five weeks before Mars",
+   "after": 249.65,
+   "t": "Wassaw Sound, Georgia | 5 February 1958"
+  },
+  {
+   "word": "That January it got",
+   "after": 343.54,
+   "t": "Goldsboro, North Carolina | 24 January 1961"
+  },
+  {
+   "word": "Five years later the",
+   "after": 418.82,
+   "t": "Palomares, Spain | 17 January 1966"
+  },
+  {
+   "word": "In January 1968 another",
+   "after": 535.99,
+   "t": "Thule, Greenland | 21 January 1968"
+  },
+  {
+   "word": "Which leaves the one",
+   "after": 632.22,
+   "t": "Wassaw Sound, Georgia | 1958 to today"
+  }
+ ],
+ "names": [
+  {
+   "word": "Captain Bruce Kulka",
+   "after": 66.12,
+   "t": "Capt. Bruce Kulka",
+   "sub": "navigator and bombardier, B-47 53-1876, 1958"
+  },
+  {
+   "word": "Walter Gregg a",
+   "after": 92.12,
+   "t": "Walter and Effie Gregg",
+   "sub": "Mars Bluff: daughters Helen, 6, and Frances, 9; niece Ella Davies, 9"
+  },
+  {
+   "word": "Howard Richardson was",
+   "after": 263.62,
+   "t": "Maj. Howard Richardson",
+   "sub": "B-47 pilot, 5 February 1958"
+  },
+  {
+   "word": "Angier Biddle Duke",
+   "after": 475.08,
+   "t": "Angier Biddle Duke",
+   "sub": "US ambassador to Spain, 1966"
+  },
+  {
+   "word": "Manuel Fraga went",
+   "after": 480.51,
+   "t": "Manuel Fraga",
+   "sub": "Spain's minister of information and tourism, 1966"
+  },
+  {
+   "word": "W J Howard",
+   "after": 636.87,
+   "t": "W. J. Howard",
+   "sub": "Pentagon atomic energy official, 1966"
+  },
+  {
+   "word": "Derek Duke towed",
+   "after": 681.49,
+   "t": "Derek Duke",
+   "sub": "retired Air Force lieutenant colonel, Wassaw Sound, 2004"
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "kind": "clip",
+   "src": "pool/film/f_b47_refuel_adc10526.mp4",
+   "in": 177.0
+  },
+  {
+   "word": "dropped an atomic bomb",
+   "after": 0.94,
+   "kind": "clip",
+   "src": "pool/film/redwing.ogv",
+   "in": 1388.0
+  },
+  {
+   "word": "on a family's garden",
+   "after": 2.49,
+   "kind": "img",
+   "src": "pool/img/c01.jpg",
+   "move": "push",
+   "fit": "cover",
+   "o": "50% 30%",
+   "origin": "55% 60%"
+  },
+  {
+   "word": "It blew a crater",
+   "after": 5.21,
+   "kind": "card",
+   "style": "number",
+   "t": "ABOUT 70 FEET",
+   "sub": "across: the crater in the Greggs' garden"
+  },
+  {
+   "word": "Nobody on board meant",
+   "after": 11.42,
+   "kind": "clip",
+   "src": "pool/film/f_b47_crash_1955.mp4",
+   "in": 120.0
+  },
+  {
+   "word": "and it wasn't the",
+   "after": 14.13,
+   "kind": "img",
+   "src": "pool/img/a_p327.png",
+   "move": "pull",
+   "fit": "blur"
+  },
+  {
+   "word": "In the years around",
+   "after": 16.46,
+   "kind": "clip",
+   "src": "pool/film/f_strength_of_sac_1966.ogv",
+   "in": 240.0
+  },
+  {
+   "word": "hydrogen bombs on two",
+   "after": 20.73,
+   "kind": "clip",
+   "src": "pool/film/af_story_b52.ogv",
+   "in": 776.0
+  },
+  {
+   "word": "One is still lying",
+   "after": 22.67,
+   "kind": "img",
+   "src": "pool/img/a_tybee2001_p4.png",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "Later you'll see a",
+   "after": 27.32,
+   "kind": "img",
+   "src": "pool/img/a_p342.png",
+   "move": "pan",
+   "fit": "blur"
+  },
+  {
+   "word": "and it says something",
+   "after": 30.82,
+   "kind": "img",
+   "src": "pool/img/a_mishap_p12.png",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "Another left a piece",
+   "after": 34.31,
+   "kind": "img",
+   "src": "pool/img/g_p219.jpg",
+   "move": "pan",
+   "fit": "blur"
+  },
+  {
+   "word": "a rule about how",
+   "after": 38.58,
+   "kind": "img",
+   "src": "pool/img/g_p221.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "Back to that garden",
+   "after": 42.07,
+   "kind": "chapter",
+   "n": "Chapter 1",
+   "t": "Mars Bluff, South Carolina, 1958",
+   "len": 3.0,
+   "src": "pool/film/f_b47_familiarization_r1.mp4",
+   "in": 120.0
+  },
+  {
+   "word": "and a warning light",
+   "after": 43.62,
+   "kind": "clip",
+   "src": "pool/film/f_strength_of_sac_1966.ogv",
+   "in": 1020.0
+  },
+  {
+   "word": "The plane was a",
+   "after": 46.34,
+   "kind": "clip",
+   "src": "pool/film/f_b47_refuel_adc10526.mp4",
+   "in": 147.0
+  },
+  {
+   "word": "just up from Hunter",
+   "after": 49.05,
+   "kind": "img",
+   "src": "pool/cards/k01_map_marsbluff.jpg",
+   "move": "push",
+   "fit": "cover",
+   "o": "40% 45%",
+   "origin": "40% 45%"
+  },
+  {
+   "word": "and heading for England",
+   "after": 52.54,
+   "kind": "clip",
+   "src": "pool/film/f_b47_refuel_adc10526.mp4",
+   "in": 207.0
+  },
+  {
+   "word": "In its bomb bay",
+   "after": 54.1,
+   "kind": "img",
+   "src": "pool/cards/k08_diagram_bombbay.jpg",
+   "move": "hold",
+   "fit": "cover",
+   "o": "50% 50%",
+   "origin": "50% 50%"
+  },
+  {
+   "word": "and the light said",
+   "after": 60.3,
+   "kind": "img",
+   "src": "pool/img/c42.jpg",
+   "move": "pan",
+   "fit": "cover"
+  },
+  {
+   "word": "So the pilot sent",
+   "after": 63.8,
+   "kind": "img",
+   "src": "pool/img/c43.jpg",
+   "move": "push",
+   "fit": "cover",
+   "o": "50% 55%"
+  },
+  {
+   "word": "Kulka couldn't find the",
+   "after": 68.45,
+   "kind": "clip",
+   "src": "pool/film/f_b47_familiarization_r1.mp4",
+   "in": 450.0
+  },
+  {
+   "word": "so he reached up",
+   "after": 72.33,
+   "kind": "clip",
+   "src": "pool/film/f_strength_of_sac_1966.ogv",
+   "in": 120.0
+  },
+  {
+   "word": "He grabbed the emergency",
+   "after": 76.21,
+   "kind": "card",
+   "style": "doc",
+   "t": "THE EMERGENCY RELEASE",
+   "sub": "what happened next took a few seconds"
+  },
+  {
+   "word": "The bomb dropped onto",
+   "after": 80.87,
+   "kind": "clip",
+   "src": "pool/film/redwing.ogv",
+   "in": 1390.0
+  },
+  {
+   "word": "fifteen thousand feet over",
+   "after": 87.46,
+   "kind": "card",
+   "style": "number",
+   "t": "15,000 FEET",
+   "sub": "over South Carolina, 11 March 1958"
+  },
+  {
+   "word": "Down below was the",
+   "after": 89.79,
+   "kind": "img",
+   "src": "pool/cards/k10_map_marsbluff_close.jpg",
+   "move": "push",
+   "fit": "cover",
+   "o": "45% 55%",
+   "origin": "45% 55%"
+  },
+  {
+   "word": "Their daughters Helen and",
+   "after": 95.61,
+   "kind": "card",
+   "style": "doc",
+   "t": "HELEN, FRANCES AND ELLA",
+   "sub": "ages 6, 9 and 9: the Gregg girls and their cousin"
+  },
+  {
+   "word": "and their cousin Ella",
+   "after": 99.49,
+   "kind": "img",
+   "src": "pool/img/c04.jpg",
+   "move": "pan",
+   "fit": "cover"
+  },
+  {
+   "word": "That afternoon by sheer",
+   "after": 102.6,
+   "kind": "card",
+   "style": "doc",
+   "t": "THE PLAYHOUSE WAS EMPTY",
+   "sub": "the girls had gone to play nearer the house"
+  },
+  {
+   "word": "The bomb came down",
+   "after": 107.64,
+   "kind": "card",
+   "style": "doc",
+   "t": "BESIDE THE EMPTY PLAYHOUSE",
+   "sub": "the Greggs' garden, 11 March 1958"
+  },
+  {
+   "word": "Its nuclear core",
+   "after": 110.74,
+   "kind": "card",
+   "style": "doc",
+   "t": "NO NUCLEAR CORE",
+   "sub": "so no atomic blast"
+  },
+  {
+   "word": "But what came next",
+   "after": 115.4,
+   "kind": "card",
+   "style": "number",
+   "t": "THOUSANDS OF POUNDS",
+   "sub": "of ordinary high explosive"
+  },
+  {
+   "word": "and all of it",
+   "after": 122.0,
+   "kind": "img",
+   "src": "pool/img/a_p375.png",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "The playhouse vanished",
+   "after": 124.32,
+   "kind": "img",
+   "src": "pool/img/c02.jpg",
+   "move": "push",
+   "fit": "cover",
+   "o": "50% 25%",
+   "origin": "50% 40%"
+  },
+  {
+   "word": "and the crater was",
+   "after": 127.04,
+   "kind": "card",
+   "style": "number",
+   "t": "35 FEET DEEP",
+   "sub": "the crater at Mars Bluff"
+  },
+  {
+   "word": "The blast killed about",
+   "after": 130.14,
+   "kind": "card",
+   "style": "doc",
+   "t": "ABOUT A DOZEN CHICKENS",
+   "sub": "the only deaths at Mars Bluff"
+  },
+  {
+   "word": "All six people there",
+   "after": 134.02,
+   "kind": "card",
+   "style": "number",
+   "t": "6 HURT",
+   "sub": "every one of them lived"
+  },
+  {
+   "word": "The Air Force paid",
+   "after": 138.68,
+   "kind": "card",
+   "style": "number",
+   "t": "$54,000",
+   "sub": "paid by the Air Force to the Greggs"
+  },
+  {
+   "word": "and the crater is",
+   "after": 142.17,
+   "kind": "img",
+   "src": "pool/img/c03.jpg",
+   "move": "pull",
+   "fit": "cover"
+  },
+  {
+   "word": "Mars Bluff wasn't even",
+   "after": 145.66,
+   "kind": "chapter",
+   "n": "Chapter 2",
+   "t": "Broken Arrow: Albuquerque, 1957",
+   "len": 3.0,
+   "src": "pool/film/f_sac_1966_fr375.mp4",
+   "in": 837.0
+  },
+  {
+   "word": "The military has a",
+   "after": 151.1,
+   "kind": "clip",
+   "src": "pool/film/f_strength_of_sac_1966.ogv",
+   "in": 960.0
+  },
+  {
+   "word": "and it's Broken Arrow",
+   "after": 156.14,
+   "kind": "card",
+   "style": "doc",
+   "t": "BROKEN ARROW",
+   "sub": "military code for an accident with a nuclear weapon"
+  },
+  {
+   "word": "In 1981 the Pentagon",
+   "after": 157.69,
+   "kind": "img",
+   "src": "pool/img/a_p328.png",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "thirty-two of them",
+   "after": 160.8,
+   "kind": "card",
+   "style": "doc",
+   "t": "32 ACCIDENTS",
+   "sub": "Department of Defense, 1981: 'Narrative Summaries of Accidents Involving U.S. Nuclear Weapons, 1950-1980'"
+  },
+  {
+   "word": "One of them the",
+   "after": 163.51,
+   "kind": "img",
+   "src": "pool/img/c21.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "In May 1957",
+   "after": 169.72,
+   "kind": "clip",
+   "src": "pool/film/f_af_story_coldwar_b36.ogv",
+   "in": 660.0
+  },
+  {
+   "word": "from Texas to Kirtland",
+   "after": 175.15,
+   "kind": "img",
+   "src": "pool/cards/k02_map_kirtland.jpg",
+   "move": "push",
+   "fit": "cover",
+   "o": "45% 85%",
+   "origin": "45% 85%"
+  },
+  {
+   "word": "The Mark 17 was",
+   "after": 178.64,
+   "kind": "clip",
+   "src": "pool/film/f_af_story_coldwar_b36.ogv",
+   "in": 720.0
+  },
+  {
+   "word": "around forty-two thousand",
+   "after": 183.3,
+   "kind": "card",
+   "style": "number",
+   "t": "42,000 POUNDS",
+   "sub": "Mark 17 hydrogen bomb: more than 24 feet long, 10 megatons or more"
+  },
+  {
+   "word": "At full power it",
+   "after": 185.63,
+   "kind": "clip",
+   "src": "pool/film/redwing.ogv",
+   "in": 690.0
+  },
+  {
+   "word": "On the approach to",
+   "after": 190.28,
+   "kind": "clip",
+   "src": "pool/film/f_af_story_coldwar_b36.ogv",
+   "in": 600.0
+  },
+  {
+   "word": "It went straight through",
+   "after": 196.49,
+   "kind": "card",
+   "style": "doc",
+   "t": "THROUGH THE CLOSED DOORS",
+   "sub": "the bomb took the bomb bay doors with it"
+  },
+  {
+   "word": "The cause was a",
+   "after": 201.92,
+   "kind": "clip",
+   "src": "pool/film/f_b47_crash_1955.mp4",
+   "in": 200.0
+  },
+  {
+   "word": "Back then a crewman",
+   "after": 205.42,
+   "kind": "clip",
+   "src": "pool/film/f_airborne_alert_1959_pt1.mp4",
+   "in": 420.0
+  },
+  {
+   "word": "He was pulling that",
+   "after": 214.73,
+   "kind": "clip",
+   "src": "pool/film/f_af_story_coldwar_b36.ogv",
+   "in": 780.0
+  },
+  {
+   "word": "It hit open ground",
+   "after": 220.16,
+   "kind": "card",
+   "style": "doc",
+   "t": "4.5 MILES SOUTH OF THE TOWER",
+   "sub": "open ground near Kirtland Air Force Base"
+  },
+  {
+   "word": "and its high explosive",
+   "after": 225.2,
+   "kind": "card",
+   "style": "number",
+   "t": "25 FEET ACROSS",
+   "sub": "the crater; no nuclear explosion"
+  },
+  {
+   "word": "and the only casualty",
+   "after": 231.02,
+   "kind": "card",
+   "style": "doc",
+   "t": "ONE COW",
+   "sub": "reportedly the only casualty"
+  },
+  {
+   "word": "The Air Force kept",
+   "after": 234.13,
+   "kind": "card",
+   "style": "number",
+   "t": "29 YEARS",
+   "sub": "before the details came out"
+  },
+  {
+   "word": "Nobody heard the details",
+   "after": 238.01,
+   "kind": "img",
+   "src": "pool/img/a_mishap_p16.png",
+   "move": "pan",
+   "fit": "blur"
+  },
+  {
+   "word": "Those two bombs at",
+   "after": 243.44,
+   "kind": "chapter",
+   "n": "Chapter 3",
+   "t": "The Tybee Island bomb, 1958",
+   "len": 3.0,
+   "src": "pool/film/f_sac_1966_fr375.mp4",
+   "in": 1194.0
+  },
+  {
+   "word": "Five weeks before Mars",
+   "after": 249.65,
+   "kind": "img",
+   "src": "pool/cards/k03_map_tybee.jpg",
+   "move": "push",
+   "fit": "cover",
+   "o": "55% 75%",
+   "origin": "55% 75%"
+  },
+  {
+   "word": "In the middle of",
+   "after": 253.92,
+   "kind": "clip",
+   "src": "pool/film/f_b47_refuel_adc10526.mp4",
+   "in": 241.0
+  },
+  {
+   "word": "collided with an F-86",
+   "after": 258.57,
+   "kind": "clip",
+   "src": "pool/film/f_f86_sabre_korea_1955.mp4",
+   "in": 15.0
+  },
+  {
+   "word": "The fighter pilot ejected",
+   "after": 260.51,
+   "kind": "img",
+   "src": "pool/img/t_mishap_p139.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "and the bomber's pilot",
+   "after": 262.06,
+   "kind": "img",
+   "src": "pool/img/t_mishap_p148.jpg",
+   "move": "pan",
+   "fit": "blur"
+  },
+  {
+   "word": "was left with a",
+   "after": 264.39,
+   "kind": "img",
+   "src": "pool/img/t_mishap_p141.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "That bomb was twelve",
+   "after": 270.21,
+   "kind": "card",
+   "style": "number",
+   "t": "12 FEET, 7,600 POUNDS",
+   "sub": "the Mark 15 hydrogen bomb"
+  },
+  {
+   "word": "Richardson didn't want to",
+   "after": 275.26,
+   "kind": "clip",
+   "src": "pool/film/f_b47_refuel_adc10526.mp4",
+   "in": 211.0
+  },
+  {
+   "word": "So he flew out",
+   "after": 279.91,
+   "kind": "clip",
+   "src": "pool/film/f_b47_refuel_adc10526.mp4",
+   "in": 237.0
+  },
+  {
+   "word": "let it go from",
+   "after": 284.18,
+   "kind": "card",
+   "style": "number",
+   "t": "ABOUT 7,000 FEET",
+   "sub": "the bomb released over Wassaw Sound"
+  },
+  {
+   "word": "He then landed at",
+   "after": 289.22,
+   "kind": "img",
+   "src": "pool/img/t_mishap_p147.jpg",
+   "move": "pan",
+   "fit": "blur"
+  },
+  {
+   "word": "the same base the",
+   "after": 291.16,
+   "kind": "clip",
+   "src": "pool/film/f_b47_refuel_adc10526.mp4",
+   "in": 117.0
+  },
+  {
+   "word": "The Air Force and",
+   "after": 295.82,
+   "kind": "card",
+   "style": "number",
+   "t": "MORE THAN 2 MONTHS",
+   "sub": "Air Force and Navy search, February to April 1958"
+  },
+  {
+   "word": "but it didn't work",
+   "after": 301.25,
+   "kind": "img",
+   "src": "pool/img/t_mishap_p134.jpg",
+   "move": "pan",
+   "fit": "blur"
+  },
+  {
+   "word": "The bottom of Wassaw",
+   "after": 302.8,
+   "kind": "img",
+   "src": "pool/img/c41.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "In April the bomb",
+   "after": 308.62,
+   "kind": "card",
+   "style": "quote",
+   "t": "IRRETRIEVABLY LOST",
+   "sub": "the written-off bomb, April 1958"
+  },
+  {
+   "word": "What was inside it",
+   "after": 312.5,
+   "kind": "img",
+   "src": "pool/img/a_p374.png",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "The Air Force's line",
+   "after": 316.0,
+   "kind": "img",
+   "src": "pool/img/t_mishap_p149.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "never had its nuclear",
+   "after": 319.88,
+   "kind": "card",
+   "style": "doc",
+   "t": "NO NUCLEAR CAPSULE",
+   "sub": "the Air Force's position since 1958"
+  },
+  {
+   "word": "Eight years later a",
+   "after": 322.59,
+   "kind": "card",
+   "style": "doc",
+   "t": "1966",
+   "sub": "a Pentagon official testifies to Congress"
+  },
+  {
+   "word": "The next accidents were",
+   "after": 327.64,
+   "kind": "clip",
+   "src": "pool/film/f_strength_of_sac_1966.ogv",
+   "in": 1140.0
+  },
+  {
+   "word": "ambassador swimming in the",
+   "after": 331.9,
+   "kind": "clip",
+   "src": "pool/film/pal_npc36760.mp4",
+   "in": 105.0
+  },
+  {
+   "word": "By 1961 the Air",
+   "after": 335.78,
+   "kind": "chapter",
+   "n": "Chapter 4",
+   "t": "Goldsboro, North Carolina, 1961",
+   "len": 3.0,
+   "src": "pool/film/f_airborne_alert_1959_pt1.mp4",
+   "in": 60.0
+  },
+  {
+   "word": "in the air around",
+   "after": 339.28,
+   "kind": "clip",
+   "src": "pool/film/f_strength_of_sac_1966.ogv",
+   "in": 1080.0
+  },
+  {
+   "word": "That January it got",
+   "after": 343.54,
+   "kind": "img",
+   "src": "pool/cards/k05_map_goldsboro.jpg",
+   "move": "push",
+   "fit": "cover",
+   "o": "30% 35%",
+   "origin": "30% 35%"
+  },
+  {
+   "word": "and broke apart in",
+   "after": 349.36,
+   "kind": "clip",
+   "src": "pool/film/af_story_b52.ogv",
+   "in": 462.0
+  },
+  {
+   "word": "Three of the eight",
+   "after": 352.47,
+   "kind": "card",
+   "style": "number",
+   "t": "3 OF 8",
+   "sub": "crewmen killed"
+  },
+  {
+   "word": "Two Mark 39 hydrogen",
+   "after": 355.18,
+   "kind": "img",
+   "src": "pool/img/g_p315.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "each more than two",
+   "after": 359.06,
+   "kind": "clip",
+   "src": "pool/film/redwing.ogv",
+   "in": 794.0
+  },
+  {
+   "word": "One came down on",
+   "after": 362.94,
+   "kind": "img",
+   "src": "pool/img/g_w1.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "down to its last",
+   "after": 367.21,
+   "kind": "card",
+   "style": "doc",
+   "t": "ONE SWITCH LEFT",
+   "sub": "by one government engineer's count"
+  },
+  {
+   "word": "The other bomb's parachute",
+   "after": 371.48,
+   "kind": "img",
+   "src": "pool/img/g_p309.jpg",
+   "move": "pan",
+   "fit": "blur"
+  },
+  {
+   "word": "at something like seven",
+   "after": 376.14,
+   "kind": "card",
+   "style": "number",
+   "t": "ABOUT 700 MPH",
+   "sub": "into a muddy field"
+  },
+  {
+   "word": "Crews dug after it",
+   "after": 379.24,
+   "kind": "img",
+   "src": "pool/img/g_p313.jpg",
+   "move": "push",
+   "fit": "cover"
+  },
+  {
+   "word": "Water kept pouring into",
+   "after": 383.12,
+   "kind": "img",
+   "src": "pool/img/g_p314.jpg",
+   "move": "pan",
+   "fit": "blur"
+  },
+  {
+   "word": "They pulled out the",
+   "after": 388.16,
+   "kind": "card",
+   "style": "doc",
+   "t": "FIRST STAGE: RECOVERED",
+   "sub": "the second stage, with the uranium: never reached"
+  },
+  {
+   "word": "but they never reached",
+   "after": 390.88,
+   "kind": "img",
+   "src": "pool/img/g_p311.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "It's thought to be",
+   "after": 395.92,
+   "kind": "card",
+   "style": "number",
+   "t": "ABOUT 180 FEET",
+   "sub": "under the field at Faro"
+  },
+  {
+   "word": "The government's fix was",
+   "after": 400.97,
+   "kind": "clip",
+   "src": "pool/film/af_story_b52.ogv",
+   "in": 743.0
+  },
+  {
+   "word": "In 1962 it bought",
+   "after": 402.91,
+   "kind": "img",
+   "src": "pool/img/g_easement.jpg",
+   "move": "push",
+   "fit": "cover"
+  },
+  {
+   "word": "and the deed says",
+   "after": 407.95,
+   "kind": "card",
+   "style": "doc",
+   "t": "1962 EASEMENT",
+   "sub": "United States of America, Faro, N.C.: no digging below five feet"
+  },
+  {
+   "word": "The Air Force knows",
+   "after": 413.77,
+   "kind": "clip",
+   "src": "pool/film/f_strength_of_sac_1966.ogv",
+   "in": 1200.0
+  },
+  {
+   "word": "Five years later the",
+   "after": 418.82,
+   "kind": "chapter",
+   "n": "Chapter 5",
+   "t": "Palomares, Spain, 1966",
+   "len": 3.0,
+   "src": "pool/film/f_sac_1966_fr375.mp4",
+   "in": 896.0
+  },
+  {
+   "word": "over the coast of",
+   "after": 422.7,
+   "kind": "img",
+   "src": "pool/cards/k06_map_palomares.jpg",
+   "move": "push",
+   "fit": "cover",
+   "o": "35% 50%",
+   "origin": "35% 50%"
+  },
+  {
+   "word": "A B-52 was taking",
+   "after": 424.64,
+   "kind": "clip",
+   "src": "pool/film/f_sac_1966_fr375.mp4",
+   "in": 1788.0
+  },
+  {
+   "word": "at thirty-one thousand feet",
+   "after": 428.52,
+   "kind": "img",
+   "src": "pool/img/p_kc135a.jpg",
+   "move": "push",
+   "fit": "cover"
+  },
+  {
+   "word": "Seven airmen died",
+   "after": 431.62,
+   "kind": "card",
+   "style": "number",
+   "t": "7 AIRMEN",
+   "sub": "killed: four in the tanker, three in the bomber"
+  },
+  {
+   "word": "Four hydrogen bombs fell",
+   "after": 436.28,
+   "kind": "clip",
+   "src": "pool/film/pal_npc36760.mp4",
+   "in": 396.0
+  },
+  {
+   "word": "In two of them",
+   "after": 440.16,
+   "kind": "clip",
+   "src": "pool/film/f_sac_1966_fr375.mp4",
+   "in": 416.0
+  },
+  {
+   "word": "and blew plutonium dust",
+   "after": 444.04,
+   "kind": "clip",
+   "src": "pool/film/f_sac_1966_fr375.mp4",
+   "in": 474.0
+  },
+  {
+   "word": "None of them went",
+   "after": 447.14,
+   "kind": "clip",
+   "src": "pool/film/f_sac_1966_fr375.mp4",
+   "in": 538.0
+  },
+  {
+   "word": "had to scrape up",
+   "after": 450.24,
+   "kind": "clip",
+   "src": "pool/film/pal_npc36760.mp4",
+   "in": 291.0
+  },
+  {
+   "word": "About fourteen hundred tons",
+   "after": 452.57,
+   "kind": "img",
+   "src": "pool/img/p_barrels.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "and were shipped to",
+   "after": 457.23,
+   "kind": "card",
+   "style": "number",
+   "t": "1,400 TONS",
+   "sub": "about 4,800 steel drums, shipped to the Savannah River plant, S.C."
+  },
+  {
+   "word": "The fourth bomb wasn't",
+   "after": 460.33,
+   "kind": "clip",
+   "src": "pool/film/pal_npc36760.mp4",
+   "in": 24.5
+  },
+  {
+   "word": "It had gone into",
+   "after": 463.05,
+   "kind": "img",
+   "src": "pool/img/p_skill.jpg",
+   "move": "pan",
+   "fit": "cover"
+  },
+  {
+   "word": "where the Navy would",
+   "after": 465.38,
+   "kind": "img",
+   "src": "pool/img/c12.jpg",
+   "move": "push",
+   "fit": "cover"
+  },
+  {
+   "word": "So in March with",
+   "after": 470.42,
+   "kind": "clip",
+   "src": "pool/film/f_sac_1966_fr375.mp4",
+   "in": 597.0
+  },
+  {
+   "word": "the American ambassador Angier",
+   "after": 473.91,
+   "kind": "clip",
+   "src": "pool/film/pal_npc36760.mp4",
+   "in": 271.0
+  },
+  {
+   "word": "Spain's tourism minister Manuel",
+   "after": 479.34,
+   "kind": "clip",
+   "src": "pool/film/f_sac_1966_fr375.mp4",
+   "in": 954.0
+  },
+  {
+   "word": "The message was that",
+   "after": 482.84,
+   "kind": "card",
+   "style": "doc",
+   "t": "THE SWIM",
+   "sub": "Ambassador Duke and Minister Fraga, off Palomares, March 1966"
+  },
+  {
+   "word": "while a hydrogen bomb",
+   "after": 485.94,
+   "kind": "clip",
+   "src": "pool/film/pal_npc36760.mp4",
+   "in": 122.0
+  },
+  {
+   "word": "In the middle of",
+   "after": 489.82,
+   "kind": "img",
+   "src": "pool/img/p_alvin1.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "about half a mile",
+   "after": 494.48,
+   "kind": "img",
+   "src": "pool/cards/k09_diagram_seafloor.jpg",
+   "move": "hold",
+   "fit": "cover",
+   "o": "50% 50%",
+   "origin": "50% 50%"
+  },
+  {
+   "word": "When the Navy tried",
+   "after": 497.97,
+   "kind": "clip",
+   "src": "pool/film/pal_npc36760.mp4",
+   "in": 150.0
+  },
+  {
+   "word": "slid off into deeper",
+   "after": 503.01,
+   "kind": "clip",
+   "src": "pool/film/pal_npc36760.mp4",
+   "in": 140.0
+  },
+  {
+   "word": "It took more than",
+   "after": 504.95,
+   "kind": "clip",
+   "src": "pool/film/pal_npc36760.mp4",
+   "in": 58.0
+  },
+  {
+   "word": "On the seventh of",
+   "after": 508.83,
+   "kind": "clip",
+   "src": "pool/film/pal_npc36760.mp4",
+   "in": 170.0
+  },
+  {
+   "word": "and the Navy winched",
+   "after": 514.26,
+   "kind": "img",
+   "src": "pool/img/p_mk28.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "Then it put the",
+   "after": 518.14,
+   "kind": "img",
+   "src": "pool/img/c09.jpg",
+   "move": "push",
+   "fit": "cover",
+   "o": "50% 60%"
+  },
+  {
+   "word": "and let the press",
+   "after": 522.41,
+   "kind": "img",
+   "src": "pool/img/p_bomb2.jpg",
+   "move": "pan",
+   "fit": "blur"
+  },
+  {
+   "word": "Two years later in",
+   "after": 524.74,
+   "kind": "clip",
+   "src": "pool/film/f_thule_ab_1957_igy.mp4",
+   "in": 12.0
+  },
+  {
+   "word": "the Navy sent a",
+   "after": 526.68,
+   "kind": "card",
+   "style": "doc",
+   "t": "A SUBMARINE",
+   "sub": "sent after a missing weapon part, Greenland, 1968"
+  },
+  {
+   "word": "didn't tell the Danes",
+   "after": 532.5,
+   "kind": "card",
+   "style": "doc",
+   "t": "THE DANES WERE NOT TOLD",
+   "sub": "what it was looking for, the BBC reported"
+  },
+  {
+   "word": "In January 1968 another",
+   "after": 535.99,
+   "kind": "chapter",
+   "n": "Chapter 6",
+   "t": "Thule, Greenland, 1968",
+   "len": 3.0,
+   "src": "pool/film/f_sac_1966_fr375.mp4",
+   "in": 778.0
+  },
+  {
+   "word": "flying near the American",
+   "after": 539.87,
+   "kind": "img",
+   "src": "pool/cards/k07_map_thule.jpg",
+   "move": "push",
+   "fit": "cover",
+   "o": "25% 45%",
+   "origin": "25% 45%"
+  },
+  {
+   "word": "A crewman had stuffed",
+   "after": 544.14,
+   "kind": "clip",
+   "src": "pool/film/f_strength_of_sac_1966.ogv",
+   "in": 720.0
+  },
+  {
+   "word": "and they caught fire",
+   "after": 548.02,
+   "kind": "card",
+   "style": "doc",
+   "t": "FOAM CUSHIONS",
+   "sub": "stuffed by a heating vent, caught fire"
+  },
+  {
+   "word": "The crew bailed out",
+   "after": 549.57,
+   "kind": "img",
+   "src": "pool/img/c08.jpg",
+   "move": "push",
+   "fit": "cover"
+  },
+  {
+   "word": "and the empty bomber",
+   "after": 553.84,
+   "kind": "img",
+   "src": "pool/img/c05.jpg",
+   "move": "pull",
+   "fit": "blur"
+  },
+  {
+   "word": "The explosive in all",
+   "after": 559.27,
+   "kind": "clip",
+   "src": "pool/film/f_sac_1968_crested_ice.ogv",
+   "in": 300.0
+  },
+  {
+   "word": "Greenland was Danish territory",
+   "after": 566.26,
+   "kind": "clip",
+   "src": "pool/film/f_thule_ab_1957_igy.mp4",
+   "in": 42.0
+  },
+  {
+   "word": "Then somebody had to",
+   "after": 572.46,
+   "kind": "clip",
+   "src": "pool/film/f_sac_1968_crested_ice.ogv",
+   "in": 480.0
+  },
+  {
+   "word": "The crews nicknamed the",
+   "after": 579.84,
+   "kind": "card",
+   "style": "quote",
+   "t": "DR. FREEZELOVE",
+   "sub": "the crews' name for the clean-up, at 75 below zero"
+  },
+  {
+   "word": "They scraped up thousands",
+   "after": 582.55,
+   "kind": "img",
+   "src": "pool/img/c06.jpg",
+   "move": "push",
+   "fit": "cover"
+  },
+  {
+   "word": "and shipped it to",
+   "after": 586.82,
+   "kind": "img",
+   "src": "pool/img/c07.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "Then the weapons experts",
+   "after": 590.7,
+   "kind": "img",
+   "src": "pool/img/a_p358.png",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "In 2008 the BBC",
+   "after": 593.42,
+   "kind": "card",
+   "style": "doc",
+   "t": "BBC, 2008",
+   "sub": "from declassified American files"
+  },
+  {
+   "word": "only three of the",
+   "after": 598.85,
+   "kind": "card",
+   "style": "number",
+   "t": "3 OF 4",
+   "sub": "second stages accounted for in the wreckage"
+  },
+  {
+   "word": "The Pentagon's answer is",
+   "after": 601.95,
+   "kind": "img",
+   "src": "pool/img/a_p92.png",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "A study ordered by",
+   "after": 607.0,
+   "kind": "card",
+   "style": "doc",
+   "t": "DANISH STUDY, 2009",
+   "sub": "no whole bomb down there"
+  },
+  {
+   "word": "But it confirmed what",
+   "after": 613.2,
+   "kind": "card",
+   "style": "doc",
+   "t": "STAR III",
+   "sub": "US Navy submarine, North Star Bay, summer 1968"
+  },
+  {
+   "word": "in that bay in",
+   "after": 617.08,
+   "kind": "clip",
+   "src": "pool/film/f_thule_ab_1957_igy.mp4",
+   "in": 130.0
+  },
+  {
+   "word": "It was hunting for",
+   "after": 620.19,
+   "kind": "card",
+   "style": "doc",
+   "t": "NOT FOUND",
+   "sub": "one missing part of a hydrogen bomb"
+  },
+  {
+   "word": "After Thule the Air",
+   "after": 626.4,
+   "kind": "clip",
+   "src": "pool/film/f_sac_1968_crested_ice.ogv",
+   "in": 840.0
+  },
+  {
+   "word": "in the air around",
+   "after": 629.89,
+   "kind": "clip",
+   "src": "pool/film/f_sac_1968_crested_ice.ogv",
+   "in": 900.0
+  },
+  {
+   "word": "Which leaves the one",
+   "after": 632.22,
+   "kind": "chapter",
+   "n": "Chapter 7",
+   "t": "The lost bomb in Wassaw Sound",
+   "len": 3.0,
+   "src": "pool/film/f_f86_sabre_korea_1955.mp4",
+   "in": 220.0
+  },
+  {
+   "word": "In 1966 a senior",
+   "after": 634.54,
+   "kind": "img",
+   "src": "pool/img/t_mishap_p132.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "He described the bomb",
+   "after": 641.14,
+   "kind": "card",
+   "style": "doc",
+   "t": "A COMPLETE WEAPON, WITH A NUCLEAR CAPSULE",
+   "sub": "W. J. Howard, Pentagon atomic energy official, to Congress, 1966, on the Tybee bomb"
+  },
+  {
+   "word": "If Howard was right",
+   "after": 647.74,
+   "kind": "img",
+   "src": "pool/img/t_mishap_p155.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "The Air Force says",
+   "after": 653.56,
+   "kind": "img",
+   "src": "pool/img/t_mishap_p144.jpg",
+   "move": "pan",
+   "fit": "blur"
+  },
+  {
+   "word": "The receipt signed before",
+   "after": 656.66,
+   "kind": "card",
+   "style": "doc",
+   "t": "CUSTODY RECEIPT",
+   "sub": "lists only a dummy capsule, made of lead"
+  },
+  {
+   "word": "In 2001 the Air",
+   "after": 661.7,
+   "kind": "card",
+   "style": "doc",
+   "t": "AIR FORCE ASSESSMENT, 2001",
+   "sub": "Search and Recovery Assessment of the 1958 Savannah B-47 Accident"
+  },
+  {
+   "word": "and put the bomb",
+   "after": 665.2,
+   "kind": "card",
+   "style": "number",
+   "t": "5 TO 15 FEET",
+   "sub": "of silt over the bomb"
+  },
+  {
+   "word": "It still holds about",
+   "after": 669.46,
+   "kind": "card",
+   "style": "number",
+   "t": "400 POUNDS",
+   "sub": "of high explosive"
+  },
+  {
+   "word": "The advice was to",
+   "after": 673.34,
+   "kind": "card",
+   "style": "quote",
+   "t": "...leave the bomb in its resting-place and remain categorized as irretrievably lost.",
+   "sub": "Air Force assessment, 2001"
+  },
+  {
+   "word": "Then in 2004 a",
+   "after": 678.39,
+   "kind": "img",
+   "src": "pool/cards/k04_map_wassaw.jpg",
+   "move": "push",
+   "fit": "cover",
+   "o": "50% 55%",
+   "origin": "50% 55%"
+  },
+  {
+   "word": "and found a spot",
+   "after": 684.98,
+   "kind": "card",
+   "style": "number",
+   "t": "SEVERAL TIMES NORMAL",
+   "sub": "radiation reading, Wassaw Sound, 2004"
+  },
+  {
+   "word": "Air Force experts came",
+   "after": 688.86,
+   "kind": "img",
+   "src": "pool/img/t_mishap_p152.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "and they blamed a",
+   "after": 691.58,
+   "kind": "card",
+   "style": "doc",
+   "t": "A NATURAL MINERAL",
+   "sub": "in the sand: the Air Force explanation"
+  },
+  {
+   "word": "A twelve-foot hydrogen bomb",
+   "after": 696.62,
+   "kind": "img",
+   "src": "pool/img/c20.jpg",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "nobody knows exactly where",
+   "after": 700.5,
+   "kind": "img",
+   "src": "pool/img/a_tybee2001_p3.png",
+   "move": "push",
+   "fit": "blur"
+  },
+  {
+   "word": "America spent the Cold",
+   "after": 704.77,
+   "kind": "clip",
+   "src": "pool/film/f_sac_1968_crested_ice.ogv",
+   "in": 60.0
+  },
+  {
+   "word": "And if losing one",
+   "after": 709.43,
+   "kind": "clip",
+   "src": "pool/film/af_story_b52.ogv",
+   "in": 662.0
+  },
+  {
+   "word": "under its own fleet",
+   "after": 715.25,
+   "kind": "card",
+   "style": "doc",
+   "t": "NEXT: THE BOMB UNDER ITS OWN FLEET",
+   "sub": "Bikini, 1946"
+  }
+ ]
+}

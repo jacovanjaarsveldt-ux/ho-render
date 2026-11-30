@@ -1,0 +1,71 @@
+{
+ "text": "Thanks for watching. Subscribe for more history. It helps support the channel.",
+ "voice": "zLHd0iRkfjUxp3fHjKNk",
+ "model": "eleven_v4",
+ "stability": 0.6,
+ "dur": 4.433,
+ "subscribe_at": 1.2,
+ "lufs": -14.5,
+ "words": [
+  {
+   "w": "Thanks",
+   "s": 0.0,
+   "e": 0.2
+  },
+  {
+   "w": "for",
+   "s": 0.24,
+   "e": 0.36
+  },
+  {
+   "w": "watching.",
+   "s": 0.4,
+   "e": 0.8
+  },
+  {
+   "w": "Subscribe",
+   "s": 1.2,
+   "e": 1.7
+  },
+  {
+   "w": "for",
+   "s": 1.76,
+   "e": 1.88
+  },
+  {
+   "w": "more",
+   "s": 1.96,
+   "e": 2.14
+  },
+  {
+   "w": "history.",
+   "s": 2.2,
+   "e": 2.62
+  },
+  {
+   "w": "It",
+   "s": 3.14,
+   "e": 3.22
+  },
+  {
+   "w": "helps",
+   "s": 3.26,
+   "e": 3.44
+  },
+  {
+   "w": "support",
+   "s": 3.48,
+   "e": 3.76
+  },
+  {
+   "w": "the",
+   "s": 3.8,
+   "e": 3.88
+  },
+  {
+   "w": "channel.",
+   "s": 3.94,
+   "e": 4.28
+  }
+ ]
+}
