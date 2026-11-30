@@ -49,12 +49,13 @@ const RingOn: React.FC<{ r: number[]; w: number; h: number }> = ({ r, w, h }) =>
 const Clip: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background: C.ink }}>
   <OffthreadVideo src={staticFile(s.src)} muted playbackRate={s.rate ?? 1} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "contrast(1.05) saturate(1.06)" }} />
 </AbsoluteFill>;
-const Big: React.FC<{ t: string; c: string; dur: number; instant?: boolean }> = ({ t, c, dur, instant }) => {
+const Big: React.FC<{ t: string; c: string; dur: number; instant?: boolean; y?: number }> = ({ t, c, dur, instant, y }) => {
   const fr = useCurrentFrame() + (instant ? 30 : 0);
   const sp = spring({ frame: fr, fps: FPS, config: { damping: 11, stiffness: 240 } });
   const out = interpolate(fr - (instant ? 30 : 0), [dur - 6, dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  return <AbsoluteFill style={{ alignItems: "center", paddingTop: 330 }}>
-    <div style={{ ...DISPLAY, fontSize: 118, lineHeight: 0.95, textAlign: "center", maxWidth: 900, color: c === "gold" ? C.gold : "#fff", opacity: Math.min(1, fr / 3) * out, transform: `scale(${interpolate(sp, [0, 1], [1.8, 1])}) rotate(${interpolate(sp, [0, 1], [-6, -2])}deg)`, WebkitTextStroke: "7px #15110C", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.5)" }}>{t}</div>
+  const box = c === "box";
+  return <AbsoluteFill style={{ alignItems: "center", paddingTop: y ?? 330 }}>
+    <div style={{ ...DISPLAY, ...(box ? { background: "#FBF9F3", color: C.ink, padding: "6px 34px", borderRadius: 20, boxShadow: "0 6px 18px rgba(0,0,0,.45)", fontSize: 104 } : {}), fontSize: box ? 104 : 118, lineHeight: 0.95, textAlign: "center", maxWidth: 900, color: box ? C.ink : c === "gold" ? C.gold : "#fff", opacity: Math.min(1, fr / 3) * out, transform: `scale(${interpolate(sp, [0, 1], [1.8, 1])}) rotate(${interpolate(sp, [0, 1], [-6, -2])}deg)`, ...(box ? {} : { WebkitTextStroke: "7px #15110C", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.5)" }) }}>{t}</div>
   </AbsoluteFill>;
 };
 const Label: React.FC<{ t: string; dx: number; dy: number; fs?: number; until?: number }> = ({ t, dx, dy, fs = 70, until }) => {
@@ -108,7 +109,7 @@ const Captions: React.FC = () => {
   if (!g) return null;
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 430 }}>
     <div style={{ ...DISPLAY, fontSize: 58, textAlign: "center", maxWidth: 780, lineHeight: 1.1 }}>
-      {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? C.gold : "#fff", WebkitTextStroke: "4px #000", paintOrder: "stroke fill", textShadow: "0 4px 0 #000, 0 0 16px rgba(0,0,0,.85)", marginRight: 16 }}>{w.w}</span>)}
+      {g.map((w, i) => { const on = t >= w.s - 0.03 && t < w.e + 0.05; return <span key={i} style={on ? { color: C.gold, background: "#FBF9F3", padding: "0 10px", borderRadius: 8, marginRight: 6, marginLeft: -10 } : { color: "#fff", WebkitTextStroke: "4px #000", paintOrder: "stroke fill", textShadow: "0 4px 0 #000, 0 0 16px rgba(0,0,0,.85)", marginRight: 16 }}>{w.w}</span>; })}
     </div>
   </AbsoluteFill>;
 };
@@ -120,7 +121,7 @@ const Reel: React.FC = () => {
     <Sequence from={0} durationInFrames={D}>
       {(tl.shots as Shot[]).map((s, i) => <Sequence key={i} from={f(s.a)} durationInFrames={f(s.b) - f(s.a)}>{s.kind === "clip" ? <Clip s={s} /> : <Still s={s} />}</Sequence>)}
       <AbsoluteFill style={{ pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 60%, rgba(8,6,2,.30) 100%)" }} />
-      {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} c={x.c} dur={f(x.b) - f(x.a)} instant={x.a === 0} /></Sequence>)}
+      {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} c={x.c} y={x.y} dur={f(x.b) - f(x.a)} instant={x.a === 0} /></Sequence>)}
       <Captions />
       {(tl.tags ?? []).map((x: any, i: number) => <Sequence key={`g${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Tag t={x.t} pos={x.pos} strike={x.strike} x={x.x} y={x.y} /></Sequence>)}
       {tl.arrow && <Sequence from={f(tl.arrow.a)} durationInFrames={f(tl.arrow.b) - f(tl.arrow.a)}><Arrow d={tl.arrow.d} tip={tl.arrow.tip} /></Sequence>}
