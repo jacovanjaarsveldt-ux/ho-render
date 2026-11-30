@@ -123,7 +123,7 @@ const Captions: React.FC = () => {
   if (!g) return null;
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 440 }}>
     <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 56, textAlign: "center", maxWidth: 800, lineHeight: 1.1 }}>
-      {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? BLUE : "#fff", textShadow: "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)", marginRight: 14 }}>{w.w}</span>)}
+      {g.map((w, i) => { const on = t >= w.s - 0.03 && t < w.e + 0.05; return <span key={i} style={{ color: on ? BLUE : "#fff", WebkitTextStroke: on ? "7px #fff" : undefined, paintOrder: "stroke fill", textShadow: "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)", marginRight: 14 }}>{w.w}</span>; })}
     </div>
   </AbsoluteFill>;
 };

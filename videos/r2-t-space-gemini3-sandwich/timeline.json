@@ -823,16 +823,9 @@
   },
   {
    "a": 41.52,
-   "b": 43.32,
-   "kind": "img",
-   "src": "img/capitol_ne.jpg",
-   "mv": "push"
-  },
-  {
-   "a": 43.32,
    "b": 46.88,
    "kind": "img",
-   "src": "img/shipley.jpg",
+   "src": "img/capitol_ne.jpg",
    "mv": "push"
   },
   {
@@ -969,7 +962,7 @@
   {
    "a": 5.68,
    "b": 9.52,
-   "top": "Dr. George Mueller",
+   "top": "Dr. George Mueller (right)",
    "bottom": "ran NASA's crewed flights"
   },
   {
@@ -1025,11 +1018,11 @@
    "y": 250
   },
   {
-   "a": 43.52,
+   "a": 43.42,
    "b": 46.88,
-   "top": "Quoted from the hearing record",
-   "bottom": "April 1965",
-   "y": 1080
+   "top": "Rep. George Shipley, House hearing",
+   "bottom": "\"...just a little bit disgusting.\"",
+   "y": 1150
   },
   {
    "a": 46.980000000000004,
