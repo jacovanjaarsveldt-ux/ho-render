@@ -1,0 +1,2853 @@
+{
+"end": 705.57,
+"vo_end": 699.572,
+"fps": 30,
+"shots": [
+{
+"a": 0.0,
+"b": 1.44,
+"kind": "rclip",
+"src": "https://archive.org/download/111-adc-10526/111-adc-10526.mp4",
+"frm": 177.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 1.44,
+"b": 2.76,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.doe.0800019/gov.doe.0800019_512kb.mp4",
+"frm": 1388.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 2.76,
+"b": 5.76,
+"kind": "img",
+"src": "img/i_80ce260c56.jpg",
+"mv": "push",
+"o": "55% 60%",
+"dir": -1
+},
+{
+"a": 5.76,
+"b": 11.78,
+"kind": "card",
+"card": {
+"t": "ABOUT 70 FEET",
+"sub": "across: the crater in the Greggs' garden",
+"style": "number"
+}
+},
+{
+"a": 11.78,
+"b": 14.02,
+"kind": "rclip",
+"src": "https://archive.org/download/MajorAircraftAccidentB47ESN5238/342-USAF-26623%20Major%20Aircraft%20Accident%20B-47E%20%28SN%2052-386%29%201955-05-01.mp4",
+"frm": 120.0,
+"dar": 1.339,
+"fit": "auto"
+},
+{
+"a": 14.02,
+"b": 16.04,
+"kind": "img",
+"src": "img/i_0637a22309.jpg",
+"mv": "pull",
+"o": "50% 50%",
+"dir": 1
+},
+{
+"a": 16.04,
+"b": 20.5,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.26474/gov.dod.dimoc.26474_512kb.mp4",
+"frm": 240.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 20.5,
+"b": 23.6,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.38551/gov.dod.dimoc.38551_512kb.mp4",
+"frm": 776.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 23.6,
+"b": 27.16,
+"kind": "img",
+"src": "img/i_4422c71740.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": -1
+},
+{
+"a": 27.16,
+"b": 30.44,
+"kind": "img",
+"src": "img/i_655b72adff.jpg",
+"mv": "pan",
+"o": "60% 45%",
+"dir": 1
+},
+{
+"a": 30.44,
+"b": 33.7,
+"kind": "img",
+"src": "img/i_a47a3ebd0c.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": -1
+},
+{
+"a": 33.7,
+"b": 36.78,
+"kind": "img",
+"src": "img/i_c77ab91d03.jpg",
+"mv": "pan",
+"o": "45% 40%",
+"dir": 1
+},
+{
+"a": 36.78,
+"b": 40.2,
+"kind": "img",
+"src": "img/i_4575493bbe.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": -1
+},
+{
+"a": 40.2,
+"b": 41.68,
+"kind": "rclip",
+"src": "https://archive.org/download/342-tf-4727-r-1/342_TF_4727_R_1.mp4",
+"frm": 120.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 41.68,
+"b": 44.38,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.26474/gov.dod.dimoc.26474_512kb.mp4",
+"frm": 1020.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 44.38,
+"b": 47.04,
+"kind": "rclip",
+"src": "https://archive.org/download/111-adc-10526/111-adc-10526.mp4",
+"frm": 147.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 47.04,
+"b": 49.82,
+"kind": "img",
+"src": "img/i_cd7e57a692.jpg",
+"mv": "push",
+"o": "40% 45%",
+"dir": -1
+},
+{
+"a": 49.82,
+"b": 51.62,
+"kind": "rclip",
+"src": "https://archive.org/download/111-adc-10526/111-adc-10526.mp4",
+"frm": 207.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 51.62,
+"b": 56.84,
+"kind": "img",
+"src": "img/i_96d987d9db.jpg",
+"mv": "hold",
+"o": "50% 50%",
+"dir": -1
+},
+{
+"a": 56.84,
+"b": 59.82,
+"kind": "img",
+"src": "img/i_a2bd738e41.jpg",
+"mv": "pan",
+"o": "60% 45%",
+"dir": 1
+},
+{
+"a": 59.82,
+"b": 64.68,
+"kind": "img",
+"src": "img/i_f3f390aa28.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": -1
+},
+{
+"a": 64.68,
+"b": 67.88,
+"kind": "rclip",
+"src": "https://archive.org/download/342-tf-4727-r-1/342_TF_4727_R_1.mp4",
+"frm": 450.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 67.88,
+"b": 71.0,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.26474/gov.dod.dimoc.26474_512kb.mp4",
+"frm": 120.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 71.0,
+"b": 76.5,
+"kind": "card",
+"card": {
+"t": "THE EMERGENCY RELEASE",
+"sub": "what happened next took a few seconds",
+"style": "doc"
+}
+},
+{
+"a": 76.5,
+"b": 81.7,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.doe.0800019/gov.doe.0800019_512kb.mp4",
+"frm": 1390.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 81.7,
+"b": 85.08,
+"kind": "card",
+"card": {
+"t": "15,000 FEET",
+"sub": "over South Carolina, 11 March 1958",
+"style": "number"
+}
+},
+{
+"a": 85.08,
+"b": 90.88,
+"kind": "img",
+"src": "img/i_20356797c0.jpg",
+"mv": "push",
+"o": "45% 55%",
+"dir": -1
+},
+{
+"a": 90.88,
+"b": 94.48,
+"kind": "card",
+"card": {
+"t": "HELEN, FRANCES AND ELLA",
+"sub": "ages 6, 9 and 9: the Gregg girls and their cousin",
+"style": "doc"
+}
+},
+{
+"a": 94.48,
+"b": 97.14,
+"kind": "img",
+"src": "img/i_515882fc66.jpg",
+"mv": "pan",
+"o": "40% 50%",
+"dir": -1
+},
+{
+"a": 97.14,
+"b": 102.22,
+"kind": "card",
+"card": {
+"t": "THE PLAYHOUSE WAS EMPTY",
+"sub": "the girls had gone to play nearer the house",
+"style": "doc"
+}
+},
+{
+"a": 102.22,
+"b": 105.5,
+"kind": "card",
+"card": {
+"t": "BESIDE THE EMPTY PLAYHOUSE",
+"sub": "the Greggs' garden, 11 March 1958",
+"style": "doc"
+}
+},
+{
+"a": 105.5,
+"b": 110.56,
+"kind": "card",
+"card": {
+"t": "NO NUCLEAR CORE",
+"sub": "so no atomic blast",
+"style": "doc"
+}
+},
+{
+"a": 110.56,
+"b": 117.02,
+"kind": "card",
+"card": {
+"t": "THOUSANDS OF POUNDS",
+"sub": "of ordinary high explosive",
+"style": "number"
+}
+},
+{
+"a": 117.02,
+"b": 119.04,
+"kind": "img",
+"src": "img/i_d7aa9e4db1.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": 1
+},
+{
+"a": 119.04,
+"b": 122.12,
+"kind": "img",
+"src": "img/i_9eb2d67687.jpg",
+"mv": "push",
+"o": "50% 40%",
+"dir": -1
+},
+{
+"a": 122.12,
+"b": 125.16,
+"kind": "card",
+"card": {
+"t": "35 FEET DEEP",
+"sub": "the crater at Mars Bluff",
+"style": "number"
+}
+},
+{
+"a": 125.16,
+"b": 128.86,
+"kind": "card",
+"card": {
+"t": "ABOUT A DOZEN CHICKENS",
+"sub": "the only deaths at Mars Bluff",
+"style": "doc"
+}
+},
+{
+"a": 128.86,
+"b": 133.12,
+"kind": "card",
+"card": {
+"t": "6 HURT",
+"sub": "every one of them lived",
+"style": "number"
+}
+},
+{
+"a": 133.12,
+"b": 136.76,
+"kind": "card",
+"card": {
+"t": "$54,000",
+"sub": "paid by the Air Force to the Greggs",
+"style": "number"
+}
+},
+{
+"a": 136.76,
+"b": 140.4,
+"kind": "img",
+"src": "img/i_4b0225bb46.jpg",
+"mv": "pull",
+"o": "60% 45%",
+"dir": 1
+},
+{
+"a": 140.4,
+"b": 144.78,
+"kind": "rclip",
+"src": "https://archive.org/download/342-FR-375/Strategic%20Air%20Command%20semiannual%20film%20report%20%28Feb%20-%20Jul%201966%29.ia.mp4",
+"frm": 837.0,
+"dar": 1.7778,
+"fit": "auto"
+},
+{
+"a": 144.78,
+"b": 148.5,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.26474/gov.dod.dimoc.26474_512kb.mp4",
+"frm": 960.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 148.5,
+"b": 150.72,
+"kind": "card",
+"card": {
+"t": "BROKEN ARROW",
+"sub": "military code for an accident with a nuclear weapon",
+"style": "doc"
+}
+},
+{
+"a": 150.72,
+"b": 154.48,
+"kind": "img",
+"src": "img/i_fb3fb2f635.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": 1
+},
+{
+"a": 154.48,
+"b": 158.42,
+"kind": "card",
+"card": {
+"t": "32 ACCIDENTS",
+"sub": "Department of Defense, 1981: 'Narrative Summaries of Accidents Involving U.S. Nuclear Weapons, 1950-1980'",
+"style": "doc"
+}
+},
+{
+"a": 158.42,
+"b": 163.88,
+"kind": "img",
+"src": "img/i_6950bf2689.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": 1
+},
+{
+"a": 163.88,
+"b": 170.72,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.26164/gov.dod.dimoc.26164_512kb.mp4",
+"frm": 660.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 170.72,
+"b": 175.18,
+"kind": "img",
+"src": "img/i_99bc77d442.jpg",
+"mv": "push",
+"o": "45% 85%",
+"dir": 1
+},
+{
+"a": 175.18,
+"b": 179.44,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.26164/gov.dod.dimoc.26164_512kb.mp4",
+"frm": 720.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 179.44,
+"b": 182.42,
+"kind": "card",
+"card": {
+"t": "42,000 POUNDS",
+"sub": "Mark 17 hydrogen bomb: more than 24 feet long, 10 megatons or more",
+"style": "number"
+}
+},
+{
+"a": 182.42,
+"b": 187.22,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.doe.0800019/gov.doe.0800019_512kb.mp4",
+"frm": 690.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 187.22,
+"b": 192.7,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.26164/gov.dod.dimoc.26164_512kb.mp4",
+"frm": 600.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 192.7,
+"b": 197.28,
+"kind": "card",
+"card": {
+"t": "THROUGH THE CLOSED DOORS",
+"sub": "the bomb took the bomb bay doors with it",
+"style": "doc"
+}
+},
+{
+"a": 197.28,
+"b": 200.72,
+"kind": "rclip",
+"src": "https://archive.org/download/MajorAircraftAccidentB47ESN5238/342-USAF-26623%20Major%20Aircraft%20Accident%20B-47E%20%28SN%2052-386%29%201955-05-01.mp4",
+"frm": 200.0,
+"dar": 1.339,
+"fit": "auto"
+},
+{
+"a": 200.72,
+"b": 208.14,
+"kind": "rclip",
+"src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/lostnukes-src/f_airborne_alert_1959_pt1.mp4",
+"frm": 420.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 208.14,
+"b": 212.84,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.26164/gov.dod.dimoc.26164_512kb.mp4",
+"frm": 780.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 212.84,
+"b": 216.88,
+"kind": "card",
+"card": {
+"t": "4.5 MILES SOUTH OF THE TOWER",
+"sub": "open ground near Kirtland Air Force Base",
+"style": "doc"
+}
+},
+{
+"a": 216.88,
+"b": 223.18,
+"kind": "card",
+"card": {
+"t": "25 FEET ACROSS",
+"sub": "the crater; no nuclear explosion",
+"style": "number"
+}
+},
+{
+"a": 223.18,
+"b": 226.94,
+"kind": "card",
+"card": {
+"t": "ONE COW",
+"sub": "reportedly the only casualty",
+"style": "doc"
+}
+},
+{
+"a": 226.94,
+"b": 230.92,
+"kind": "card",
+"card": {
+"t": "29 YEARS",
+"sub": "before the details came out",
+"style": "number"
+}
+},
+{
+"a": 230.92,
+"b": 234.0,
+"kind": "img",
+"src": "img/i_d137024894.jpg",
+"mv": "pan",
+"o": "50% 50%",
+"dir": -1
+},
+{
+"a": 234.0,
+"b": 237.96,
+"kind": "card",
+"card": {
+"t": "ALBUQUERQUE JOURNAL, 1986",
+"sub": "asks the Air Force for the files",
+"style": "doc"
+}
+},
+{
+"a": 237.96,
+"b": 243.18,
+"kind": "rclip",
+"src": "https://archive.org/download/342-FR-375/Strategic%20Air%20Command%20semiannual%20film%20report%20%28Feb%20-%20Jul%201966%29.ia.mp4",
+"frm": 1194.0,
+"dar": 1.7778,
+"fit": "auto"
+},
+{
+"a": 243.18,
+"b": 248.24,
+"kind": "img",
+"src": "img/i_86d3ea5bf8.jpg",
+"mv": "push",
+"o": "55% 75%",
+"dir": 1
+},
+{
+"a": 248.24,
+"b": 252.04,
+"kind": "rclip",
+"src": "https://archive.org/download/111-adc-10526/111-adc-10526.mp4",
+"frm": 241.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 252.04,
+"b": 254.94,
+"kind": "rclip",
+"src": "https://archive.org/download/USAF-22684/USAF-22684.mp4",
+"frm": 15.0,
+"dar": 1.7778,
+"fit": "auto"
+},
+{
+"a": 254.94,
+"b": 256.74,
+"kind": "img",
+"src": "img/i_ea5546ea33.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": -1
+},
+{
+"a": 256.74,
+"b": 259.36,
+"kind": "img",
+"src": "img/i_80814e987a.jpg",
+"mv": "pan",
+"o": "55% 55%",
+"dir": 1
+},
+{
+"a": 259.36,
+"b": 265.26,
+"kind": "img",
+"src": "img/i_054d757552.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": -1
+},
+{
+"a": 265.26,
+"b": 270.72,
+"kind": "card",
+"card": {
+"t": "12 FEET, 7,600 POUNDS",
+"sub": "the Mark 15 hydrogen bomb",
+"style": "number"
+}
+},
+{
+"a": 270.72,
+"b": 275.42,
+"kind": "rclip",
+"src": "https://archive.org/download/111-adc-10526/111-adc-10526.mp4",
+"frm": 211.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 275.42,
+"b": 278.46,
+"kind": "rclip",
+"src": "https://archive.org/download/111-adc-10526/111-adc-10526.mp4",
+"frm": 237.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 278.46,
+"b": 283.42,
+"kind": "card",
+"card": {
+"t": "ABOUT 7,000 FEET",
+"sub": "the bomb released over Wassaw Sound",
+"style": "number"
+}
+},
+{
+"a": 283.42,
+"b": 285.1,
+"kind": "img",
+"src": "img/i_18051dcb71.jpg",
+"mv": "pan",
+"o": "40% 50%",
+"dir": 1
+},
+{
+"a": 285.1,
+"b": 289.36,
+"kind": "rclip",
+"src": "https://archive.org/download/111-adc-10526/111-adc-10526.mp4",
+"frm": 117.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 289.36,
+"b": 293.5,
+"kind": "card",
+"card": {
+"t": "MORE THAN 2 MONTHS",
+"sub": "Air Force and Navy search, February to April 1958",
+"style": "number"
+}
+},
+{
+"a": 293.5,
+"b": 294.96,
+"kind": "img",
+"src": "img/i_450775327b.jpg",
+"mv": "pan",
+"o": "45% 40%",
+"dir": -1
+},
+{
+"a": 294.96,
+"b": 300.68,
+"kind": "img",
+"src": "img/i_5476c672af.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": 1
+},
+{
+"a": 300.68,
+"b": 305.06,
+"kind": "card",
+"card": {
+"t": "IRRETRIEVABLY LOST",
+"sub": "the written-off bomb, April 1958",
+"style": "quote"
+}
+},
+{
+"a": 305.06,
+"b": 308.38,
+"kind": "img",
+"src": "img/i_ce03b086f8.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": 1
+},
+{
+"a": 308.38,
+"b": 311.3,
+"kind": "img",
+"src": "img/i_3bfdbb67d1.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": -1
+},
+{
+"a": 311.3,
+"b": 314.0,
+"kind": "card",
+"card": {
+"t": "NO NUCLEAR CAPSULE",
+"sub": "the Air Force's position since 1958",
+"style": "doc"
+}
+},
+{
+"a": 314.0,
+"b": 319.18,
+"kind": "card",
+"card": {
+"t": "1966",
+"sub": "a Pentagon official testifies to Congress",
+"style": "doc"
+}
+},
+{
+"a": 319.18,
+"b": 322.62,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.26474/gov.dod.dimoc.26474_512kb.mp4",
+"frm": 1140.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 322.62,
+"b": 327.72,
+"kind": "rclip",
+"src": "https://archive.org/download/428-npc-36760/428-npc-36760.mp4",
+"frm": 105.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 327.72,
+"b": 331.66,
+"kind": "rclip",
+"src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/lostnukes-src/f_airborne_alert_1959_pt1.mp4",
+"frm": 60.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 331.66,
+"b": 336.2,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.26474/gov.dod.dimoc.26474_512kb.mp4",
+"frm": 1080.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 336.2,
+"b": 341.26,
+"kind": "img",
+"src": "img/i_c83d3f8e0d.jpg",
+"mv": "push",
+"o": "30% 35%",
+"dir": 1
+},
+{
+"a": 341.26,
+"b": 344.46,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.38551/gov.dod.dimoc.38551_512kb.mp4",
+"frm": 462.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 344.46,
+"b": 347.14,
+"kind": "card",
+"card": {
+"t": "3 OF 8",
+"sub": "crewmen killed",
+"style": "number"
+}
+},
+{
+"a": 347.14,
+"b": 350.92,
+"kind": "img",
+"src": "img/i_fbb3e228f2.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": -1
+},
+{
+"a": 350.92,
+"b": 355.14,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.doe.0800019/gov.doe.0800019_512kb.mp4",
+"frm": 794.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 355.14,
+"b": 358.78,
+"kind": "img",
+"src": "img/i_3380cd8b4a.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": -1
+},
+{
+"a": 358.78,
+"b": 363.33,
+"kind": "card",
+"card": {
+"t": "ONE SWITCH LEFT",
+"sub": "by one government engineer's count",
+"style": "doc"
+}
+},
+{
+"a": 363.33,
+"b": 367.05,
+"kind": "img",
+"src": "img/i_5d4d6b7493.jpg",
+"mv": "pan",
+"o": "60% 45%",
+"dir": -1
+},
+{
+"a": 367.05,
+"b": 370.11,
+"kind": "card",
+"card": {
+"t": "ABOUT 700 MPH",
+"sub": "into a muddy field",
+"style": "number"
+}
+},
+{
+"a": 370.11,
+"b": 373.91,
+"kind": "img",
+"src": "img/i_5d1843cda7.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": -1
+},
+{
+"a": 373.91,
+"b": 377.99,
+"kind": "img",
+"src": "img/i_c6ee4e7e44.jpg",
+"mv": "pan",
+"o": "55% 55%",
+"dir": 1
+},
+{
+"a": 377.99,
+"b": 380.25,
+"kind": "card",
+"card": {
+"t": "FIRST STAGE: RECOVERED",
+"sub": "the second stage, with the uranium: never reached",
+"style": "doc"
+}
+},
+{
+"a": 380.25,
+"b": 384.59,
+"kind": "img",
+"src": "img/i_fdb9168e22.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": 1
+},
+{
+"a": 384.59,
+"b": 388.69,
+"kind": "card",
+"card": {
+"t": "ABOUT 180 FEET",
+"sub": "under the field at Faro",
+"style": "number"
+}
+},
+{
+"a": 388.69,
+"b": 391.39,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.38551/gov.dod.dimoc.38551_512kb.mp4",
+"frm": 743.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 391.39,
+"b": 396.23,
+"kind": "img",
+"src": "img/i_8def27a3ff.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": -1
+},
+{
+"a": 396.23,
+"b": 402.03,
+"kind": "card",
+"card": {
+"t": "1962 EASEMENT",
+"sub": "United States of America, Faro, N.C.: no digging below five feet",
+"style": "doc"
+}
+},
+{
+"a": 402.03,
+"b": 406.79,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.26474/gov.dod.dimoc.26474_512kb.mp4",
+"frm": 1200.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 406.79,
+"b": 409.73,
+"kind": "rclip",
+"src": "https://archive.org/download/342-FR-375/Strategic%20Air%20Command%20semiannual%20film%20report%20%28Feb%20-%20Jul%201966%29.ia.mp4",
+"frm": 896.0,
+"dar": 1.7778,
+"fit": "auto"
+},
+{
+"a": 409.73,
+"b": 411.57,
+"kind": "img",
+"src": "img/i_21eaa156af.jpg",
+"mv": "push",
+"o": "35% 50%",
+"dir": -1
+},
+{
+"a": 411.57,
+"b": 414.77,
+"kind": "rclip",
+"src": "https://archive.org/download/342-FR-375/Strategic%20Air%20Command%20semiannual%20film%20report%20%28Feb%20-%20Jul%201966%29.ia.mp4",
+"frm": 1788.0,
+"dar": 1.7778,
+"fit": "auto"
+},
+{
+"a": 414.77,
+"b": 418.31,
+"kind": "img",
+"src": "img/i_d8aed222ca.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": -1
+},
+{
+"a": 418.31,
+"b": 423.09,
+"kind": "card",
+"card": {
+"t": "7 AIRMEN",
+"sub": "killed: four in the tanker, three in the bomber",
+"style": "number"
+}
+},
+{
+"a": 423.09,
+"b": 427.49,
+"kind": "rclip",
+"src": "https://archive.org/download/428-npc-36760/428-npc-36760.mp4",
+"frm": 396.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 427.49,
+"b": 430.83,
+"kind": "rclip",
+"src": "https://archive.org/download/342-FR-375/Strategic%20Air%20Command%20semiannual%20film%20report%20%28Feb%20-%20Jul%201966%29.ia.mp4",
+"frm": 416.0,
+"dar": 1.7778,
+"fit": "auto"
+},
+{
+"a": 430.83,
+"b": 434.43,
+"kind": "rclip",
+"src": "https://archive.org/download/342-FR-375/Strategic%20Air%20Command%20semiannual%20film%20report%20%28Feb%20-%20Jul%201966%29.ia.mp4",
+"frm": 474.0,
+"dar": 1.7778,
+"fit": "auto"
+},
+{
+"a": 434.43,
+"b": 436.85,
+"kind": "rclip",
+"src": "https://archive.org/download/342-FR-375/Strategic%20Air%20Command%20semiannual%20film%20report%20%28Feb%20-%20Jul%201966%29.ia.mp4",
+"frm": 538.0,
+"dar": 1.7778,
+"fit": "auto"
+},
+{
+"a": 436.85,
+"b": 439.07,
+"kind": "rclip",
+"src": "https://archive.org/download/428-npc-36760/428-npc-36760.mp4",
+"frm": 291.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 439.07,
+"b": 443.73,
+"kind": "img",
+"src": "img/i_1cc726efa4.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": 1
+},
+{
+"a": 443.73,
+"b": 446.63,
+"kind": "card",
+"card": {
+"t": "1,400 TONS",
+"sub": "about 4,800 steel drums, shipped to the Savannah River plant, S.C.",
+"style": "number"
+}
+},
+{
+"a": 446.63,
+"b": 449.65,
+"kind": "rclip",
+"src": "https://archive.org/download/428-npc-36760/428-npc-36760.mp4",
+"frm": 24.5,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 449.65,
+"b": 451.59,
+"kind": "img",
+"src": "img/i_4c237b8daf.jpg",
+"mv": "pan",
+"o": "40% 50%",
+"dir": -1
+},
+{
+"a": 451.59,
+"b": 455.45,
+"kind": "img",
+"src": "img/i_64556bec34.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": 1
+},
+{
+"a": 455.45,
+"b": 458.65,
+"kind": "rclip",
+"src": "https://archive.org/download/342-FR-375/Strategic%20Air%20Command%20semiannual%20film%20report%20%28Feb%20-%20Jul%201966%29.ia.mp4",
+"frm": 597.0,
+"dar": 1.7778,
+"fit": "auto"
+},
+{
+"a": 458.65,
+"b": 464.73,
+"kind": "rclip",
+"src": "https://archive.org/download/428-npc-36760/428-npc-36760.mp4",
+"frm": 271.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 464.73,
+"b": 468.97,
+"kind": "rclip",
+"src": "https://archive.org/download/342-FR-375/Strategic%20Air%20Command%20semiannual%20film%20report%20%28Feb%20-%20Jul%201966%29.ia.mp4",
+"frm": 954.0,
+"dar": 1.7778,
+"fit": "auto"
+},
+{
+"a": 468.97,
+"b": 471.31,
+"kind": "card",
+"card": {
+"t": "THE SWIM",
+"sub": "Ambassador Duke and Minister Fraga, off Palomares, March 1966",
+"style": "doc"
+}
+},
+{
+"a": 471.31,
+"b": 474.89,
+"kind": "rclip",
+"src": "https://archive.org/download/428-npc-36760/428-npc-36760.mp4",
+"frm": 122.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 474.89,
+"b": 479.13,
+"kind": "img",
+"src": "img/i_c6f6134b7e.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": 1
+},
+{
+"a": 479.13,
+"b": 482.25,
+"kind": "img",
+"src": "img/i_c09a56e29f.jpg",
+"mv": "hold",
+"o": "50% 50%",
+"dir": -1
+},
+{
+"a": 482.25,
+"b": 485.83,
+"kind": "rclip",
+"src": "https://archive.org/download/428-npc-36760/428-npc-36760.mp4",
+"frm": 150.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 485.83,
+"b": 488.01,
+"kind": "rclip",
+"src": "https://archive.org/download/428-npc-36760/428-npc-36760.mp4",
+"frm": 140.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 488.01,
+"b": 490.77,
+"kind": "rclip",
+"src": "https://archive.org/download/428-npc-36760/428-npc-36760.mp4",
+"frm": 58.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 490.77,
+"b": 495.37,
+"kind": "rclip",
+"src": "https://archive.org/download/428-npc-36760/428-npc-36760.mp4",
+"frm": 170.0,
+"dar": 1.3646,
+"fit": "auto"
+},
+{
+"a": 495.37,
+"b": 498.33,
+"kind": "img",
+"src": "img/i_89ba620f45.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": 1
+},
+{
+"a": 498.33,
+"b": 500.55,
+"kind": "img",
+"src": "img/i_822f58d6cd.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": -1
+},
+{
+"a": 500.55,
+"b": 502.87,
+"kind": "img",
+"src": "img/i_51f175dbe8.jpg",
+"mv": "pan",
+"o": "40% 50%",
+"dir": 1
+},
+{
+"a": 502.87,
+"b": 505.03,
+"kind": "rclip",
+"src": "https://archive.org/download/USAF-24953A/USAF-24953A.mp4",
+"frm": 12.0,
+"dar": 1.7778,
+"fit": "auto"
+},
+{
+"a": 505.03,
+"b": 510.93,
+"kind": "card",
+"card": {
+"t": "A SUBMARINE",
+"sub": "sent after a missing weapon part, Greenland, 1968",
+"style": "doc"
+}
+},
+{
+"a": 510.93,
+"b": 514.55,
+"kind": "card",
+"card": {
+"t": "THE DANES WERE NOT TOLD",
+"sub": "what it was looking for, the BBC reported",
+"style": "doc"
+}
+},
+{
+"a": 514.55,
+"b": 520.01,
+"kind": "rclip",
+"src": "https://archive.org/download/342-FR-375/Strategic%20Air%20Command%20semiannual%20film%20report%20%28Feb%20-%20Jul%201966%29.ia.mp4",
+"frm": 778.0,
+"dar": 1.7778,
+"fit": "auto"
+},
+{
+"a": 520.01,
+"b": 524.25,
+"kind": "img",
+"src": "img/i_1a63305298.jpg",
+"mv": "push",
+"o": "25% 45%",
+"dir": -1
+},
+{
+"a": 524.25,
+"b": 527.47,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.26474/gov.dod.dimoc.26474_512kb.mp4",
+"frm": 720.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 527.47,
+"b": 529.09,
+"kind": "card",
+"card": {
+"t": "FOAM CUSHIONS",
+"sub": "stuffed by a heating vent, caught fire",
+"style": "doc"
+}
+},
+{
+"a": 529.09,
+"b": 532.73,
+"kind": "img",
+"src": "img/i_24b6281b25.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": 1
+},
+{
+"a": 532.73,
+"b": 537.01,
+"kind": "img",
+"src": "img/i_ccdc086e9e.jpg",
+"mv": "pull",
+"o": "55% 55%",
+"dir": -1
+},
+{
+"a": 537.01,
+"b": 544.05,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.20791/gov.dod.dimoc.20791_512kb.mp4",
+"frm": 300.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 544.05,
+"b": 551.45,
+"kind": "rclip",
+"src": "https://archive.org/download/USAF-24953A/USAF-24953A.mp4",
+"frm": 42.0,
+"dar": 1.7778,
+"fit": "auto"
+},
+{
+"a": 551.45,
+"b": 559.05,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.20791/gov.dod.dimoc.20791_512kb.mp4",
+"frm": 480.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 559.05,
+"b": 562.47,
+"kind": "card",
+"card": {
+"t": "DR. FREEZELOVE",
+"sub": "the crews' name for the clean-up, at 75 below zero",
+"style": "quote"
+}
+},
+{
+"a": 562.47,
+"b": 566.35,
+"kind": "img",
+"src": "img/i_c98fb45263.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": 1
+},
+{
+"a": 566.35,
+"b": 569.83,
+"kind": "img",
+"src": "img/i_00a91610e0.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": -1
+},
+{
+"a": 569.83,
+"b": 572.85,
+"kind": "img",
+"src": "img/i_ff9b2664bd.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": 1
+},
+{
+"a": 572.85,
+"b": 579.37,
+"kind": "card",
+"card": {
+"t": "BBC, 2008",
+"sub": "from declassified American files",
+"style": "doc"
+}
+},
+{
+"a": 579.37,
+"b": 583.09,
+"kind": "card",
+"card": {
+"t": "3 OF 4",
+"sub": "second stages accounted for in the wreckage",
+"style": "number"
+}
+},
+{
+"a": 583.09,
+"b": 587.97,
+"kind": "img",
+"src": "img/i_9adb5863a9.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": -1
+},
+{
+"a": 587.97,
+"b": 594.43,
+"kind": "card",
+"card": {
+"t": "DANISH STUDY, 2009",
+"sub": "no whole bomb down there",
+"style": "doc"
+}
+},
+{
+"a": 594.43,
+"b": 597.49,
+"kind": "card",
+"card": {
+"t": "STAR III",
+"sub": "US Navy submarine, North Star Bay, summer 1968",
+"style": "doc"
+}
+},
+{
+"a": 597.49,
+"b": 600.91,
+"kind": "rclip",
+"src": "https://archive.org/download/USAF-24953A/USAF-24953A.mp4",
+"frm": 130.0,
+"dar": 1.7778,
+"fit": "auto"
+},
+{
+"a": 600.91,
+"b": 606.63,
+"kind": "card",
+"card": {
+"t": "NOT FOUND",
+"sub": "one missing part of a hydrogen bomb",
+"style": "doc"
+}
+},
+{
+"a": 606.63,
+"b": 609.69,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.20791/gov.dod.dimoc.20791_512kb.mp4",
+"frm": 840.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 609.69,
+"b": 612.55,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.20791/gov.dod.dimoc.20791_512kb.mp4",
+"frm": 900.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 612.55,
+"b": 615.25,
+"kind": "rclip",
+"src": "https://archive.org/download/USAF-22684/USAF-22684.mp4",
+"frm": 220.0,
+"dar": 1.7778,
+"fit": "auto"
+},
+{
+"a": 615.25,
+"b": 620.21,
+"kind": "img",
+"src": "img/i_ca5ffd1a66.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": -1
+},
+{
+"a": 620.21,
+"b": 623.49,
+"kind": "img",
+"src": "img/i_916005c73a.jpg",
+"mv": "pan",
+"o": "45% 40%",
+"dir": 1
+},
+{
+"a": 623.49,
+"b": 629.81,
+"kind": "card",
+"card": {
+"t": "A COMPLETE WEAPON, WITH A NUCLEAR CAPSULE",
+"sub": "W. J. Howard, Pentagon atomic energy official, to Congress, 1966, on the Tybee bomb",
+"style": "doc"
+}
+},
+{
+"a": 629.81,
+"b": 634.89,
+"kind": "img",
+"src": "img/i_9baf4bf1a3.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": 1
+},
+{
+"a": 634.89,
+"b": 637.71,
+"kind": "img",
+"src": "img/i_7aace3be6f.jpg",
+"mv": "pan",
+"o": "60% 45%",
+"dir": -1
+},
+{
+"a": 637.71,
+"b": 642.89,
+"kind": "card",
+"card": {
+"t": "CUSTODY RECEIPT",
+"sub": "lists only a dummy capsule, made of lead",
+"style": "doc"
+}
+},
+{
+"a": 642.89,
+"b": 646.39,
+"kind": "card",
+"card": {
+"t": "AIR FORCE ASSESSMENT, 2001",
+"sub": "Search and Recovery Assessment of the 1958 Savannah B-47 Accident",
+"style": "doc"
+}
+},
+{
+"a": 646.39,
+"b": 650.29,
+"kind": "card",
+"card": {
+"t": "5 TO 15 FEET",
+"sub": "of silt over the bomb",
+"style": "number"
+}
+},
+{
+"a": 650.29,
+"b": 654.39,
+"kind": "card",
+"card": {
+"t": "400 POUNDS",
+"sub": "of high explosive",
+"style": "number"
+}
+},
+{
+"a": 654.39,
+"b": 658.69,
+"kind": "card",
+"card": {
+"t": "...leave the bomb in its resting-place and remain categorized as irretrievably lost.",
+"sub": "Air Force assessment, 2001",
+"style": "quote"
+}
+},
+{
+"a": 658.69,
+"b": 663.59,
+"kind": "img",
+"src": "img/i_b9597952b1.jpg",
+"mv": "push",
+"o": "50% 55%",
+"dir": -1
+},
+{
+"a": 663.59,
+"b": 666.51,
+"kind": "card",
+"card": {
+"t": "A RADIATION DETECTOR",
+"sub": "towed across Wassaw Sound, 2004",
+"style": "doc"
+}
+},
+{
+"a": 666.51,
+"b": 670.23,
+"kind": "card",
+"card": {
+"t": "SEVERAL TIMES NORMAL",
+"sub": "radiation reading, Wassaw Sound, 2004",
+"style": "number"
+}
+},
+{
+"a": 670.23,
+"b": 672.45,
+"kind": "img",
+"src": "img/i_a01423c0c3.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": 1
+},
+{
+"a": 672.45,
+"b": 677.93,
+"kind": "card",
+"card": {
+"t": "A NATURAL MINERAL",
+"sub": "in the sand: the Air Force explanation",
+"style": "doc"
+}
+},
+{
+"a": 677.93,
+"b": 681.55,
+"kind": "img",
+"src": "img/i_86b8bf27ac.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": 1
+},
+{
+"a": 681.55,
+"b": 685.99,
+"kind": "img",
+"src": "img/i_bdbc1d1f22.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": -1
+},
+{
+"a": 685.99,
+"b": 691.27,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.20791/gov.dod.dimoc.20791_512kb.mp4",
+"frm": 60.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 691.27,
+"b": 695.61,
+"kind": "rclip",
+"src": "https://archive.org/download/gov.dod.dimoc.38551/gov.dod.dimoc.38551_512kb.mp4",
+"frm": 662.0,
+"dar": 1.3333,
+"fit": "auto"
+},
+{
+"a": 695.61,
+"b": 700.57,
+"kind": "card",
+"card": {
+"t": "NEXT: THE BOMB UNDER ITS OWN FLEET",
+"sub": "Bikini, 1946",
+"style": "doc"
+}
+}
+],
+"chapters": [
+{
+"a": 40.2,
+"b": 43.0,
+"n": "Chapter 1",
+"t": "Mars Bluff, South Carolina, 1958"
+},
+{
+"a": 140.4,
+"b": 143.4,
+"n": "Chapter 2",
+"t": "Broken Arrow: Albuquerque, 1957"
+},
+{
+"a": 237.96,
+"b": 240.96,
+"n": "Chapter 3",
+"t": "The Tybee Island bomb, 1958"
+},
+{
+"a": 327.72,
+"b": 330.72,
+"n": "Chapter 4",
+"t": "Goldsboro, North Carolina, 1961"
+},
+{
+"a": 406.79,
+"b": 409.73,
+"n": "Chapter 5",
+"t": "Palomares, Spain, 1966"
+},
+{
+"a": 514.55,
+"b": 517.55,
+"n": "Chapter 6",
+"t": "Thule, Greenland, 1968"
+},
+{
+"a": 612.55,
+"b": 615.25,
+"n": "Chapter 7",
+"t": "The lost bomb in Wassaw Sound"
+}
+],
+"caps": [
+{
+"a": 0.07,
+"b": 4.53,
+"t": "An Air Force bomber once dropped an\natomic bomb on a family's garden in South"
+},
+{
+"a": 4.53,
+"b": 5.78,
+"t": "Carolina."
+},
+{
+"a": 5.79,
+"b": 8.75,
+"t": "It blew a crater about seventy feet wide,"
+},
+{
+"a": 8.75,
+"b": 11.78,
+"t": "right where three little\ngirls had their playhouse."
+},
+{
+"a": 11.81,
+"b": 14.05,
+"t": "Nobody on board meant to drop it,"
+},
+{
+"a": 14.05,
+"b": 16.02,
+"t": "and it wasn't the only one."
+},
+{
+"a": 16.07,
+"b": 19.13,
+"t": "In the years around it,\nAmerican bombers dropped,"
+},
+{
+"a": 19.13,
+"b": 23.52,
+"t": "burned, or lost hydrogen\nbombs on two continents."
+},
+{
+"a": 23.63,
+"b": 27.16,
+"t": "One is still lying in the\nmud off a beach in Georgia."
+},
+{
+"a": 27.19,
+"b": 30.47,
+"t": "Later, you'll see a Pentagon\ndocument about that bomb,"
+},
+{
+"a": 30.47,
+"b": 33.73,
+"t": "and it says something the\nAir Force still denies."
+},
+{
+"a": 33.73,
+"b": 38.61,
+"t": "Another left a piece so deep under a farm\nthat there's a rule about how far down"
+},
+{
+"a": 38.61,
+"b": 40.2,
+"t": "anyone may dig."
+},
+{
+"a": 40.23,
+"b": 44.41,
+"t": "Back to that garden and a\nwarning light in a cockpit."
+},
+{
+"a": 44.41,
+"b": 47.07,
+"t": "The plane was a B-47 jet bomber,"
+},
+{
+"a": 47.07,
+"b": 51.6,
+"t": "just up from Hunter Air Force Base\nin Georgia and heading for England."
+},
+{
+"a": 51.65,
+"b": 56.87,
+"t": "In its bomb bay hung a Mark 6 atomic\nbomb that weighed more than three tons,"
+},
+{
+"a": 56.87,
+"b": 59.78,
+"t": "and the light said it\nwasn't locked in place."
+},
+{
+"a": 59.85,
+"b": 61.87,
+"t": "So the pilot sent his navigator,"
+},
+{
+"a": 61.87,
+"b": 64.71,
+"t": "Captain Bruce Kulka, back to check."
+},
+{
+"a": 64.71,
+"b": 67.91,
+"t": "Kulka couldn't find the locking\npin in that cramped bay,"
+},
+{
+"a": 67.91,
+"b": 71.03,
+"t": "so he reached up for something\nto pull himself higher."
+},
+{
+"a": 71.03,
+"b": 73.44,
+"t": "He grabbed the emergency release."
+},
+{
+"a": 73.53,
+"b": 76.34,
+"t": "What happened next took a few seconds."
+},
+{
+"a": 76.53,
+"b": 78.77,
+"t": "The bomb dropped onto the bay doors."
+},
+{
+"a": 78.77,
+"b": 81.73,
+"t": "They held for a moment,\nand then they broke open,"
+},
+{
+"a": 81.73,
+"b": 85.06,
+"t": "fifteen thousand feet over South Carolina."
+},
+{
+"a": 85.11,
+"b": 87.79,
+"t": "Down below was the home of Walter Gregg,"
+},
+{
+"a": 87.79,
+"b": 89.97,
+"t": "a railroad conductor, and his wife,"
+},
+{
+"a": 89.97,
+"b": 90.91,
+"t": "Effie."
+},
+{
+"a": 90.91,
+"b": 92.73,
+"t": "Their daughters, Helen and Frances,"
+},
+{
+"a": 92.73,
+"b": 97.16,
+"t": "had a playhouse out back, and their\ncousin Ella was over that day."
+},
+{
+"a": 97.17,
+"b": 99.59,
+"t": "That afternoon, by sheer luck,"
+},
+{
+"a": 99.59,
+"b": 102.2,
+"t": "they'd left it to play nearer the house."
+},
+{
+"a": 102.25,
+"b": 105.46,
+"t": "The bomb came down beside\nthe empty playhouse."
+},
+{
+"a": 105.53,
+"b": 108.11,
+"t": "Its nuclear core wasn't inside it,"
+},
+{
+"a": 108.11,
+"b": 110.5,
+"t": "so there was no atomic blast."
+},
+{
+"a": 110.59,
+"b": 113.05,
+"t": "But what came next was bad enough."
+},
+{
+"a": 113.05,
+"b": 117.05,
+"t": "It still held thousands of pounds\nof ordinary high explosive,"
+},
+{
+"a": 117.05,
+"b": 118.98,
+"t": "and all of it went off."
+},
+{
+"a": 119.07,
+"b": 122.15,
+"t": "The playhouse vanished,\nthe house was wrecked,"
+},
+{
+"a": 122.15,
+"b": 125.18,
+"t": "and the crater was about\nthirty-five feet deep."
+},
+{
+"a": 125.19,
+"b": 128.78,
+"t": "The blast killed about a dozen\nof the family's chickens."
+},
+{
+"a": 128.89,
+"b": 130.99,
+"t": "All six people there were hurt,"
+},
+{
+"a": 130.99,
+"b": 133.15,
+"t": "and every one of them lived."
+},
+{
+"a": 133.15,
+"b": 136.79,
+"t": "The Air Force paid the Greggs\nfifty-four thousand dollars,"
+},
+{
+"a": 136.79,
+"b": 139.42,
+"t": "and the crater is still\nthere in the woods."
+},
+{
+"a": 140.43,
+"b": 144.8,
+"t": "Mars Bluff wasn't even the biggest\nbomb to fall out of an American plane."
+},
+{
+"a": 144.81,
+"b": 148.53,
+"t": "The military has a code name for\nan accident with a nuclear weapon,"
+},
+{
+"a": 148.53,
+"b": 150.58,
+"t": "and it's Broken Arrow."
+},
+{
+"a": 150.75,
+"b": 154.51,
+"t": "In 1981, the Pentagon\npublished its own count,"
+},
+{
+"a": 154.51,
+"b": 158.4,
+"t": "thirty-two of them between 1950 and 1980."
+},
+{
+"a": 158.45,
+"b": 161.09,
+"t": "One of them, the year before Mars Bluff,"
+},
+{
+"a": 161.09,
+"b": 163.91,
+"t": "was a bomb about five times as heavy."
+},
+{
+"a": 163.91,
+"b": 172.11,
+"t": "In May 1957, a giant B-36 bomber was carrying\na Mark 17 hydrogen bomb from Texas to"
+},
+{
+"a": 172.11,
+"b": 175.18,
+"t": "Kirtland Air Force Base in Albuquerque."
+},
+{
+"a": 175.21,
+"b": 179.47,
+"t": "The Mark 17 was one of the\nbiggest bombs America ever built,"
+},
+{
+"a": 179.47,
+"b": 182.45,
+"t": "around forty-two thousand pounds of it."
+},
+{
+"a": 182.45,
+"b": 187.2,
+"t": "At full power, it was worth more\nthan five hundred Hiroshima bombs."
+},
+{
+"a": 187.25,
+"b": 190.93,
+"t": "On the approach to Kirtland, at\nabout seventeen hundred feet,"
+},
+{
+"a": 190.93,
+"b": 192.73,
+"t": "it fell out of the plane."
+},
+{
+"a": 192.73,
+"b": 197.3,
+"t": "It went straight through the closed\nbomb bay doors and took them with it."
+},
+{
+"a": 197.31,
+"b": 200.58,
+"t": "The cause was a routine job with a pin."
+},
+{
+"a": 200.75,
+"b": 204.97,
+"t": "Back then, a crewman had to pull the\nbomb's locking pin for every takeoff and"
+},
+{
+"a": 204.97,
+"b": 208.17,
+"t": "landing so it could be\ndumped in an emergency."
+},
+{
+"a": 208.17,
+"b": 212.82,
+"t": "He was pulling that pin on the approach\nwhen the bomb suddenly broke loose."
+},
+{
+"a": 212.87,
+"b": 216.91,
+"t": "It hit open ground a few miles\nsouth of the Kirtland control tower,"
+},
+{
+"a": 216.91,
+"b": 221.06,
+"t": "and its high explosive dug a\ncrater twenty-five feet across."
+},
+{
+"a": 221.13,
+"b": 223.21,
+"t": "There was no nuclear explosion,"
+},
+{
+"a": 223.21,
+"b": 226.97,
+"t": "and the only casualty\nwas reportedly a cow."
+},
+{
+"a": 226.97,
+"b": 230.9,
+"t": "The Air Force kept quiet about\nit for twenty-nine years."
+},
+{
+"a": 230.95,
+"b": 235.97,
+"t": "Nobody heard the details until 1986 when\nthe Albuquerque Journal asked for the"
+},
+{
+"a": 235.97,
+"b": 237.06,
+"t": "files."
+},
+{
+"a": 237.99,
+"b": 240.79,
+"t": "Those two bombs at least left craters,"
+},
+{
+"a": 240.79,
+"b": 243.2,
+"t": "and that wasn't the worst way to lose one."
+},
+{
+"a": 243.21,
+"b": 248.27,
+"t": "Five weeks before Mars Bluff, one\nwent missing and stayed missing."
+},
+{
+"a": 248.27,
+"b": 253.87,
+"t": "In the middle of the night, a B-47 on a\npractice mission collided with an F-86"
+},
+{
+"a": 253.87,
+"b": 254.87,
+"t": "fighter."
+},
+{
+"a": 254.97,
+"b": 258.07,
+"t": "The fighter pilot ejected,\nand the bomber's pilot,"
+},
+{
+"a": 258.07,
+"b": 264.33,
+"t": "Howard Richardson, was left with a badly\ndamaged jet and a Mark 15 hydrogen bomb on"
+},
+{
+"a": 264.33,
+"b": 265.29,
+"t": "board."
+},
+{
+"a": 265.29,
+"b": 270.68,
+"t": "That bomb was twelve feet long and\nweighed seven thousand six hundred pounds."
+},
+{
+"a": 270.75,
+"b": 275.36,
+"t": "Richardson didn't want to attempt an\nemergency landing with it underneath him,"
+},
+{
+"a": 275.45,
+"b": 279.94,
+"t": "so he flew out over the water near Tybee\nIsland and let it go from about seven"
+},
+{
+"a": 279.94,
+"b": 283.45,
+"t": "thousand feet, and\nnobody saw an explosion."
+},
+{
+"a": 283.45,
+"b": 288.39,
+"t": "He then landed at Hunter, the same base\nthe Mars Bluff bomber left from five weeks"
+},
+{
+"a": 288.39,
+"b": 289.39,
+"t": "later."
+},
+{
+"a": 289.39,
+"b": 293.53,
+"t": "The Air Force and the Navy searched\nthe shallows for more than two months,"
+},
+{
+"a": 293.53,
+"b": 294.98,
+"t": "but it didn't work."
+},
+{
+"a": 294.99,
+"b": 297.85,
+"t": "The bottom of Wassaw Sound is soft silt,"
+},
+{
+"a": 297.85,
+"b": 300.68,
+"t": "and a bomb that heavy just sinks."
+},
+{
+"a": 300.71,
+"b": 305.04,
+"t": "In April, the bomb was written\noff as irretrievably lost."
+},
+{
+"a": 305.09,
+"b": 308.4,
+"t": "What was inside it is\nstill being argued about."
+},
+{
+"a": 308.41,
+"b": 313.21,
+"t": "The Air Force's line ever since is that\nthe bomb never had its nuclear capsule in"
+},
+{
+"a": 313.21,
+"b": 314.03,
+"t": "it."
+},
+{
+"a": 314.03,
+"b": 319.2,
+"t": "Eight years later, a man from the Pentagon\ntold Congress something very different."
+},
+{
+"a": 319.21,
+"b": 321.19,
+"t": "The next accidents were bigger,"
+},
+{
+"a": 321.19,
+"b": 325.45,
+"t": "and one ended with an American ambassador\nswimming in the sea over a missing"
+},
+{
+"a": 325.45,
+"b": 326.92,
+"t": "hydrogen bomb."
+},
+{
+"a": 327.75,
+"b": 333.91,
+"t": "By 1961, the Air Force was keeping B-52\nbombers in the air around the clock with"
+},
+{
+"a": 333.91,
+"b": 336.23,
+"t": "live hydrogen bombs aboard."
+},
+{
+"a": 336.23,
+"b": 338.41,
+"t": "That January, it got worse."
+},
+{
+"a": 338.41,
+"b": 343.21,
+"t": "One of them sprang a fuel leak over North\nCarolina and broke apart in the air near"
+},
+{
+"a": 343.21,
+"b": 344.49,
+"t": "Goldsboro."
+},
+{
+"a": 344.49,
+"b": 347.17,
+"t": "Three of the eight men aboard died."
+},
+{
+"a": 347.17,
+"b": 350.95,
+"t": "Two Mark 39 hydrogen bombs\nfell out of the wreck,"
+},
+{
+"a": 350.95,
+"b": 355.14,
+"t": "each more than two hundred\ntimes as powerful as Hiroshima."
+},
+{
+"a": 355.17,
+"b": 357.09,
+"t": "One came down on its parachute,"
+},
+{
+"a": 357.09,
+"b": 361.83,
+"t": "and that's the famous one, down to its\nlast safety switch by one government"
+},
+{
+"a": 361.83,
+"b": 363.36,
+"t": "engineer's count."
+},
+{
+"a": 363.36,
+"b": 365.86,
+"t": "The other bomb's parachute never opened,"
+},
+{
+"a": 365.86,
+"b": 370.11,
+"t": "and it hit a muddy field at something\nlike seven hundred miles an hour."
+},
+{
+"a": 370.14,
+"b": 373.85,
+"t": "Crews dug after it for\nweeks in the freezing cold."
+},
+{
+"a": 373.94,
+"b": 378.02,
+"t": "Water kept pouring into the hole\nfaster than they could pump it out."
+},
+{
+"a": 378.02,
+"b": 380.28,
+"t": "They pulled out the bomb's first stage,"
+},
+{
+"a": 380.28,
+"b": 382.5,
+"t": "but they never reached the second stage,"
+},
+{
+"a": 382.5,
+"b": 384.59,
+"t": "the part that holds the uranium."
+},
+{
+"a": 384.62,
+"b": 388.72,
+"t": "It's thought to be about a hundred\nand eighty feet under that field."
+},
+{
+"a": 388.72,
+"b": 391.42,
+"t": "The government's fix was paperwork."
+},
+{
+"a": 391.42,
+"b": 396.26,
+"t": "In 1962, it bought a legal right\nover a circle of that farmland,"
+},
+{
+"a": 396.26,
+"b": 399.91,
+"t": "and the deed says nobody\nmay dig below five feet."
+},
+{
+"a": 399.92,
+"b": 401.99,
+"t": "So that one isn't lost."
+},
+{
+"a": 402.06,
+"b": 405.87,
+"t": "The Air Force knows where it\nis and can't get down to it."
+},
+{
+"a": 406.82,
+"b": 411.59,
+"t": "Five years later, the same kind of flight\nwent wrong over the coast of Spain."
+},
+{
+"a": 411.6,
+"b": 416.9,
+"t": "A B-52 was taking on fuel from a tanker\nplane at thirty-one thousand feet when the"
+},
+{
+"a": 416.9,
+"b": 418.27,
+"t": "two collided."
+},
+{
+"a": 418.34,
+"b": 423.09,
+"t": "Seven airmen died, four in the\ntanker and three in the bomber."
+},
+{
+"a": 423.12,
+"b": 427.51,
+"t": "Four hydrogen bombs fell towards a\nfarming village called Palomares."
+},
+{
+"a": 427.52,
+"b": 432.78,
+"t": "In two of them, the high explosive burst\non impact and blew plutonium dust across"
+},
+{
+"a": 432.78,
+"b": 434.39,
+"t": "the tomato fields."
+},
+{
+"a": 434.46,
+"b": 439.1,
+"t": "None of them went nuclear, but the\nAmericans had to scrape up the topsoil."
+},
+{
+"a": 439.1,
+"b": 444.1,
+"t": "About fourteen hundred tons of soil and\nplants went into steel drums and were"
+},
+{
+"a": 444.1,
+"b": 446.66,
+"t": "shipped to South Carolina for burial."
+},
+{
+"a": 446.66,
+"b": 449.67,
+"t": "The fourth bomb wasn't anywhere on land."
+},
+{
+"a": 449.68,
+"b": 451.62,
+"t": "It had gone into the Mediterranean,"
+},
+{
+"a": 451.62,
+"b": 455.45,
+"t": "where the Navy would find it\nand then lose it a second time."
+},
+{
+"a": 455.48,
+"b": 458.68,
+"t": "So in March, with a\ntourist season to protect,"
+},
+{
+"a": 458.68,
+"b": 461.84,
+"t": "the American ambassador,\nAngier Biddle Duke,"
+},
+{
+"a": 461.84,
+"b": 464.65,
+"t": "went swimming off that\ncoast for the press."
+},
+{
+"a": 464.76,
+"b": 467.58,
+"t": "Spain's tourism minister, Manuel Fraga,"
+},
+{
+"a": 467.58,
+"b": 469.0,
+"t": "went in with him."
+},
+{
+"a": 469.0,
+"b": 473.38,
+"t": "The message was that the sea was safe\nwhile a hydrogen bomb was still sitting"
+},
+{
+"a": 473.38,
+"b": 474.92,
+"t": "somewhere under it."
+},
+{
+"a": 474.92,
+"b": 479.16,
+"t": "In the middle of March, the little\nresearch submarine Alvin found it,"
+},
+{
+"a": 479.16,
+"b": 482.27,
+"t": "about half a mile down on a steep slope."
+},
+{
+"a": 482.28,
+"b": 484.18,
+"t": "When the Navy tried to haul it up,"
+},
+{
+"a": 484.18,
+"b": 487.97,
+"t": "the bomb slipped loose and\nslid off into deeper water."
+},
+{
+"a": 488.04,
+"b": 490.8,
+"t": "It took more than a week to find it again."
+},
+{
+"a": 490.8,
+"b": 495.4,
+"t": "On the seventh of April, a robot sub\ngot tangled in the bomb's parachute,"
+},
+{
+"a": 495.4,
+"b": 498.33,
+"t": "and the Navy winched the\npair of them up together."
+},
+{
+"a": 498.36,
+"b": 502.81,
+"t": "Then it put the bomb on the deck of a\nship and let the press take pictures."
+},
+{
+"a": 502.9,
+"b": 505.06,
+"t": "Two years later, in Greenland,"
+},
+{
+"a": 505.06,
+"b": 508.46,
+"t": "the Navy sent a submarine\nafter a missing weapon part,"
+},
+{
+"a": 508.46,
+"b": 513.65,
+"t": "and the BBC later reported, didn't\ntell the Danes what it was looking for."
+},
+{
+"a": 514.58,
+"b": 521.16,
+"t": "In January 1968, another B-52 with four\nhydrogen bombs was flying near the American"
+},
+{
+"a": 521.16,
+"b": 524.21,
+"t": "air base at Thule in northern Greenland."
+},
+{
+"a": 524.28,
+"b": 527.5,
+"t": "A crewman had stuffed foam\ncushions by a heating vent,"
+},
+{
+"a": 527.5,
+"b": 529.07,
+"t": "and they caught fire."
+},
+{
+"a": 529.12,
+"b": 532.76,
+"t": "The crew bailed out, though one\nof the seven didn't survive,"
+},
+{
+"a": 532.76,
+"b": 536.97,
+"t": "and the empty bomber hit the sea\nice about seven miles from the base."
+},
+{
+"a": 537.04,
+"b": 539.7,
+"t": "The explosive in all four bombs went off,"
+},
+{
+"a": 539.7,
+"b": 544.01,
+"t": "and the jet fuel burned, spreading\nplutonium across the ice."
+},
+{
+"a": 544.08,
+"b": 546.26,
+"t": "Greenland was Danish territory,"
+},
+{
+"a": 546.26,
+"b": 551.48,
+"t": "and Denmark had banned nuclear\nweapons from its soil back in 1957."
+},
+{
+"a": 551.48,
+"b": 555.12,
+"t": "Then somebody had to clean\nit up in the Arctic winter,"
+},
+{
+"a": 555.12,
+"b": 559.05,
+"t": "in cold that reached seventy-five\nbelow zero Fahrenheit."
+},
+{
+"a": 559.08,
+"b": 561.18,
+"t": "The crews nicknamed the job Doctor."
+},
+{
+"a": 561.18,
+"b": 562.45,
+"t": "Freezelove."
+},
+{
+"a": 562.5,
+"b": 567.18,
+"t": "They scraped up thousands of tons of\ncontaminated snow and ice and shipped it to the"
+},
+{
+"a": 567.18,
+"b": 569.79,
+"t": "United States in steel tanks."
+},
+{
+"a": 569.86,
+"b": 572.83,
+"t": "Then the weapons experts\ncounted the pieces."
+},
+{
+"a": 572.88,
+"b": 578.72,
+"t": "In 2008, the BBC reported from declassified\nAmerican files that the wreckage"
+},
+{
+"a": 578.72,
+"b": 583.07,
+"t": "accounted for only three of\nthe four bombs' second stages."
+},
+{
+"a": 583.12,
+"b": 587.91,
+"t": "The Pentagon's answer is that all four\nbombs were destroyed in the crash."
+},
+{
+"a": 588.0,
+"b": 593.58,
+"t": "A study ordered by the Danish government\nin 2009 agreed there's no whole bomb down"
+},
+{
+"a": 593.58,
+"b": 598.68,
+"t": "there, but it confirmed what the submarine\nStar Three was doing in that bay in the"
+},
+{
+"a": 598.68,
+"b": 600.87,
+"t": "summer of 1968."
+},
+{
+"a": 600.94,
+"b": 604.46,
+"t": "It was hunting for one missing\npart of a hydrogen bomb,"
+},
+{
+"a": 604.46,
+"b": 606.55,
+"t": "and it came up empty."
+},
+{
+"a": 606.66,
+"b": 610.68,
+"t": "After Thule, the Air Force stopped keeping\narmed bombers in the air around the"
+},
+{
+"a": 610.68,
+"b": 611.69,
+"t": "clock,"
+},
+{
+"a": 612.58,
+"b": 615.15,
+"t": "which leaves the one off Georgia."
+},
+{
+"a": 615.28,
+"b": 618.82,
+"t": "In 1966, a senior Pentagon official,"
+},
+{
+"a": 618.82,
+"b": 619.0,
+"t": "W."
+},
+{
+"a": 619.0,
+"b": 619.34,
+"t": "J."
+},
+{
+"a": 619.34,
+"b": 623.52,
+"t": "Howard, told Congress about\nthe weapons America had lost."
+},
+{
+"a": 623.52,
+"b": 627.46,
+"t": "He described the bomb in Wassaw\nSound as a complete weapon,"
+},
+{
+"a": 627.46,
+"b": 629.83,
+"t": "a bomb with a nuclear capsule."
+},
+{
+"a": 629.84,
+"b": 634.92,
+"t": "If Howard was right, it went into the\nwater with its nuclear core in place."
+},
+{
+"a": 634.92,
+"b": 637.69,
+"t": "The Air Force says he got it wrong."
+},
+{
+"a": 637.74,
+"b": 642.92,
+"t": "The receipt signed before takeoff lists\nonly a dummy capsule made of lead."
+},
+{
+"a": 642.92,
+"b": 648.78,
+"t": "In 2001, the Air Force studied the case\nagain and put the bomb under five to fifteen"
+},
+{
+"a": 648.78,
+"b": 650.32,
+"t": "feet of silt."
+},
+{
+"a": 650.32,
+"b": 654.42,
+"t": "It still holds about four\nhundred pounds of high explosive."
+},
+{
+"a": 654.42,
+"b": 658.65,
+"t": "The advice was to stop searching\nand leave the bomb where it is."
+},
+{
+"a": 658.72,
+"b": 662.38,
+"t": "Then in 2004, a retired Air Force officer,"
+},
+{
+"a": 662.38,
+"b": 667.84,
+"t": "Derek Duke, towed a radiation detector\nacross the sound and found a spot reading"
+},
+{
+"a": 667.84,
+"b": 670.17,
+"t": "several times higher than normal."
+},
+{
+"a": 670.26,
+"b": 672.48,
+"t": "Air Force experts came to test it,"
+},
+{
+"a": 672.48,
+"b": 675.81,
+"t": "and they blamed a natural\nmineral in the sand."
+},
+{
+"a": 675.82,
+"b": 677.87,
+"t": "The advice didn't change."
+},
+{
+"a": 677.96,
+"b": 681.58,
+"t": "A twelve-foot hydrogen bomb\nis lying off a Georgia beach."
+},
+{
+"a": 681.58,
+"b": 686.02,
+"t": "Nobody knows exactly where, and\nthe plan is to stop looking."
+},
+{
+"a": 686.02,
+"b": 691.27,
+"t": "America spent the Cold War guarding\nthese bombs from everyone except gravity."
+},
+{
+"a": 691.3,
+"b": 693.78,
+"t": "And if losing one sounds careless,"
+},
+{
+"a": 693.78,
+"b": 698.44,
+"t": "wait for the day the Navy set one off\nunder its own fleet on purpose and couldn't"
+},
+{
+"a": 698.44,
+"b": 700.17,
+"t": "wash the ships clean."
+}
+],
+"subs": [],
+"grain": true,
+"grainOpacity": 0.07,
+"parts": 4,
+"tags": [
+{
+"a": 0.34,
+"t": "Mars Bluff, South Carolina | 11 March 1958"
+},
+{
+"a": 44.68,
+"t": "Hunter Air Force Base, Georgia | 11 March 1958"
+},
+{
+"a": 164.18,
+"t": "Kirtland AFB, New Mexico | 22 May 1957"
+},
+{
+"a": 243.48,
+"t": "Wassaw Sound, Georgia | 5 February 1958"
+},
+{
+"a": 336.5,
+"t": "Goldsboro, North Carolina | 24 January 1961"
+},
+{
+"a": 407.09,
+"t": "Palomares, Spain | 17 January 1966"
+},
+{
+"a": 514.85,
+"t": "Thule, Greenland | 21 January 1968"
+},
+{
+"a": 612.85,
+"t": "Wassaw Sound, Georgia | 1958 to today"
+}
+],
+"names": [
+{
+"a": 61.84,
+"t": "Capt. Bruce Kulka",
+"sub": "navigator and bombardier, B-47 53-1876, 1958"
+},
+{
+"a": 86.58,
+"t": "Walter and Effie Gregg",
+"sub": "Mars Bluff: daughters Helen, 6, and Frances, 9; niece Ella Davies, 9"
+},
+{
+"a": 258.04,
+"t": "Maj. Howard Richardson",
+"sub": "B-47 pilot, 5 February 1958"
+},
+{
+"a": 460.23,
+"t": "Angier Biddle Duke",
+"sub": "US ambassador to Spain, 1966"
+},
+{
+"a": 466.35,
+"t": "Manuel Fraga",
+"sub": "Spain's minister of information and tourism, 1966"
+},
+{
+"a": 618.79,
+"t": "W. J. Howard",
+"sub": "Pentagon atomic energy official, 1966"
+},
+{
+"a": 662.35,
+"t": "Derek Duke",
+"sub": "retired Air Force lieutenant colonel, Wassaw Sound, 2004"
+}
+],
+"subkit": {
+"channel": "ho",
+"film_end": 700.57,
+"pops": [
+159.5,
+460.0
+],
+"P": 52,
+"B": 90,
+"old_subs": [],
+"voice": "Thanks for watching. Subscribe for more history. It helps support the channel."
+},
+"text": [],
+"extra": [],
+"stillScale": 0.33
+}
