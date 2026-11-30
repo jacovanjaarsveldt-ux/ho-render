@@ -69,7 +69,7 @@ const Big: React.FC<{ t: string; dur: number }> = ({ t, dur }) => {
   const sp = spring({ frame: fr, fps: FPS, config: { damping: 12, stiffness: 220 } });
   const out = interpolate(fr, [dur - 6, dur], [1, 0], clamp);
   return <AbsoluteFill style={{ alignItems: "center", paddingTop: 320 }}>
-    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 112, lineHeight: 0.95, textAlign: "center", maxWidth: 860, color: "#fff", opacity: Math.min(1, fr / 3) * out, transform: `scale(${interpolate(sp, [0, 1], [1.5, 1])}) rotate(-2deg)`, WebkitTextStroke: "7px #15110C", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.5)" }}>{t}</div>
+    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 112, lineHeight: 0.95, textAlign: "center", maxWidth: 900, color: "#fff", background: "rgba(12,10,6,.74)", padding: "10px 30px 16px", borderRadius: 10, opacity: Math.min(1, fr / 3) * out, transform: `scale(${interpolate(sp, [0, 1], [1.5, 1])}) rotate(-2deg)`, WebkitTextStroke: "7px #15110C", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.5)" }}>{t}</div>
   </AbsoluteFill>;
 };
 
@@ -117,7 +117,7 @@ const TagC: React.FC<{ g: Tag }> = ({ g }) => {
   </div>;
 };
 
-// small captions: 1-3 words, Anton 56, spoken word in channel blue, from the first word (0.1 s)
+// captions (30 Nov critic fix: 1.5x, dark box): 1-3 words, Anton 84, spoken word in channel blue, from the first word (0.1 s)
 const Captions: React.FC = () => {
   const t = useCurrentFrame() / FPS;
   const groups: Wd[][] = []; let cur: Wd[] = [];
@@ -126,7 +126,7 @@ const Captions: React.FC = () => {
   const g = groups.find((gr, i) => t >= gr[0].s - 0.08 && t < Math.min(groups[i + 1]?.[0].s ?? 1e9, gr[gr.length - 1].e + 0.5));
   if (!g) return null;
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 440 }}>
-    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 56, textAlign: "center", maxWidth: 800, lineHeight: 1.1 }}>
+    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 84, textAlign: "center", maxWidth: 940, lineHeight: 1.1, background: "rgba(0,0,0,.62)", padding: "8px 26px 12px", borderRadius: 12 }}>
       {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? BLUE : "#fff", WebkitTextStroke: "6px #000", paintOrder: "stroke fill", textShadow: "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)", marginRight: 14 }}>{w.w}</span>)}
     </div>
   </AbsoluteFill>;
