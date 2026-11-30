@@ -75,12 +75,20 @@ const Arrow: React.FC<{ d: string; tip: number[] }> = ({ d, tip }) => {
   </AbsoluteFill>;
 };
 // v4 (30 Nov midday, critic fix): a red ring drawn round the named thing (the glove) on the payoff.
-const Ring: React.FC<{ cx: number; cy: number; rx: number; ry: number }> = ({ cx, cy, rx, ry }) => {
+const Ring: React.FC<{ cx: number; cy: number; rx: number; ry: number; ra?: number; sh?: any }> = ({ cx: gx, cy: gy, rx, ry, ra, sh }) => {
   const fr = useCurrentFrame();
+  // v5: the ring follows the point (gx, gy) of the still under the shot's own push (same easing and m as Still)
+  let cx = gx, cy = gy;
+  if (sh && sh.m && ra !== undefined) {
+    const m = sh.m as number[];
+    const st = interpolate(ra + fr / FPS, [sh.a, sh.b], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.sin) });
+    const z = m[0] + (m[1] - m[0]) * st, tx = m[2] + (m[3] - m[2]) * st, ty = m[4] + (m[5] - m[4]) * st;
+    cx = (gx - 540) * z + 540 + tx; cy = (gy - 960) * z + 960 + ty;
+  }
   const p = interpolate(fr, [0, 9], [0, 1], { extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) });
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ filter: "drop-shadow(0 4px 3px rgba(0,0,0,.55))" }}>
-      <ellipse cx={cx} cy={cy} rx={rx} ry={ry} transform={`rotate(-8 ${cx} ${cy})`} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} fill="none" stroke={C.gold} strokeWidth={12} strokeLinecap="round" />
+      <ellipse cx={cx} cy={cy} rx={rx} ry={ry} transform={`rotate(-8 ${cx} ${cy})`} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} fill="none" stroke={C.gold} strokeWidth={17} strokeLinecap="round" />
     </svg>
   </AbsoluteFill>;
 };
@@ -121,7 +129,7 @@ const Reel: React.FC = () => {
       <Captions />
       {(tl.tags ?? []).map((x: any, i: number) => <Sequence key={`g${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Tag t={x.t} pos={x.pos} c={x.c} instant={x.a === 0} /></Sequence>)}
       {tl.arrow && <Sequence from={f(tl.arrow.a)} durationInFrames={f(tl.arrow.b) - f(tl.arrow.a)}><Arrow d={tl.arrow.d} tip={tl.arrow.tip} /></Sequence>}
-      {(tl.rings ?? []).map((x: any, i: number) => <Sequence key={`r${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Ring cx={x.cx} cy={x.cy} rx={x.rx} ry={x.ry} /></Sequence>)}
+      {(tl.rings ?? []).map((x: any, i: number) => <Sequence key={`r${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Ring cx={x.cx} cy={x.cy} rx={x.rx} ry={x.ry} ra={x.a} sh={(tl.shots as any[]).find((s: any) => s.a <= x.a + 0.001 && x.a < s.b)} /></Sequence>)}
       {tl.label && <Sequence from={0} durationInFrames={tl.label.until ? f(tl.label.until) : 90}><Label t={tl.label.t} dx={tl.label.dx} dy={tl.label.dy} fs={tl.label.fs} until={tl.label.until} /></Sequence>}
     </Sequence>
   </AbsoluteFill>;
