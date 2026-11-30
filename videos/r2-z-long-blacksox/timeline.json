@@ -1355,13 +1355,13 @@
 {
 "a": 302.02,
 "b": 304.1,
-"kind": "comp",
-"src": "img/p0.jpg",
-"cam": "push",
-"o": "50% 30%",
+"kind": "img",
+"src": "img/p43.jpg",
+"cam": "pan",
+"o": "50% 50%",
 "dir": 1,
 "line": "In the same breath he swore he'd batted to win, fielded to win and run the bases to win.",
-"pic": "p0"
+"pic": "p43"
 },
 {
 "a": 304.1,
