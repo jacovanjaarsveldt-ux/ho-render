@@ -104,16 +104,16 @@ const HookArrow: React.FC<{ h: Hook }> = ({ h }) => {
 };
 
 // tiny typewriter tag (dates, names, sources): first line in spaced capitals, then the second line; types on, holds, fades.
-type Tag = { a: number; b: number; top: string; bottom: string; x?: number; y?: number };
+type Tag = { a: number; b: number; top: string; bottom: string; x?: number; y?: number; spd?: number; big?: number };
 const TagC: React.FC<{ g: Tag }> = ({ g }) => {
-  const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = Math.floor(fr * 1.4);
+  const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = Math.floor(fr * (g.spd ?? 1.4)); const z = g.big ?? 1;
   const p = g.top.slice(0, a); const w = g.bottom.slice(0, Math.max(0, a - g.top.length - 2));
   const op = interpolate(fr, [0, 3, dur - 8, dur], [0, 1, 1, 0], clamp);
   const sh = "0 1px 1px rgba(0,0,0,.95), 0 0 8px rgba(0,0,0,.8)";
   return <div style={{ position: "absolute", left: g.x ?? 96, top: g.y ?? 1290, opacity: op, fontFamily: TYPE, color: "rgba(246,239,222,.96)", textShadow: sh }}>
-    <div style={{ fontSize: 22, letterSpacing: "0.2em", textTransform: "uppercase" }}>{p}</div>
+    <div style={{ fontSize: 22 * z, letterSpacing: "0.2em", textTransform: "uppercase" }}>{p}</div>
     <div style={{ width: Math.min(1, a / Math.max(1, g.top.length)) * 46, height: 2, background: BLUE, margin: "8px 0 7px", boxShadow: "0 1px 1px rgba(0,0,0,.6)" }} />
-    <div style={{ fontSize: 30 }}>{w}</div>
+    <div style={{ fontSize: 30 * z }}>{w}</div>
   </div>;
 };
 
@@ -125,7 +125,8 @@ const Captions: React.FC = () => {
   if (cur.length) groups.push(cur);
   const g = groups.find((gr, i) => t >= gr[0].s - 0.08 && t < Math.min(groups[i + 1]?.[0].s ?? 1e9, gr[gr.length - 1].e + 0.5));
   if (!g) return null;
-  return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 440 }}>
+  const up = ((tl.capup ?? []) as any[]).some((c) => t >= c.a && t < c.b);
+  return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: up ? 1340 : 440 }}>
     <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 56, textAlign: "center", maxWidth: 800, lineHeight: 1.1 }}>
       {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? BLUE : "#fff", WebkitTextStroke: "6px #000", paintOrder: "stroke fill", textShadow: "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)", marginRight: 14 }}>{w.w}</span>)}
     </div>
@@ -142,9 +143,9 @@ const VF: React.FC = () => {
     <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
       <path d={d} fill="none" stroke="rgba(0,0,0,.5)" strokeWidth={T + 6} strokeLinecap="square" />
       <path d={d} fill="none" stroke="#fbf7ee" strokeWidth={T} strokeLinecap="square" />
-      {blink && <circle cx={m + 46} cy={top + 196} r={16} fill="#e02a1b" stroke="#000" strokeWidth={3} />}
+      {blink && <circle cx={m + 46} cy={top + 300} r={16} fill="#e02a1b" stroke="#000" strokeWidth={3} />}
     </svg>
-    <div style={{ position: "absolute", left: m + 76, top: top + 172, fontFamily: TYPE, fontSize: 40, color: "#fbf7ee", textShadow: "0 2px 3px #000, 0 0 10px rgba(0,0,0,.8)" }}>REC</div>
+    <div style={{ position: "absolute", left: m + 76, top: top + 276, fontFamily: TYPE, fontSize: 40, color: "#fbf7ee", textShadow: "0 2px 3px #000, 0 0 10px rgba(0,0,0,.8)" }}>REC</div>
   </AbsoluteFill>;
 };
 

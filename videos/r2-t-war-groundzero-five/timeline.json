@@ -819,24 +819,34 @@
    "bottom": "18,500 feet up"
   },
   {
-   "a": 36.400000000000006,
+   "a": 36.2,
    "b": 38.44,
    "top": "Behind the camera",
    "bottom": "Air Force cameraman",
-   "y": 1560
+   "y": 1560,
+   "spd": 2.6
   },
   {
    "a": 40.18,
    "b": 43.76,
    "top": "Man no. 6",
    "bottom": "You are watching his film",
-   "y": 1560
+   "y": 1540,
+   "x": 80,
+   "big": 1.6,
+   "spd": 2.6
   }
  ],
  "vf": [
   {
    "a": 38.44,
    "b": 43.76
+  }
+ ],
+ "capup": [
+  {
+   "a": 9.9,
+   "b": 11.64
   }
  ],
  "sfx": []
