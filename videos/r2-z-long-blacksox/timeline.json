@@ -1548,22 +1548,28 @@
 "timeline": {
 "nodes": [
 {
-"top": "SEPTEMBER 28, 1920",
-"bot": "CICOTTE, JACKSON",
+"top": "SEPTEMBER 27",
+"bot": "MAHARG TALKS",
 "at": 0.0,
-"x": 600,
+"x": 330
+},
+{
+"top": "SEPTEMBER 28",
+"bot": "CICOTTE, JACKSON",
+"at": 0.2,
+"x": 960,
 "hl": true
 },
 {
 "top": "SEPTEMBER 29",
 "bot": "WILLIAMS",
-"at": 0.4,
-"x": 1320,
+"at": 0.45,
+"x": 1590,
 "hl": true
 }
 ],
 "line_at": 0.0,
-"line_dur": 0.5
+"line_dur": 0.55
 },
 "tags": [
 {

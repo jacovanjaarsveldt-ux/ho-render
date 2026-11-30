@@ -126,7 +126,7 @@ const Expl: React.FC<{ s: Shot }> = ({ s }) => {
   }
   if (sp.timeline) {
     const tl = sp.timeline; const y = 560;
-    const x1 = tl.grow ? interpolate(T, [tl.grow.at, tl.grow.at + tl.grow.dur], [tl.nodes[2].x, tl.nodes[3].x], clamp) : tl.nodes[0].x + (tl.nodes[2].x - tl.nodes[0].x) * prog(tl.line_at, tl.line_dur);
+    const x1 = tl.grow ? interpolate(T, [tl.grow.at, tl.grow.at + tl.grow.dur], [tl.nodes[2].x, tl.nodes[3].x], clamp) : tl.nodes[0].x + (tl.nodes[tl.nodes.length - 1].x - tl.nodes[0].x) * prog(tl.line_at, tl.line_dur);
     layers.push(<svg key="tl" width={1920} height={1080} style={{ position: "absolute", inset: 0 }}>
       <line x1={tl.nodes[0].x} x2={x1} y1={y} y2={y} stroke={C.cream} strokeWidth={8} strokeLinecap="round" />
       {tl.nodes.map((n: any, i: number) => n.span ? null : <circle key={i} cx={n.x} cy={y} r={22 * k(n.at, 0.05)} fill={n.hl ? C.red : C.cream} stroke="#0e0c0a" strokeWidth={5} />)}
