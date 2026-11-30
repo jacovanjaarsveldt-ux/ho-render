@@ -577,45 +577,38 @@
  "shots": [
   {
    "a": 0.0,
-   "b": 1.66,
-   "kind": "img",
-   "src": "img/iowa_bow.jpg",
-   "mv": "push"
-  },
-  {
-   "a": 1.66,
    "b": 2.9,
    "kind": "clip",
-   "src": "clips/s01.mp4",
+   "src": "clips/s00.mp4",
    "rate": 1.0
   },
   {
    "a": 2.9,
    "b": 5.46,
    "kind": "img",
-   "src": "img/iowa_deck.jpg",
+   "src": "img/iowa_bow.jpg",
    "mv": "push"
   },
   {
    "a": 5.46,
    "b": 7.84,
    "kind": "img",
-   "src": "img/porter44.jpg",
+   "src": "img/porter43.jpg",
    "mv": "push"
   },
   {
    "a": 7.84,
    "b": 10.54,
-   "kind": "clip",
-   "src": "clips/s04.mp4",
-   "rate": 1.0
+   "kind": "img",
+   "src": "img/pringle.jpg",
+   "mv": "push"
   },
   {
    "a": 10.54,
    "b": 14.76,
-   "kind": "clip",
-   "src": "clips/s05.mp4",
-   "rate": 1.0
+   "kind": "img",
+   "src": "img/iowa_sea.jpg",
+   "mv": "push"
   },
   {
    "a": 14.76,
@@ -628,7 +621,7 @@
    "a": 17.46,
    "b": 20.34,
    "kind": "img",
-   "src": "img/porter43.jpg",
+   "src": "img/porter44.jpg",
    "mv": "push"
   },
   {
@@ -642,29 +635,29 @@
    "a": 25.08,
    "b": 27.78,
    "kind": "clip",
-   "src": "clips/s09.mp4",
+   "src": "clips/s08.mp4",
    "rate": 1.0
   },
   {
    "a": 27.78,
    "b": 31.4,
    "kind": "clip",
-   "src": "clips/s10.mp4",
+   "src": "clips/s09.mp4",
    "rate": 1.0
   },
   {
    "a": 31.4,
    "b": 33.1,
    "kind": "img",
-   "src": "img/iowa_sea.jpg",
+   "src": "img/iowa_run.jpg",
    "mv": "push"
   },
   {
    "a": 33.1,
    "b": 35.24,
-   "kind": "clip",
-   "src": "clips/s12.mp4",
-   "rate": 1.0
+   "kind": "img",
+   "src": "img/blast.jpg",
+   "mv": "push"
   },
   {
    "a": 35.24,
@@ -677,14 +670,14 @@
    "a": 38.08,
    "b": 40.6,
    "kind": "clip",
-   "src": "clips/s14.mp4",
+   "src": "clips/s13.mp4",
    "rate": 1.0
   },
   {
    "a": 40.6,
    "b": 42.74,
    "kind": "clip",
-   "src": "clips/s15.mp4",
+   "src": "clips/s14.mp4",
    "rate": 1.0
   }
  ],
@@ -729,11 +722,6 @@
  "tags": [
   {
    "a": 0.0,
-   "b": 1.66,
-   "t": "USS Iowa, 1943"
-  },
-  {
-   "a": 1.76,
    "b": 2.9,
    "t": "Navy torpedo film, 1944"
   },
@@ -745,17 +733,17 @@
   {
    "a": 5.56,
    "b": 7.84,
-   "t": "USS William D. Porter"
+   "t": "USS William D. Porter, 1943"
   },
   {
    "a": 7.94,
    "b": 10.54,
-   "t": "A destroyer's bridge, 1943"
+   "t": "A US destroyer, 1942"
   },
   {
    "a": 10.64,
    "b": 14.76,
-   "t": "US ships at sea, 1943"
+   "t": "USS Iowa"
   },
   {
    "a": 14.86,
@@ -765,7 +753,7 @@
   {
    "a": 17.56,
    "b": 20.34,
-   "t": "USS William D. Porter, 1943"
+   "t": "USS William D. Porter"
   },
   {
    "a": 20.44,
@@ -780,17 +768,17 @@
   {
    "a": 27.88,
    "b": 31.4,
-   "t": "A US destroyer, 1943"
+   "t": "A destroyer's crew, 1943"
   },
   {
    "a": 31.5,
    "b": 33.1,
-   "t": "USS Iowa"
+   "t": "Battleships at sea, 1944"
   },
   {
    "a": 33.2,
    "b": 35.24,
-   "t": "Navy torpedo film, 1944"
+   "t": "An explosion at sea, 1943"
   },
   {
    "a": 35.34,
@@ -809,10 +797,10 @@
   }
  ],
  "arrow": {
-  "x": 150,
-  "y": 1320,
-  "rot": -25,
-  "len": 470,
-  "b": 1.56
+  "x": 170,
+  "y": 980,
+  "rot": 22,
+  "len": 400,
+  "b": 2.8
  }
 }
