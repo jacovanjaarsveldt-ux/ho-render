@@ -39,11 +39,11 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
 const Clip: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background: C.ink }}>
   <OffthreadVideo src={staticFile(s.src)} muted playbackRate={s.rate ?? 1} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "contrast(1.05) saturate(1.06)" }} />
 </AbsoluteFill>;
-const Big: React.FC<{ t: string; c: string; dur: number; instant?: boolean }> = ({ t, c, dur, instant }) => {
+const Big: React.FC<{ t: string; c: string; dur: number; instant?: boolean; y?: number }> = ({ t, c, dur, instant, y }) => {
   const fr = useCurrentFrame() + (instant ? 30 : 0);
   const sp = spring({ frame: fr, fps: FPS, config: { damping: 11, stiffness: 240 } });
   const out = interpolate(fr - (instant ? 30 : 0), [dur - 6, dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  return <AbsoluteFill style={{ alignItems: "center", paddingTop: 330 }}>
+  return <AbsoluteFill style={{ alignItems: "center", paddingTop: y ?? 330 }}>
     <div style={{ ...DISPLAY, fontSize: 118, lineHeight: 0.95, textAlign: "center", maxWidth: 900, color: c === "gold" ? C.gold : "#fff", opacity: Math.min(1, fr / 3) * out, transform: `scale(${interpolate(sp, [0, 1], [1.8, 1])}) rotate(${interpolate(sp, [0, 1], [-6, -2])}deg)`, WebkitTextStroke: "7px #15110C", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.5)" }}>{t}</div>
   </AbsoluteFill>;
 };
@@ -64,8 +64,8 @@ const Label: React.FC<{ t: string; dx: number; dy: number; fs?: number; until?: 
 // 30 Nov new rules: a red hand-drawn arrow on frame 1 (drawn on over 0.1-0.6 s) and tiny tags (date, name, round counter).
 const Arrow: React.FC<{ d: string; tip: number[] }> = ({ d, tip }) => {
   const fr = useCurrentFrame();
-  const p = interpolate(fr, [0, 9], [0.55, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) }); // visible at frame 0 (rule 2), finishes drawing by 0.3 s
-  const head = interpolate(fr, [8, 10], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const p = 1; // 30 Nov critic lesson: arrow fully drawn at 0.0 s
+  const head = 1;
   const st = { fill: "none", stroke: C.gold, strokeWidth: 15, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ filter: "drop-shadow(0 4px 3px rgba(0,0,0,.55))" }}>
@@ -107,7 +107,7 @@ const Reel: React.FC = () => {
     <Sequence from={0} durationInFrames={D}>
       {(tl.shots as Shot[]).map((s, i) => <Sequence key={i} from={f(s.a)} durationInFrames={f(s.b) - f(s.a)}>{s.kind === "clip" ? <Clip s={s} /> : <Still s={s} />}</Sequence>)}
       <AbsoluteFill style={{ pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 60%, rgba(8,6,2,.30) 100%)" }} />
-      {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} c={x.c} dur={f(x.b) - f(x.a)} instant={x.a === 0} /></Sequence>)}
+      {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} c={x.c} dur={f(x.b) - f(x.a)} instant={x.a === 0} y={x.y} /></Sequence>)}
       <Captions />
       {(tl.tags ?? []).map((x: any, i: number) => <Sequence key={`g${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Tag t={x.t} pos={x.pos} /></Sequence>)}
       {tl.arrow && <Sequence from={f(tl.arrow.a)} durationInFrames={f(tl.arrow.b) - f(tl.arrow.a)}><Arrow d={tl.arrow.d} tip={tl.arrow.tip} /></Sequence>}
