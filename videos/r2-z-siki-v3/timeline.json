@@ -736,7 +736,7 @@
    "a": 2.02,
    "b": 4.76,
    "kind": "img",
-   "src": "img/c_p30.jpg",
+   "src": "img/c2_p30.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -753,7 +753,7 @@
    "a": 4.76,
    "b": 8.86,
    "kind": "img",
-   "src": "img/c_p32.jpg",
+   "src": "img/c2_p32.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -804,11 +804,11 @@
    "a": 19.58,
    "b": 24.84,
    "kind": "img",
-   "src": "img/c_p10.jpg",
+   "src": "img/c2_p34.jpg",
    "mv": "push",
    "m": [
     1.0,
-    1.1,
+    1.08,
     0,
     0,
     0,
@@ -872,7 +872,7 @@
    "a": 31.94,
    "b": 35.58,
    "kind": "img",
-   "src": "img/c_p26.jpg",
+   "src": "img/c2_p36.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -889,11 +889,11 @@
    "a": 35.58,
    "b": 38.26,
    "kind": "img",
-   "src": "img/c_p12.jpg",
+   "src": "img/c2_p35.jpg",
    "mv": "push",
    "m": [
     1.0,
-    1.1,
+    1.08,
     0,
     0,
     0,
@@ -906,7 +906,7 @@
    "a": 38.26,
    "b": 40.32,
    "kind": "img",
-   "src": "img/c_p28.jpg",
+   "src": "img/c2_p28.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -923,7 +923,7 @@
    "a": 40.32,
    "b": 43.42,
    "kind": "img",
-   "src": "img/c_p4.jpg",
+   "src": "img/c2_p4.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -940,7 +940,7 @@
    "a": 43.42,
    "b": 46.32,
    "kind": "img",
-   "src": "img/c_p5.jpg",
+   "src": "img/c2_p5.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -957,7 +957,7 @@
    "a": 46.32,
    "b": 48.12,
    "kind": "img",
-   "src": "img/c_p33.jpg",
+   "src": "img/c2_p33.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -974,11 +974,11 @@
    "a": 48.12,
    "b": 52.2,
    "kind": "img",
-   "src": "img/c_p29.jpg",
+   "src": "img/c2_p29.jpg",
    "mv": "push",
    "m": [
     1.0,
-    1.08,
+    1.1,
     0,
     0,
     0,
@@ -991,7 +991,7 @@
  "text": [
   {
    "a": 7.24,
-   "b": 8.64,
+   "b": 9.04,
    "t": "AGREED TO LOSE",
    "c": "gold"
   },
@@ -1009,7 +1009,7 @@
   },
   {
    "a": 23.32,
-   "b": 24.72,
+   "b": 25.12,
    "t": "DOWN TWICE",
    "c": "white"
   },
@@ -1027,18 +1027,18 @@
   },
   {
    "a": 37.46,
-   "b": 38.86,
+   "b": 39.26,
    "t": "TRIPPED",
    "c": "gold"
   },
   {
    "a": 46.32,
-   "b": 47.72,
+   "b": 47.92,
    "t": "OVERRULED",
    "c": "white"
   },
   {
-   "a": 50.94,
+   "a": 50.6,
    "b": 52.2,
    "t": "WORLD CHAMPION",
    "c": "gold"

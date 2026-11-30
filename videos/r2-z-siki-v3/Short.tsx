@@ -39,10 +39,10 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
 const Clip: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background: C.ink }}>
   <OffthreadVideo src={staticFile(s.src)} muted playbackRate={s.rate ?? 1} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "contrast(1.05) saturate(1.06)" }} />
 </AbsoluteFill>;
-const Big: React.FC<{ t: string; c: string; dur: number; instant?: boolean }> = ({ t, c, dur, instant }) => {
+const Big: React.FC<{ t: string; c: string; dur: number; instant?: boolean; last?: boolean }> = ({ t, c, dur, instant, last }) => {
   const fr = useCurrentFrame() + (instant ? 30 : 0);
   const sp = spring({ frame: fr, fps: FPS, config: { damping: 11, stiffness: 240 } });
-  const out = interpolate(fr - (instant ? 30 : 0), [dur - 6, dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const out = last ? 1 : interpolate(fr - (instant ? 30 : 0), [dur - 6, dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }); // the last label holds to the final frame
   return <AbsoluteFill style={{ alignItems: "center", paddingTop: 330 }}>
     <div style={{ ...DISPLAY, fontSize: 118, lineHeight: 0.95, textAlign: "center", maxWidth: 900, color: c === "gold" ? C.gold : "#fff", opacity: Math.min(1, fr / 3) * out, transform: `scale(${interpolate(sp, [0, 1], [1.8, 1])}) rotate(${interpolate(sp, [0, 1], [-6, -2])}deg)`, WebkitTextStroke: "7px #15110C", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.5)" }}>{t}</div>
   </AbsoluteFill>;
@@ -81,7 +81,7 @@ const Tag: React.FC<{ t: string; pos: string }> = ({ t, pos }) => {
   const op = interpolate(fr, [0, 4], [0, 1], { extrapolateRight: "clamp" });
   const tr = pos === "tr";
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
-    <div style={{ position: "absolute", ...(tr ? { top: 318, right: 120 } : { bottom: 560, left: 120 }), opacity: tr ? 1 : op,
+    <div style={{ position: "absolute", ...(tr ? { top: 600, right: 120 } : { bottom: 560, left: 120 }), opacity: tr ? 1 : op,
       fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: tr ? 40 : 34, letterSpacing: "0.04em", color: "#fff",
       background: tr ? C.gold : "rgba(21,17,12,.72)", padding: "6px 14px", borderRadius: 6 }}>{t}</div>
   </AbsoluteFill>;
@@ -109,7 +109,7 @@ const Reel: React.FC = () => {
     <Sequence from={0} durationInFrames={D}>
       {(tl.shots as Shot[]).map((s, i) => <Sequence key={i} from={f(s.a)} durationInFrames={f(s.b) - f(s.a)}>{s.kind === "clip" ? <Clip s={s} /> : <Still s={s} />}</Sequence>)}
       <AbsoluteFill style={{ pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 60%, rgba(8,6,2,.30) 100%)" }} />
-      {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} c={x.c} dur={f(x.b) - f(x.a)} instant={x.a === 0} /></Sequence>)}
+      {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} c={x.c} dur={f(x.b) - f(x.a)} instant={x.a === 0} last={x.b >= END - 0.05} /></Sequence>)}
       <Captions />
       {(tl.tags ?? []).map((x: any, i: number) => <Sequence key={`g${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Tag t={x.t} pos={x.pos} /></Sequence>)}
       {tl.arrow && <Sequence from={f(tl.arrow.a)} durationInFrames={f(tl.arrow.b) - f(tl.arrow.a)}><Arrow d={tl.arrow.d} tip={tl.arrow.tip} /></Sequence>}
