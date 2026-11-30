@@ -214,12 +214,11 @@
 {
 "a": 71.0,
 "b": 76.5,
-"kind": "card",
-"card": {
-"t": "THE EMERGENCY RELEASE",
-"sub": "what happened next took a few seconds",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_b405b3243f.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": 1
 },
 {
 "a": 76.5,
@@ -251,52 +250,39 @@
 },
 {
 "a": 90.88,
-"b": 94.48,
-"kind": "card",
-"card": {
-"t": "HELEN, FRANCES AND ELLA",
-"sub": "ages 6, 9 and 9: the Gregg girls and their cousin",
-"style": "doc"
-}
-},
-{
-"a": 94.48,
 "b": 97.14,
 "kind": "img",
 "src": "img/i_515882fc66.jpg",
 "mv": "pan",
-"o": "40% 50%",
-"dir": -1
+"o": "55% 55%",
+"dir": 1
 },
 {
 "a": 97.14,
 "b": 102.22,
-"kind": "card",
-"card": {
-"t": "THE PLAYHOUSE WAS EMPTY",
-"sub": "the girls had gone to play nearer the house",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_a16937fbf5.jpg",
+"mv": "push",
+"o": "60% 55%",
+"dir": -1
 },
 {
 "a": 102.22,
 "b": 105.5,
-"kind": "card",
-"card": {
-"t": "BESIDE THE EMPTY PLAYHOUSE",
-"sub": "the Greggs' garden, 11 March 1958",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_20356797c0.jpg",
+"mv": "pull",
+"o": "45% 55%",
+"dir": 1
 },
 {
 "a": 105.5,
 "b": 110.56,
-"kind": "card",
-"card": {
-"t": "NO NUCLEAR CORE",
-"sub": "so no atomic blast",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_ca58f23ed1.jpg",
+"mv": "pull",
+"o": "45% 50%",
+"dir": -1
 },
 {
 "a": 110.56,
@@ -314,8 +300,8 @@
 "kind": "img",
 "src": "img/i_d7aa9e4db1.jpg",
 "mv": "push",
-"o": "40% 50%",
-"dir": 1
+"o": "55% 55%",
+"dir": -1
 },
 {
 "a": 119.04,
@@ -324,27 +310,25 @@
 "src": "img/i_9eb2d67687.jpg",
 "mv": "push",
 "o": "50% 40%",
-"dir": -1
+"dir": 1
 },
 {
 "a": 122.12,
 "b": 125.16,
-"kind": "card",
-"card": {
-"t": "35 FEET DEEP",
-"sub": "the crater at Mars Bluff",
-"style": "number"
-}
+"kind": "img",
+"src": "img/i_82726ea516.jpg",
+"mv": "push",
+"o": "50% 60%",
+"dir": -1
 },
 {
 "a": 125.16,
 "b": 128.86,
-"kind": "card",
-"card": {
-"t": "ABOUT A DOZEN CHICKENS",
-"sub": "the only deaths at Mars Bluff",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_6ba099bebe.jpg",
+"mv": "pan",
+"o": "50% 50%",
+"dir": 1
 },
 {
 "a": 128.86,
@@ -359,12 +343,11 @@
 {
 "a": 133.12,
 "b": 136.76,
-"kind": "card",
-"card": {
-"t": "$54,000",
-"sub": "paid by the Air Force to the Greggs",
-"style": "number"
-}
+"kind": "img",
+"src": "img/i_9eb2d67687.jpg",
+"mv": "pull",
+"o": "50% 40%",
+"dir": 1
 },
 {
 "a": 136.76,
@@ -372,8 +355,8 @@
 "kind": "img",
 "src": "img/i_4b0225bb46.jpg",
 "mv": "pull",
-"o": "60% 45%",
-"dir": 1
+"o": "40% 50%",
+"dir": -1
 },
 {
 "a": 140.4,
@@ -409,18 +392,17 @@
 "kind": "img",
 "src": "img/i_fb3fb2f635.jpg",
 "mv": "push",
-"o": "40% 50%",
-"dir": 1
+"o": "55% 55%",
+"dir": -1
 },
 {
 "a": 154.48,
 "b": 158.42,
-"kind": "card",
-"card": {
-"t": "32 ACCIDENTS",
-"sub": "Department of Defense, 1981: 'Narrative Summaries of Accidents Involving U.S. Nuclear Weapons, 1950-1980'",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_0637a22309.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": 1
 },
 {
 "a": 158.42,
@@ -428,8 +410,8 @@
 "kind": "img",
 "src": "img/i_6950bf2689.jpg",
 "mv": "push",
-"o": "50% 50%",
-"dir": 1
+"o": "60% 45%",
+"dir": -1
 },
 {
 "a": 163.88,
@@ -447,7 +429,7 @@
 "src": "img/i_99bc77d442.jpg",
 "mv": "push",
 "o": "45% 85%",
-"dir": 1
+"dir": -1
 },
 {
 "a": 175.18,
@@ -489,20 +471,19 @@
 {
 "a": 192.7,
 "b": 197.28,
-"kind": "card",
-"card": {
-"t": "THROUGH THE CLOSED DOORS",
-"sub": "the bomb took the bomb bay doors with it",
-"style": "doc"
-}
+"kind": "rclip",
+"src": "https://archive.org/download/342-FR-375/Strategic%20Air%20Command%20semiannual%20film%20report%20%28Feb%20-%20Jul%201966%29.ia.mp4",
+"frm": 1258.0,
+"dar": 1.7778,
+"fit": "auto"
 },
 {
 "a": 197.28,
 "b": 200.72,
 "kind": "rclip",
-"src": "https://archive.org/download/MajorAircraftAccidentB47ESN5238/342-USAF-26623%20Major%20Aircraft%20Accident%20B-47E%20%28SN%2052-386%29%201955-05-01.mp4",
-"frm": 200.0,
-"dar": 1.339,
+"src": "https://archive.org/download/gov.doe.0800019/gov.doe.0800019_512kb.mp4",
+"frm": 426.0,
+"dar": 1.3333,
 "fit": "auto"
 },
 {
@@ -519,19 +500,18 @@
 "b": 212.84,
 "kind": "rclip",
 "src": "https://archive.org/download/gov.dod.dimoc.26164/gov.dod.dimoc.26164_512kb.mp4",
-"frm": 780.0,
+"frm": 784.5,
 "dar": 1.3333,
 "fit": "auto"
 },
 {
 "a": 212.84,
 "b": 216.88,
-"kind": "card",
-"card": {
-"t": "4.5 MILES SOUTH OF THE TOWER",
-"sub": "open ground near Kirtland Air Force Base",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_99bc77d442.jpg",
+"mv": "pull",
+"o": "45% 85%",
+"dir": 1
 },
 {
 "a": 216.88,
@@ -546,22 +526,20 @@
 {
 "a": 223.18,
 "b": 226.94,
-"kind": "card",
-"card": {
-"t": "ONE COW",
-"sub": "reportedly the only casualty",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_6950bf2689.jpg",
+"mv": "pull",
+"o": "55% 55%",
+"dir": 1
 },
 {
 "a": 226.94,
 "b": 230.92,
-"kind": "card",
-"card": {
-"t": "29 YEARS",
-"sub": "before the details came out",
-"style": "number"
-}
+"kind": "img",
+"src": "img/i_fb3fb2f635.jpg",
+"mv": "pull",
+"o": "40% 50%",
+"dir": -1
 },
 {
 "a": 230.92,
@@ -569,18 +547,17 @@
 "kind": "img",
 "src": "img/i_d137024894.jpg",
 "mv": "pan",
-"o": "50% 50%",
-"dir": -1
+"o": "60% 45%",
+"dir": 1
 },
 {
 "a": 234.0,
 "b": 237.96,
-"kind": "card",
-"card": {
-"t": "ALBUQUERQUE JOURNAL, 1986",
-"sub": "asks the Air Force for the files",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_655b72adff.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": -1
 },
 {
 "a": 237.96,
@@ -598,7 +575,7 @@
 "src": "img/i_86d3ea5bf8.jpg",
 "mv": "push",
 "o": "55% 75%",
-"dir": 1
+"dir": -1
 },
 {
 "a": 248.24,
@@ -624,8 +601,8 @@
 "kind": "img",
 "src": "img/i_ea5546ea33.jpg",
 "mv": "push",
-"o": "45% 40%",
-"dir": -1
+"o": "50% 50%",
+"dir": 1
 },
 {
 "a": 256.74,
@@ -633,8 +610,8 @@
 "kind": "img",
 "src": "img/i_80814e987a.jpg",
 "mv": "pan",
-"o": "55% 55%",
-"dir": 1
+"o": "45% 40%",
+"dir": -1
 },
 {
 "a": 259.36,
@@ -642,18 +619,17 @@
 "kind": "img",
 "src": "img/i_054d757552.jpg",
 "mv": "push",
-"o": "40% 50%",
-"dir": -1
+"o": "55% 55%",
+"dir": 1
 },
 {
 "a": 265.26,
 "b": 270.72,
-"kind": "card",
-"card": {
-"t": "12 FEET, 7,600 POUNDS",
-"sub": "the Mark 15 hydrogen bomb",
-"style": "number"
-}
+"kind": "img",
+"src": "img/i_86b8bf27ac.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": -1
 },
 {
 "a": 270.72,
@@ -689,8 +665,8 @@
 "kind": "img",
 "src": "img/i_18051dcb71.jpg",
 "mv": "pan",
-"o": "40% 50%",
-"dir": 1
+"o": "55% 55%",
+"dir": -1
 },
 {
 "a": 285.1,
@@ -704,12 +680,11 @@
 {
 "a": 289.36,
 "b": 293.5,
-"kind": "card",
-"card": {
-"t": "MORE THAN 2 MONTHS",
-"sub": "Air Force and Navy search, February to April 1958",
-"style": "number"
-}
+"kind": "img",
+"src": "img/i_57cf8da484.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": -1
 },
 {
 "a": 293.5,
@@ -717,8 +692,8 @@
 "kind": "img",
 "src": "img/i_450775327b.jpg",
 "mv": "pan",
-"o": "45% 40%",
-"dir": -1
+"o": "50% 50%",
+"dir": 1
 },
 {
 "a": 294.96,
@@ -726,8 +701,8 @@
 "kind": "img",
 "src": "img/i_5476c672af.jpg",
 "mv": "push",
-"o": "55% 55%",
-"dir": 1
+"o": "45% 40%",
+"dir": -1
 },
 {
 "a": 300.68,
@@ -745,8 +720,8 @@
 "kind": "img",
 "src": "img/i_ce03b086f8.jpg",
 "mv": "push",
-"o": "60% 45%",
-"dir": 1
+"o": "40% 50%",
+"dir": -1
 },
 {
 "a": 308.38,
@@ -754,28 +729,26 @@
 "kind": "img",
 "src": "img/i_3bfdbb67d1.jpg",
 "mv": "push",
-"o": "50% 50%",
-"dir": -1
+"o": "60% 45%",
+"dir": 1
 },
 {
 "a": 311.3,
 "b": 314.0,
-"kind": "card",
-"card": {
-"t": "NO NUCLEAR CAPSULE",
-"sub": "the Air Force's position since 1958",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_4422c71740.jpg",
+"mv": "pull",
+"o": "50% 50%",
+"dir": -1
 },
 {
 "a": 314.0,
 "b": 319.18,
-"kind": "card",
-"card": {
-"t": "1966",
-"sub": "a Pentagon official testifies to Congress",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_916005c73a.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": 1
 },
 {
 "a": 319.18,
@@ -820,7 +793,7 @@
 "src": "img/i_c83d3f8e0d.jpg",
 "mv": "push",
 "o": "30% 35%",
-"dir": 1
+"dir": -1
 },
 {
 "a": 341.26,
@@ -847,8 +820,8 @@
 "kind": "img",
 "src": "img/i_fbb3e228f2.jpg",
 "mv": "push",
-"o": "50% 50%",
-"dir": -1
+"o": "60% 45%",
+"dir": 1
 },
 {
 "a": 350.92,
@@ -865,8 +838,8 @@
 "kind": "img",
 "src": "img/i_3380cd8b4a.jpg",
 "mv": "push",
-"o": "55% 55%",
-"dir": -1
+"o": "45% 40%",
+"dir": 1
 },
 {
 "a": 358.78,
@@ -884,18 +857,17 @@
 "kind": "img",
 "src": "img/i_5d4d6b7493.jpg",
 "mv": "pan",
-"o": "60% 45%",
-"dir": -1
+"o": "40% 50%",
+"dir": 1
 },
 {
 "a": 367.05,
 "b": 370.11,
-"kind": "card",
-"card": {
-"t": "ABOUT 700 MPH",
-"sub": "into a muddy field",
-"style": "number"
-}
+"kind": "img",
+"src": "img/i_fdb9168e22.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": -1
 },
 {
 "a": 370.11,
@@ -903,8 +875,8 @@
 "kind": "img",
 "src": "img/i_5d1843cda7.jpg",
 "mv": "push",
-"o": "45% 40%",
-"dir": -1
+"o": "50% 50%",
+"dir": 1
 },
 {
 "a": 373.91,
@@ -912,18 +884,17 @@
 "kind": "img",
 "src": "img/i_c6ee4e7e44.jpg",
 "mv": "pan",
-"o": "55% 55%",
-"dir": 1
+"o": "45% 40%",
+"dir": -1
 },
 {
 "a": 377.99,
 "b": 380.25,
-"kind": "card",
-"card": {
-"t": "FIRST STAGE: RECOVERED",
-"sub": "the second stage, with the uranium: never reached",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_c77ab91d03.jpg",
+"mv": "pull",
+"o": "55% 55%",
+"dir": 1
 },
 {
 "a": 380.25,
@@ -931,18 +902,17 @@
 "kind": "img",
 "src": "img/i_fdb9168e22.jpg",
 "mv": "push",
-"o": "60% 45%",
-"dir": 1
+"o": "40% 50%",
+"dir": -1
 },
 {
 "a": 384.59,
 "b": 388.69,
-"kind": "card",
-"card": {
-"t": "ABOUT 180 FEET",
-"sub": "under the field at Faro",
-"style": "number"
-}
+"kind": "img",
+"src": "img/i_5d4d6b7493.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": 1
 },
 {
 "a": 388.69,
@@ -959,18 +929,17 @@
 "kind": "img",
 "src": "img/i_8def27a3ff.jpg",
 "mv": "push",
-"o": "55% 55%",
-"dir": -1
+"o": "45% 40%",
+"dir": 1
 },
 {
 "a": 396.23,
 "b": 402.03,
-"kind": "card",
-"card": {
-"t": "1962 EASEMENT",
-"sub": "United States of America, Faro, N.C.: no digging below five feet",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_4575493bbe.jpg",
+"mv": "pull",
+"o": "55% 55%",
+"dir": -1
 },
 {
 "a": 402.03,
@@ -997,15 +966,15 @@
 "src": "img/i_21eaa156af.jpg",
 "mv": "push",
 "o": "35% 50%",
-"dir": -1
+"dir": 1
 },
 {
 "a": 411.57,
 "b": 414.77,
 "kind": "rclip",
-"src": "https://archive.org/download/342-FR-375/Strategic%20Air%20Command%20semiannual%20film%20report%20%28Feb%20-%20Jul%201966%29.ia.mp4",
-"frm": 1788.0,
-"dar": 1.7778,
+"src": "https://archive.org/download/gov.dod.dimoc.26474/gov.dod.dimoc.26474_512kb.mp4",
+"frm": 1082.0,
+"dar": 1.3333,
 "fit": "auto"
 },
 {
@@ -1014,8 +983,8 @@
 "kind": "img",
 "src": "img/i_d8aed222ca.jpg",
 "mv": "push",
-"o": "40% 50%",
-"dir": -1
+"o": "55% 55%",
+"dir": 1
 },
 {
 "a": 418.31,
@@ -1074,22 +1043,12 @@
 },
 {
 "a": 439.07,
-"b": 443.73,
+"b": 446.63,
 "kind": "img",
 "src": "img/i_1cc726efa4.jpg",
 "mv": "push",
-"o": "50% 50%",
-"dir": 1
-},
-{
-"a": 443.73,
-"b": 446.63,
-"kind": "card",
-"card": {
-"t": "1,400 TONS",
-"sub": "about 4,800 steel drums, shipped to the Savannah River plant, S.C.",
-"style": "number"
-}
+"o": "60% 45%",
+"dir": -1
 },
 {
 "a": 446.63,
@@ -1106,7 +1065,7 @@
 "kind": "img",
 "src": "img/i_4c237b8daf.jpg",
 "mv": "pan",
-"o": "40% 50%",
+"o": "45% 40%",
 "dir": -1
 },
 {
@@ -1115,7 +1074,7 @@
 "kind": "img",
 "src": "img/i_64556bec34.jpg",
 "mv": "push",
-"o": "60% 45%",
+"o": "55% 55%",
 "dir": 1
 },
 {
@@ -1148,12 +1107,11 @@
 {
 "a": 468.97,
 "b": 471.31,
-"kind": "card",
-"card": {
-"t": "THE SWIM",
-"sub": "Ambassador Duke and Minister Fraga, off Palomares, March 1966",
-"style": "doc"
-}
+"kind": "rclip",
+"src": "https://archive.org/download/428-npc-36760/428-npc-36760.mp4",
+"frm": 105.0,
+"dar": 1.3646,
+"fit": "auto"
 },
 {
 "a": 471.31,
@@ -1170,7 +1128,7 @@
 "kind": "img",
 "src": "img/i_c6f6134b7e.jpg",
 "mv": "push",
-"o": "50% 50%",
+"o": "40% 50%",
 "dir": 1
 },
 {
@@ -1224,7 +1182,7 @@
 "kind": "img",
 "src": "img/i_89ba620f45.jpg",
 "mv": "push",
-"o": "45% 40%",
+"o": "60% 45%",
 "dir": 1
 },
 {
@@ -1233,7 +1191,7 @@
 "kind": "img",
 "src": "img/i_822f58d6cd.jpg",
 "mv": "push",
-"o": "55% 55%",
+"o": "50% 50%",
 "dir": -1
 },
 {
@@ -1242,7 +1200,7 @@
 "kind": "img",
 "src": "img/i_51f175dbe8.jpg",
 "mv": "pan",
-"o": "40% 50%",
+"o": "45% 40%",
 "dir": 1
 },
 {
@@ -1257,12 +1215,11 @@
 {
 "a": 505.03,
 "b": 510.93,
-"kind": "card",
-"card": {
-"t": "A SUBMARINE",
-"sub": "sent after a missing weapon part, Greenland, 1968",
-"style": "doc"
-}
+"kind": "rclip",
+"src": "https://archive.org/download/428-npc-36760/428-npc-36760.mp4",
+"frm": 84.0,
+"dar": 1.3646,
+"fit": "auto"
 },
 {
 "a": 510.93,
@@ -1294,7 +1251,7 @@
 },
 {
 "a": 524.25,
-"b": 527.47,
+"b": 529.09,
 "kind": "rclip",
 "src": "https://archive.org/download/gov.dod.dimoc.26474/gov.dod.dimoc.26474_512kb.mp4",
 "frm": 720.0,
@@ -1302,23 +1259,13 @@
 "fit": "auto"
 },
 {
-"a": 527.47,
-"b": 529.09,
-"kind": "card",
-"card": {
-"t": "FOAM CUSHIONS",
-"sub": "stuffed by a heating vent, caught fire",
-"style": "doc"
-}
-},
-{
 "a": 529.09,
 "b": 532.73,
 "kind": "img",
 "src": "img/i_24b6281b25.jpg",
 "mv": "push",
-"o": "45% 40%",
-"dir": 1
+"o": "40% 50%",
+"dir": -1
 },
 {
 "a": 532.73,
@@ -1326,8 +1273,8 @@
 "kind": "img",
 "src": "img/i_ccdc086e9e.jpg",
 "mv": "pull",
-"o": "55% 55%",
-"dir": -1
+"o": "60% 45%",
+"dir": 1
 },
 {
 "a": 537.01,
@@ -1372,8 +1319,8 @@
 "kind": "img",
 "src": "img/i_c98fb45263.jpg",
 "mv": "push",
-"o": "55% 55%",
-"dir": 1
+"o": "60% 45%",
+"dir": -1
 },
 {
 "a": 566.35,
@@ -1381,8 +1328,8 @@
 "kind": "img",
 "src": "img/i_00a91610e0.jpg",
 "mv": "push",
-"o": "40% 50%",
-"dir": -1
+"o": "50% 50%",
+"dir": 1
 },
 {
 "a": 569.83,
@@ -1390,18 +1337,17 @@
 "kind": "img",
 "src": "img/i_ff9b2664bd.jpg",
 "mv": "push",
-"o": "60% 45%",
-"dir": 1
+"o": "45% 40%",
+"dir": -1
 },
 {
 "a": 572.85,
 "b": 579.37,
-"kind": "card",
-"card": {
-"t": "BBC, 2008",
-"sub": "from declassified American files",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_9dedbe76ef.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": 1
 },
 {
 "a": 579.37,
@@ -1419,28 +1365,26 @@
 "kind": "img",
 "src": "img/i_9adb5863a9.jpg",
 "mv": "push",
-"o": "55% 55%",
-"dir": -1
+"o": "60% 45%",
+"dir": 1
 },
 {
 "a": 587.97,
 "b": 594.43,
-"kind": "card",
-"card": {
-"t": "DANISH STUDY, 2009",
-"sub": "no whole bomb down there",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_c98fb45263.jpg",
+"mv": "pan",
+"o": "50% 50%",
+"dir": -1
 },
 {
 "a": 594.43,
 "b": 597.49,
-"kind": "card",
-"card": {
-"t": "STAR III",
-"sub": "US Navy submarine, North Star Bay, summer 1968",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_671691a6fa.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": 1
 },
 {
 "a": 597.49,
@@ -1494,8 +1438,8 @@
 "kind": "img",
 "src": "img/i_ca5ffd1a66.jpg",
 "mv": "push",
-"o": "50% 50%",
-"dir": -1
+"o": "55% 55%",
+"dir": 1
 },
 {
 "a": 620.21,
@@ -1503,8 +1447,8 @@
 "kind": "img",
 "src": "img/i_916005c73a.jpg",
 "mv": "pan",
-"o": "45% 40%",
-"dir": 1
+"o": "40% 50%",
+"dir": -1
 },
 {
 "a": 623.49,
@@ -1522,8 +1466,8 @@
 "kind": "img",
 "src": "img/i_9baf4bf1a3.jpg",
 "mv": "push",
-"o": "40% 50%",
-"dir": 1
+"o": "50% 50%",
+"dir": -1
 },
 {
 "a": 634.89,
@@ -1531,38 +1475,35 @@
 "kind": "img",
 "src": "img/i_7aace3be6f.jpg",
 "mv": "pan",
-"o": "60% 45%",
-"dir": -1
+"o": "45% 40%",
+"dir": 1
 },
 {
 "a": 637.71,
 "b": 642.89,
-"kind": "card",
-"card": {
-"t": "CUSTODY RECEIPT",
-"sub": "lists only a dummy capsule, made of lead",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_3bfdbb67d1.jpg",
+"mv": "pull",
+"o": "55% 55%",
+"dir": -1
 },
 {
 "a": 642.89,
 "b": 646.39,
-"kind": "card",
-"card": {
-"t": "AIR FORCE ASSESSMENT, 2001",
-"sub": "Search and Recovery Assessment of the 1958 Savannah B-47 Accident",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_4422c71740.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": 1
 },
 {
 "a": 646.39,
 "b": 650.29,
-"kind": "card",
-"card": {
-"t": "5 TO 15 FEET",
-"sub": "of silt over the bomb",
-"style": "number"
-}
+"kind": "img",
+"src": "img/i_1bffec2837.jpg",
+"mv": "push",
+"o": "60% 45%",
+"dir": -1
 },
 {
 "a": 650.29,
@@ -1577,12 +1518,11 @@
 {
 "a": 654.39,
 "b": 658.69,
-"kind": "card",
-"card": {
-"t": "...leave the bomb in its resting-place and remain categorized as irretrievably lost.",
-"sub": "Air Force assessment, 2001",
-"style": "quote"
-}
+"kind": "img",
+"src": "img/i_bdbc1d1f22.jpg",
+"mv": "pull",
+"o": "45% 40%",
+"dir": -1
 },
 {
 "a": 658.69,
@@ -1591,17 +1531,16 @@
 "src": "img/i_b9597952b1.jpg",
 "mv": "push",
 "o": "50% 55%",
-"dir": -1
+"dir": 1
 },
 {
 "a": 663.59,
 "b": 666.51,
-"kind": "card",
-"card": {
-"t": "A RADIATION DETECTOR",
-"sub": "towed across Wassaw Sound, 2004",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_b8387b335f.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": -1
 },
 {
 "a": 666.51,
@@ -1619,18 +1558,17 @@
 "kind": "img",
 "src": "img/i_a01423c0c3.jpg",
 "mv": "push",
-"o": "40% 50%",
-"dir": 1
+"o": "50% 50%",
+"dir": -1
 },
 {
 "a": 672.45,
 "b": 677.93,
-"kind": "card",
-"card": {
-"t": "A NATURAL MINERAL",
-"sub": "in the sand: the Air Force explanation",
-"style": "doc"
-}
+"kind": "img",
+"src": "img/i_baab720229.jpg",
+"mv": "pan",
+"o": "45% 40%",
+"dir": 1
 },
 {
 "a": 677.93,
@@ -1638,8 +1576,8 @@
 "kind": "img",
 "src": "img/i_86b8bf27ac.jpg",
 "mv": "push",
-"o": "50% 50%",
-"dir": 1
+"o": "55% 55%",
+"dir": -1
 },
 {
 "a": 681.55,
@@ -1647,8 +1585,8 @@
 "kind": "img",
 "src": "img/i_bdbc1d1f22.jpg",
 "mv": "push",
-"o": "45% 40%",
-"dir": -1
+"o": "40% 50%",
+"dir": 1
 },
 {
 "a": 685.99,
@@ -2805,14 +2743,129 @@
 "sub": "navigator and bombardier, B-47 53-1876, 1958"
 },
 {
+"a": 71.0,
+"t": "THE EMERGENCY RELEASE",
+"sub": "what happened next took a few seconds"
+},
+{
 "a": 86.58,
 "t": "Walter and Effie Gregg",
 "sub": "Mars Bluff: daughters Helen, 6, and Frances, 9; niece Ella Davies, 9"
 },
 {
+"a": 90.88,
+"t": "Helen, Frances and Ella",
+"sub": "ages 6, 9 and 9: the Gregg girls and their cousin"
+},
+{
+"a": 97.14,
+"t": "The playhouse was empty",
+"sub": "the girls had gone to play nearer the house"
+},
+{
+"a": 102.22,
+"t": "Beside the empty playhouse",
+"sub": "the Greggs' garden, 11 March 1958"
+},
+{
+"a": 105.5,
+"t": "No nuclear core",
+"sub": "so no atomic blast"
+},
+{
+"a": 122.12,
+"t": "35 feet deep",
+"sub": "the crater at Mars Bluff"
+},
+{
+"a": 125.16,
+"t": "About a dozen chickens",
+"sub": "the only deaths at Mars Bluff"
+},
+{
+"a": 133.12,
+"t": "$54,000",
+"sub": "paid by the Air Force to the Greggs"
+},
+{
+"a": 154.48,
+"t": "32 accidents",
+"sub": "Department of Defense, 1981, covering 1950 to 1980"
+},
+{
+"a": 192.7,
+"t": "Through the closed doors",
+"sub": "the bomb took the bomb bay doors with it"
+},
+{
+"a": 212.84,
+"t": "4.5 miles south of the tower",
+"sub": "open ground near Kirtland Air Force Base"
+},
+{
+"a": 223.18,
+"t": "One cow",
+"sub": "reportedly the only casualty"
+},
+{
+"a": 226.94,
+"t": "29 years",
+"sub": "before the details came out"
+},
+{
+"a": 234.0,
+"t": "Albuquerque Journal, 1986",
+"sub": "asks the Air Force for the files"
+},
+{
 "a": 258.04,
 "t": "Maj. Howard Richardson",
 "sub": "B-47 pilot, 5 February 1958"
+},
+{
+"a": 265.26,
+"t": "12 feet, 7,600 pounds",
+"sub": "the Mark 15 hydrogen bomb"
+},
+{
+"a": 289.36,
+"t": "More than 2 months",
+"sub": "Air Force and Navy search, February to April 1958"
+},
+{
+"a": 311.3,
+"t": "No nuclear capsule",
+"sub": "the Air Force's position since 1958"
+},
+{
+"a": 314.0,
+"t": "1966",
+"sub": "a Pentagon official testifies to Congress"
+},
+{
+"a": 367.05,
+"t": "About 700 mph",
+"sub": "into a muddy field"
+},
+{
+"a": 377.99,
+"t": "First stage: recovered",
+"sub": "the second stage, with the uranium: never reached"
+},
+{
+"a": 384.59,
+"t": "About 180 feet",
+"sub": "under the field at Faro"
+},
+{
+"a": 396.23,
+"t": "1962 easement",
+"sub": "no digging below five feet"
+},
+{
+"a": 439.07,
+"t": "1,400 tons",
+"sub": "about 4,800 steel drums, shipped to the Savannah River plant, S.C."
 },
 {
 "a": 460.23,
@@ -2825,14 +2878,69 @@
 "sub": "Spain's minister of information and tourism, 1966"
 },
 {
+"a": 468.97,
+"t": "The swim",
+"sub": "Ambassador Duke and Minister Fraga, off Palomares, March 1966"
+},
+{
+"a": 505.03,
+"t": "A submarine",
+"sub": "sent after a missing weapon part, Greenland, 1968"
+},
+{
+"a": 572.85,
+"t": "BBC, 2008",
+"sub": "from declassified American files"
+},
+{
+"a": 587.97,
+"t": "Danish study, 2009",
+"sub": "no whole bomb down there"
+},
+{
+"a": 594.43,
+"t": "Star III",
+"sub": "US Navy submarine, North Star Bay, summer 1968"
+},
+{
 "a": 618.79,
 "t": "W. J. Howard",
 "sub": "Pentagon atomic energy official, 1966"
 },
 {
+"a": 637.71,
+"t": "Custody receipt",
+"sub": "lists only a dummy capsule, made of lead"
+},
+{
+"a": 642.89,
+"t": "Air Force assessment, 2001",
+"sub": "Search and Recovery Assessment, 1958 Savannah B-47 accident"
+},
+{
+"a": 646.39,
+"t": "5 to 15 feet",
+"sub": "of silt over the bomb"
+},
+{
+"a": 654.39,
+"t": "Leave it where it is",
+"sub": "Air Force assessment, 2001"
+},
+{
 "a": 662.35,
 "t": "Derek Duke",
 "sub": "retired Air Force lieutenant colonel, Wassaw Sound, 2004"
+},
+{
+"a": 663.59,
+"t": "A radiation detector",
+"sub": "towed across Wassaw Sound, 2004"
+},
+{
+"a": 672.45,
+"t": "A natural mineral",
+"sub": "in the sand: the Air Force explanation"
 }
 ],
 "subkit": {
