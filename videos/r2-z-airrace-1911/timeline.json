@@ -724,7 +724,7 @@
    "a": 16.32,
    "b": 19.18,
    "kind": "img",
-   "src": "img/c_mins.jpg",
+   "src": "img/officials.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -739,10 +739,10 @@
    "marks": [
     {
      "type": "circle",
-     "x": 312,
-     "y": 675,
-     "w": 478,
-     "h": 312,
+     "x": 463,
+     "y": 514,
+     "w": 620,
+     "h": 320,
      "at": 16.84
     }
    ]
@@ -795,7 +795,7 @@
    "a": 27.42,
    "b": 29.82,
    "kind": "img",
-   "src": "img/c_illus.jpg",
+   "src": "img/into.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -812,7 +812,7 @@
    "a": 29.82,
    "b": 31.64,
    "kind": "img",
-   "src": "img/c_bert.jpg",
+   "src": "img/berteaux.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -829,7 +829,7 @@
    "a": 31.64,
    "b": 34.3,
    "kind": "img",
-   "src": "img/c_monis1.jpg",
+   "src": "img/monis1.jpg",
    "mv": "push",
    "m": [
     1.06,
@@ -880,7 +880,7 @@
    "a": 38.2,
    "b": 41.25,
    "kind": "img",
-   "src": "img/c_monis2.jpg",
+   "src": "img/monis2.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -943,11 +943,6 @@
    "a": 10.8,
    "b": 13.72,
    "t": "PARIS, 21 MAY 1911"
-  },
-  {
-   "a": 16.32,
-   "b": 19.18,
-   "t": "THE MINISTERS, THAT MORNING"
   },
   {
    "a": 29.82,
