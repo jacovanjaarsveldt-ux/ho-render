@@ -66,7 +66,7 @@ const Arrow: React.FC<{ x: number; y: number; rot: number; len?: number; dur: nu
     <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
       <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${len / 260})`}>
         <path d="M0 0 C 70 -18, 150 -10, 236 6" fill="none" stroke="#FF3B30" strokeWidth={17} strokeLinecap="round" strokeDasharray={L} strokeDashoffset={L * (1 - p)} />
-        <path d="M200 -34 L 244 7 L 194 38" fill="none" stroke="#FF3B30" strokeWidth={17} strokeLinecap="round" strokeLinejoin="round" opacity={p > 0.92 ? 1 : 0.0} />
+        <path d="M200 -34 L 244 7 L 194 38" fill="none" stroke="#FF3B30" strokeWidth={17} strokeLinecap="round" strokeLinejoin="round" opacity={1} />
       </g>
     </svg>
   </AbsoluteFill>;

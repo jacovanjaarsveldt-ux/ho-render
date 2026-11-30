@@ -605,6 +605,13 @@
   },
   {
    "a": 10.54,
+   "b": 13.1,
+   "kind": "clip",
+   "src": "clips/s04.mp4",
+   "rate": 1.0
+  },
+  {
+   "a": 13.1,
    "b": 14.76,
    "kind": "img",
    "src": "img/iowa_sea.jpg",
@@ -626,23 +633,30 @@
   },
   {
    "a": 20.34,
-   "b": 25.08,
+   "b": 22.74,
    "kind": "img",
    "src": "img/tube.jpg",
+   "mv": "push"
+  },
+  {
+   "a": 22.74,
+   "b": 25.08,
+   "kind": "img",
+   "src": "img/tube_close.jpg",
    "mv": "push"
   },
   {
    "a": 25.08,
    "b": 27.78,
    "kind": "clip",
-   "src": "clips/s08.mp4",
+   "src": "clips/s10.mp4",
    "rate": 1.0
   },
   {
    "a": 27.78,
    "b": 31.4,
    "kind": "clip",
-   "src": "clips/s09.mp4",
+   "src": "clips/s11.mp4",
    "rate": 1.0
   },
   {
@@ -670,14 +684,14 @@
    "a": 38.08,
    "b": 40.6,
    "kind": "clip",
-   "src": "clips/s13.mp4",
+   "src": "clips/s15.mp4",
    "rate": 1.0
   },
   {
    "a": 40.6,
    "b": 42.74,
    "kind": "clip",
-   "src": "clips/s14.mp4",
+   "src": "clips/s16.mp4",
    "rate": 1.0
   }
  ],
@@ -742,6 +756,11 @@
   },
   {
    "a": 10.64,
+   "b": 13.1,
+   "t": "US ships at sea, 1943"
+  },
+  {
+   "a": 13.2,
    "b": 14.76,
    "t": "USS Iowa"
   },
@@ -757,6 +776,11 @@
   },
   {
    "a": 20.44,
+   "b": 22.74,
+   "t": "Destroyer torpedo tubes, 1943"
+  },
+  {
+   "a": 22.84,
    "b": 25.08,
    "t": "Destroyer torpedo tubes, 1943"
   },
