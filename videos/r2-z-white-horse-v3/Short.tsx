@@ -64,8 +64,8 @@ const Label: React.FC<{ t: string; dx: number; dy: number; fs?: number; until?: 
 // 30 Nov new rules: a red hand-drawn arrow on frame 1 (drawn on over 0.1-0.6 s) and tiny tags (date, name, round counter).
 const Arrow: React.FC<{ d: string; tip: number[] }> = ({ d, tip }) => {
   const fr = useCurrentFrame();
-  const p = interpolate(fr, [0, 9], [0.55, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) }); // visible at frame 0 (rule 2), finishes drawing by 0.3 s
-  const head = interpolate(fr, [8, 10], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const p = 1; // white horse fix: arrow fully drawn at 0.0 s (critic r1)
+  const head = 1; void fr;
   const st = { fill: "none", stroke: C.gold, strokeWidth: 15, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ filter: "drop-shadow(0 4px 3px rgba(0,0,0,.55))" }}>
@@ -74,6 +74,12 @@ const Arrow: React.FC<{ d: string; tip: number[] }> = ({ d, tip }) => {
     </svg>
   </AbsoluteFill>;
 };
+// hand-drawn ring (gold, drawn at full strength from its first frame)
+const Ring: React.FC<{ cx: number; cy: number; rx: number; ry: number }> = ({ cx, cy, rx, ry }) => <AbsoluteFill style={{ pointerEvents: "none" }}>
+  <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ filter: "drop-shadow(0 4px 3px rgba(0,0,0,.55))" }}>
+    <ellipse cx={cx} cy={cy} rx={rx} ry={ry} transform={`rotate(-4 ${cx} ${cy})`} fill="none" stroke={C.gold} strokeWidth={12} />
+  </svg>
+</AbsoluteFill>;
 const Tag: React.FC<{ t: string; pos: string }> = ({ t, pos }) => {
   const fr = useCurrentFrame();
   const op = interpolate(fr, [0, 4], [0, 1], { extrapolateRight: "clamp" });
@@ -110,6 +116,7 @@ const Reel: React.FC = () => {
       {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} c={x.c} dur={f(x.b) - f(x.a)} instant={x.a === 0} /></Sequence>)}
       <Captions />
       {(tl.tags ?? []).map((x: any, i: number) => <Sequence key={`g${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Tag t={x.t} pos={x.pos} /></Sequence>)}
+      {(tl.rings ?? []).map((x: any, i: number) => <Sequence key={`r${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Ring cx={x.cx} cy={x.cy} rx={x.rx} ry={x.ry} /></Sequence>)}
       {tl.arrow && <Sequence from={f(tl.arrow.a)} durationInFrames={f(tl.arrow.b) - f(tl.arrow.a)}><Arrow d={tl.arrow.d} tip={tl.arrow.tip} /></Sequence>}
       {tl.label && <Sequence from={0} durationInFrames={tl.label.until ? f(tl.label.until) : 90}><Label t={tl.label.t} dx={tl.label.dx} dy={tl.label.dy} fs={tl.label.fs} until={tl.label.until} /></Sequence>}
     </Sequence>
