@@ -681,24 +681,25 @@
    "a": 30.94,
    "b": 32.4,
    "kind": "img",
-   "src": "img/aboard.jpg",
-   "mv": "push",
-   "oy": 45
+   "src": "img/after.jpg",
+   "mv": "right"
   },
   {
    "a": 32.4,
    "b": 34.8,
    "kind": "img",
-   "src": "img/after.jpg",
-   "mv": "right"
+   "src": "img/aboard.jpg",
+   "mv": "push",
+   "oy": 45
   },
   {
    "a": 34.8,
    "b": 36.48,
    "kind": "img",
-   "src": "img/cloud.jpg",
-   "mv": "push",
-   "oy": 35
+   "src": "img/f1_orange.jpg",
+   "mv": "pull",
+   "ox": 45,
+   "oy": 50
   },
   {
    "a": 36.48,
@@ -711,11 +712,6 @@
   }
  ],
  "text": [
-  {
-   "a": 13.22,
-   "b": 15.020000000000001,
-   "t": "ONLY ONE"
-  },
   {
    "a": 22.06,
    "b": 23.56,
@@ -736,7 +732,7 @@
   {
    "a": 0.0,
    "b": 1.54,
-   "label": "The bomb's\nbullseye",
+   "label": "Painted\norange",
    "lx": 540,
    "ly": 110,
    "fs": 92,
@@ -782,6 +778,23 @@
     1140,
     190,
     60
+   ]
+  },
+  {
+   "a": 12.98,
+   "b": 16.24,
+   "label": "Nevada",
+   "lx": 540,
+   "ly": 140,
+   "fs": 110,
+   "seed": 21,
+   "ringFrom": 0,
+   "arrow": "M 560 330 C 560 420, 470 520, 340 600 M 340 600 C 356 580, 372 572, 392 568 M 340 600 C 350 578, 352 560, 350 540",
+   "ring": [
+    320,
+    740,
+    120,
+    190
    ]
   },
   {
@@ -852,8 +865,8 @@
    "bottom": "1 July 1946"
   },
   {
-   "a": 31.14,
-   "b": 32.4,
+   "a": 32.6,
+   "b": 34.8,
    "top": "Aboard the Nevada",
    "bottom": "after the blast"
   },
