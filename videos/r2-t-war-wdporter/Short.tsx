@@ -59,14 +59,14 @@ const Label: React.FC<{ t: string; dx: number; dy: number; fs?: number }> = ({ t
 // 30 Nov 2026 (new rules S1, S12): a hand-drawn arrow that draws on from frame 0, and tiny honest tags (date, place, "Navy torpedo film, 1944").
 const Arrow: React.FC<{ x: number; y: number; rot: number; len?: number; dur: number }> = ({ x, y, rot, len = 260, dur }) => {
   const fr = useCurrentFrame();
-  const p = interpolate(fr, [0, 9], [0, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const p = interpolate(fr, [0, 8], [0.6, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });  // visible from frame 0 (rule: label + arrow at 0.0 s), finishes drawing by 0.27 s
   const op = interpolate(fr, [dur - 3, dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const L = 400;
   return <AbsoluteFill style={{ opacity: op }}>
     <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
       <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${len / 260})`}>
         <path d="M0 0 C 70 -18, 150 -10, 236 6" fill="none" stroke="#FF3B30" strokeWidth={17} strokeLinecap="round" strokeDasharray={L} strokeDashoffset={L * (1 - p)} />
-        <path d="M200 -34 L 244 7 L 194 38" fill="none" stroke="#FF3B30" strokeWidth={17} strokeLinecap="round" strokeLinejoin="round" opacity={p > 0.85 ? 1 : 0} />
+        <path d="M200 -34 L 244 7 L 194 38" fill="none" stroke="#FF3B30" strokeWidth={17} strokeLinecap="round" strokeLinejoin="round" opacity={p > 0.92 ? 1 : 0.0} />
       </g>
     </svg>
   </AbsoluteFill>;
