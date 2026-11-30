@@ -73,7 +73,7 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
 // Small date or place tag (typewriter style), top left inside the safe zone.
 const Tag: React.FC<{ t: string }> = ({ t }) => {
   const fr = useCurrentFrame();
-  return <AbsoluteFill><div style={{ position: "absolute", left: 120, top: 1180, fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: 38, letterSpacing: "0.08em", color: "#F4EFE4", background: "rgba(10,8,5,.62)", padding: "6px 16px", borderRadius: 6, opacity: Math.min(1, fr / 4) }}>{t}</div></AbsoluteFill>;
+  return <AbsoluteFill><div style={{ position: "absolute", left: 120, top: 1180, fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: 48, letterSpacing: "0.06em", color: "#F4EFE4", background: "rgba(10,8,5,.75)", padding: "6px 16px", borderRadius: 6, opacity: Math.min(1, fr / 4) }}>{t}</div></AbsoluteFill>;
 };
 // Score ticker (progress device): small typewriter box, top right inside the safe zone; pops when the score changes.
 const Ticker: React.FC = () => {
