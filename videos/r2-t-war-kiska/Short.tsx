@@ -127,10 +127,11 @@ const TagC: React.FC<{ g: Tag }> = ({ g }) => {
   const p = g.top.slice(0, a); const w = g.bottom.slice(0, Math.max(0, a - g.top.length - 2));
   const op = interpolate(fr, [0, 3, dur - 8, dur], [0, 1, 1, 0], clamp);
   const sh = "0 1px 1px rgba(0,0,0,.95), 0 0 8px rgba(0,0,0,.8)";
-  return <div style={{ position: "absolute", left: g.x ?? 80, top: g.y ?? 1270, opacity: op, fontFamily: TYPE, color: "rgba(250,244,230,1)", textShadow: sh, background: "rgba(10,8,5,.62)", padding: "10px 16px 12px", borderRadius: 4 }}>
-    <div style={{ fontSize: 28, letterSpacing: "0.16em", textTransform: "uppercase" }}>{p}</div>
+  const tw = Math.max(g.top.length * 36 * 0.72, g.bottom.length * 52 * 0.62) + 50;
+  return <div style={{ position: "absolute", left: Math.max(40, Math.min(g.x ?? 80, 1040 - tw)), top: Math.min(g.y ?? 1180, 1180), opacity: op, fontFamily: TYPE, color: "rgba(250,244,230,1)", textShadow: sh, background: "rgba(8,6,4,.86)", padding: "12px 20px 14px", borderRadius: 4 }}>
+    <div style={{ fontSize: 36, letterSpacing: "0.14em", textTransform: "uppercase" }}>{p}</div>
     <div style={{ width: Math.min(1, a / Math.max(1, g.top.length)) * 56, height: 3, background: BLUE, margin: "8px 0 7px", boxShadow: "0 1px 1px rgba(0,0,0,.6)" }} />
-    <div style={{ fontSize: 40 }}>{w}</div>
+    <div style={{ fontSize: 52 }}>{w}</div>
   </div>;
 };
 
@@ -143,7 +144,7 @@ const Captions: React.FC = () => {
   const g = groups.find((gr, i) => t >= gr[0].s - 0.08 && t < Math.min(groups[i + 1]?.[0].s ?? 1e9, gr[gr.length - 1].e + 0.5));
   if (!g) return null;
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 440 }}>
-    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 56, textAlign: "center", maxWidth: 800, lineHeight: 1.1 }}>
+    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 76, textAlign: "center", maxWidth: 960, lineHeight: 1.1 }}>
       {g.map((w, i) => { const on = t >= w.s - 0.03 && t < w.e + 0.05; return <span key={i} style={{ display: "inline-block", color: "#fff", padding: "0 10px", margin: "0 2px", borderRadius: 8, background: on ? BLUE : "transparent", boxShadow: on ? "0 0 0 4px #0b0906, 0 6px 0 #0b0906" : undefined, WebkitTextStroke: on ? undefined : "8px #0b0906", paintOrder: "stroke fill", textShadow: on ? "0 3px 0 rgba(0,0,0,.6)" : "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)" }}>{w.w}</span>; })}
     </div>
   </AbsoluteFill>;
