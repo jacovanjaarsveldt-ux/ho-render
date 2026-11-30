@@ -41,11 +41,11 @@ const Marks: React.FC<{ ms: Mark[]; shotA: number }> = ({ ms, shotA }) => {
       const x0 = k.x - Math.cos(a) * len, y0 = k.y - Math.sin(a) * len;  // arrow points AT (x, y)
       const mx = (x0 + k.x) / 2 + Math.sin(a) * 26, my = (y0 + k.y) / 2 - Math.cos(a) * 26;
       const shaft = `M ${x0} ${y0} Q ${mx} ${my} ${k.x} ${k.y}`;
-      const h1 = a + Math.PI - 0.5, h2 = a + Math.PI + 0.5;
-      const head = `M ${k.x + Math.cos(h1) * 60} ${k.y + Math.sin(h1) * 60} L ${k.x} ${k.y} L ${k.x + Math.cos(h2) * 60} ${k.y + Math.sin(h2) * 60}`;
+      const h1 = a + Math.PI - 0.5, h2 = a + Math.PI + 0.5; const hl = (k as any).sw ? 95 : 60;
+      const head = `M ${k.x + Math.cos(h1) * hl} ${k.y + Math.sin(h1) * hl} L ${k.x} ${k.y} L ${k.x + Math.cos(h2) * hl} ${k.y + Math.sin(h2) * hl}`;
       const hp = interpolate(p, [0.75, 1], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
       return <g key={i}>
-        {[["#000", 17, 0.45], ["#DD1118", 11, 1]].map(([c, wdt, o], j) => <g key={j}>
+        {[["#000", (k as any).sw ? (k as any).sw + 8 : 17, 0.45], ["#DD1118", (k as any).sw ?? 11, 1]].map(([c, wdt, o], j) => <g key={j}>
           <path d={shaft} fill="none" stroke={c as string} strokeOpacity={o as number} strokeWidth={wdt as number} strokeLinecap="round" strokeDasharray={len * 1.1} strokeDashoffset={len * 1.1 * (1 - p)} />
           <path d={head} fill="none" stroke={c as string} strokeOpacity={(o as number) * hp} strokeWidth={wdt as number} strokeLinecap="round" strokeLinejoin="round" />
         </g>)}
