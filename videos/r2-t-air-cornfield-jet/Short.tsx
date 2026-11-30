@@ -69,7 +69,7 @@ const Clip: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background
 // film straight from a stream-copied source segment: band >= 60% of frame height (zoom on 4:3 film), blurred fill behind, slow drift
 const Film: React.FC<{ s: any }> = ({ s }) => {
   const fr = useCurrentFrame(); const dur = f(s.b - s.a);
-  const ar = s.ar ?? 0.75; const zm = s.zoom ?? 1.55; const fw = 1080 * zm; const fh = fw * ar;
+  const ar = s.ar ?? 0.75; const zm = Math.max(1.9, s.zoom ?? 1.9); const fw = 1080 * zm; const fh = fw * ar;
   const bh = Math.min(1920, fh); const drift = interpolate(fr, [0, dur], [0, s.drift ?? 0.04], clamp);
   const sc = 1 + drift; const cx = s.cx ?? 0.5; const cy = s.cy ?? 0.5;
   const left = Math.max(1080 - fw * sc, Math.min(0, 540 - cx * fw * sc)); const top = Math.max(bh - fh * sc, Math.min(0, bh / 2 - cy * fh * sc));
@@ -136,7 +136,7 @@ const TagC: React.FC<{ g: Tag }> = ({ g }) => {
   </div>;
 };
 
-// small captions: 1-3 words, Anton 56, white with a black outline; the spoken word sits on a solid channel-blue box with a black edge (readable on any background, critic rule 30 Nov), from the first word (0.1 s)
+// small captions: 1-3 words, Anton 56, white with a black outline; the spoken word is black on a solid yellow box (lessons 30 Nov: solid yellow, no thick outline) (readable on any background, critic rule 30 Nov), from the first word (0.1 s)
 const Captions: React.FC = () => {
   const t = useCurrentFrame() / FPS;
   const groups: Wd[][] = []; let cur: Wd[] = [];
@@ -146,7 +146,7 @@ const Captions: React.FC = () => {
   if (!g) return null;
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 440 }}>
     <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 56, textAlign: "center", maxWidth: 800, lineHeight: 1.1 }}>
-      {g.map((w, i) => { const on = t >= w.s - 0.03 && t < w.e + 0.05; return <span key={i} style={{ display: "inline-block", color: "#fff", WebkitTextStroke: "8px #000", paintOrder: "stroke fill", textShadow: "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)", margin: "0 7px", padding: "0 12px", borderRadius: 10, background: on ? BLUE : "transparent", boxShadow: on ? "0 0 0 4px #000, 0 6px 0 4px rgba(0,0,0,.6)" : undefined }}>{w.w}</span>; })}
+      {g.map((w, i) => { const on = t >= w.s - 0.03 && t < w.e + 0.05; return <span key={i} style={{ display: "inline-block", color: on ? "#111" : "#fff", WebkitTextStroke: on ? undefined : "5px #000", paintOrder: "stroke fill", textShadow: on ? undefined : "0 3px 0 #000, 0 0 12px rgba(0,0,0,.9)", margin: "0 6px", padding: "0 12px", borderRadius: 8, background: on ? "#FFD21F" : "transparent", boxShadow: on ? "0 5px 0 rgba(0,0,0,.55)" : undefined }}>{w.w}</span>; })}
     </div>
   </AbsoluteFill>;
 };
