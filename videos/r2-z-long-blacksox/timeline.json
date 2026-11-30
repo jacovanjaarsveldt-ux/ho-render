@@ -1959,12 +1959,12 @@
 "a": 479.56,
 "b": 483.18,
 "kind": "img",
-"src": "img/p223.jpg",
+"src": "img/p226.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": -1,
 "line": "On the evening of August second, the jury went out.",
-"pic": "p223",
+"pic": "p226",
 "tag": "Chicago | August 2, 1921"
 },
 {
@@ -2046,13 +2046,13 @@
 {
 "a": 501.98,
 "b": 505.54,
-"kind": "comp",
-"src": "img/crop/p223_035_010_100_090.jpg",
-"cam": "push",
+"kind": "img",
+"src": "img/p224.png",
+"cam": "pan",
 "o": "50% 50%",
 "dir": -1,
 "line": "That night the players held a party at an Italian restaurant, and the story goes that the jurors turned up at the same place.",
-"pic": "p223"
+"pic": "p224"
 },
 {
 "a": 505.54,
@@ -2360,12 +2360,12 @@
 "a": 593.78,
 "b": 596.08,
 "kind": "comp",
-"src": "img/p241.jpg",
+"src": "img/crop/p3_010_000_090_045.jpg",
 "cam": "push",
 "o": "50% 50%",
 "dir": 1,
 "line": "The jury sided with Jackson anyway, and awarded him sixteen thousand seven hundred and eleven dollars.",
-"pic": "p241"
+"pic": "p3"
 },
 {
 "a": 596.08,
@@ -2559,7 +2559,7 @@
 },
 {
 "a": 650.08,
-"b": 655.3,
+"b": 652.38,
 "kind": "film",
 "src": "film/ws1919.webm",
 "clip": "w142",
@@ -2575,21 +2575,26 @@
 "rate": 1.0
 },
 {
+"a": 652.38,
+"b": 655.3,
+"kind": "img",
+"src": "img/t0.jpg",
+"cam": "pan",
+"o": "50% 50%",
+"dir": 1,
+"line": "Fifteen years before that World Series, the top four in the Tour de France were all thrown out and a teenager who'd come fifth got the win.",
+"pic": "t0"
+},
+{
 "a": 655.3,
 "b": 658.36,
-"kind": "film",
-"src": "film/ws1919.webm",
-"clip": "w153",
-"fst": 153.2,
-"fwin": 4.5,
-"crop": [
-1000,
-562,
-460,
-250
-],
+"kind": "comp",
+"src": "img/t35.jpg",
+"cam": "push",
+"o": "50% 30%",
+"dir": -1,
 "line": "Fifteen years before that World Series, the top four in the Tour de France were all thrown out and a teenager who'd come fifth got the win.",
-"rate": 1.0
+"pic": "t35"
 },
 {
 "a": 658.36,
