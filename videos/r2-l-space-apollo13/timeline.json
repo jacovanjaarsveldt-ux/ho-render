@@ -11,7 +11,8 @@
 "frm": 1370.2,
 "dar": 1.3333,
 "fit": "cover",
-"z": 1.0
+"z": 1.08,
+"f": "contrast(1.25) brightness(1.1)"
 },
 {
 "a": 4.72,
@@ -113,7 +114,7 @@
 "b": 47.5,
 "kind": "rclip",
 "src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
-"frm": 157.4,
+"frm": 890.0,
 "dar": 1.3333,
 "fit": "cover",
 "z": 1.0
@@ -143,7 +144,7 @@
 "b": 57.74,
 "kind": "rclip",
 "src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
-"frm": 187.6,
+"frm": 188.0,
 "dar": 1.3333,
 "fit": "cover",
 "z": 1.0
@@ -160,12 +161,11 @@
 {
 "a": 62.06,
 "b": 65.8,
-"kind": "rclip",
-"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
-"frm": 890.0,
-"dar": 1.3333,
-"fit": "cover",
-"z": 1.0
+"kind": "img",
+"src": "img/i_d1a6fa7a3d.jpg",
+"mv": "push",
+"o": "45% 40%",
+"dir": -1
 },
 {
 "a": 65.8,
@@ -237,12 +237,22 @@
 },
 {
 "a": 93.06,
-"b": 99.22,
+"b": 96.94,
 "kind": "img",
 "src": "img/i_5c2f50ffe9.jpg",
 "mv": "pan",
 "o": "60% 45%",
 "dir": -1
+},
+{
+"a": 96.94,
+"b": 99.22,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1375.2,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
 },
 {
 "a": 99.22,
@@ -280,8 +290,8 @@
 "kind": "img",
 "src": "img/i_a2f530a8cc.jpg",
 "mv": "push",
-"o": "40% 50%",
-"dir": -1
+"o": "60% 45%",
+"dir": 1
 },
 {
 "a": 115.68,
@@ -299,8 +309,8 @@
 "kind": "img",
 "src": "img/i_837d366355.jpg",
 "mv": "pan",
-"o": "50% 50%",
-"dir": -1
+"o": "45% 40%",
+"dir": 1
 },
 {
 "a": 123.4,
@@ -338,8 +348,8 @@
 "kind": "img",
 "src": "img/i_887d9b25e5.jpg",
 "mv": "push",
-"o": "60% 45%",
-"dir": -1
+"o": "50% 50%",
+"dir": 1
 },
 {
 "a": 140.9,
@@ -397,8 +407,8 @@
 "kind": "img",
 "src": "img/i_7e3c2cf779.jpg",
 "mv": "push",
-"o": "50% 50%",
-"dir": -1
+"o": "45% 40%",
+"dir": 1
 },
 {
 "a": 162.74,
@@ -442,7 +452,7 @@
 },
 {
 "a": 181.2,
-"b": 187.2,
+"b": 184.58,
 "kind": "card",
 "card": {
 "t": "DOWNEY, CALIFORNIA, OCTOBER 1968",
@@ -451,24 +461,22 @@
 }
 },
 {
-"a": 187.2,
+"a": 184.58,
 "b": 190.24,
-"kind": "rclip",
-"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
-"frm": 1247.6,
-"dar": 1.3333,
-"fit": "cover",
-"z": 1.0
+"kind": "img",
+"src": "img/i_389c1ed124.jpg",
+"mv": "push",
+"o": "50% 70%",
+"dir": 1
 },
 {
 "a": 190.24,
 "b": 193.6,
-"kind": "rclip",
-"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
-"frm": 428.0,
-"dar": 1.3333,
-"fit": "cover",
-"z": 1.0
+"kind": "img",
+"src": "img/i_d42b30263c.jpg",
+"mv": "push",
+"o": "50% 85%",
+"dir": -1
 },
 {
 "a": 193.6,
@@ -476,15 +484,15 @@
 "kind": "img",
 "src": "img/i_3dc428cfe5.jpg",
 "mv": "push",
-"o": "40% 50%",
-"dir": -1
+"o": "60% 45%",
+"dir": 1
 },
 {
 "a": 198.14,
 "b": 201.62,
 "kind": "rclip",
 "src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
-"frm": 140.0,
+"frm": 157.6,
 "dar": 1.3333,
 "fit": "cover",
 "z": 1.0
@@ -505,8 +513,8 @@
 "kind": "img",
 "src": "img/i_8ed96e3bae.jpg",
 "mv": "push",
-"o": "45% 40%",
-"dir": 1
+"o": "55% 55%",
+"dir": -1
 },
 {
 "a": 208.22,
@@ -594,8 +602,8 @@
 "kind": "img",
 "src": "img/i_0541790fc7.jpg",
 "mv": "push",
-"o": "50% 50%",
-"dir": -1
+"o": "45% 40%",
+"dir": 1
 },
 {
 "a": 249.08,
@@ -603,8 +611,8 @@
 "kind": "img",
 "src": "img/i_9a3d8be899.jpg",
 "mv": "pull",
-"o": "45% 40%",
-"dir": 1
+"o": "55% 55%",
+"dir": -1
 },
 {
 "a": 251.02,
@@ -632,8 +640,8 @@
 "kind": "img",
 "src": "img/i_fe6b084cb0.jpg",
 "mv": "pan",
-"o": "60% 45%",
-"dir": -1
+"o": "50% 50%",
+"dir": 1
 },
 {
 "a": 267.82,
@@ -671,8 +679,8 @@
 "kind": "img",
 "src": "img/i_a9ea25fb93.jpg",
 "mv": "push",
-"o": "40% 50%",
-"dir": -1
+"o": "60% 45%",
+"dir": 1
 },
 {
 "a": 283.82,
@@ -700,8 +708,8 @@
 "kind": "img",
 "src": "img/i_41a146cd6d.jpg",
 "mv": "push",
-"o": "45% 40%",
-"dir": 1
+"o": "55% 55%",
+"dir": -1
 },
 {
 "a": 291.98,
@@ -709,8 +717,8 @@
 "kind": "img",
 "src": "img/i_c80febc2f3.jpg",
 "mv": "push",
-"o": "55% 55%",
-"dir": -1
+"o": "40% 50%",
+"dir": 1
 },
 {
 "a": 294.78,
@@ -928,8 +936,8 @@
 "kind": "img",
 "src": "img/i_d33d325101.jpg",
 "mv": "push",
-"o": "60% 45%",
-"dir": -1
+"o": "50% 50%",
+"dir": 1
 },
 {
 "a": 394.93,
@@ -947,8 +955,8 @@
 "kind": "img",
 "src": "img/i_cf83295f1b.jpg",
 "mv": "push",
-"o": "45% 40%",
-"dir": -1
+"o": "55% 55%",
+"dir": 1
 },
 {
 "a": 403.65,
@@ -1166,8 +1174,8 @@
 "kind": "img",
 "src": "img/i_e739d05511.jpg",
 "mv": "push",
-"o": "40% 50%",
-"dir": -1
+"o": "60% 45%",
+"dir": 1
 },
 {
 "a": 493.03,
@@ -1195,8 +1203,8 @@
 "kind": "img",
 "src": "img/i_989ffe9449.jpg",
 "mv": "push",
-"o": "45% 40%",
-"dir": 1
+"o": "55% 55%",
+"dir": -1
 },
 {
 "a": 503.77,
@@ -1244,12 +1252,12 @@
 "kind": "img",
 "src": "img/i_239cda0bc1.jpg",
 "mv": "pull",
-"o": "45% 40%",
-"dir": -1
+"o": "55% 55%",
+"dir": 1
 },
 {
 "a": 527.07,
-"b": 533.87,
+"b": 529.79,
 "kind": "rclip",
 "src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
 "frm": 272.2,
@@ -1258,24 +1266,23 @@
 "z": 1.0
 },
 {
-"a": 533.87,
-"b": 535.67,
+"a": 529.79,
+"b": 533.87,
 "kind": "rclip",
 "src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
-"frm": 456.0,
+"frm": 905.0,
 "dar": 1.3333,
 "fit": "cover",
 "z": 1.0
 },
 {
-"a": 535.67,
+"a": 533.87,
 "b": 539.57,
-"kind": "rclip",
-"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
-"frm": 2046.0,
-"dar": 1.7778,
-"fit": "cover",
-"z": 1.36
+"kind": "img",
+"src": "img/i_f924066a26.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": -1
 },
 {
 "a": 539.57,
@@ -1283,8 +1290,8 @@
 "kind": "img",
 "src": "img/i_20f87357cd.jpg",
 "mv": "push",
-"o": "50% 50%",
-"dir": -1
+"o": "45% 40%",
+"dir": 1
 },
 {
 "a": 544.19,
@@ -1302,8 +1309,8 @@
 "kind": "img",
 "src": "img/i_bd6f1138f6.jpg",
 "mv": "push",
-"o": "55% 55%",
-"dir": -1
+"o": "40% 50%",
+"dir": 1
 },
 {
 "a": 550.55,
@@ -1311,8 +1318,8 @@
 "kind": "img",
 "src": "img/i_c5fc3a50af.jpg",
 "mv": "push",
-"o": "40% 50%",
-"dir": 1
+"o": "60% 45%",
+"dir": -1
 },
 {
 "a": 553.41,
@@ -1420,8 +1427,8 @@
 "kind": "img",
 "src": "img/i_51e8536704.jpg",
 "mv": "push",
-"o": "60% 45%",
-"dir": -1
+"o": "50% 50%",
+"dir": 1
 },
 {
 "a": 610.17,
@@ -1539,8 +1546,8 @@
 "kind": "img",
 "src": "img/i_e518f91c0c.jpg",
 "mv": "push",
-"o": "45% 40%",
-"dir": -1
+"o": "55% 55%",
+"dir": 1
 },
 {
 "a": 671.37,
@@ -1636,11 +1643,11 @@
 "a": 717.29,
 "b": 723.37,
 "kind": "rclip",
-"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
-"frm": 3796.0,
-"dar": 1.7778,
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1257.5,
+"dar": 1.3333,
 "fit": "cover",
-"z": 1.36
+"z": 1.0
 },
 {
 "a": 723.37,
@@ -1687,7 +1694,7 @@
 "b": 743.92,
 "kind": "rclip",
 "src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
-"frm": 1263.6,
+"frm": 1264.0,
 "dar": 1.3333,
 "fit": "cover",
 "z": 1.0
@@ -1697,7 +1704,7 @@
 "b": 745.78,
 "kind": "rclip",
 "src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
-"frm": 1257.5,
+"frm": 1269.6,
 "dar": 1.3333,
 "fit": "cover",
 "z": 1.0
@@ -1737,7 +1744,7 @@
 "b": 756.78,
 "kind": "rclip",
 "src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
-"frm": 1266.6,
+"frm": 1267.0,
 "dar": 1.3333,
 "fit": "cover",
 "z": 1.0
@@ -1745,12 +1752,11 @@
 {
 "a": 756.78,
 "b": 759.72,
-"kind": "rclip",
-"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
-"frm": 1671.0,
-"dar": 1.7778,
-"fit": "cover",
-"z": 1.36
+"kind": "img",
+"src": "img/i_ce21f84879.jpg",
+"mv": "push",
+"o": "40% 50%",
+"dir": -1
 },
 {
 "a": 759.72,
@@ -1818,8 +1824,8 @@
 "kind": "img",
 "src": "img/i_3d049924ac.jpg",
 "mv": "push",
-"o": "60% 45%",
-"dir": -1
+"o": "50% 50%",
+"dir": 1
 },
 {
 "a": 794.24,
@@ -1893,6 +1899,16 @@
 },
 {
 "a": 820.26,
+"b": 823.92,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1156.6,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 823.92,
 "b": 827.36,
 "kind": "rclip",
 "src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
@@ -1903,6 +1919,15 @@
 },
 {
 "a": 827.36,
+"b": 830.8,
+"kind": "img",
+"src": "img/i_3b7870c0ed.jpg",
+"mv": "push",
+"o": "50% 50%",
+"dir": 1
+},
+{
+"a": 830.8,
 "b": 833.52,
 "kind": "rclip",
 "src": "https://archive.org/download/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mxf/Apollo-13_Onboard-Film-Mags_AGGKAAFF.mp4",
@@ -1957,8 +1982,8 @@
 "kind": "img",
 "src": "img/i_9139a0a082.jpg",
 "mv": "push",
-"o": "40% 50%",
-"dir": -1
+"o": "45% 40%",
+"dir": 1
 },
 {
 "a": 854.94,
@@ -1984,11 +2009,11 @@
 "a": 862.86,
 "b": 866.92,
 "kind": "rclip",
-"src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
-"frm": 2081.0,
-"dar": 1.7778,
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 234.0,
+"dar": 1.3333,
 "fit": "cover",
-"z": 1.36
+"z": 1.0
 },
 {
 "a": 866.92,
@@ -2005,7 +2030,7 @@
 "b": 878.0,
 "kind": "rclip",
 "src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
-"frm": 466.6,
+"frm": 277.2,
 "dar": 1.3333,
 "fit": "cover",
 "z": 1.0
@@ -2013,12 +2038,11 @@
 {
 "a": 878.0,
 "b": 882.04,
-"kind": "rclip",
-"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
-"frm": 236.0,
-"dar": 1.3333,
-"fit": "cover",
-"z": 1.0
+"kind": "img",
+"src": "img/i_aef779f9a6.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": 1
 },
 {
 "a": 882.04,
@@ -2102,13 +2126,23 @@
 },
 {
 "a": 918.86,
-"b": 925.16,
+"b": 921.48,
 "kind": "rclip",
 "src": "https://archive.org/download/Apollo12And1316mmOnboardFilm/apollo12_8_1.mp4",
 "frm": 2122.0,
 "dar": 1.7778,
 "fit": "cover",
 "z": 1.36
+},
+{
+"a": 921.48,
+"b": 925.16,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 1333.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
 },
 {
 "a": 925.16,
@@ -2166,7 +2200,7 @@
 "kind": "img",
 "src": "img/i_e17d7be678.jpg",
 "mv": "push",
-"o": "60% 45%",
+"o": "40% 50%",
 "dir": 1
 },
 {
@@ -2205,7 +2239,7 @@
 "kind": "img",
 "src": "img/i_36fb12316f.jpg",
 "mv": "pull",
-"o": "40% 50%",
+"o": "55% 55%",
 "dir": 1
 },
 {
@@ -2244,7 +2278,7 @@
 "kind": "img",
 "src": "img/i_4c5601d8e1.jpg",
 "mv": "push",
-"o": "55% 55%",
+"o": "45% 40%",
 "dir": 1
 },
 {
@@ -2263,7 +2297,7 @@
 "kind": "img",
 "src": "img/i_072269451b.jpg",
 "mv": "push",
-"o": "60% 45%",
+"o": "40% 50%",
 "dir": 1
 },
 {
@@ -2312,7 +2346,7 @@
 "kind": "img",
 "src": "img/i_b100ffb6c8.jpg",
 "mv": "push",
-"o": "60% 45%",
+"o": "40% 50%",
 "dir": -1
 },
 {
@@ -2321,7 +2355,7 @@
 "kind": "img",
 "src": "img/i_228582928e.jpg",
 "mv": "pull",
-"o": "50% 50%",
+"o": "60% 45%",
 "dir": 1
 },
 {
@@ -2330,7 +2364,7 @@
 "kind": "img",
 "src": "img/i_df741e7107.jpg",
 "mv": "push",
-"o": "45% 40%",
+"o": "50% 50%",
 "dir": -1
 },
 {
@@ -2349,7 +2383,7 @@
 "kind": "img",
 "src": "img/i_35ab75e751.jpg",
 "mv": "push",
-"o": "40% 50%",
+"o": "55% 55%",
 "dir": -1
 },
 {
@@ -2368,7 +2402,7 @@
 "kind": "img",
 "src": "img/i_fb11da77de.jpg",
 "mv": "pull",
-"o": "50% 50%",
+"o": "60% 45%",
 "dir": -1
 },
 {
@@ -2427,7 +2461,7 @@
 "kind": "img",
 "src": "img/i_2c765e079f.jpg",
 "mv": "push",
-"o": "45% 40%",
+"o": "50% 50%",
 "dir": -1
 },
 {
@@ -2436,7 +2470,7 @@
 "kind": "img",
 "src": "img/i_356dd172d0.jpg",
 "mv": "push",
-"o": "55% 55%",
+"o": "45% 40%",
 "dir": 1
 },
 {
@@ -2461,10 +2495,20 @@
 },
 {
 "a": 1088.38,
-"b": 1094.08,
+"b": 1090.74,
 "kind": "rclip",
 "src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
 "frm": 1442.4,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
+},
+{
+"a": 1090.74,
+"b": 1094.08,
+"kind": "rclip",
+"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
+"frm": 962.0,
 "dar": 1.3333,
 "fit": "cover",
 "z": 1.0
@@ -2496,7 +2540,7 @@
 "src": "img/i_c36c7616c2.jpg",
 "mv": "push",
 "o": "40% 50%",
-"dir": 1
+"dir": -1
 },
 {
 "a": 1103.3,
@@ -2525,26 +2569,26 @@
 "src": "img/i_813bb306f6.jpg",
 "mv": "push",
 "o": "45% 40%",
-"dir": -1
+"dir": 1
 },
 {
 "a": 1114.68,
 "b": 1117.86,
-"kind": "rclip",
-"src": "https://archive.org/download/apollo13_houston_weve_got_a_problem/apollo_13_houston_weve_got_a_problem.mp4",
-"frm": 1452.3,
-"dar": 1.3333,
-"fit": "cover",
-"z": 1.0
+"kind": "img",
+"src": "img/i_e4727a063d.jpg",
+"mv": "push",
+"o": "55% 55%",
+"dir": -1
 },
 {
 "a": 1117.86,
 "b": 1120.76,
-"kind": "img",
-"src": "img/i_e4727a063d.jpg",
-"mv": "push",
-"o": "40% 50%",
-"dir": -1
+"kind": "rclip",
+"src": "https://archive.org/download/Apollo_13_Part_C/Apollo_13_Part_C.mp4",
+"frm": 806.0,
+"dar": 1.3333,
+"fit": "cover",
+"z": 1.0
 },
 {
 "a": 1120.76,
@@ -2563,7 +2607,7 @@
 "src": "img/i_09447a409c.jpg",
 "mv": "push",
 "o": "50% 50%",
-"dir": -1
+"dir": 1
 },
 {
 "a": 1128.88,
@@ -2592,7 +2636,7 @@
 "src": "img/i_cd1cbd3731.jpg",
 "mv": "push",
 "o": "40% 50%",
-"dir": 1
+"dir": -1
 }
 ],
 "chapters": [
@@ -2615,8 +2659,8 @@
 "t": "\"Houston, we've had a problem\": Mission Control, 9:08 PM"
 },
 {
-"a": 443.23,
-"b": 446.23,
+"a": 445.93,
+"b": 448.93,
 "n": "Chapter 4",
 "t": "Lunar module Aquarius becomes the lifeboat"
 },
@@ -4347,17 +4391,17 @@
 ],
 "names": [
 {
-"a": 2.99,
+"a": 57.9,
 "t": "Jim Lovell",
-"sub": "commander, Apollo 13"
+"sub": "commander (left)"
 },
 {
-"a": 60.05,
-"t": "Fred Haise and Jack Swigert",
-"sub": "lunar module pilot (right) and command module pilot (centre)"
+"a": 62.2,
+"t": "Jack Swigert and Fred Haise",
+"sub": "command module pilot (left) and lunar module pilot (right)"
 },
 {
-"a": 70.93,
+"a": 68.9,
 "t": "Ken Mattingly",
 "sub": "the original command module pilot"
 },

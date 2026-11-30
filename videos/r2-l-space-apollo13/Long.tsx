@@ -39,12 +39,12 @@ const Clip: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background
 </AbsoluteFill>;
 
 // 30 Nov 2026: film straight from archive.org (no local cutting). frm = source seconds at the shot start; dar = true display aspect (fixes SAR).
-// z = extra zoom (Apollo 13 long: the onboard-film files are 4:3 film pillarboxed inside 16:9, so z 1.36 fills the frame); zo = zoom origin.
+// z = extra zoom (Apollo 13 long: the onboard-film files are 4:3 film pillarboxed inside 16:9, so z 1.36 fills the frame); zo = zoom origin; f = optional CSS filter for that shot only (frame 1 contrast lift).
 const RClip: React.FC<{ s: any }> = ({ s }) => {
   const dar = s.dar || 4 / 3; const cover = s.fit === 'cover' || (s.fit !== 'blur' && dar >= 1.6 && dar <= 2.0);
   const w = cover ? Math.max(1920, Math.round(1080 * dar)) : Math.min(1920, Math.round(1080 * dar)); const h = cover ? Math.round(w / dar) : 1080;
   return <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 50%, #1A1813 0%, ${C.ink} 75%)`, alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
-    <OffthreadVideo src={s.src} startFrom={Math.round(s.frm * FPS)} muted delayRenderTimeoutInMilliseconds={600000} delayRenderRetries={2} style={{ width: w, height: h, objectFit: "fill", transform: `scale(${s.z ?? 1})`, transformOrigin: s.zo ?? "50% 50%" }} />
+    <OffthreadVideo src={s.src} startFrom={Math.round(s.frm * FPS)} muted delayRenderTimeoutInMilliseconds={600000} delayRenderRetries={2} style={{ width: w, height: h, objectFit: "fill", transform: `scale(${s.z ?? 1})`, transformOrigin: s.zo ?? "50% 50%", filter: s.f ?? "none" }} />
   </AbsoluteFill>;
 };
 
