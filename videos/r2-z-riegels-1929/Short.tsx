@@ -120,7 +120,7 @@ const Captions: React.FC = () => {
   if (!g) return null;
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 430 }}>
     <div style={{ ...DISPLAY, fontSize: 58, textAlign: "center", maxWidth: 780, lineHeight: 1.1 }}>
-      {g.map((w, i) => { const on = t >= w.s - 0.03 && t < w.e + 0.05; return <span key={i} style={{ color: on ? C.gold : "#fff", WebkitTextStroke: on ? "7px #FFFFFF" : "0px", paintOrder: "stroke fill", textShadow: "0 4px 0 #000, 0 0 16px rgba(0,0,0,.85)", marginRight: 16 }}>{w.w}</span>; })}
+      {g.map((w, i) => { const on = t >= w.s - 0.03 && t < w.e + 0.05; return <span key={i} style={{ color: on ? C.gold : "#fff", WebkitTextStroke: on ? "3px #15110C" : "0px", paintOrder: "stroke fill", textShadow: "0 4px 0 #000, 0 0 16px rgba(0,0,0,.85)", marginRight: 16 }}>{w.w}</span>; })}
     </div>
   </AbsoluteFill>;
 };
