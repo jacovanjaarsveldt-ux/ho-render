@@ -614,7 +614,7 @@
    "a": 13.1,
    "b": 14.76,
    "kind": "img",
-   "src": "img/iowa_sea.jpg",
+   "src": "img/iowa_top.jpg",
    "mv": "push"
   },
   {
@@ -655,9 +655,9 @@
   {
    "a": 27.78,
    "b": 31.4,
-   "kind": "clip",
-   "src": "clips/s11.mp4",
-   "rate": 1.0
+   "kind": "img",
+   "src": "img/porter_mast.jpg",
+   "mv": "push"
   },
   {
    "a": 31.4,
@@ -712,6 +712,12 @@
    "a": 23.76,
    "b": 25.11,
    "t": "ONE LIVE TUBE",
+   "c": "white"
+  },
+  {
+   "a": 28.6,
+   "b": 30.1,
+   "t": "BROKE RADIO SILENCE",
    "c": "white"
   },
   {
@@ -792,7 +798,7 @@
   {
    "a": 27.88,
    "b": 31.4,
-   "t": "A US destroyer at sea, 1943"
+   "t": "USS William D. Porter, 1943"
   },
   {
    "a": 31.5,
@@ -812,19 +818,19 @@
   {
    "a": 38.18,
    "b": 40.6,
-   "t": "Roosevelt at sea, 1944"
+   "t": "President Roosevelt at sea"
   },
   {
    "a": 40.7,
    "b": 42.74,
-   "t": "Roosevelt, 1944"
+   "t": "President Roosevelt"
   }
  ],
  "arrow": {
-  "x": 150,
-  "y": 1000,
+  "x": 180,
+  "y": 760,
   "rot": 25,
-  "len": 420,
+  "len": 480,
   "b": 2.8
  }
 }
