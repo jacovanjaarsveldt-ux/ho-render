@@ -123,7 +123,7 @@ const HookArrow: React.FC<{ h: Hook }> = ({ h }) => {
 // tiny typewriter tag (dates, names, sources): first line in spaced capitals, then the second line; types on, holds, fades.
 type Tag = { a: number; b: number; top: string; bottom: string; x?: number; y?: number };
 const TagC: React.FC<{ g: Tag }> = ({ g }) => {
-  const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = Math.floor(fr * 1.4);
+  const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = Math.floor(fr * 3.5);
   const p = g.top.slice(0, a); const w = g.bottom.slice(0, Math.max(0, a - g.top.length - 2));
   const op = interpolate(fr, [0, 3, dur - 8, dur], [0, 1, 1, 0], clamp);
   const sh = "0 1px 1px rgba(0,0,0,.95), 0 0 8px rgba(0,0,0,.8)";
