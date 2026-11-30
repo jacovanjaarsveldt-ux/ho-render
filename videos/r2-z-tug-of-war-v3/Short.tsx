@@ -85,7 +85,7 @@ const Tag: React.FC<{ t: string; pos: string }> = ({ t, pos }) => {
   const op = interpolate(fr, [0, 4], [0, 1], { extrapolateRight: "clamp" });
   const tr = pos === "tr";
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
-    <div style={{ position: "absolute", ...(tr ? { top: 318, right: 120 } : { bottom: 560, left: 120 }), opacity: tr ? 1 : op,
+    <div style={{ position: "absolute", ...(tr ? { top: 186, right: 120 } : { bottom: 560, left: 120 }) /* 30 Nov critic: corner tag above the photo, off heads */, opacity: tr ? 1 : op,
       fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: tr ? 40 : 34, letterSpacing: "0.04em", color: "#fff",
       background: tr ? C.gold : "rgba(21,17,12,.72)", padding: "6px 14px", borderRadius: 6 }}>{t}</div>
   </AbsoluteFill>;
