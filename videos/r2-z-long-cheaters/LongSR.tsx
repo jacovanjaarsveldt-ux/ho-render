@@ -251,11 +251,12 @@ const Subscribe: React.FC = () => {
   </AbsoluteFill>;
 };
 // Small date and place tag (FINDINGS L13): typewriter face, about 30 px, 85% white, types on over 1 s, holds, fades by 3.2 s. Top right, clear of labels and captions.
-const Tag: React.FC<{ text: string }> = ({ text }) => {
-  const fr = useCurrentFrame(); const n = Math.floor(interpolate(fr, [3, 33], [0, text.length], clamp));
-  const op = interpolate(fr, [0, 3, 88, 100], [0, 1, 1, 0], clamp);
+const Tag: React.FC<{ text: string; first?: boolean }> = ({ text, first }) => {
+  // the tag on the film's first shot is fully written on frame 1 and held 5 s (critic: frame 1 must carry date and place)
+  const fr = useCurrentFrame(); const n = first ? text.length : Math.floor(interpolate(fr, [3, 33], [0, text.length], clamp));
+  const op = first ? interpolate(fr, [0, 140, 150], [1, 1, 0], clamp) : interpolate(fr, [0, 3, 88, 100], [0, 1, 1, 0], clamp);
   return <AbsoluteFill style={{ alignItems: "flex-end", justifyContent: "flex-start", padding: "54px 66px" }}>
-    <div style={{ fontFamily: "SpecialElite, 'Courier New', monospace", fontSize: 32, color: "rgba(255,255,255,.88)", opacity: op, letterSpacing: "0.02em", textShadow: "0 2px 3px rgba(0,0,0,.95), 0 0 14px rgba(0,0,0,.8)", whiteSpace: "pre" }}>{text.slice(0, n)}</div>
+    <div style={{ fontFamily: "SpecialElite, 'Courier New', monospace", fontSize: 38, color: "rgba(255,255,255,.88)", opacity: op, letterSpacing: "0.02em", textShadow: "0 2px 3px rgba(0,0,0,.95), 0 0 14px rgba(0,0,0,.8)", whiteSpace: "pre" }}>{text.slice(0, n)}</div>
   </AbsoluteFill>;
 };
 const Film: React.FC = () => {
@@ -266,7 +267,7 @@ const Film: React.FC = () => {
     </Sequence>)}
     <AbsoluteFill style={{ pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 60%, rgba(6,4,2,.35) 100%)" }} />
     <AbsoluteFill style={{ pointerEvents: "none", background: "linear-gradient(rgba(0,0,0,0) 72%, rgba(0,0,0,.45) 100%)" }} />
-    {(tl.shots as Shot[]).filter((s) => s.tag).map((s, i) => <Sequence key={`tg${i}`} from={f(s.a)} durationInFrames={100}><Tag text={s.tag!} /></Sequence>)}
+    {(tl.shots as Shot[]).filter((s) => s.tag).map((s, i) => <Sequence key={`tg${i}`} from={f(s.a)} durationInFrames={s.a < 0.1 ? 150 : 100}><Tag text={s.tag!} first={s.a < 0.1} /></Sequence>)}
     {(tl.subs as number[]).map((a, i) => <Sequence key={`p${i}`} from={f(a)} durationInFrames={120}><Subscribe /></Sequence>)}
     <Captions />
   </AbsoluteFill>;
