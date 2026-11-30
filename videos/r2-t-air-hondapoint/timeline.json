@@ -691,21 +691,21 @@
   },
   {
    "a": 8.82,
-   "b": 10.9,
+   "b": 10.16,
    "kind": "img",
    "src": "img/sandiego.jpg",
    "mv": "pan",
    "dir": -1
   },
   {
-   "a": 10.9,
-   "b": 16.98,
+   "a": 10.16,
+   "b": 16.4,
    "kind": "img",
    "src": "img/brooks.jpg",
    "mv": "push"
   },
   {
-   "a": 16.98,
+   "a": 16.4,
    "b": 22.9,
    "kind": "img",
    "src": "img/radford.jpg",
@@ -752,7 +752,7 @@
    "a": 38.92,
    "b": 44.62,
    "kind": "img",
-   "src": "img/station.jpg",
+   "src": "img/pointloma.jpg",
    "mv": "push"
   },
   {
@@ -766,7 +766,7 @@
    "a": 48.94,
    "b": 50.6,
    "kind": "img",
-   "src": "img/radiocompass.jpg",
+   "src": "img/station.jpg",
    "mv": "push"
   }
  ],
@@ -778,9 +778,9 @@
    "c": "white"
   },
   {
-   "a": 13.6,
-   "b": 15.1,
-   "t": "THICK FOG",
+   "a": 14.96,
+   "b": 16.46,
+   "t": "NO LAND IN SIGHT",
    "c": "white"
   },
   {
