@@ -621,11 +621,11 @@
    "a": 1.78,
    "b": 3.0,
    "kind": "img",
-   "src": "img/c_p5.jpg",
+   "src": "img/c_p13b.jpg",
    "mv": "push",
    "m": [
     1.0,
-    1.06,
+    1.07,
     0,
     0,
     0,
@@ -655,7 +655,7 @@
    "a": 6.22,
    "b": 8.3,
    "kind": "img",
-   "src": "img/c_p13.jpg",
+   "src": "img/c_p1.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -706,7 +706,7 @@
    "a": 12.6,
    "b": 13.64,
    "kind": "img",
-   "src": "img/c_p4.jpg",
+   "src": "img/c_p5.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -738,32 +738,15 @@
   },
   {
    "a": 15.22,
-   "b": 17.06,
-   "kind": "img",
-   "src": "img/c_p1.jpg",
-   "mv": "push",
-   "m": [
-    1.0,
-    1.07,
-    0,
-    0,
-    0,
-    0,
-    1080,
-    1920
-   ]
-  },
-  {
-   "a": 17.06,
    "b": 20.18,
    "kind": "img",
    "src": "img/c_p2r.jpg",
    "mv": "push",
    "m": [
-    1.0,
-    1.07,
-    0,
-    0,
+    1.08,
+    1.2,
+    -35,
+    86,
     0,
     0,
     1080,
@@ -772,13 +755,30 @@
   },
   {
    "a": 20.18,
-   "b": 24.26,
+   "b": 22.74,
    "kind": "img",
    "src": "img/c_p8b.jpg",
    "mv": "push",
    "m": [
     1.0,
     1.08,
+    0,
+    0,
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "a": 22.74,
+   "b": 24.26,
+   "kind": "img",
+   "src": "img/c_p1b.jpg",
+   "mv": "push",
+   "m": [
+    1.0,
+    1.07,
     0,
     0,
     0,
@@ -842,7 +842,7 @@
    "a": 31.8,
    "b": 35.08,
    "kind": "img",
-   "src": "img/c_p1b.jpg",
+   "src": "img/c_p1f.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -880,11 +880,11 @@
    "mv": "push",
    "m": [
     1.0,
-    1.06,
+    1.25,
     0,
+    81,
     0,
-    0,
-    0,
+    72,
     1080,
     1920
    ]
@@ -935,14 +935,14 @@
   {
    "a": 30.78,
    "b": 31.68,
-   "t": "PROTEST THROWN OUT",
+   "t": "REJECTED",
    "c": "white"
   },
   {
    "a": 33.9,
    "b": 35.0,
    "t": "BARE FEET",
-   "c": "gold"
+   "c": "white"
   },
   {
    "a": 37.18,
@@ -977,13 +977,13 @@
   {
    "a": 1.78,
    "b": 3.0,
-   "t": "John Flanagan, USA",
+   "t": "Rose and McGrath, USA",
    "pos": "bl"
   },
   {
    "a": 6.22,
    "b": 8.3,
-   "t": "Rose and McGrath, USA",
+   "t": "Police team, 1908",
    "pos": "bl"
   },
   {
@@ -1001,25 +1001,13 @@
   {
    "a": 15.22,
    "b": 35.08,
-   "t": "USA v LIVERPOOL POLICE",
+   "t": "ROUND 1: USA v POLICE",
    "pos": "tr"
-  },
-  {
-   "a": 24.26,
-   "b": 26.7,
-   "t": "Official report, 1908",
-   "pos": "bl"
   },
   {
    "a": 26.7,
    "b": 30.2,
    "t": "London constable, 1908",
-   "pos": "bl"
-  },
-  {
-   "a": 30.2,
-   "b": 31.8,
-   "t": "Official report, 1908",
    "pos": "bl"
   },
   {

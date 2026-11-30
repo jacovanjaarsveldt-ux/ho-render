@@ -44,7 +44,7 @@ const Big: React.FC<{ t: string; c: string; dur: number; instant?: boolean; last
   const sp = spring({ frame: fr, fps: FPS, config: { damping: 11, stiffness: 240 } });
   const out = last ? 1 : interpolate(fr - (instant ? 30 : 0), [dur - 6, dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }); // the last label holds to the final frame
   return <AbsoluteFill style={{ alignItems: "center", paddingTop: 1150 }}> {/* 30 Nov critic: big labels in the lower third, never over faces */}
-    <div style={{ ...DISPLAY, fontSize: 118, lineHeight: 0.95, textAlign: "center", maxWidth: 900, color: c === "gold" ? C.gold : "#fff", opacity: Math.min(1, fr / 3) * out, transform: `scale(${interpolate(sp, [0, 1], [1.8, 1])}) rotate(${interpolate(sp, [0, 1], [-6, -2])}deg)`, WebkitTextStroke: "7px #15110C", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.5)" }}>{t}</div>
+    <div style={{ ...DISPLAY, fontSize: 104, lineHeight: 1.0, textAlign: "center", maxWidth: 900, color: "#fff", background: c === "gold" ? C.gold : "rgba(21,17,12,.86)", padding: "4px 26px 8px", borderRadius: 14, /* 30 Nov critic: stamp box, reads on any background */ opacity: Math.min(1, fr / 3) * out, transform: `scale(${interpolate(sp, [0, 1], [1.8, 1])}) rotate(${interpolate(sp, [0, 1], [-6, -2])}deg)`, WebkitTextStroke: "7px #15110C", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.5)" }}>{t}</div>
   </AbsoluteFill>;
 };
 const Label: React.FC<{ t: string; dx: number; dy: number; fs?: number; until?: number }> = ({ t, dx, dy, fs = 70, until }) => {
@@ -100,8 +100,8 @@ const Captions: React.FC = () => {
   const g = groups.find((gr, i) => t >= gr[0].s - 0.05 && t < Math.min(groups[i + 1]?.[0].s ?? 1e9, gr[gr.length - 1].e + 0.6));
   if (!g) return null;
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 430 }}>
-    <div style={{ ...DISPLAY, fontSize: 58, textAlign: "center", maxWidth: 780, lineHeight: 1.1 }}>
-      {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? C.gold : "#fff", textShadow: "0 4px 0 #000, 0 0 16px rgba(0,0,0,.85)", WebkitTextStroke: "6px #000", paintOrder: "stroke fill", marginRight: 16 }}>{w.w}</span>)}
+    <div style={{ ...DISPLAY, fontSize: 58, textAlign: "center", maxWidth: 800, lineHeight: 1.25, background: "rgba(10,8,6,.55)", borderRadius: 14, padding: "6px 16px" }}> {/* 30 Nov critic: dark plate behind captions */}
+      {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? C.gold : "#fff", background: t >= w.s - 0.03 && t < w.e + 0.05 ? "rgba(255,255,255,.92)" : "transparent", borderRadius: 8, padding: "0 6px", textShadow: "0 4px 0 #000, 0 0 16px rgba(0,0,0,.85)", WebkitTextStroke: "6px #000", paintOrder: "stroke fill", marginRight: 16 }}>{w.w}</span>)}
     </div>
   </AbsoluteFill>;
 };
