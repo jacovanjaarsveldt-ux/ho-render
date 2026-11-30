@@ -554,7 +554,7 @@
    "src": "clips/s02.mp4",
    "from": 0,
    "seg": "clips/burst.mp4",
-   "segfrom": 6.4
+   "segfrom": 8.5
   },
   {
    "a": 5.2,
@@ -601,16 +601,27 @@
   },
   {
    "a": 17.92,
+   "b": 19.24,
+   "kind": "film",
+   "src": "clips/s08.mp4",
+   "from": 0,
+   "seg": "clips/fleet.mp4",
+   "segfrom": 0.3
+  },
+  {
+   "a": 19.24,
    "b": 21.92,
-   "kind": "img",
-   "src": "img/after.jpg",
-   "mv": "right"
+   "kind": "film",
+   "src": "clips/s09.mp4",
+   "from": 0,
+   "seg": "clips/fleet.mp4",
+   "segfrom": 11.2
   },
   {
    "a": 21.92,
    "b": 23.78,
    "kind": "film",
-   "src": "clips/s09.mp4",
+   "src": "clips/s10.mp4",
    "from": 0,
    "seg": "clips/b29a.mp4",
    "segfrom": 12.6
@@ -619,7 +630,7 @@
    "a": 23.78,
    "b": 25.32,
    "kind": "film",
-   "src": "clips/s10.mp4",
+   "src": "clips/s11.mp4",
    "from": 0,
    "seg": "clips/b29b.mp4",
    "segfrom": 11.4
@@ -628,7 +639,7 @@
    "a": 25.32,
    "b": 29.18,
    "kind": "film",
-   "src": "clips/s11.mp4",
+   "src": "clips/s12.mp4",
    "from": 0,
    "seg": "clips/cloud.mp4",
    "segfrom": 4.5
@@ -637,7 +648,7 @@
    "a": 29.18,
    "b": 30.94,
    "kind": "film",
-   "src": "clips/s12.mp4",
+   "src": "clips/s13.mp4",
    "from": 0,
    "seg": "clips/burn.mp4",
    "segfrom": 7.0
@@ -646,9 +657,8 @@
    "a": 30.94,
    "b": 32.4,
    "kind": "img",
-   "src": "img/cloud.jpg",
-   "mv": "push",
-   "oy": 35
+   "src": "img/after.jpg",
+   "mv": "right"
   },
   {
    "a": 32.4,
@@ -661,11 +671,10 @@
   {
    "a": 34.8,
    "b": 36.48,
-   "kind": "film",
-   "src": "clips/s15.mp4",
-   "from": 0,
-   "seg": "clips/sea.mp4",
-   "segfrom": 7.0
+   "kind": "img",
+   "src": "img/cloud.jpg",
+   "mv": "push",
+   "oy": 35
   },
   {
    "a": 36.48,
@@ -732,6 +741,23 @@
     868,
     80,
     70
+   ]
+  },
+  {
+   "a": 5.2,
+   "b": 8.28,
+   "label": "Nevada",
+   "lx": 540,
+   "ly": 140,
+   "fs": 110,
+   "seed": 7,
+   "ringFrom": 0,
+   "arrow": "M 560 330 C 600 560, 600 820, 545 1060 M 545 1060 C 545 1034, 550 1018, 560 1000 M 545 1060 C 534 1038, 530 1022, 528 1002",
+   "ring": [
+    530,
+    1140,
+    190,
+    60
    ]
   },
   {

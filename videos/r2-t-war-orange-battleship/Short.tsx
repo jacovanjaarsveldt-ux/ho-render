@@ -57,6 +57,7 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
   if (mv === "left" || mv === "right" || mv === "up" || mv === "down") { scl = 1.1; const d = (t - 0.5) * 0.07 * 1080;
     if (mv === "left") tx = -d; if (mv === "right") tx = d; if (mv === "up") ty = -d; if (mv === "down") ty = d; }
   let rot = 0; if (mv === "spin") { scl = 1.32; rot = interpolate(t, [0, 1], [-14, 16]); }
+  if (mv === "tilt") { scl = 1.3; rot = interpolate(t, [0, 1], [0, -18]); }
   const ox = (s as any).ox ?? 50, oy = (s as any).oy ?? 47;
   return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
     <Img src={staticFile(s.src)} style={{ width: "100%", height: "100%", objectFit: "cover", transformOrigin: `${ox}% ${oy}%`, transform: `translate(${tx}px, ${ty}px) scale(${scl}) rotate(${rot}deg)` }} />
@@ -88,7 +89,7 @@ const Big: React.FC<{ t: string; dur: number }> = ({ t, dur }) => {
   const sp = spring({ frame: fr, fps: FPS, config: { damping: 12, stiffness: 220 } });
   const out = interpolate(fr, [dur - 6, dur], [1, 0], clamp);
   return <AbsoluteFill style={{ alignItems: "center", paddingTop: 320 }}>
-    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 112, lineHeight: 0.95, textAlign: "center", maxWidth: 860, color: "#fff", opacity: Math.min(1, fr / 3) * out, transform: `scale(${interpolate(sp, [0, 1], [1.5, 1])}) rotate(-2deg)`, WebkitTextStroke: "7px #15110C", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.5)" }}>{t}</div>
+    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 112, lineHeight: 0.95, textAlign: "center", maxWidth: 860, color: "#fff", opacity: Math.min(1, fr / 3) * out, transform: `scale(${interpolate(sp, [0, 1], [1.5, 1])}) rotate(-2deg)`, WebkitTextStroke: "6px #15110C", paintOrder: "stroke fill", textShadow: "0 6px 0 rgba(0,0,0,.6)", background: "rgba(8,6,4,.6)", padding: "10px 26px 14px", borderRadius: 12 }}>{t}</div>
   </AbsoluteFill>;
 };
 
@@ -145,7 +146,7 @@ const Captions: React.FC = () => {
   const g = groups.find((gr, i) => t >= gr[0].s - 0.08 && t < Math.min(groups[i + 1]?.[0].s ?? 1e9, gr[gr.length - 1].e + 0.5));
   if (!g) return null;
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 440 }}>
-    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 56, textAlign: "center", maxWidth: 800, lineHeight: 1.1 }}>
+    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 56, textAlign: "center", maxWidth: 860, lineHeight: 1.15, background: "rgba(8,6,4,.62)", padding: "8px 14px", borderRadius: 14 }}>
       {g.map((w, i) => { const on = t >= w.s - 0.03 && t < w.e + 0.05; return <span key={i} style={{ display: "inline-block", color: on ? "#111" : "#fff", WebkitTextStroke: on ? undefined : "5px #000", paintOrder: "stroke fill", textShadow: on ? undefined : "0 3px 0 #000, 0 0 12px rgba(0,0,0,.9)", margin: "0 6px", padding: "0 12px", borderRadius: 8, background: on ? "#FFD21F" : "transparent", boxShadow: on ? "0 5px 0 rgba(0,0,0,.55)" : undefined }}>{w.w}</span>; })}
     </div>
   </AbsoluteFill>;

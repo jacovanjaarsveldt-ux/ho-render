@@ -637,15 +637,6 @@
   },
   {
    "a": 2.66,
-   "b": 4.64,
-   "kind": "img",
-   "src": "img/aerial.jpg",
-   "mv": "push",
-   "ox": 55,
-   "oy": 55
-  },
-  {
-   "a": 4.64,
    "b": 5.88,
    "kind": "img",
    "src": "img/cockpit7.jpg",
@@ -703,7 +694,8 @@
    "b": 23.16,
    "kind": "img",
    "src": "img/dark.jpg",
-   "mv": "down"
+   "mv": "tilt",
+   "ox": 40
   },
   {
    "a": 23.16,
@@ -716,8 +708,8 @@
    "a": 25.5,
    "b": 29.6,
    "kind": "img",
-   "src": "img/belly.jpg",
-   "mv": "up"
+   "src": "img/side_full.jpg",
+   "mv": "right"
   },
   {
    "a": 29.6,
@@ -731,15 +723,19 @@
    "a": 32.64,
    "b": 35.1,
    "kind": "img",
-   "src": "img/repairs.jpg",
-   "mv": "push"
+   "src": "img/aerial.jpg",
+   "mv": "push",
+   "ox": 60,
+   "oy": 62
   },
   {
    "a": 35.1,
    "b": 39.1,
    "kind": "img",
-   "src": "img/ec97.jpg",
-   "mv": "pull"
+   "src": "img/chute.jpg",
+   "mv": "push",
+   "ox": 40,
+   "oy": 40
   },
   {
    "a": 39.1,
@@ -789,6 +785,11 @@
    "a": 34.06,
    "b": 35.46,
    "t": "RUN IT DRY"
+  },
+  {
+   "a": 38.12,
+   "b": 39.019999999999996,
+   "t": "PARACHUTE"
   }
  ],
  "hooks": [
@@ -871,10 +872,10 @@
    "bottom": "a wheat field"
   },
   {
-   "a": 35.300000000000004,
-   "b": 39.1,
-   "top": "Gary Foust",
-   "bottom": "still in the air"
+   "a": 32.84,
+   "b": 35.1,
+   "top": "From the air",
+   "bottom": "the field, Feb 1970"
   }
  ],
  "sfx": []
