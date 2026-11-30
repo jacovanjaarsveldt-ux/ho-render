@@ -52,11 +52,11 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
   const t = interpolate(fr, [0, f(s.b - s.a)], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
   // moves (critic lesson 30 Nov: no static hold): push in, pull out, pan up/down/left/right, always with a slow scale
   const mv = s.mv ?? "push";
-  const scl = mv === "pull" ? 1.10 - 0.07 * t : 1.03 + 0.07 * t;
+  const scl = mv === "pull" ? 1.10 - 0.07 * t : mv === "pushhard" ? 1.0 + 0.22 * t : 1.03 + 0.07 * t;
   const dx = mv === "left" ? 30 - 60 * t : mv === "right" ? -30 + 60 * t : 0;
   const dy = mv === "up" ? 40 - 80 * t : mv === "down" ? -40 + 80 * t : 0;
   return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
-    <Img src={staticFile(s.src)} style={{ width: "100%", height: "100%", objectFit: "cover", transformOrigin: "50% 47%", transform: `translate(${dx}px, ${dy}px) scale(${scl})` }} />
+    <Img src={staticFile(s.src)} style={{ width: "100%", height: "100%", objectFit: "cover", transformOrigin: mv === "pushhard" ? "52% 52%" : "50% 47%", transform: `translate(${dx}px, ${dy}px) scale(${scl})` }} />
   </AbsoluteFill>;
 };
 const Clip: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background: INK }}>
