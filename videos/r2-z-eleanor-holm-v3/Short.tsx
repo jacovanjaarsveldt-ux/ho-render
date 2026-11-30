@@ -32,9 +32,19 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
   let ty = 0;
   if (m) { scl = m[0] + (m[1] - m[0]) * t; tx = m[2] + (m[3] - m[2]) * t; ty = m[4] + (m[5] - m[4]) * t; }
   return <AbsoluteFill style={{ overflow: "hidden", background: C.ink }}>
-    {m ? <Img src={staticFile(s.src)} style={{ position: "absolute", left: "50%", top: "50%", width: m[6], height: m[7], marginLeft: -m[6] / 2, marginTop: -m[7] / 2, transform: `translate(${tx}px, ${ty}px) scale(${scl})` }} />
+    {m ? <div style={{ position: "absolute", left: "50%", top: "50%", width: m[6], height: m[7], marginLeft: -m[6] / 2, marginTop: -m[7] / 2, transform: `translate(${tx}px, ${ty}px) scale(${scl})` }}>
+        <Img src={staticFile(s.src)} style={{ width: "100%", height: "100%" }} />
+        {(s as any).ring && <RingOn r={(s as any).ring} w={m[6]} h={m[7]} />}
+      </div>
       : <Img src={staticFile(s.src)} style={{ width: "100%", height: "100%", objectFit: "cover", transformOrigin: s.o ?? "50% 50%", transform: `translate(${tx}px, ${ty}px) scale(${scl})` }} />}
   </AbsoluteFill>;
+};
+const RingOn: React.FC<{ r: number[]; w: number; h: number }> = ({ r, w, h }) => {
+  const fr = useCurrentFrame();
+  const k = interpolate(fr, [f(r[4]), f(r[4]) + 12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) });
+  return <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} style={{ position: "absolute", left: 0, top: 0, filter: "drop-shadow(0 4px 3px rgba(0,0,0,.55))" }}>
+    <ellipse cx={r[0]} cy={r[1]} rx={r[2]} ry={r[3]} transform={`rotate(-6 ${r[0]} ${r[1]})`} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - k} fill="none" stroke={C.gold} strokeWidth={12} strokeLinecap="round" />
+  </svg>;
 };
 const Clip: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background: C.ink }}>
   <OffthreadVideo src={staticFile(s.src)} muted playbackRate={s.rate ?? 1} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "contrast(1.05) saturate(1.06)" }} />
@@ -72,18 +82,19 @@ const Arrow: React.FC<{ d: string; tip: number[] }> = ({ d, tip }) => {
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ filter: "drop-shadow(0 4px 3px rgba(0,0,0,.55))" }}>
       <path d={d} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} {...st} />
       <path d={`M ${tip[0] + 58} ${tip[1] - 34} L ${tip[0]} ${tip[1]} L ${tip[0] + 30} ${tip[1] - 70}`} opacity={head} {...st} />
-      <ellipse cx={520} cy={1172} rx={275} ry={135} transform="rotate(-8 520 1172)" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - ring} {...st} strokeWidth={11} />
     </svg>
   </AbsoluteFill>;
 };
-const Tag: React.FC<{ t: string; pos: string }> = ({ t, pos }) => {
+const Tag: React.FC<{ t: string; pos: string; strike?: boolean; x?: number; y?: number }> = ({ t, pos, strike, x, y }) => {
   const fr = useCurrentFrame();
   const op = interpolate(fr, [0, 4], [0, 1], { extrapolateRight: "clamp" });
   const tr = pos === "tr";
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
+    {strike ? <div style={{ position: "absolute", left: x, top: y, fontFamily: "Archivo, Arial Black, sans-serif", fontWeight: 900, fontSize: 54, color: "#fff", background: C.gold, padding: "4px 18px", borderRadius: 8, transform: "rotate(-4deg)", boxShadow: "0 6px 14px rgba(0,0,0,.45)" }}>
+      {t}<div style={{ position: "absolute", left: -10, right: -10, top: "50%", height: 9, marginTop: -4, background: "#fff", transform: "rotate(-9deg)", boxShadow: "0 0 0 3px #15110C" }} /></div> :
     <div style={{ position: "absolute", ...(tr ? { top: 318, right: 120 } : { bottom: 560, left: 120 }), opacity: tr ? 1 : op,
       fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: tr ? 40 : 34, letterSpacing: "0.04em", color: "#fff",
-      background: tr ? C.gold : "rgba(21,17,12,.72)", padding: "6px 14px", borderRadius: 6 }}>{t}</div>
+      background: tr ? C.gold : "rgba(21,17,12,.72)", padding: "6px 14px", borderRadius: 6 }}>{t}</div>}
   </AbsoluteFill>;
 };
 const Captions: React.FC = () => {
@@ -97,7 +108,7 @@ const Captions: React.FC = () => {
   if (!g) return null;
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 430 }}>
     <div style={{ ...DISPLAY, fontSize: 58, textAlign: "center", maxWidth: 780, lineHeight: 1.1 }}>
-      {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? C.gold : "#fff", textShadow: "0 4px 0 #000, 0 0 16px rgba(0,0,0,.85)", marginRight: 16 }}>{w.w}</span>)}
+      {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? C.gold : "#fff", WebkitTextStroke: "4px #000", paintOrder: "stroke fill", textShadow: "0 4px 0 #000, 0 0 16px rgba(0,0,0,.85)", marginRight: 16 }}>{w.w}</span>)}
     </div>
   </AbsoluteFill>;
 };
@@ -111,7 +122,7 @@ const Reel: React.FC = () => {
       <AbsoluteFill style={{ pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 60%, rgba(8,6,2,.30) 100%)" }} />
       {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} c={x.c} dur={f(x.b) - f(x.a)} instant={x.a === 0} /></Sequence>)}
       <Captions />
-      {(tl.tags ?? []).map((x: any, i: number) => <Sequence key={`g${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Tag t={x.t} pos={x.pos} /></Sequence>)}
+      {(tl.tags ?? []).map((x: any, i: number) => <Sequence key={`g${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Tag t={x.t} pos={x.pos} strike={x.strike} x={x.x} y={x.y} /></Sequence>)}
       {tl.arrow && <Sequence from={f(tl.arrow.a)} durationInFrames={f(tl.arrow.b) - f(tl.arrow.a)}><Arrow d={tl.arrow.d} tip={tl.arrow.tip} /></Sequence>}
       {tl.label && <Sequence from={0} durationInFrames={tl.label.until ? f(tl.label.until) : 90}><Label t={tl.label.t} dx={tl.label.dx} dy={tl.label.dy} fs={tl.label.fs} until={tl.label.until} /></Sequence>}
     </Sequence>
