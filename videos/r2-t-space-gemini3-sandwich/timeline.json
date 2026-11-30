@@ -742,15 +742,15 @@
   {
    "a": 5.58,
    "b": 9.52,
-   "kind": "clip",
-   "src": "clips/s03.mp4"
+   "kind": "img",
+   "src": "img/mueller_sa6.jpg",
+   "mv": "push"
   },
   {
    "a": 9.52,
    "b": 13.08,
-   "kind": "img",
-   "src": "img/crew_in.jpg",
-   "mv": "push"
+   "kind": "clip",
+   "src": "clips/s04.mp4"
   },
   {
    "a": 13.08,
@@ -823,9 +823,16 @@
   },
   {
    "a": 41.52,
-   "b": 46.88,
+   "b": 43.32,
    "kind": "img",
    "src": "img/capitol_ne.jpg",
+   "mv": "push"
+  },
+  {
+   "a": 43.32,
+   "b": 46.88,
+   "kind": "img",
+   "src": "img/shipley.jpg",
    "mv": "push"
   },
   {
@@ -837,17 +844,24 @@
   },
   {
    "a": 49.14,
+   "b": 50.92,
+   "kind": "img",
+   "src": "img/quote_a.jpg",
+   "mv": "still"
+  },
+  {
+   "a": 50.92,
    "b": 52.52,
    "kind": "img",
    "src": "img/quote.jpg",
-   "mv": "push"
+   "mv": "still"
   }
  ],
  "text": [
   {
-   "a": 8.06,
-   "b": 9.52,
-   "t": "WORD FOR WORD"
+   "a": 7.26,
+   "b": 9.42,
+   "t": "ON THE RECORD"
   },
   {
    "a": 11.18,
@@ -881,7 +895,7 @@
   },
   {
    "a": 45.46,
-   "b": 46.88,
+   "b": 46.78,
    "t": "DISGUSTING"
   }
  ],
@@ -894,13 +908,13 @@
    "ly": 560,
    "fs": 80,
    "seed": 5,
-   "ringFrom": 2,
-   "arrow": "M 420 790 C 470 930, 560 1080, 680 1170 M 680 1170 C 672 1150, 664 1140, 652 1128 M 680 1170 C 662 1170, 650 1172, 634 1178",
+   "ringFrom": -30,
+   "arrow": "M 420 790 C 470 990, 560 1180, 690 1275 M 690 1275 C 686 1266, 682 1258, 679 1249 M 690 1275 C 684 1274, 672 1272, 662 1271",
    "ring": [
-    810,
-    1190,
-    120,
-    95
+    800,
+    1305,
+    105,
+    72
    ]
   },
   {
@@ -953,10 +967,16 @@
    "bottom": "April 1965"
   },
   {
+   "a": 5.68,
+   "b": 9.52,
+   "top": "Dr. George Mueller",
+   "bottom": "ran NASA's crewed flights"
+  },
+  {
    "a": 9.62,
    "b": 13.08,
-   "top": "Gus Grissom and John Young",
-   "bottom": "Gemini 3, 23 March 1965"
+   "top": "Gemini 3 lift-off",
+   "bottom": "23 March 1965"
   },
   {
    "a": 16.96,
@@ -993,16 +1013,23 @@
   {
    "a": 39.76,
    "b": 41.52,
-   "top": "With President Johnson",
-   "bottom": "the White House"
+   "top": "Grissom and Young",
+   "bottom": "Washington, after the flight"
   },
   {
    "a": 41.620000000000005,
-   "b": 46.88,
+   "b": 43.32,
    "top": "House of Representatives",
    "bottom": "April 1965",
-   "x": 700,
+   "x": 660,
    "y": 250
+  },
+  {
+   "a": 43.52,
+   "b": 46.88,
+   "top": "Quoted from the hearing record",
+   "bottom": "April 1965",
+   "y": 1080
   },
   {
    "a": 46.980000000000004,
@@ -1011,9 +1038,9 @@
    "bottom": "NASA spaceflight chief"
   },
   {
-   "a": 49.34,
+   "a": 49.32,
    "b": 52.52,
-   "top": "House budget hearing",
+   "top": "Quoted from the hearing record",
    "bottom": "April 1965",
    "y": 1220
   }
