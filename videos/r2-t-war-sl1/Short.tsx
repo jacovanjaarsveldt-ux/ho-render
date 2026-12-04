@@ -75,7 +75,7 @@ const Film: React.FC<{ s: Shot }> = ({ s }) => {
   const src = x.url.includes("archive.org") ? `${x.url}?t=${T0.toFixed(2)}/${(T0 + d).toFixed(2)}` : x.url;
   return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
     <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: x.o ?? "50% 50%" }}>
-      <OffthreadVideo src={src} muted startFrom={x.url.includes("archive.org") ? 0 : Math.round(T0 * FPS)} playbackRate={x.rate ?? 1} style={{ position: "absolute", left: -cx * k, top: -cy * k, width: x.w * k, height: x.h * k, maxWidth: "none", filter: x.filter ?? "contrast(1.1) brightness(1.03)" }} />
+      <OffthreadVideo src={src} muted delayRenderTimeoutInMilliseconds={150000} delayRenderRetries={2} startFrom={x.url.includes("archive.org") ? 0 : Math.round(T0 * FPS)} playbackRate={x.rate ?? 1} style={{ position: "absolute", left: -cx * k, top: -cy * k, width: x.w * k, height: x.h * k, maxWidth: "none", filter: x.filter ?? "contrast(1.1) brightness(1.03)" }} />
     </AbsoluteFill>
   </AbsoluteFill>;
 };
@@ -84,13 +84,13 @@ const Clip: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background
 </AbsoluteFill>;
 
 // heavy label: 1-3 words, Anton with a dark stroke, lands with a short spring, top zone (y >= 300)
-const Big: React.FC<{ t: string; dur: number; open?: boolean; y?: number }> = ({ t, dur, open, y }) => {
+const Big: React.FC<{ t: string; dur: number; open?: boolean; y?: number; fs?: number }> = ({ t, dur, open, y, fs }) => {
   const fr = useCurrentFrame();
   // open = the opening card (clean-opening rule 4 Dec): on screen from frame 0, no spring, no fade in
   const sp = open ? 1 : spring({ frame: fr, fps: FPS, config: { damping: 12, stiffness: 220 } });
   const out = interpolate(fr, [dur - 6, dur], [1, 0], clamp);
   return <AbsoluteFill style={{ alignItems: "center", paddingTop: y ?? 320 }}>
-    <div style={{ whiteSpace: "pre-line", fontFamily: ANTON, textTransform: "uppercase", fontSize: 112, lineHeight: 0.95, textAlign: "center", maxWidth: 860, color: "#fff", opacity: (open ? 1 : Math.min(1, fr / 3)) * out, transform: `scale(${interpolate(sp, [0, 1], [1.5, 1])}) rotate(-2deg)`, WebkitTextStroke: "7px #15110C", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.5)" }}>{t}</div>
+    <div style={{ whiteSpace: "pre-line", fontFamily: ANTON, textTransform: "uppercase", fontSize: fs ?? 112, lineHeight: 0.95, textAlign: "center", maxWidth: 960, color: "#fff", opacity: (open ? 1 : Math.min(1, fr / 3)) * out, transform: `scale(${interpolate(sp, [0, 1], [1.5, 1])}) rotate(-2deg)`, WebkitTextStroke: "7px #15110C", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.5)" }}>{t}</div>
   </AbsoluteFill>;
 };
 
@@ -177,7 +177,7 @@ const Reel: React.FC = () => <AbsoluteFill style={{ background: INK }}>
   {(tl.shots as Shot[]).map((s, i) => <Sequence key={i} from={f(s.a)} durationInFrames={f(s.b) - f(s.a)}>{s.kind === "film" ? <Film s={s} /> : s.kind === "clip" ? <Clip s={s} /> : <Still s={s} />}</Sequence>)}
   <AbsoluteFill style={{ pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 60%, rgba(8,6,2,.30) 100%)" }} />
   {(tl.tags as Tag[]).map((g, i) => <Sequence key={`g${i}`} from={f(g.a)} durationInFrames={f(g.b) - f(g.a)}><TagC g={g} /></Sequence>)}
-  {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} dur={f(x.b) - f(x.a)} open={!!x.open} y={x.y} /></Sequence>)}
+  {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} dur={f(x.b) - f(x.a)} open={!!x.open} y={x.y} fs={x.fs} /></Sequence>)}
   {(tl.hooks as Hook[]).map((h, i) => <Sequence key={`h${i}`} from={f(h.a)} durationInFrames={f(h.b) - f(h.a)}><HookArrow h={h} /></Sequence>)}
   {((tl.vf ?? []) as any[]).map((v, i) => <Sequence key={`v${i}`} from={f(v.a)} durationInFrames={f(v.b) - f(v.a)}><VF /></Sequence>)}
   <Captions />

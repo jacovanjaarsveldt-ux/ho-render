@@ -701,10 +701,27 @@
  "shots": [
   {
    "a": 0.0,
+   "b": 2.6,
+   "kind": "film",
+   "film": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/%22Nuclear_Power_Reactor_-_The_SL-1_Accident_Video-_Briefing_Film_Report%22_%281961%29.webm",
+    "w": 640,
+    "h": 480,
+    "T": 362.5,
+    "cx": 0.5,
+    "z": [
+     1.0,
+     1.25
+    ]
+   },
+   "src": ""
+  },
+  {
+   "a": 2.6,
    "b": 4.95,
    "kind": "img",
    "src": "img/f1.jpg",
-   "mv": "zoom2",
+   "mv": "zoom",
    "o": "40% 50%"
   },
   {
@@ -829,9 +846,10 @@
   {
    "a": 0.0,
    "b": 4.9,
-   "t": "4 MILLISECONDS",
+   "t": "REACTOR EXPLODED\nIN 4 MILLISECONDS",
    "open": true,
-   "y": 170
+   "y": 150,
+   "fs": 104
   },
   {
    "a": 38.08,
@@ -842,7 +860,7 @@
  "hooks": [],
  "tags": [
   {
-   "a": 3.2,
+   "a": 3.05,
    "b": 4.9,
    "top": "SL-1, Idaho",
    "bottom": "3 days after the blast",
@@ -908,7 +926,7 @@
    "a": 47.38,
    "b": 51.55,
    "top": "The wrecked SL-1 core",
-   "bottom": "",
+   "bottom": "after it was lifted out",
    "y": 1600
   }
  ],
