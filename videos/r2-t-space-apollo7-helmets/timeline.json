@@ -817,28 +817,46 @@
    "a": 15.6,
    "b": 18.6,
    "kind": "img",
-   "src": "img/schirra_window.jpg",
+   "src": "img/schirra_tag.jpg",
    "mv": "push",
-   "ox": 40,
-   "oy": 55
-  },
-  {
-   "a": 18.6,
-   "b": 21.0,
-   "kind": "img",
-   "src": "img/crew_all.jpg",
-   "mv": "pull",
    "ox": 50,
    "oy": 40
   },
   {
+   "a": 18.6,
+   "b": 19.8,
+   "kind": "img",
+   "src": "img/crew_eisele.jpg",
+   "mv": "push",
+   "ox": 50,
+   "oy": 35
+  },
+  {
+   "a": 19.8,
+   "b": 21.0,
+   "kind": "img",
+   "src": "img/crew_cunn.jpg",
+   "mv": "push",
+   "ox": 50,
+   "oy": 35
+  },
+  {
    "a": 21.0,
-   "b": 25.6,
+   "b": 23.8,
    "kind": "img",
    "src": "img/tv.jpg",
    "mv": "push",
    "ox": 50,
    "oy": 50
+  },
+  {
+   "a": 23.8,
+   "b": 25.6,
+   "kind": "img",
+   "src": "img/schirra_close.jpg",
+   "mv": "push",
+   "ox": 50,
+   "oy": 40
   },
   {
    "a": 25.6,
@@ -853,7 +871,7 @@
    "a": 28.0,
    "b": 30.8,
    "kind": "img",
-   "src": "img/mcc_mid.jpg",
+   "src": "img/walkout.jpg",
    "mv": "push",
    "ox": 50,
    "oy": 40
@@ -907,10 +925,10 @@
    "a": 44.4,
    "b": 47.1,
    "kind": "img",
-   "src": "img/schirra_beard.jpg",
+   "src": "img/schirra_window.jpg",
    "mv": "push",
-   "ox": 50,
-   "oy": 50
+   "ox": 40,
+   "oy": 55
   },
   {
    "a": 47.1,
@@ -927,8 +945,8 @@
    "kind": "img",
    "src": "img/egress.jpg",
    "mv": "push",
-   "ox": 25,
-   "oy": 25
+   "ox": 60,
+   "oy": 20
   }
  ],
  "text": [
@@ -1002,18 +1020,18 @@
    "a": 50.9,
    "b": 53.83,
    "label": "NO HELMET",
-   "lx": 640,
+   "lx": 600,
    "ly": 760,
    "fs": 96,
    "seed": 13,
    "ringFrom": 0,
    "fadeOut": false,
-   "arrow": "M 560 760 C 480 660, 400 560, 320 470 M 320 470 C 342 480, 354 488, 366 502 M 320 470 C 330 492, 334 506, 334 524",
+   "arrow": "M 600 760 C 640 660, 670 580, 690 510 M 690 510 C 692 534, 690 548, 684 566 M 690 510 C 676 530, 668 542, 662 560",
    "ring": [
-    230,
-    290,
-    140,
-    160
+    690,
+    330,
+    150,
+    165
    ]
   }
  ],
@@ -1055,16 +1073,34 @@
    "bottom": "day 9"
   },
   {
+   "a": 28.2,
+   "b": 30.7,
+   "top": "Launch day",
+   "bottom": "helmets on"
+  },
+  {
    "a": 31.0,
    "b": 32.9,
    "top": "Walt Cunningham",
    "bottom": "day 9"
   },
   {
+   "a": 35.3,
+   "b": 37.7,
+   "top": "Schirra",
+   "bottom": "before launch"
+  },
+  {
    "a": 38.4,
    "b": 40.8,
    "top": "Deke Slayton",
    "bottom": "ran the astronauts"
+  },
+  {
+   "a": 44.6,
+   "b": 47.0,
+   "top": "Wally Schirra",
+   "bottom": "day 10"
   },
   {
    "a": 47.2,
