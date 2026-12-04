@@ -725,8 +725,8 @@
    "kind": "img",
    "src": "img/cabin.jpg",
    "mv": "push",
-   "ox": 40,
-   "oy": 35
+   "ox": 65,
+   "oy": 42
   },
   {
    "a": 2.35,
@@ -756,18 +756,15 @@
    "a": 12.25,
    "b": 15.75,
    "kind": "img",
-   "src": "img/cabin_r.jpg",
-   "mv": "push",
-   "ox": 40,
-   "oy": 40
+   "src": "img/cabin2.jpg",
+   "mv": "push"
   },
   {
    "a": 15.75,
    "b": 18.6,
    "kind": "img",
-   "src": "img/crew3.jpg",
-   "mv": "pull",
-   "oy": 35
+   "src": "img/crew.jpg",
+   "mv": "left"
   },
   {
    "a": 18.6,
@@ -802,7 +799,7 @@
    "src": "img/napkin.jpg",
    "mv": "push",
    "ox": 50,
-   "oy": 45
+   "oy": 60
   },
   {
    "a": 31.6,
@@ -842,7 +839,7 @@
    "a": 40.65,
    "b": 43.6,
    "kind": "img",
-   "src": "img/cabin2.jpg",
+   "src": "img/csm2.jpg",
    "mv": "push"
   },
   {
@@ -903,17 +900,17 @@
    "a": 0.0,
    "b": 2.35,
    "label": "Who did it?",
-   "lx": 560,
+   "lx": 480,
    "ly": 170,
    "fs": 96,
    "seed": 5,
    "ringFrom": -30,
-   "arrow": "M 620 330 C 700 450, 770 580, 810 740 M 810 740 C 796 718, 788 704, 780 686 M 810 740 C 812 716, 816 702, 824 684",
+   "arrow": "M 540 330 C 600 420, 650 500, 690 590 M 690 590 C 676 570, 668 556, 660 540 M 690 590 C 692 566, 696 552, 704 536",
    "ring": [
-    0,
-    0,
-    0,
-    0
+    870,
+    800,
+    190,
+    220
    ]
   },
   {
@@ -961,10 +958,10 @@
    "fadeOut": false,
    "arrow": "",
    "ring": [
-    567,
-    880,
-    470,
-    62
+    560,
+    1180,
+    495,
+    66
    ]
   },
   {
@@ -1046,9 +1043,9 @@
    "fadeOut": false,
    "arrow": "",
    "ring": [
-    540,
+    615,
     700,
-    500,
+    450,
     62
    ]
   }
@@ -1083,6 +1080,12 @@
    "b": 15.7,
    "top": "Inside the cabin",
    "bottom": "NASA TV, 1969"
+  },
+  {
+   "a": 15.9,
+   "b": 18.5,
+   "top": "Cernan, Stafford",
+   "bottom": "Apollo 10 crew"
   },
   {
    "a": 21.6,
