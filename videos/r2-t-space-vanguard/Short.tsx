@@ -137,6 +137,8 @@ const Captions: React.FC = () => {
   if (cur.length) groups.push(cur);
   const g = groups.find((gr, i) => t >= gr[0].s - 0.08 && t < Math.min(groups[i + 1]?.[0].s ?? 1e9, gr[gr.length - 1].e + 0.5));
   if (!g) return null;
+  const sh = (tl.shots as Shot[]).find((x) => t >= x.a && t < x.b);
+  if (sh && g[0].s < sh.a - 0.1) return null;  // critic: no caption carried over a cut
   const up = ((tl.capup ?? []) as any[]).some((c) => t >= c.a && t < c.b);
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: up ? 1340 : 440 }}>
     <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 66, textAlign: "center", maxWidth: 880, lineHeight: 1.1 }}>
