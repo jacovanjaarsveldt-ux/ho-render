@@ -66,12 +66,12 @@ const Clip: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background
 </AbsoluteFill>;
 
 // heavy label: 1-3 words, Anton with a dark stroke, lands with a short spring, top zone (y >= 300)
-const Big: React.FC<{ t: string; dur: number; open?: boolean }> = ({ t, dur, open }) => {
+const Big: React.FC<{ t: string; dur: number; open?: boolean; y?: number }> = ({ t, dur, open, y }) => {
   const fr = useCurrentFrame();
   // open = the opening card (clean-opening rule 4 Dec): on screen from frame 0, no spring, no fade in
   const sp = open ? 1 : spring({ frame: fr, fps: FPS, config: { damping: 12, stiffness: 220 } });
   const out = interpolate(fr, [dur - 6, dur], [1, 0], clamp);
-  return <AbsoluteFill style={{ alignItems: "center", paddingTop: 320 }}>
+  return <AbsoluteFill style={{ alignItems: "center", paddingTop: y ?? 320 }}>
     <div style={{ whiteSpace: "pre-line", fontFamily: ANTON, textTransform: "uppercase", fontSize: 112, lineHeight: 0.95, textAlign: "center", maxWidth: 860, color: "#fff", opacity: (open ? 1 : Math.min(1, fr / 3)) * out, transform: `scale(${interpolate(sp, [0, 1], [1.5, 1])}) rotate(-2deg)`, WebkitTextStroke: "7px #15110C", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.5)" }}>{t}</div>
   </AbsoluteFill>;
 };
@@ -157,7 +157,7 @@ const Reel: React.FC = () => <AbsoluteFill style={{ background: INK }}>
   {(tl.shots as Shot[]).map((s, i) => <Sequence key={i} from={f(s.a)} durationInFrames={f(s.b) - f(s.a)}>{s.kind === "clip" ? <Clip s={s} /> : <Still s={s} />}</Sequence>)}
   <AbsoluteFill style={{ pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 60%, rgba(8,6,2,.30) 100%)" }} />
   {(tl.tags as Tag[]).map((g, i) => <Sequence key={`g${i}`} from={f(g.a)} durationInFrames={f(g.b) - f(g.a)}><TagC g={g} /></Sequence>)}
-  {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} dur={f(x.b) - f(x.a)} open={!!x.open} /></Sequence>)}
+  {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} dur={f(x.b) - f(x.a)} open={!!x.open} y={x.y} /></Sequence>)}
   {(tl.hooks as Hook[]).map((h, i) => <Sequence key={`h${i}`} from={f(h.a)} durationInFrames={f(h.b) - f(h.a)}><HookArrow h={h} /></Sequence>)}
   {((tl.vf ?? []) as any[]).map((v, i) => <Sequence key={`v${i}`} from={f(v.a)} durationInFrames={f(v.b) - f(v.a)}><VF /></Sequence>)}
   <Captions />
