@@ -744,9 +744,16 @@
   },
   {
    "a": 19.15,
-   "b": 24.3,
+   "b": 21.59,
    "kind": "img",
    "src": "img/elea.jpg",
+   "mv": "push"
+  },
+  {
+   "a": 21.59,
+   "b": 24.3,
+   "kind": "img",
+   "src": "img/mrs.jpg",
    "mv": "push"
   },
   {
@@ -774,7 +781,7 @@
    "a": 40.01,
    "b": 43.13,
    "kind": "img",
-   "src": "img/chi.jpg",
+   "src": "img/aud.jpg",
    "mv": "right"
   },
   {
@@ -809,12 +816,6 @@
    "fs": 150
   },
   {
-   "a": 26.94,
-   "b": 30.08,
-   "t": "NAIL\nPOLISH?",
-   "y": 1000
-  },
-  {
    "a": 52.48,
    "b": 54.78,
    "t": "BEHIND\nMY BACK",
@@ -847,16 +848,23 @@
   },
   {
    "a": 19.349999999999998,
-   "b": 24.25,
+   "b": 21.54,
    "top": "With Eleanor Roosevelt",
    "bottom": "Washington, Sept 1942",
    "y": 1600
   },
   {
+   "a": 21.79,
+   "b": 24.25,
+   "top": "Eleanor Roosevelt",
+   "bottom": "First Lady",
+   "y": 1600
+  },
+  {
    "a": 40.21,
    "b": 43.080000000000005,
-   "top": "Chicago",
-   "bottom": "old postcard",
+   "top": "An audience",
+   "bottom": "Washington, Sept 1942",
    "y": 1600
   },
   {
