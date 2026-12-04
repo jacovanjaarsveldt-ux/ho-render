@@ -703,61 +703,66 @@
    "a": 0.0,
    "b": 4.35,
    "kind": "clip",
-   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=454.6/459.03",
+   "src": "clips/ca9c4cd25.mp4",
    "pos": "72.5% 50%",
    "z0": 1.0,
    "z1": 1.1,
    "rate": 0.88,
    "o": "50% 50%",
-   "filter": "contrast(1.10) saturate(1.08)"
+   "filter": "contrast(1.10) saturate(1.08)",
+   "url": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=454.6/459.03"
   },
   {
    "a": 4.35,
    "b": 7.19,
    "kind": "clip",
-   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=419.8/423.24",
+   "src": "clips/c32d4aae4.mp4",
    "pos": "32.7% 50%",
    "z0": 1.0,
    "z1": 1.08,
    "rate": 1.0,
    "o": "50% 50%",
-   "filter": "contrast(1.10) saturate(1.08)"
+   "filter": "contrast(1.10) saturate(1.08)",
+   "url": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=419.8/423.24"
   },
   {
    "a": 7.19,
    "b": 9.23,
    "kind": "clip",
-   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=509.0/511.64",
+   "src": "clips/ce22b00af.mp4",
    "pos": "41.4% 50%",
    "z0": 1.0,
    "z1": 1.08,
    "rate": 1.0,
    "o": "50% 50%",
-   "filter": "contrast(1.10) saturate(1.08)"
+   "filter": "contrast(1.10) saturate(1.08)",
+   "url": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=509.0/511.64"
   },
   {
    "a": 9.23,
    "b": 11.95,
    "kind": "clip",
-   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=470.6/473.92",
+   "src": "clips/c8bcff081.mp4",
    "pos": "41.4% 50%",
    "z0": 1.0,
    "z1": 1.06,
    "rate": 1.0,
    "o": "50% 50%",
-   "filter": "contrast(1.10) saturate(1.08)"
+   "filter": "contrast(1.10) saturate(1.08)",
+   "url": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=470.6/473.92"
   },
   {
    "a": 11.95,
    "b": 13.79,
    "kind": "clip",
-   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=474.0/476.44",
+   "src": "clips/c0a8d13a5.mp4",
    "pos": "58.6% 50%",
    "z0": 1.0,
    "z1": 1.06,
    "rate": 1.0,
    "o": "50% 50%",
-   "filter": "contrast(1.10) saturate(1.08)"
+   "filter": "contrast(1.10) saturate(1.08)",
+   "url": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=474.0/476.44"
   },
   {
    "a": 13.79,
@@ -785,25 +790,27 @@
    "a": 25.14,
    "b": 29.09,
    "kind": "clip",
-   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=867.0/871.55",
+   "src": "clips/c0db6c762.mp4",
    "pos": "50.0% 50%",
    "z0": 1.0,
    "z1": 1.08,
    "rate": 1.0,
    "o": "50% 50%",
-   "filter": "contrast(1.10) saturate(1.08)"
+   "filter": "contrast(1.10) saturate(1.08)",
+   "url": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=867.0/871.55"
   },
   {
    "a": 29.09,
    "b": 31.41,
    "kind": "clip",
-   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=461.6/464.17",
+   "src": "clips/c2f28c2bf.mp4",
    "pos": "41.4% 50%",
    "z0": 1.0,
    "z1": 1.06,
    "rate": 0.85,
    "o": "50% 50%",
-   "filter": "contrast(1.10) saturate(1.08)"
+   "filter": "contrast(1.10) saturate(1.08)",
+   "url": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=461.6/464.17"
   },
   {
    "a": 31.41,
