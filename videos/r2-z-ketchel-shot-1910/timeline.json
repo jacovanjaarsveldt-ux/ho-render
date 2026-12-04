@@ -954,6 +954,7 @@
    "kind": "clip",
    "src": "clips/s13.mp4",
    "rate": 0.67,
+   "zs": 1.12,
    "from": 1.9,
    "b": 45.37
   }
@@ -987,13 +988,15 @@
    "a": 24.32,
    "b": 27.96,
    "t": "New York Times, 16 Oct 1910",
-   "pos": "bl"
+   "pos": "bl",
+   "y": 1180
   },
   {
    "a": 27.96,
    "b": 33.31,
    "t": "New York Times, 17 Oct 1910",
-   "pos": "bl"
+   "pos": "bl",
+   "y": 1180
   },
   {
    "a": 37.93,
