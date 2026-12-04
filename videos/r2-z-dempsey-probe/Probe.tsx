@@ -8,7 +8,9 @@ const Tile: React.FC<{ t: number; x: number; y: number; w: number; h: number; cr
   const FW = src === "mpg" ? 704 : 640, FH = src === "mpg" ? 528 : 480;
   const k = crop ? h / FH : w / FW; const vw = FW * k, vh = FH * k;
   const left = crop ? -Math.max(0, Math.min(vw - w, (cx ?? 0.5) * vw - w / 2)) : 0;
-  const v = src === "mpg"
+  const v = src === "mp4w"
+    ? <OffthreadVideo src={`${B}.mp4`} muted startFrom={Math.max(0, Math.round(t * 30) - 15)} delayRenderTimeoutInMilliseconds={1200000} style={{ position: "absolute", left, top: 0, width: vw, height: vh, maxWidth: "none" }} />
+    : src === "mpg"
     ? <OffthreadVideo src={`${B}.mpg`} muted startFrom={Math.max(0, Math.round(t * 30) - 15)} delayRenderTimeoutInMilliseconds={1200000} style={{ position: "absolute", left, top: 0, width: vw, height: vh, maxWidth: "none" }} />
     : <OffthreadVideo src={`${B}.mp4?t=${(t - 0.5).toFixed(2)}/${(t + 1).toFixed(2)}`} muted delayRenderTimeoutInMilliseconds={300000} style={{ position: "absolute", left, top: 0, width: vw, height: vh, maxWidth: "none" }} />;
   return <div style={{ position: "absolute", left: x, top: y, width: w, height: h, overflow: "hidden", background: "#000" }}>
@@ -24,5 +26,6 @@ const Page: React.FC<{ p: any; src: string }> = ({ p, src }) => {
 const mk = (key: string, src: string): React.FC => () => <AbsoluteFill>{(TL as any)[key].map((p: any, i: number) => <Sequence key={i} from={i * 30} durationInFrames={30}><Page p={p} src={src} /></Sequence>)}</AbsoluteFill>;
 registerRoot(() => <>
   <Composition id="ProbeMp4" component={mk("mp4", "mp4")} durationInFrames={30 * (TL as any).mp4.length} fps={30} width={1080} height={1920} />
+  <Composition id="ProbeW" component={mk("w", "mp4w")} durationInFrames={30 * (TL as any).w.length} fps={30} width={1080} height={1920} />
   <Composition id="ProbeMpg" component={mk("mpg", "mpg")} durationInFrames={30 * (TL as any).mpg.length} fps={30} width={1080} height={1920} />
 </>);
