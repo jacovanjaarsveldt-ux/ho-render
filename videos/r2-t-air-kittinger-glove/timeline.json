@@ -697,7 +697,8 @@
    "b": 8.37,
    "kind": "film",
    "film": {
-    "url": "https://archive.org/download/342USAF33041HighAltitudeBaloon/342_USAF_33041_HighAltitudeBaloon.mp4",
+    "url": "clips/k110.mp4",
+    "src": "https://archive.org/download/342USAF33041HighAltitudeBaloon/342_USAF_33041_HighAltitudeBaloon.mp4",
     "w": 640,
     "h": 480,
     "T": 110.0,
@@ -731,7 +732,8 @@
    "b": 20.99,
    "kind": "film",
    "film": {
-    "url": "https://archive.org/download/342USAF33041HighAltitudeBaloon/342_USAF_33041_HighAltitudeBaloon.mp4",
+    "url": "clips/k1071.mp4",
+    "src": "https://archive.org/download/342USAF33041HighAltitudeBaloon/342_USAF_33041_HighAltitudeBaloon.mp4",
     "w": 640,
     "h": 480,
     "T": 1071.0,
@@ -757,7 +759,8 @@
    "b": 31.11,
    "kind": "film",
    "film": {
-    "url": "https://archive.org/download/342USAF33041HighAltitudeBaloon/342_USAF_33041_HighAltitudeBaloon.mp4",
+    "url": "clips/k1129.5.mp4",
+    "src": "https://archive.org/download/342USAF33041HighAltitudeBaloon/342_USAF_33041_HighAltitudeBaloon.mp4",
     "w": 640,
     "h": 480,
     "T": 1129.5,
@@ -776,7 +779,8 @@
    "b": 36.49,
    "kind": "film",
    "film": {
-    "url": "https://archive.org/download/342USAF33041HighAltitudeBaloon/342_USAF_33041_HighAltitudeBaloon.mp4",
+    "url": "clips/k1253.85.mp4",
+    "src": "https://archive.org/download/342USAF33041HighAltitudeBaloon/342_USAF_33041_HighAltitudeBaloon.mp4",
     "w": 640,
     "h": 480,
     "T": 1253.85,
@@ -795,7 +799,8 @@
    "b": 42.1,
    "kind": "film",
    "film": {
-    "url": "https://archive.org/download/342USAF33041HighAltitudeBaloon/342_USAF_33041_HighAltitudeBaloon.mp4",
+    "url": "clips/k1972.mp4",
+    "src": "https://archive.org/download/342USAF33041HighAltitudeBaloon/342_USAF_33041_HighAltitudeBaloon.mp4",
     "w": 640,
     "h": 480,
     "T": 1972.0,

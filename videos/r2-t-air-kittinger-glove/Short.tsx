@@ -72,10 +72,11 @@ const Film: React.FC<{ s: Shot }> = ({ s }) => {
   const cy = Math.max(0, Math.min(x.h - ch, (x.cy ?? 0.5) * x.h - ch / 2));
   const z = x.z ? x.z[0] + (x.z[1] - x.z[0]) * t : 1.0 + 0.06 * t;
   const T0 = x.T as number, d = (s.b - s.a) * (x.rate ?? 1) + 1.5;
-  const src = x.url.includes("archive.org") ? `${x.url}?t=${T0.toFixed(2)}/${(T0 + d).toFixed(2)}` : x.url;
+  const local = !x.url.startsWith("http");  // Wed 9 Dec: archive.org clip pre-cut server-side, downloaded as is into public/clips
+  const src = local ? staticFile(x.url) : x.url.includes("archive.org") ? `${x.url}?t=${T0.toFixed(2)}/${(T0 + d).toFixed(2)}` : x.url;
   return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
     <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: x.o ?? "50% 50%" }}>
-      <OffthreadVideo src={src} muted delayRenderTimeoutInMilliseconds={150000} delayRenderRetries={2} startFrom={x.url.includes("archive.org") ? 0 : Math.round(T0 * FPS)} playbackRate={x.rate ?? 1} style={{ position: "absolute", left: -cx * k, top: -cy * k, width: x.w * k, height: x.h * k, maxWidth: "none", filter: x.filter ?? "contrast(1.1) brightness(1.03)" }} />
+      <OffthreadVideo src={src} muted delayRenderTimeoutInMilliseconds={150000} delayRenderRetries={2} startFrom={local || x.url.includes("archive.org") ? 0 : Math.round(T0 * FPS)} playbackRate={x.rate ?? 1} style={{ position: "absolute", left: -cx * k, top: -cy * k, width: x.w * k, height: x.h * k, maxWidth: "none", filter: x.filter ?? "contrast(1.1) brightness(1.03)" }} />
     </AbsoluteFill>
   </AbsoluteFill>;
 };
