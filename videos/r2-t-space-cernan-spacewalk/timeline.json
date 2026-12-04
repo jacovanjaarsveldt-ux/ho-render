@@ -725,8 +725,15 @@
   {
    "a": 17.24,
    "b": 20.06,
-   "top": "Training",
-   "bottom": "",
+   "top": "Cernan in training",
+   "bottom": "zero-gravity flight, 1966",
+   "y": 1600
+  },
+  {
+   "a": 20.31,
+   "b": 24.22,
+   "top": "Cernan in training",
+   "bottom": "zero-gravity flight, 1966",
    "y": 1600
   },
   {
