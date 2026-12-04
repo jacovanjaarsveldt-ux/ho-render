@@ -634,15 +634,15 @@
    "b": 4.94,
    "kind": "img",
    "src": "img/f1.jpg",
-   "mv": "zoom",
-   "o": "42% 52%"
+   "mv": "zoom2",
+   "o": "42% 55%"
   },
   {
    "a": 4.94,
    "b": 9.15,
    "kind": "img",
-   "src": "img/ariz.jpg",
-   "mv": "push"
+   "src": "img/van.jpg",
+   "mv": "left"
   },
   {
    "a": 9.15,
@@ -662,8 +662,8 @@
    "a": 21.1,
    "b": 26.97,
    "kind": "img",
-   "src": "img/van.jpg",
-   "mv": "left"
+   "src": "img/ariz.jpg",
+   "mv": "push"
   },
   {
    "a": 26.97,
@@ -698,7 +698,8 @@
    "b": 48.54,
    "kind": "img",
    "src": "img/plot.jpg",
-   "mv": "down"
+   "mv": "zoom",
+   "o": "52% 38%"
   }
  ],
  "text": [
@@ -737,10 +738,17 @@
    "y": 1600
   },
   {
+   "a": 5.140000000000001,
+   "b": 9.1,
+   "top": "A radar truck like theirs",
+   "bottom": "SCR-270 radar truck, 1940s",
+   "y": 1600
+  },
+  {
    "a": 21.3,
    "b": 26.919999999999998,
-   "top": "A radar truck like theirs",
-   "bottom": "Lockard and Elliott, Opana",
+   "top": "Hours later",
+   "bottom": "USS Arizona",
    "y": 1600
   },
   {
@@ -753,7 +761,7 @@
   {
    "a": 33.620000000000005,
    "b": 36.89,
-   "top": "Hickam Field",
+   "top": "B-17s at Hickam Field",
    "bottom": "7 December 1941",
    "y": 1600
   },
