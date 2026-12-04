@@ -1142,7 +1142,8 @@
   "dx": 0,
   "dy": 0,
   "fs": 70,
-  "until": 3.8
+  "until": 3.8,
+  "top": 1300
  },
  "popup": null,
  "stillScale": 0.5,
