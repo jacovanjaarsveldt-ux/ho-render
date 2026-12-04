@@ -1,899 +1,943 @@
 {
-"end": 52.0,
-"vo": "mix.wav",
-"words": [],
-"shots": [
-{
-"a": 0.0,
-"b": 1.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=455/457",
-"pos": "25% 50%",
-"fit": "cover",
-"filter": "none"
-},
-{
-"a": 1.0,
-"b": 2.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=455/457",
-"pos": "50% 50%",
-"fit": "cover",
-"filter": "none"
-},
-{
-"a": 2.0,
-"b": 3.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=455/457",
-"pos": "75% 50%",
-"fit": "cover",
-"filter": "none"
-},
-{
-"a": 3.0,
-"b": 4.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=456.5/458.5",
-"pos": "25% 50%",
-"fit": "cover",
-"filter": "none"
-},
-{
-"a": 4.0,
-"b": 5.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=456.5/458.5",
-"pos": "50% 50%",
-"fit": "cover",
-"filter": "none"
-},
-{
-"a": 5.0,
-"b": 6.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=456.5/458.5",
-"pos": "75% 50%",
-"fit": "cover",
-"filter": "none"
-},
-{
-"a": 6.0,
-"b": 7.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=458/460",
-"pos": "25% 50%",
-"fit": "cover",
-"filter": "none"
-},
-{
-"a": 7.0,
-"b": 8.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=458/460",
-"pos": "50% 50%",
-"fit": "cover",
-"filter": "none"
-},
-{
-"a": 8.0,
-"b": 9.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=458/460",
-"pos": "75% 50%",
-"fit": "cover",
-"filter": "none"
-},
-{
-"a": 9.0,
-"b": 10.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=459.5/461.5",
-"pos": "25% 50%",
-"fit": "cover",
-"filter": "none"
-},
-{
-"a": 10.0,
-"b": 11.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=459.5/461.5",
-"pos": "50% 50%",
-"fit": "cover",
-"filter": "none"
-},
-{
-"a": 11.0,
-"b": 12.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=459.5/461.5",
-"pos": "75% 50%",
-"fit": "cover",
-"filter": "none"
-},
-{
-"a": 12.0,
-"b": 13.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=420/422",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 13.0,
-"b": 14.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=422/424",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 14.0,
-"b": 15.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=453/455",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 15.0,
-"b": 16.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=455/457",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 16.0,
-"b": 17.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=457/459",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 17.0,
-"b": 18.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=459/461",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 18.0,
-"b": 19.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=461/463",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 19.0,
-"b": 20.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=462.5/464.5",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 20.0,
-"b": 21.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=464/466",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 21.0,
-"b": 22.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=470/472",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 22.0,
-"b": 23.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=472/474",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 23.0,
-"b": 24.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=474/476",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 24.0,
-"b": 25.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=510/512",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 25.0,
-"b": 26.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=645/647",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 26.0,
-"b": 27.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=690/692",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 27.0,
-"b": 28.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=750/752",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 28.0,
-"b": 29.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=868/870",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 29.0,
-"b": 30.0,
-"kind": "clip",
-"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=870/872",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 30.0,
-"b": 31.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=0/2",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 31.0,
-"b": 32.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=3/5",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 32.0,
-"b": 33.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=6/8",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 33.0,
-"b": 34.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=9/11",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 34.0,
-"b": 35.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=12/14",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 35.0,
-"b": 36.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=15/17",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 36.0,
-"b": 37.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=18/20",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 37.0,
-"b": 38.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=21/23",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 38.0,
-"b": 39.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=24/26",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 39.0,
-"b": 40.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=27/29",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 40.0,
-"b": 41.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=30/32",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 41.0,
-"b": 42.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=33/35",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 42.0,
-"b": 43.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=36/38",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 43.0,
-"b": 44.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=39/41",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 44.0,
-"b": 45.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=42/44",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 45.0,
-"b": 46.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=45/47",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 46.0,
-"b": 47.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=48/50",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 47.0,
-"b": 48.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=51/53",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 48.0,
-"b": 49.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=54/56",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 49.0,
-"b": 50.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=57/59",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 50.0,
-"b": 51.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=60/62",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-},
-{
-"a": 51.0,
-"b": 52.0,
-"kind": "clip",
-"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=63/65",
-"pos": "50% 50%",
-"fit": "contain",
-"filter": "none"
-}
-],
-"text": [],
-"hooks": [],
-"tags": [
-{
-"a": 0.0,
-"b": 1.0,
-"top": "DT",
-"bottom": "455s 25% 50% cover",
-"y": 60,
-"spd": 99
-},
-{
-"a": 1.0,
-"b": 2.0,
-"top": "DT",
-"bottom": "455s 50% 50% cover",
-"y": 60,
-"spd": 99
-},
-{
-"a": 2.0,
-"b": 3.0,
-"top": "DT",
-"bottom": "455s 75% 50% cover",
-"y": 60,
-"spd": 99
-},
-{
-"a": 3.0,
-"b": 4.0,
-"top": "DT",
-"bottom": "456.5s 25% 50% cover",
-"y": 60,
-"spd": 99
-},
-{
-"a": 4.0,
-"b": 5.0,
-"top": "DT",
-"bottom": "456.5s 50% 50% cover",
-"y": 60,
-"spd": 99
-},
-{
-"a": 5.0,
-"b": 6.0,
-"top": "DT",
-"bottom": "456.5s 75% 50% cover",
-"y": 60,
-"spd": 99
-},
-{
-"a": 6.0,
-"b": 7.0,
-"top": "DT",
-"bottom": "458s 25% 50% cover",
-"y": 60,
-"spd": 99
-},
-{
-"a": 7.0,
-"b": 8.0,
-"top": "DT",
-"bottom": "458s 50% 50% cover",
-"y": 60,
-"spd": 99
-},
-{
-"a": 8.0,
-"b": 9.0,
-"top": "DT",
-"bottom": "458s 75% 50% cover",
-"y": 60,
-"spd": 99
-},
-{
-"a": 9.0,
-"b": 10.0,
-"top": "DT",
-"bottom": "459.5s 25% 50% cover",
-"y": 60,
-"spd": 99
-},
-{
-"a": 10.0,
-"b": 11.0,
-"top": "DT",
-"bottom": "459.5s 50% 50% cover",
-"y": 60,
-"spd": 99
-},
-{
-"a": 11.0,
-"b": 12.0,
-"top": "DT",
-"bottom": "459.5s 75% 50% cover",
-"y": 60,
-"spd": 99
-},
-{
-"a": 12.0,
-"b": 13.0,
-"top": "DT",
-"bottom": "420s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 13.0,
-"b": 14.0,
-"top": "DT",
-"bottom": "422s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 14.0,
-"b": 15.0,
-"top": "DT",
-"bottom": "453s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 15.0,
-"b": 16.0,
-"top": "DT",
-"bottom": "455s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 16.0,
-"b": 17.0,
-"top": "DT",
-"bottom": "457s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 17.0,
-"b": 18.0,
-"top": "DT",
-"bottom": "459s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 18.0,
-"b": 19.0,
-"top": "DT",
-"bottom": "461s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 19.0,
-"b": 20.0,
-"top": "DT",
-"bottom": "462.5s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 20.0,
-"b": 21.0,
-"top": "DT",
-"bottom": "464s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 21.0,
-"b": 22.0,
-"top": "DT",
-"bottom": "470s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 22.0,
-"b": 23.0,
-"top": "DT",
-"bottom": "472s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 23.0,
-"b": 24.0,
-"top": "DT",
-"bottom": "474s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 24.0,
-"b": 25.0,
-"top": "DT",
-"bottom": "510s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 25.0,
-"b": 26.0,
-"top": "DT",
-"bottom": "645s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 26.0,
-"b": 27.0,
-"top": "DT",
-"bottom": "690s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 27.0,
-"b": 28.0,
-"top": "DT",
-"bottom": "750s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 28.0,
-"b": 29.0,
-"top": "DT",
-"bottom": "868s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 29.0,
-"b": 30.0,
-"top": "DT",
-"bottom": "870s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 30.0,
-"b": 31.0,
-"top": "VG",
-"bottom": "0s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 31.0,
-"b": 32.0,
-"top": "VG",
-"bottom": "3s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 32.0,
-"b": 33.0,
-"top": "VG",
-"bottom": "6s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 33.0,
-"b": 34.0,
-"top": "VG",
-"bottom": "9s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 34.0,
-"b": 35.0,
-"top": "VG",
-"bottom": "12s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 35.0,
-"b": 36.0,
-"top": "VG",
-"bottom": "15s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 36.0,
-"b": 37.0,
-"top": "VG",
-"bottom": "18s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 37.0,
-"b": 38.0,
-"top": "VG",
-"bottom": "21s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 38.0,
-"b": 39.0,
-"top": "VG",
-"bottom": "24s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 39.0,
-"b": 40.0,
-"top": "VG",
-"bottom": "27s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 40.0,
-"b": 41.0,
-"top": "VG",
-"bottom": "30s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 41.0,
-"b": 42.0,
-"top": "VG",
-"bottom": "33s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 42.0,
-"b": 43.0,
-"top": "VG",
-"bottom": "36s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 43.0,
-"b": 44.0,
-"top": "VG",
-"bottom": "39s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 44.0,
-"b": 45.0,
-"top": "VG",
-"bottom": "42s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 45.0,
-"b": 46.0,
-"top": "VG",
-"bottom": "45s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 46.0,
-"b": 47.0,
-"top": "VG",
-"bottom": "48s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 47.0,
-"b": 48.0,
-"top": "VG",
-"bottom": "51s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 48.0,
-"b": 49.0,
-"top": "VG",
-"bottom": "54s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 49.0,
-"b": 50.0,
-"top": "VG",
-"bottom": "57s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 50.0,
-"b": 51.0,
-"top": "VG",
-"bottom": "60s 50% 50% contain",
-"y": 60,
-"spd": 99
-},
-{
-"a": 51.0,
-"b": 52.0,
-"top": "VG",
-"bottom": "63s 50% 50% contain",
-"y": 60,
-"spd": 99
-}
-],
-"capup": [],
-"capFrom": 0,
-"extra": [],
-"stillScale": 0.5
+ "end": 51.79,
+ "vo": "mix.wav",
+ "words": [
+  {
+   "w": "Someone",
+   "s": 0.0,
+   "e": 0.4
+  },
+  {
+   "w": "dressed",
+   "s": 0.44,
+   "e": 0.72
+  },
+  {
+   "w": "up",
+   "s": 0.76,
+   "e": 0.8
+  },
+  {
+   "w": "a",
+   "s": 0.88,
+   "e": 0.96
+  },
+  {
+   "w": "family,",
+   "s": 1.04,
+   "e": 1.84
+  },
+  {
+   "w": "sat",
+   "s": 1.92,
+   "e": 2.16
+  },
+  {
+   "w": "them",
+   "s": 2.24,
+   "e": 2.32
+  },
+  {
+   "w": "by",
+   "s": 2.4,
+   "e": 2.48
+  },
+  {
+   "w": "the",
+   "s": 2.52,
+   "e": 2.56
+  },
+  {
+   "w": "TV,",
+   "s": 2.64,
+   "e": 3.44
+  },
+  {
+   "w": "and",
+   "s": 3.52,
+   "e": 3.6
+  },
+  {
+   "w": "left.",
+   "s": 3.68,
+   "e": 4.32
+  },
+  {
+   "w": "Their",
+   "s": 4.47,
+   "e": 4.71
+  },
+  {
+   "w": "house",
+   "s": 4.87,
+   "e": 5.03
+  },
+  {
+   "w": "stood",
+   "s": 5.11,
+   "e": 5.19
+  },
+  {
+   "w": "alone",
+   "s": 5.43,
+   "e": 5.67
+  },
+  {
+   "w": "in",
+   "s": 5.71,
+   "e": 5.75
+  },
+  {
+   "w": "the",
+   "s": 5.83,
+   "e": 5.87
+  },
+  {
+   "w": "Nevada",
+   "s": 5.91,
+   "e": 6.23
+  },
+  {
+   "w": "desert,",
+   "s": 6.39,
+   "e": 7.19
+  },
+  {
+   "w": "its",
+   "s": 7.31,
+   "e": 7.43
+  },
+  {
+   "w": "pantry",
+   "s": 7.51,
+   "e": 7.99
+  },
+  {
+   "w": "full",
+   "s": 8.15,
+   "e": 8.31
+  },
+  {
+   "w": "of",
+   "s": 8.39,
+   "e": 8.47
+  },
+  {
+   "w": "food.",
+   "s": 8.55,
+   "e": 9.19
+  },
+  {
+   "w": "They",
+   "s": 9.35,
+   "e": 9.51
+  },
+  {
+   "w": "weren't",
+   "s": 9.55,
+   "e": 9.75
+  },
+  {
+   "w": "people,",
+   "s": 9.83,
+   "e": 10.63
+  },
+  {
+   "w": "they",
+   "s": 10.71,
+   "e": 10.79
+  },
+  {
+   "w": "were",
+   "s": 10.87,
+   "e": 10.95
+  },
+  {
+   "w": "mannequins,",
+   "s": 11.07,
+   "e": 11.99
+  },
+  {
+   "w": "dressed",
+   "s": 12.07,
+   "e": 12.39
+  },
+  {
+   "w": "by",
+   "s": 12.47,
+   "e": 12.55
+  },
+  {
+   "w": "J.C.",
+   "s": 12.63,
+   "e": 13.03
+  },
+  {
+   "w": "Penney.",
+   "s": 13.11,
+   "e": 13.75
+  },
+  {
+   "w": "Just",
+   "s": 13.91,
+   "e": 14.15
+  },
+  {
+   "w": "before",
+   "s": 14.23,
+   "e": 14.55
+  },
+  {
+   "w": "dawn",
+   "s": 14.63,
+   "e": 14.95
+  },
+  {
+   "w": "on",
+   "s": 15.03,
+   "e": 15.19
+  },
+  {
+   "w": "May",
+   "s": 15.27,
+   "e": 15.43
+  },
+  {
+   "w": "5,",
+   "s": 15.59,
+   "e": 15.91
+  },
+  {
+   "w": "1955,",
+   "s": 15.99,
+   "e": 17.51
+  },
+  {
+   "w": "the",
+   "s": 17.59,
+   "e": 17.63
+  },
+  {
+   "w": "government",
+   "s": 17.67,
+   "e": 18.07
+  },
+  {
+   "w": "set",
+   "s": 18.15,
+   "e": 18.23
+  },
+  {
+   "w": "off",
+   "s": 18.31,
+   "e": 18.47
+  },
+  {
+   "w": "an",
+   "s": 18.51,
+   "e": 18.55
+  },
+  {
+   "w": "atomic",
+   "s": 18.79,
+   "e": 19.03
+  },
+  {
+   "w": "bomb",
+   "s": 19.11,
+   "e": 19.51
+  },
+  {
+   "w": "about",
+   "s": 19.75,
+   "e": 19.99
+  },
+  {
+   "w": "a",
+   "s": 20.03,
+   "e": 20.07
+  },
+  {
+   "w": "mile",
+   "s": 20.15,
+   "e": 20.39
+  },
+  {
+   "w": "away.",
+   "s": 20.59,
+   "e": 21.03
+  },
+  {
+   "w": "The",
+   "s": 21.25,
+   "e": 21.41
+  },
+  {
+   "w": "whole",
+   "s": 21.49,
+   "e": 21.73
+  },
+  {
+   "w": "town",
+   "s": 21.81,
+   "e": 22.13
+  },
+  {
+   "w": "had",
+   "s": 22.21,
+   "e": 22.29
+  },
+  {
+   "w": "been",
+   "s": 22.37,
+   "e": 22.53
+  },
+  {
+   "w": "built",
+   "s": 22.61,
+   "e": 23.01
+  },
+  {
+   "w": "just",
+   "s": 23.13,
+   "e": 23.25
+  },
+  {
+   "w": "to",
+   "s": 23.33,
+   "e": 23.41
+  },
+  {
+   "w": "see",
+   "s": 23.49,
+   "e": 23.65
+  },
+  {
+   "w": "what",
+   "s": 23.73,
+   "e": 23.81
+  },
+  {
+   "w": "the",
+   "s": 23.85,
+   "e": 23.89
+  },
+  {
+   "w": "blast",
+   "s": 23.97,
+   "e": 24.29
+  },
+  {
+   "w": "would",
+   "s": 24.41,
+   "e": 24.53
+  },
+  {
+   "w": "do.",
+   "s": 24.65,
+   "e": 25.09
+  },
+  {
+   "w": "The",
+   "s": 25.26,
+   "e": 25.42
+  },
+  {
+   "w": "houses",
+   "s": 25.62,
+   "e": 25.82
+  },
+  {
+   "w": "closest",
+   "s": 25.9,
+   "e": 26.38
+  },
+  {
+   "w": "to",
+   "s": 26.42,
+   "e": 26.46
+  },
+  {
+   "w": "the",
+   "s": 26.54,
+   "e": 26.58
+  },
+  {
+   "w": "bomb",
+   "s": 26.62,
+   "e": 26.94
+  },
+  {
+   "w": "were",
+   "s": 27.02,
+   "e": 27.26
+  },
+  {
+   "w": "smashed",
+   "s": 27.34,
+   "e": 27.82
+  },
+  {
+   "w": "beyond",
+   "s": 27.9,
+   "e": 28.14
+  },
+  {
+   "w": "repair.",
+   "s": 28.22,
+   "e": 29.02
+  },
+  {
+   "w": "A",
+   "s": 29.21,
+   "e": 29.29
+  },
+  {
+   "w": "newspaper",
+   "s": 29.37,
+   "e": 29.85
+  },
+  {
+   "w": "reported",
+   "s": 30.09,
+   "e": 30.33
+  },
+  {
+   "w": "a",
+   "s": 30.41,
+   "e": 30.49
+  },
+  {
+   "w": "mannequin",
+   "s": 30.57,
+   "e": 30.97
+  },
+  {
+   "w": "child",
+   "s": 31.05,
+   "e": 31.45
+  },
+  {
+   "w": "blown",
+   "s": 31.53,
+   "e": 31.85
+  },
+  {
+   "w": "out",
+   "s": 31.89,
+   "e": 31.93
+  },
+  {
+   "w": "of",
+   "s": 32.01,
+   "e": 32.17
+  },
+  {
+   "w": "bed",
+   "s": 32.37,
+   "e": 32.57
+  },
+  {
+   "w": "and",
+   "s": 32.69,
+   "e": 32.81
+  },
+  {
+   "w": "showered",
+   "s": 32.89,
+   "e": 33.29
+  },
+  {
+   "w": "with",
+   "s": 33.37,
+   "e": 33.45
+  },
+  {
+   "w": "glass.",
+   "s": 33.53,
+   "e": 34.33
+  },
+  {
+   "w": "Mannequins",
+   "s": 34.53,
+   "e": 35.17
+  },
+  {
+   "w": "standing",
+   "s": 35.37,
+   "e": 35.57
+  },
+  {
+   "w": "out",
+   "s": 35.65,
+   "e": 35.73
+  },
+  {
+   "w": "in",
+   "s": 35.77,
+   "e": 35.81
+  },
+  {
+   "w": "the",
+   "s": 35.89,
+   "e": 35.97
+  },
+  {
+   "w": "open",
+   "s": 36.05,
+   "e": 36.37
+  },
+  {
+   "w": "were",
+   "s": 36.45,
+   "e": 36.61
+  },
+  {
+   "w": "left",
+   "s": 36.69,
+   "e": 36.93
+  },
+  {
+   "w": "bent",
+   "s": 37.09,
+   "e": 37.41
+  },
+  {
+   "w": "and",
+   "s": 37.49,
+   "e": 37.65
+  },
+  {
+   "w": "leaning",
+   "s": 37.73,
+   "e": 38.13
+  },
+  {
+   "w": "in",
+   "s": 38.17,
+   "e": 38.21
+  },
+  {
+   "w": "the",
+   "s": 38.29,
+   "e": 38.37
+  },
+  {
+   "w": "sand.",
+   "s": 38.45,
+   "e": 39.09
+  },
+  {
+   "w": "Then",
+   "s": 39.36,
+   "e": 39.6
+  },
+  {
+   "w": "the",
+   "s": 39.64,
+   "e": 39.68
+  },
+  {
+   "w": "testers",
+   "s": 39.76,
+   "e": 40.16
+  },
+  {
+   "w": "went",
+   "s": 40.28,
+   "e": 40.4
+  },
+  {
+   "w": "back",
+   "s": 40.48,
+   "e": 40.72
+  },
+  {
+   "w": "in",
+   "s": 40.8,
+   "e": 40.96
+  },
+  {
+   "w": "for",
+   "s": 41.0,
+   "e": 41.04
+  },
+  {
+   "w": "the",
+   "s": 41.12,
+   "e": 41.2
+  },
+  {
+   "w": "groceries.",
+   "s": 41.28,
+   "e": 42.08
+  },
+  {
+   "w": "Bottles",
+   "s": 42.35,
+   "e": 42.75
+  },
+  {
+   "w": "and",
+   "s": 42.83,
+   "e": 42.91
+  },
+  {
+   "w": "cans",
+   "s": 42.99,
+   "e": 43.23
+  },
+  {
+   "w": "of",
+   "s": 43.31,
+   "e": 43.39
+  },
+  {
+   "w": "beer",
+   "s": 43.47,
+   "e": 43.79
+  },
+  {
+   "w": "had",
+   "s": 43.87,
+   "e": 43.95
+  },
+  {
+   "w": "survived",
+   "s": 44.03,
+   "e": 44.43
+  },
+  {
+   "w": "just",
+   "s": 44.59,
+   "e": 44.75
+  },
+  {
+   "w": "1,270",
+   "s": 44.83,
+   "e": 46.55
+  },
+  {
+   "w": "feet",
+   "s": 46.67,
+   "e": 46.91
+  },
+  {
+   "w": "from",
+   "s": 46.99,
+   "e": 47.15
+  },
+  {
+   "w": "the",
+   "s": 47.19,
+   "e": 47.23
+  },
+  {
+   "w": "bomb.",
+   "s": 47.31,
+   "e": 47.87
+  },
+  {
+   "w": "And",
+   "s": 48.08,
+   "e": 48.24
+  },
+  {
+   "w": "the",
+   "s": 48.28,
+   "e": 48.32
+  },
+  {
+   "w": "taste",
+   "s": 48.4,
+   "e": 48.64
+  },
+  {
+   "w": "panels",
+   "s": 48.72,
+   "e": 49.04
+  },
+  {
+   "w": "agreed",
+   "s": 49.12,
+   "e": 49.6
+  },
+  {
+   "w": "that",
+   "s": 49.72,
+   "e": 49.84
+  },
+  {
+   "w": "you",
+   "s": 49.92,
+   "e": 50.0
+  },
+  {
+   "w": "could",
+   "s": 50.12,
+   "e": 50.24
+  },
+  {
+   "w": "still",
+   "s": 50.36,
+   "e": 50.48
+  },
+  {
+   "w": "drink",
+   "s": 50.56,
+   "e": 50.8
+  },
+  {
+   "w": "the",
+   "s": 50.84,
+   "e": 50.88
+  },
+  {
+   "w": "beer.",
+   "s": 50.96,
+   "e": 51.44
+  }
+ ],
+ "shots": [
+  {
+   "a": 0.0,
+   "b": 4.35,
+   "kind": "clip",
+   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=454.0/458.95",
+   "pos": "72.5% 50%",
+   "z0": 1.0,
+   "z1": 1.1,
+   "rate": 1.0,
+   "o": "50% 50%",
+   "filter": "contrast(1.10) saturate(1.08)"
+  },
+  {
+   "a": 4.35,
+   "b": 7.19,
+   "kind": "clip",
+   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=419.8/423.24",
+   "pos": "32.7% 50%",
+   "z0": 1.0,
+   "z1": 1.08,
+   "rate": 1.0,
+   "o": "50% 50%",
+   "filter": "contrast(1.10) saturate(1.08)"
+  },
+  {
+   "a": 7.19,
+   "b": 9.23,
+   "kind": "clip",
+   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=509.0/511.64",
+   "pos": "41.4% 50%",
+   "z0": 1.0,
+   "z1": 1.08,
+   "rate": 1.0,
+   "o": "50% 50%",
+   "filter": "contrast(1.10) saturate(1.08)"
+  },
+  {
+   "a": 9.23,
+   "b": 13.79,
+   "kind": "clip",
+   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=469.8/474.28",
+   "pos": "41.4% 50%",
+   "z0": 1.0,
+   "z1": 1.06,
+   "rate": 0.85,
+   "o": "50% 50%",
+   "filter": "contrast(1.10) saturate(1.08)"
+  },
+  {
+   "a": 13.79,
+   "b": 19.63,
+   "kind": "img",
+   "src": "img/fire.jpg",
+   "mv": "zoom",
+   "o": "50% 45%"
+  },
+  {
+   "a": 19.63,
+   "b": 21.13,
+   "kind": "img",
+   "src": "img/flash.jpg",
+   "mv": "push"
+  },
+  {
+   "a": 21.13,
+   "b": 25.14,
+   "kind": "img",
+   "src": "img/lr.jpg",
+   "mv": "push"
+  },
+  {
+   "a": 25.14,
+   "b": 29.09,
+   "kind": "clip",
+   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=867.0/871.55",
+   "pos": "50.0% 50%",
+   "z0": 1.0,
+   "z1": 1.08,
+   "rate": 1.0,
+   "o": "50% 50%",
+   "filter": "contrast(1.10) saturate(1.08)"
+  },
+  {
+   "a": 29.09,
+   "b": 32.57,
+   "kind": "clip",
+   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=460.5/464.06",
+   "pos": "41.4% 50%",
+   "z0": 1.0,
+   "z1": 1.06,
+   "rate": 0.85,
+   "o": "50% 50%",
+   "filter": "contrast(1.10) saturate(1.08)"
+  },
+  {
+   "a": 32.57,
+   "b": 34.41,
+   "kind": "img",
+   "src": "img/child.jpg",
+   "mv": "push"
+  },
+  {
+   "a": 34.41,
+   "b": 39.24,
+   "kind": "img",
+   "src": "img/line.jpg",
+   "mv": "left"
+  },
+  {
+   "a": 39.24,
+   "b": 42.23,
+   "kind": "img",
+   "src": "img/pantry.jpg",
+   "mv": "push"
+  },
+  {
+   "a": 42.23,
+   "b": 47.96,
+   "kind": "img",
+   "src": "img/table.jpg",
+   "mv": "zoom",
+   "o": "46.4% 28.4%"
+  },
+  {
+   "a": 47.96,
+   "b": 51.79,
+   "kind": "img",
+   "src": "img/fig.jpg",
+   "mv": "zoom",
+   "o": "50.0% 63.2%"
+  }
+ ],
+ "text": [
+  {
+   "a": 0.0,
+   "b": 4.3,
+   "t": "WAITING",
+   "open": true,
+   "y": 1380,
+   "fs": 150
+  },
+  {
+   "a": 10.95,
+   "b": 12.549999999999999,
+   "t": "MANNEQUINS"
+  },
+  {
+   "a": 19.63,
+   "b": 21.08,
+   "t": "1 MILE AWAY",
+   "y": 1250
+  },
+  {
+   "a": 44.81,
+   "b": 47.169999999999995,
+   "t": "1,270 FT",
+   "y": 1250
+  }
+ ],
+ "hooks": [
+  {
+   "a": 44.81,
+   "b": 47.910000000000004,
+   "label": "",
+   "lx": -999,
+   "ly": -999,
+   "arrow": "",
+   "ring": [
+    501,
+    545,
+    150,
+    70
+   ],
+   "ringFrom": 0
+  }
+ ],
+ "tags": [
+  {
+   "a": 4.6499999999999995,
+   "b": 7.090000000000001,
+   "top": "Operation Cue",
+   "bottom": "Nevada, 1955",
+   "y": 1600
+  },
+  {
+   "a": 14.09,
+   "b": 19.529999999999998,
+   "top": "Yucca Flat, Nevada",
+   "bottom": "5 May 1955",
+   "y": 1600
+  },
+  {
+   "a": 29.39,
+   "b": 32.47,
+   "top": "Film, before the blast",
+   "bottom": "",
+   "y": 1600
+  },
+  {
+   "a": 32.77,
+   "b": 34.309999999999995,
+   "top": "After the blast",
+   "bottom": "a child mannequin",
+   "y": 1600
+  },
+  {
+   "a": 34.709999999999994,
+   "b": 39.14,
+   "top": "7,000 feet out",
+   "bottom": "after the blast",
+   "y": 1600
+  },
+  {
+   "a": 42.529999999999994,
+   "b": 44.61,
+   "top": "Test report WT-1213",
+   "bottom": "1957",
+   "y": 1600
+  }
+ ],
+ "capup": [],
+ "capFrom": 4.3,
+ "extra": [
+  0.0,
+  1.0,
+  2.0,
+  3.0,
+  0.05,
+  4.27,
+  4.4,
+  7.11,
+  7.24,
+  9.15,
+  9.28,
+  13.71,
+  25.19,
+  29.01,
+  29.14,
+  32.49
+ ],
+ "stillScale": 0.5
 }
