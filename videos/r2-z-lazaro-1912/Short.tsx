@@ -116,7 +116,7 @@ const Tag: React.FC<{ t: string; pos: string; c?: string; instant?: boolean }> =
   const tr = pos === "tr";
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
     <div style={{ position: "absolute", ...(tr ? { top: 318, right: 120 } : { bottom: 790, left: 120 }), opacity: tr ? 1 : op,
-      fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: tr ? 58 : 34, letterSpacing: "0.04em", color: "#fff",
+      fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: tr ? 58 : 46, letterSpacing: "0.04em", color: "#fff",
       background: tr && c !== "white" ? C.gold : "rgba(21,17,12,.78)", padding: "6px 14px", borderRadius: 6 }}>{t}</div>
   </AbsoluteFill>;
 };
