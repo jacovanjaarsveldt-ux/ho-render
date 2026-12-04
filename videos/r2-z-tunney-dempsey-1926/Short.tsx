@@ -52,7 +52,7 @@ const Film: React.FC<{ s: Shot }> = ({ s }) => {
   const z = x.z ? x.z[0] + (x.z[1] - x.z[0]) * t : 1;
   return <AbsoluteFill style={{ overflow: "hidden", background: C.ink }}>
     <AbsoluteFill style={{ transform: `scale(${z})` }}>
-      <OffthreadVideo src={x.clip ? `${x.url}?t=${x.fs.toFixed(2)}/${(x.fs + (s.b - s.a) * (x.rate ?? 1) + 1).toFixed(2)}` : x.url} muted startFrom={x.clip ? 0 : Math.round(x.fs * FPS)} playbackRate={x.rate ?? 1} style={{ position: "absolute", left: -cx * k, top: -cy * k, width: x.w * k, height: x.h * k, maxWidth: "none", filter: "contrast(1.1) brightness(1.02)" }} />
+      <OffthreadVideo src={x.clip ? `${x.url}?t=${x.fs.toFixed(2)}/${(x.fs + (s.b - s.a) * (x.rate ?? 1) + 1).toFixed(2)}` : x.url} muted startFrom={x.clip ? 0 : Math.round(x.fs * FPS)} delayRenderTimeoutInMilliseconds={280000} delayRenderRetries={3} playbackRate={x.rate ?? 1} style={{ position: "absolute", left: -cx * k, top: -cy * k, width: x.w * k, height: x.h * k, maxWidth: "none", filter: "contrast(1.1) brightness(1.02)" }} />
     </AbsoluteFill>
   </AbsoluteFill>;
 };
@@ -116,8 +116,8 @@ const Tag: React.FC<{ t: string; pos: string; c?: string; instant?: boolean }> =
   const tr = pos === "tr";
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
     <div style={{ position: "absolute", ...(tr ? { top: 318, right: 120 } : { bottom: 790, left: 120 }), opacity: tr ? 1 : op,
-      fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: tr ? 58 : 34, letterSpacing: "0.04em", color: "#fff",
-      background: tr && c !== "white" ? C.gold : "rgba(21,17,12,.78)", padding: "6px 14px", borderRadius: 6 }}>{t}</div>
+      fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: tr ? 58 : 40, letterSpacing: "0.04em", color: "#fff",
+      background: tr && c !== "white" ? C.gold : "rgba(21,17,12,.78)", padding: "6px 14px", borderRadius: 6, maxWidth: tr ? undefined : 860, whiteSpace: "nowrap" }}>{t}</div>
   </AbsoluteFill>;
 };
 const Captions: React.FC = () => {

@@ -927,7 +927,7 @@
   "dy": 0,
   "fs": 72,
   "until": 2.9,
-  "top": 1480
+  "top": 1180
  },
  "popup": null,
  "stillScale": 0.5,
@@ -947,13 +947,13 @@
   {
    "a": 19.19,
    "b": 24.01,
-   "t": "Gene Tunney (left), Sept 1926",
+   "t": "Gene Tunney (left), 1926",
    "pos": "bl"
   },
   {
    "a": 37.46,
    "b": 42.38,
-   "t": "Dempsey and his wife, Estelle Taylor",
+   "t": "Dempsey and Estelle Taylor",
    "pos": "bl"
   }
  ],
