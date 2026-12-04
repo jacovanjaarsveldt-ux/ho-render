@@ -629,21 +629,35 @@
    "b": 3.99,
    "kind": "img",
    "src": "img/f1.jpg",
-   "mv": "hold"
+   "mv": "push"
   },
   {
    "a": 3.99,
-   "b": 10.1,
+   "b": 7.15,
    "kind": "img",
    "src": "img/bomb1.jpg",
    "mv": "push"
   },
   {
+   "a": 7.15,
+   "b": 10.1,
+   "kind": "img",
+   "src": "img/b25f.jpg",
+   "mv": "right"
+  },
+  {
    "a": 10.1,
-   "b": 14.58,
+   "b": 12.9,
    "kind": "img",
    "src": "img/can.jpg",
    "mv": "up"
+  },
+  {
+   "a": 12.9,
+   "b": 14.58,
+   "kind": "img",
+   "src": "img/b25b.jpg",
+   "mv": "push"
   },
   {
    "a": 14.58,
@@ -727,6 +741,11 @@
    "t": "1,000\nFIREBOMBS"
   },
   {
+   "a": 27.42,
+   "b": 29.13,
+   "t": "MID-1945"
+  },
+  {
    "a": 30.7,
    "b": 32.2,
    "t": "NEVER USED"
@@ -752,15 +771,22 @@
    "y": 1600
   },
   {
+   "a": 7.45,
+   "b": 10.0,
+   "top": "US bomber",
+   "bottom": "1943",
+   "y": 1600
+  },
+  {
    "a": 19.560000000000002,
    "b": 25.0,
-   "top": "Dugway, Utah",
-   "bottom": "test villages, 1943",
+   "top": "Dugway, Utah, 1943",
+   "bottom": "German and Japanese test villages",
    "y": 1600
   },
   {
    "a": 25.400000000000002,
-   "b": 29.08,
+   "b": 27.32,
    "top": "Admiral Ernest King",
    "bottom": "US Navy",
    "y": 1600

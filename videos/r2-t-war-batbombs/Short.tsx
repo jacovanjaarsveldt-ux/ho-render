@@ -113,7 +113,7 @@ const TagC: React.FC<{ g: Tag }> = ({ g }) => {
   const p = g.top.slice(0, a); const w = g.bottom.slice(0, Math.max(0, a - (g.top === "" ? 0 : g.top.length + 2)));
   const op = interpolate(fr, [0, 3, dur - 8, dur], [0, 1, 1, 0], clamp);
   const sh = "0 1px 1px rgba(0,0,0,.95), 0 0 8px rgba(0,0,0,.8)";
-  return <div style={{ position: "absolute", left: (g.x ?? 96) - 18, top: (g.y ?? 1290) - 12, padding: "12px 18px", borderRadius: 6, background: "rgba(12,9,5,.62)", opacity: op, fontFamily: TYPE, color: "rgba(246,239,222,.98)", textShadow: sh }}>
+  return <div style={{ position: "absolute", left: (g.x ?? 96) - 18, top: (g.y ?? 1290) - 12, padding: "12px 18px", borderRadius: 6, background: "rgba(12,9,5,.86)", opacity: op, fontFamily: TYPE, color: "rgba(246,239,222,.98)", textShadow: sh }}>
     {g.top !== "" && <div style={{ fontSize: 22 * z, letterSpacing: "0.2em", textTransform: "uppercase" }}>{p}</div>}
     {g.top !== "" && <div style={{ width: Math.min(1, a / Math.max(1, g.top.length)) * 46, height: 2, background: BLUE, margin: "8px 0 7px", boxShadow: "0 1px 1px rgba(0,0,0,.6)" }} />}
     <div style={{ fontSize: 30 * z }}>{w}</div>
@@ -124,6 +124,7 @@ const TagC: React.FC<{ g: Tag }> = ({ g }) => {
 const Captions: React.FC = () => {
   const t = useCurrentFrame() / FPS;
   if (t < (tl.capFrom ?? 0)) return null;  // clean opening: one text element in the first 3 s, captions start after the card
+  if ((tl.text as any[]).some((x) => t >= x.a && t < x.b)) return null;  // one text element at a time: no caption under a big card (critic 4 Dec)
   const groups: Wd[][] = []; let cur: Wd[] = [];
   for (const w of words) { cur.push(w); if (cur.length >= 3 || /[.,!?…:]$/.test(w.w)) { groups.push(cur); cur = []; } }
   if (cur.length) groups.push(cur);
