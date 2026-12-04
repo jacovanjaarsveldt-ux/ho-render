@@ -124,7 +124,7 @@ const Captions: React.FC = () => {
   if (t >= END) return null;
   const groups: Wd[][] = [];
   let cur: Wd[] = [];
-  for (const w of words) { cur.push(w); if (cur.length >= 3 || /[.,!?…:]$/.test(w.w)) { groups.push(cur); cur = []; } }
+  for (const w of words) { if ((w as any).br && cur.length) { groups.push(cur); cur = []; } cur.push(w); } // 4 Dec critic: phrase breaks set in build.py (br)
   if (cur.length) groups.push(cur);
   const g = groups.find((gr, i) => t >= gr[0].s - 0.05 && t < Math.min(groups[i + 1]?.[0].s ?? 1e9, gr[gr.length - 1].e + 0.6));
   if (!g) return null;
