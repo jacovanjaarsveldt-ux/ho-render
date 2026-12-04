@@ -38,7 +38,7 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
   </AbsoluteFill>;
 };
 const Clip: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background: C.ink }}>
-  <OffthreadVideo src={staticFile(s.src)} muted playbackRate={s.rate ?? 1} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "contrast(1.05) saturate(1.06)" }} />
+  <OffthreadVideo src={staticFile(s.src)} muted playbackRate={s.rate ?? 1} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "contrast(1.05) saturate(1.06)", transform: `scale(${(s as any).zs ?? 1})` }} />
 </AbsoluteFill>;
 // 4 Dec 2026: film plays straight from the source URL in the cloud (no local cutting). f = {url, w, h, fs, rate, ch, c:[x0,x1], cy, z:[z0,z1]}
 const Film: React.FC<{ s: Shot }> = ({ s }) => {
@@ -110,12 +110,12 @@ const Ring: React.FC<{ cx: number; cy: number; rx: number; ry: number; ra?: numb
     </svg>
   </AbsoluteFill>;
 };
-const Tag: React.FC<{ t: string; pos: string; c?: string; instant?: boolean }> = ({ t, pos, c, instant }) => {
+const Tag: React.FC<{ t: string; pos: string; c?: string; instant?: boolean; y?: number }> = ({ t, pos, c, instant, y }) => {
   const fr = useCurrentFrame();
   const op = instant ? 1 : interpolate(fr, [0, 4], [0, 1], { extrapolateRight: "clamp" });
   const tr = pos === "tr";
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
-    <div style={{ position: "absolute", ...(tr ? { top: 318, right: 120 } : { top: 300, left: 110 }), opacity: tr ? 1 : op,
+    <div style={{ position: "absolute", ...(tr ? { top: 318, right: 120 } : { top: y ?? 300, left: 110 }), opacity: tr ? 1 : op,
       fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: tr ? 58 : 34, letterSpacing: "0.04em", color: "#fff",
       background: tr && c !== "white" ? C.gold : "rgba(21,17,12,.78)", padding: "6px 14px", borderRadius: 6 }}>{t}</div>
   </AbsoluteFill>;
@@ -148,7 +148,7 @@ const Reel: React.FC = () => {
       <AbsoluteFill style={{ pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 60%, rgba(8,6,2,.30) 100%)" }} />
       {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} c={x.c} dur={f(x.b) - f(x.a)} instant={x.a === 0} y={x.y} /></Sequence>)}
       <Captions />
-      {(tl.tags ?? []).map((x: any, i: number) => <Sequence key={`g${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Tag t={x.t} pos={x.pos} c={x.c} instant={x.a === 0} /></Sequence>)}
+      {(tl.tags ?? []).map((x: any, i: number) => <Sequence key={`g${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Tag t={x.t} pos={x.pos} c={x.c} instant={x.a === 0} y={x.y} /></Sequence>)}
       {tl.arrow && <Sequence from={f(tl.arrow.a)} durationInFrames={f(tl.arrow.b) - f(tl.arrow.a)}><Arrow d={tl.arrow.d} tip={tl.arrow.tip} /></Sequence>}
       {(tl.rings ?? []).map((x: any, i: number) => <Sequence key={`r${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Ring cx={x.cx} cy={x.cy} rx={x.rx} ry={x.ry} ra={x.a} sh={(tl.shots as any[]).find((s: any) => s.a <= x.a + 0.001 && x.a < s.b)} /></Sequence>)}
       {tl.label && <Sequence from={0} durationInFrames={tl.label.until ? f(tl.label.until) : 90}><Label t={tl.label.t} dx={tl.label.dx} dy={tl.label.dy} fs={tl.label.fs} until={tl.label.until} top={tl.label.top} /></Sequence>}
