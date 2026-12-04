@@ -619,7 +619,8 @@
    "b": 5.46,
    "kind": "img",
    "src": "img/f1.jpg",
-   "mv": "push"
+   "mv": "zoom",
+   "o": "25% 72%"
   },
   {
    "a": 5.46,
@@ -637,6 +638,13 @@
   },
   {
    "a": 13.87,
+   "b": 15.55,
+   "kind": "img",
+   "src": "img/badge.jpg",
+   "mv": "push"
+  },
+  {
+   "a": 15.55,
    "b": 19.74,
    "kind": "img",
    "src": "img/lower.jpg",
@@ -686,17 +694,10 @@
   },
   {
    "a": 36.69,
-   "b": 39.12,
+   "b": 41.2,
    "kind": "img",
    "src": "img/mapz.jpg",
    "mv": "push"
-  },
-  {
-   "a": 39.12,
-   "b": 41.2,
-   "kind": "img",
-   "src": "img/seven.jpg",
-   "mv": "pull"
   },
   {
    "a": 41.2,
@@ -749,15 +750,22 @@
   {
    "a": 33.47,
    "b": 36.589999999999996,
-   "top": "Los Alamos report",
-   "bottom": "21 May 1946",
+   "top": "Report LA-687",
+   "bottom": "accident of 21 May 1946",
    "y": 1600
   },
   {
-   "a": 41.5,
-   "b": 43.14,
+   "a": 14.17,
+   "b": 15.450000000000001,
    "top": "Louis Slotin",
    "bottom": "Los Alamos badge photo",
+   "y": 1600
+  },
+  {
+   "a": 27.85,
+   "b": 30.41,
+   "top": "Re-creation photo",
+   "bottom": "blue added for the flash",
    "y": 1600
   }
  ],
