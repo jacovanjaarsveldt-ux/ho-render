@@ -703,11 +703,11 @@
    "a": 0.0,
    "b": 4.35,
    "kind": "clip",
-   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=454.0/458.95",
+   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=454.6/459.03",
    "pos": "72.5% 50%",
    "z0": 1.0,
    "z1": 1.1,
-   "rate": 1.0,
+   "rate": 0.88,
    "o": "50% 50%",
    "filter": "contrast(1.10) saturate(1.08)"
   },
@@ -737,13 +737,25 @@
   },
   {
    "a": 9.23,
-   "b": 13.79,
+   "b": 11.95,
    "kind": "clip",
-   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=469.8/474.28",
+   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=470.1/473.42",
    "pos": "41.4% 50%",
    "z0": 1.0,
    "z1": 1.06,
-   "rate": 0.85,
+   "rate": 1.0,
+   "o": "50% 50%",
+   "filter": "contrast(1.10) saturate(1.08)"
+  },
+  {
+   "a": 11.95,
+   "b": 13.79,
+   "kind": "clip",
+   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=474.0/476.44",
+   "pos": "58.6% 50%",
+   "z0": 1.0,
+   "z1": 1.06,
+   "rate": 1.0,
    "o": "50% 50%",
    "filter": "contrast(1.10) saturate(1.08)"
   },
@@ -785,11 +797,11 @@
    "a": 29.09,
    "b": 32.57,
    "kind": "clip",
-   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=460.5/464.06",
+   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=461.0/464.21",
    "pos": "41.4% 50%",
    "z0": 1.0,
    "z1": 1.06,
-   "rate": 0.85,
+   "rate": 0.75,
    "o": "50% 50%",
    "filter": "contrast(1.10) saturate(1.08)"
   },
@@ -820,7 +832,7 @@
    "kind": "img",
    "src": "img/table.jpg",
    "mv": "zoom",
-   "o": "46.4% 28.4%"
+   "o": "56.0% 28.4%"
   },
   {
    "a": 47.96,
@@ -828,7 +840,7 @@
    "kind": "img",
    "src": "img/fig.jpg",
    "mv": "zoom",
-   "o": "50.0% 63.2%"
+   "o": "50.0% 62.3%"
   }
  ],
  "text": [
@@ -867,10 +879,10 @@
    "ly": -999,
    "arrow": "",
    "ring": [
-    501,
+    605,
     545,
-    150,
-    70
+    130,
+    60
    ],
    "ringFrom": 0
   }
@@ -933,6 +945,8 @@
   7.24,
   9.15,
   9.28,
+  11.87,
+  12.0,
   13.71,
   25.19,
   29.01,
