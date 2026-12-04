@@ -791,12 +791,12 @@
   {
    "a": 4.7,
    "kind": "film",
-   "src": "film@125.0",
+   "src": "film@336.5",
    "film": {
     "url": "https://archive.org/download/JackDempseyVsJackSharkey/JackDempseyVsJackSharkey.mp4",
     "w": 640,
     "h": 480,
-    "fs": 125.0,
+    "fs": 336.5,
     "rate": 1.0,
     "ch": 480,
     "c": [
@@ -886,12 +886,12 @@
   {
    "a": 19.17,
    "kind": "film",
-   "src": "film@215.0",
+   "src": "film@487.0",
    "film": {
     "url": "https://archive.org/download/JackDempseyVsJackSharkey/JackDempseyVsJackSharkey.mp4",
     "w": 640,
     "h": 480,
-    "fs": 215.0,
+    "fs": 487.0,
     "rate": 1.0,
     "ch": 480,
     "c": [
@@ -933,16 +933,16 @@
   {
    "a": 25.53,
    "kind": "film",
-   "src": "film@45.0",
+   "src": "film@262.0",
    "film": {
     "url": "https://archive.org/download/JackDempseyVsJackSharkey/JackDempseyVsJackSharkey.mp4",
     "w": 640,
     "h": 480,
-    "fs": 45.0,
+    "fs": 262.0,
     "rate": 1.0,
     "ch": 480,
     "c": [
-     0.45,
+     0.55,
      0.55
     ],
     "cy": 0.5,
@@ -1160,5 +1160,11 @@
   }
  ],
  "rings": [],
- "capFrom": 4.7
+ "capFrom": 4.7,
+ "capBand": [
+  [
+   44.03,
+   47.47
+  ]
+ ]
 }
