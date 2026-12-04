@@ -54,7 +54,8 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
   const t = interpolate(fr, [0, f(s.b - s.a)], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
   // moves (critic lesson 30 Nov: no static hold): push in, pull out, pan up/down/left/right, always with a slow scale
   const mv = s.mv ?? "push";
-  const scl = mv === "zoom" ? 1.0 + 0.30 * t : mv === "hold" ? 1.0 + 0.05 * t : mv === "pull" ? 1.10 - 0.07 * t : 1.03 + 0.07 * t;  // zoom: strong push for the opening (critic 4 Dec)
+  const lin = interpolate(fr, [0, f(s.b - s.a)], [0, 1], clamp);
+  const scl = mv === "zoomf" ? 1.0 + 0.36 * Math.sqrt(lin) : mv === "zoom" ? 1.0 + 0.30 * t : mv === "hold" ? 1.0 + 0.05 * t : mv === "pull" ? 1.10 - 0.07 * t : 1.03 + 0.07 * t;  // zoom: strong push for the opening (critic 4 Dec)
   const dx = mv === "left" ? 30 - 60 * t : mv === "right" ? -30 + 60 * t : 0;
   const dy = mv === "up" ? 40 - 80 * t : mv === "down" ? -40 + 80 * t : 0;
   return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
@@ -66,7 +67,7 @@ const Clip: React.FC<{ s: Shot }> = ({ s }) => {
   const t = interpolate(fr, [0, f(s.b - s.a)], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
   const z = (x.z0 ?? 1) + ((x.z1 ?? x.z0 ?? 1) - (x.z0 ?? 1)) * t;   // slow push on film (layout rule: no static hold)
   return <AbsoluteFill style={{ background: INK, overflow: "hidden" }}>
-    <OffthreadVideo src={s.src.startsWith("http") ? s.src : staticFile(s.src)} muted playbackRate={x.rate ?? 1} style={{ width: "100%", height: "100%", objectFit: x.fit ?? "cover", objectPosition: x.pos ?? "50% 50%", filter: x.filter ?? "contrast(1.08)", transformOrigin: x.o ?? "50% 50%", transform: `scale(${z})` }} />
+    <OffthreadVideo src={s.src.startsWith("http") ? s.src : staticFile(s.src)} muted startFrom={x.from != null ? Math.round(x.from * FPS) : undefined} playbackRate={x.rate ?? 1} style={{ width: "100%", height: "100%", objectFit: x.fit ?? "cover", objectPosition: x.pos ?? "50% 50%", filter: x.filter ?? "contrast(1.08)", transformOrigin: x.o ?? "50% 50%", transform: `scale(${z})` }} />
   </AbsoluteFill>;
 };
 
