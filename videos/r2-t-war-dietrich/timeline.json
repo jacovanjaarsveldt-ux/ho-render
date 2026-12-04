@@ -850,17 +850,18 @@
   },
   {
    "a": 50.69,
-   "b": 55.41,
+   "b": 53.93,
    "kind": "img",
    "src": "img/card2.jpg",
-   "mv": "hold"
+   "mv": "push"
   },
   {
-   "a": 55.41,
+   "a": 53.93,
    "b": 58.84,
    "kind": "img",
-   "src": "img/sign2.jpg",
-   "mv": "push"
+   "src": "img/card.jpg",
+   "mv": "zoom",
+   "o": "55% 40%"
   }
  ],
  "text": [
@@ -877,11 +878,6 @@
    "t": "SHE SAID NO"
   },
   {
-   "a": 28.03,
-   "b": 31.31,
-   "t": "BASTOGNE"
-  },
-  {
    "a": 51.57,
    "b": 53.85,
    "t": "NO PRISONER",
@@ -894,7 +890,7 @@
    "a": 5.46,
    "b": 9.94,
    "top": "Marlene Dietrich, 1930",
-   "bottom": "Erich Salomon photo",
+   "bottom": "calling her daughter in Berlin",
    "y": 1600
   },
   {
