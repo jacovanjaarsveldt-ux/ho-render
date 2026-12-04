@@ -686,15 +686,7 @@
  "shots": [
   {
    "a": 0.0,
-   "b": 4.77,
-   "kind": "img",
-   "src": "img/f1.jpg",
-   "mv": "zoom2",
-   "o": "58% 40%"
-  },
-  {
-   "a": 4.77,
-   "b": 8.37,
+   "b": 3.05,
    "kind": "film",
    "film": {
     "url": "clips/k110.mp4",
@@ -705,12 +697,20 @@
     "cx": 0.43,
     "cy": 0.5,
     "z": [
-     1.02,
-     1.1
+     1.0,
+     1.15
     ],
     "rate": 1.0
    },
    "src": ""
+  },
+  {
+   "a": 3.05,
+   "b": 8.37,
+   "kind": "img",
+   "src": "img/f1.jpg",
+   "mv": "zoom",
+   "o": "58% 40%"
   },
   {
    "a": 8.37,
@@ -722,14 +722,6 @@
   {
    "a": 13.08,
    "b": 16.68,
-   "kind": "img",
-   "src": "img/pre.jpg",
-   "mv": "push",
-   "o": "45% 70%"
-  },
-  {
-   "a": 16.68,
-   "b": 20.99,
    "kind": "film",
    "film": {
     "url": "clips/k1071.mp4",
@@ -737,7 +729,27 @@
     "w": 640,
     "h": 480,
     "T": 1071.0,
-    "cx": 0.45,
+    "cx": 0.4,
+    "cy": 0.5,
+    "z": [
+     1.05,
+     1.2
+    ],
+    "rate": 1.0
+   },
+   "src": ""
+  },
+  {
+   "a": 16.68,
+   "b": 20.99,
+   "kind": "film",
+   "film": {
+    "url": "clips/k1129.5.mp4",
+    "src": "https://archive.org/download/342USAF33041HighAltitudeBaloon/342_USAF_33041_HighAltitudeBaloon.mp4",
+    "w": 640,
+    "h": 480,
+    "T": 1129.5,
+    "cx": 0.47,
     "cy": 0.5,
     "z": [
      1.02,
@@ -759,18 +771,18 @@
    "b": 31.11,
    "kind": "film",
    "film": {
-    "url": "clips/k1129.5.mp4",
+    "url": "clips/k1249.5.mp4",
     "src": "https://archive.org/download/342USAF33041HighAltitudeBaloon/342_USAF_33041_HighAltitudeBaloon.mp4",
     "w": 640,
     "h": 480,
-    "T": 1129.5,
-    "cx": 0.47,
+    "T": 1249.5,
+    "cx": 0.5,
     "cy": 0.5,
     "z": [
-     1.02,
-     1.1
+     1.0,
+     1.08
     ],
-    "rate": 1.0
+    "rate": 0.9
    },
    "src": ""
   },
@@ -784,7 +796,7 @@
     "w": 640,
     "h": 480,
     "T": 1253.85,
-    "cx": 0.3,
+    "cx": 0.22,
     "cy": 0.5,
     "z": [
      1.0,
@@ -796,7 +808,7 @@
   },
   {
    "a": 36.49,
-   "b": 42.1,
+   "b": 39.29,
    "kind": "film",
    "film": {
     "url": "clips/k1972.mp4",
@@ -810,23 +822,32 @@
      1.02,
      1.1
     ],
-    "rate": 1.0
+    "rate": 1.0,
+    "filter": "contrast(1.6) brightness(0.92)"
    },
    "src": ""
+  },
+  {
+   "a": 39.29,
+   "b": 42.1,
+   "kind": "img",
+   "src": "img/after.jpg",
+   "mv": "push"
   },
   {
    "a": 42.1,
    "b": 46.49,
    "kind": "img",
-   "src": "img/after.jpg",
-   "mv": "push"
+   "src": "img/pre.jpg",
+   "mv": "zoom",
+   "o": "40% 75%"
   }
  ],
  "text": [
   {
    "a": 0.0,
    "b": 4.72,
-   "t": "WHAT HE HID",
+   "t": "19 MILES UP",
    "open": true,
    "y": 1300
   },
@@ -839,17 +860,10 @@
  "hooks": [],
  "tags": [
   {
-   "a": 3.2,
-   "b": 4.72,
+   "a": 3.1,
+   "b": 8.319999999999999,
    "top": "Joe Kittinger",
    "bottom": "Excelsior III, 1960",
-   "y": 1600
-  },
-  {
-   "a": 4.97,
-   "b": 8.319999999999999,
-   "top": "Excelsior III",
-   "bottom": "16 August 1960",
    "y": 1600
   },
   {
@@ -862,15 +876,8 @@
   {
    "a": 13.28,
    "b": 16.63,
-   "top": "Kittinger",
-   "bottom": "before an Excelsior flight",
-   "y": 1600
-  },
-  {
-   "a": 16.88,
-   "b": 20.939999999999998,
    "top": "Inside the gondola",
-   "bottom": "USAF film",
+   "bottom": "on the way up, USAF film",
    "y": 1600
   },
   {
@@ -888,10 +895,17 @@
    "y": 1600
   },
   {
+   "a": 39.49,
+   "b": 42.050000000000004,
+   "top": "Kittinger",
+   "bottom": "after landing",
+   "y": 1600
+  },
+  {
    "a": 42.300000000000004,
    "b": 46.39,
-   "top": "Kittinger",
-   "bottom": "after the jump",
+   "top": "Kittinger's gloved hands",
+   "bottom": "before an Excelsior flight",
    "y": 1600
   }
  ],
