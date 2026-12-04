@@ -695,18 +695,17 @@
    "mv": "zoom",
    "o": "62% 42%",
    "a": 9.41,
-   "b": 14.89
+   "b": 15.17
   },
   {
    "kind": "clip",
    "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Castle_Bravo_Detonation_USDE.ogv",
-   "rate": 0.8,
    "pos": "50% 50%",
    "push": 0.08,
    "filter": "contrast(1.2) saturate(1.1)",
-   "a": 14.89,
+   "a": 15.17,
    "b": 18.06,
-   "from": 55.0
+   "from": 54.9
   },
   {
    "kind": "img",
@@ -807,13 +806,13 @@
   },
   {
    "a": 10.01,
-   "b": 14.790000000000001,
+   "b": 15.07,
    "top": "The same device",
    "bottom": "unloaded from a truck",
    "y": 1600
   },
   {
-   "a": 15.190000000000001,
+   "a": 15.47,
    "b": 17.959999999999997,
    "top": "Castle Bravo",
    "bottom": "1 March 1954, Bikini",
@@ -871,7 +870,7 @@
   2.5,
   3.0,
   3.5,
-  15.04,
+  15.32,
   17.91,
   26.05,
   28.13,
