@@ -700,13 +700,13 @@
   {
    "kind": "clip",
    "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Castle_Bravo_Detonation_USDE.ogv",
-   "rate": 0.72,
+   "rate": 0.68,
    "pos": "50% 50%",
    "push": 0.08,
    "filter": "contrast(1.2) saturate(1.1)",
    "a": 15.17,
    "b": 18.06,
-   "from": 54.9
+   "from": 55.15
   },
   {
    "kind": "img",
@@ -871,14 +871,22 @@
   2.5,
   3.0,
   3.5,
+  15.22,
   15.32,
   17.91,
+  18.01,
+  25.95,
   26.05,
   28.13,
+  28.23,
+  28.33,
   28.43,
   31.71,
+  31.81,
+  42.65,
   42.75,
   44.96,
+  45.06,
   50.300000000000004
  ],
  "stillScale": 0.5
