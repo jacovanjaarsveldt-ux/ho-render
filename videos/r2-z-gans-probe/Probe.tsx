@@ -1,12 +1,12 @@
 import React from "react";
 import { AbsoluteFill, OffthreadVideo, Sequence, registerRoot, Composition } from "remotion";
 import TL from "./timeline.json";
-// Probe grid: each 1 s shot shows 36 tiles (6x6) of the source film at 36 sample times (stills.mjs grabs the middle = T + 0.5 s).
+// Probe grid (archive.org server-side clip ?t=a/b, 1 s each, so nothing big is downloaded): each 1 s shot shows 36 tiles (6x6) of the source film at 36 sample times (stills.mjs grabs the middle = T + 0.5 s).
 const URL = "https://archive.org/download/1900-1910-Multi-reel-films-and-anthologies/The%20Joe%20Gans%20vs%20Battling%20Nelson%20Fight%20(1906)/The%20Joe%20Gans%20vs%20Battling%20Nelson%20Fight%20(1906).ia.mp4";
 const P: React.FC = () => <AbsoluteFill style={{ background: "#000" }}>
   {(TL as any).shots.map((s: any, i: number) => <Sequence key={i} from={i * 30} durationInFrames={30}>
     {s.Ts.map((T: number, k: number) => <div key={k} style={{ position: "absolute", left: (k % 6) * 305, top: Math.floor(k / 6) * 240, width: 305, height: 240 }}>
-      <OffthreadVideo src={URL} muted startFrom={Math.round(T * 30)} delayRenderTimeoutInMilliseconds={1500000} style={{ width: 305, height: 240 }} />
+      <OffthreadVideo src={URL + "?t=" + T + "/" + (T + 1)} muted style={{ width: 305, height: 240 }} />
       <div style={{ position: "absolute", left: 4, top: 2, color: "#ff0", fontSize: 22, fontFamily: "monospace", textShadow: "0 0 4px #000" }}>{T}</div>
     </div>)}
   </Sequence>)}
