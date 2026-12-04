@@ -719,7 +719,7 @@
    "b": 5.63,
    "kind": "img",
    "src": "img/f1.jpg",
-   "mv": "hold"
+   "mv": "push"
   },
   {
    "a": 5.63,
@@ -758,9 +758,16 @@
   },
   {
    "a": 25.0,
-   "b": 31.12,
+   "b": 28.36,
    "kind": "img",
    "src": "img/chop.jpg",
+   "mv": "push"
+  },
+  {
+   "a": 28.36,
+   "b": 31.12,
+   "kind": "img",
+   "src": "img/chop2.jpg",
    "mv": "push"
   },
   {
@@ -779,23 +786,16 @@
   },
   {
    "a": 40.95,
-   "b": 45.03,
+   "b": 46.23,
    "kind": "img",
    "src": "img/h44.jpg",
    "mv": "push"
   },
   {
-   "a": 45.03,
-   "b": 48.97,
-   "kind": "img",
-   "src": "img/h45a.jpg",
-   "mv": "right"
-  },
-  {
-   "a": 48.97,
+   "a": 46.23,
    "b": 51.85,
    "kind": "img",
-   "src": "img/h45b.jpg",
+   "src": "img/h45.jpg",
    "mv": "push"
   },
   {
@@ -812,12 +812,17 @@
    "b": 5.58,
    "t": "9,000\nPAPER BALLOONS",
    "open": true,
-   "y": 1130
+   "y": 1000
   },
   {
    "a": 18.92,
    "b": 22.83,
    "t": "300 FOUND"
+  },
+  {
+   "a": 38.67,
+   "b": 40.900000000000006,
+   "t": "ONE POWER\nLINE"
   },
   {
    "a": 43.87,
@@ -832,13 +837,6 @@
  ],
  "hooks": [],
  "tags": [
-  {
-   "a": 14.950000000000001,
-   "b": 18.419999999999998,
-   "top": "US Army Air Forces",
-   "bottom": "a balloon in flight",
-   "y": 1600
-  },
   {
    "a": 25.3,
    "b": 31.02,
@@ -855,7 +853,7 @@
   },
   {
    "a": 41.25,
-   "b": 44.93,
+   "b": 46.129999999999995,
    "top": "Washington state",
    "bottom": "1944",
    "y": 1600
