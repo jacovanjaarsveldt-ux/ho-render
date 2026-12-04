@@ -1,48 +1,54 @@
 {
- "end": 52,
+ "end": 14,
  "shots": [
   {
    "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Castle_Bravo_Detonation_USDE.ogv",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
    "ts": [
-    48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55,
-    56
+    741,
+    742,
+    743,
+    744,
+    745,
+    746,
+    747,
+    748,
+    749
    ],
-   "off": true,
    "a": 0,
    "b": 2
   },
   {
    "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Castle_Bravo_Detonation_USDE.ogv",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
    "ts": [
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16
+    750,
+    751,
+    752,
+    753,
+    754,
+    755,
+    756,
+    757,
+    758
    ],
-   "off": true,
    "a": 2,
    "b": 4
   },
   {
-   "kind": "full",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Castle_Bravo_Detonation_USDE.ogv",
-   "t": 53,
-   "off": true,
-   "label": "ogv 53 full",
+   "kind": "grid",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
+   "ts": [
+    470,
+    471,
+    472,
+    473,
+    474,
+    475,
+    476,
+    477,
+    478
+   ],
    "a": 4,
    "b": 6
   },
@@ -50,387 +56,42 @@
    "kind": "grid",
    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
    "ts": [
-    4,
-    12,
-    20,
-    28,
-    36,
-    44,
-    52,
-    60,
-    68
+    479,
+    480,
+    481,
+    482,
+    483,
+    484,
+    485,
+    486,
+    487
    ],
    "a": 6,
    "b": 8
   },
   {
-   "kind": "grid",
+   "kind": "full",
    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    76,
-    84,
-    92,
-    100,
-    108,
-    116,
-    124,
-    132,
-    140
-   ],
+   "t": 748,
+   "label": "748 full crop",
    "a": 8,
    "b": 10
   },
   {
-   "kind": "grid",
+   "kind": "full",
    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    148,
-    156,
-    164,
-    172,
-    180,
-    188,
-    196,
-    204,
-    212
-   ],
+   "t": 446,
+   "label": "446 full crop",
    "a": 10,
    "b": 12
   },
   {
-   "kind": "grid",
+   "kind": "full",
    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    220,
-    228,
-    236,
-    244,
-    252,
-    260,
-    268,
-    276,
-    284
-   ],
+   "t": 416.5,
+   "label": "416.5 full crop",
    "a": 12,
    "b": 14
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    292,
-    300,
-    308,
-    316,
-    324,
-    332,
-    340,
-    348,
-    356
-   ],
-   "a": 14,
-   "b": 16
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    364,
-    372,
-    380,
-    388,
-    396,
-    404,
-    412,
-    420,
-    428
-   ],
-   "a": 16,
-   "b": 18
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    436,
-    444,
-    452,
-    460,
-    468,
-    476,
-    484,
-    492,
-    500
-   ],
-   "a": 18,
-   "b": 20
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    508,
-    516,
-    524,
-    532,
-    540,
-    548,
-    556,
-    564,
-    572
-   ],
-   "a": 20,
-   "b": 22
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    580,
-    588,
-    596,
-    604,
-    612,
-    620,
-    628,
-    636,
-    644
-   ],
-   "a": 22,
-   "b": 24
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    652,
-    660,
-    668,
-    676,
-    684,
-    692,
-    700,
-    708,
-    716
-   ],
-   "a": 24,
-   "b": 26
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    724,
-    732,
-    740,
-    748,
-    756,
-    764,
-    772,
-    780,
-    788
-   ],
-   "a": 26,
-   "b": 28
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    796,
-    804,
-    812,
-    820,
-    828,
-    836,
-    844,
-    852,
-    860
-   ],
-   "a": 28,
-   "b": 30
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    868,
-    876,
-    884,
-    892,
-    900,
-    908,
-    916,
-    924,
-    932
-   ],
-   "a": 30,
-   "b": 32
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    940,
-    948,
-    956,
-    964,
-    972,
-    980,
-    988,
-    996,
-    1004
-   ],
-   "a": 32,
-   "b": 34
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    1012,
-    1020,
-    1028,
-    1036,
-    1044,
-    1052,
-    1060,
-    1068,
-    1076
-   ],
-   "a": 34,
-   "b": 36
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    1084,
-    1092,
-    1100,
-    1108,
-    1116,
-    1124,
-    1132,
-    1140,
-    1148
-   ],
-   "a": 36,
-   "b": 38
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    1156,
-    1164,
-    1172,
-    1180,
-    1188,
-    1196,
-    1204,
-    1212,
-    1220
-   ],
-   "a": 38,
-   "b": 40
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    1228,
-    1236,
-    1244,
-    1252
-   ],
-   "a": 40,
-   "b": 42
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    411,
-    412,
-    413,
-    414,
-    415,
-    416,
-    417,
-    418,
-    419
-   ],
-   "a": 42,
-   "b": 44
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    420,
-    421,
-    422,
-    423,
-    424,
-    425,
-    426,
-    427,
-    428
-   ],
-   "a": 44,
-   "b": 46
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    444,
-    445,
-    446,
-    447,
-    448,
-    449,
-    450,
-    451,
-    452
-   ],
-   "a": 46,
-   "b": 48
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    453,
-    454,
-    455,
-    456,
-    457,
-    458,
-    459,
-    460,
-    461
-   ],
-   "a": 48,
-   "b": 50
-  },
-  {
-   "kind": "grid",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Nuclear_Test_Film_-_Operation_Castle.webm/Nuclear_Test_Film_-_Operation_Castle.webm.480p.vp9.webm",
-   "ts": [
-    696,
-    697,
-    698,
-    699,
-    700,
-    701,
-    702,
-    703,
-    704
-   ],
-   "a": 50,
-   "b": 52
   }
  ],
  "text": [],
