@@ -654,7 +654,7 @@
    "a": 13.17,
    "b": 18.16,
    "kind": "img",
-   "src": "img/post.jpg",
+   "src": "img/board2.jpg",
    "mv": "push"
   },
   {
@@ -668,8 +668,8 @@
    "a": 22.73,
    "b": 27.02,
    "kind": "img",
-   "src": "img/wreck.jpg",
-   "mv": "pull"
+   "src": "img/wing.jpg",
+   "mv": "push"
   },
   {
    "a": 27.02,
@@ -689,8 +689,8 @@
    "a": 32.7,
    "b": 35.67,
    "kind": "img",
-   "src": "img/wing.jpg",
-   "mv": "push"
+   "src": "img/wreck.jpg",
+   "mv": "pull"
   },
   {
    "a": 35.67,
@@ -720,7 +720,7 @@
    "b": 4.82,
    "t": "ARMY TEST\nFLIGHT CRASH",
    "now": true,
-   "y": 1180,
+   "y": 1260,
    "fs": 124
   },
   {
@@ -763,8 +763,8 @@
   {
    "a": 13.37,
    "b": 18.11,
-   "top": "Over Fort Myer",
-   "bottom": "1908 postcard",
+   "top": "Fort Myer",
+   "bottom": "17 Sept 1908, before take-off",
    "y": 1600
   },
   {
@@ -778,7 +778,7 @@
    "a": 22.93,
    "b": 26.97,
    "top": "The wreck",
-   "bottom": "17 September 1908",
+   "bottom": "17 Sept 1908",
    "y": 1600
   },
   {
@@ -805,6 +805,9 @@
  ],
  "capup": [],
  "capFrom": 4.87,
+ "capbreak": [
+  63
+ ],
  "extra": [
   0.0,
   0.5,
