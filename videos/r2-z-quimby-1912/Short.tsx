@@ -114,7 +114,7 @@ const Tag: React.FC<{ t: string; pos: string; c?: string; instant?: boolean }> =
   const op = instant ? 1 : interpolate(fr, [0, 4], [0, 1], { extrapolateRight: "clamp" });
   const tr = pos === "tr";
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
-    <div style={{ position: "absolute", ...(tr ? { top: 318, right: 120 } : { bottom: 560, left: 120 }), opacity: tr ? 1 : op,
+    <div style={{ position: "absolute", ...(tr ? { top: 318, right: 120 } : pos === "tl" ? { top: 262, left: 96 } : { bottom: 560, left: 120 }), opacity: tr ? 1 : op,
       fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: tr ? 58 : 34, letterSpacing: "0.04em", color: "#fff",
       background: tr && c !== "white" ? C.gold : "rgba(21,17,12,.78)", padding: "6px 14px", borderRadius: 6 }}>{t}</div>
   </AbsoluteFill>;
@@ -123,6 +123,7 @@ const Captions: React.FC = () => {
   const t = useCurrentFrame() / FPS;
   if (t >= END) return null;
   if (t < ((TL as any).capFrom ?? 0)) return null; // 4 Dec clean opening: captions start after the hook card
+  if (((TL as any).text as any[]).some((x) => t >= x.a && t < x.b)) return null; // critic 4 Dec: no caption under a big text
   const groups: Wd[][] = [];
   let cur: Wd[] = [];
   for (const w of words) { if ((w as any).br && cur.length) { groups.push(cur); cur = []; } cur.push(w); } // 4 Dec critic: phrase breaks set in build.py (br)
