@@ -760,7 +760,7 @@
   {
    "a": 6.44,
    "kind": "img",
-   "src": "img/poster_face.jpg",
+   "src": "img/barrel2.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -773,36 +773,36 @@
     1920
    ],
    "srcbox": [
-    58,
-    20,
-    621,
-    1020
+    2337,
+    500,
+    3462,
+    2500
    ],
-   "srcimg": "poster_o.jpg",
+   "srcimg": "barrel2.jpg",
    "b": 10.79
   },
   {
    "a": 10.79,
    "kind": "img",
-   "src": "img/barrel2.jpg",
+   "src": "img/horseshoe.jpg",
    "mv": "push",
    "m": [
-    1.08,
-    1.12,
-    50,
-    -50,
+    1.0,
+    1.04,
+    900,
+    450,
     0,
     0,
-    1080,
+    3205,
     1920
    ],
    "srcbox": [
-    1925,
-    500,
-    3275,
-    2900
+    0,
+    300,
+    3840,
+    2600
    ],
-   "srcimg": "barrel2.jpg",
+   "srcimg": "horseshoe.jpg",
    "b": 16.17
   },
   {
@@ -832,39 +832,15 @@
   {
    "a": 21.64,
    "kind": "img",
-   "src": "img/horseshoe.jpg",
-   "mv": "push",
-   "m": [
-    1.0,
-    1.04,
-    900,
-    450,
-    0,
-    0,
-    3205,
-    1920
-   ],
-   "srcbox": [
-    0,
-    300,
-    3840,
-    2600
-   ],
-   "srcimg": "horseshoe.jpg",
-   "b": 26.13
-  },
-  {
-   "a": 26.13,
-   "kind": "img",
    "src": "img/nyt1911.jpg",
    "mv": "push",
    "m": [
-    1.08,
-    1.14,
+    1.1,
+    1.16,
     0,
     0,
-    70,
-    -70,
+    -90,
+    110,
     1080,
     1920
    ],
@@ -875,10 +851,10 @@
     2850
    ],
    "srcimg": "nyt1911.jpg",
-   "b": 31.54
+   "b": 27.95
   },
   {
-   "a": 31.54,
+   "a": 27.95,
    "kind": "img",
    "src": "img/lac.jpg",
    "mv": "push",
@@ -886,7 +862,7 @@
     1.0,
     1.04,
     1050,
-    800,
+    900,
     0,
     0,
     3268,
@@ -899,10 +875,10 @@
     376
    ],
    "srcimg": "lac_o.jpg",
-   "b": 34.78
+   "b": 31.54
   },
   {
-   "a": 34.78,
+   "a": 31.54,
    "kind": "img",
    "src": "img/nyt26_tour.jpg",
    "mv": "push",
@@ -923,6 +899,30 @@
     3430
    ],
    "srcimg": "nyt1926.jpg",
+   "b": 34.78
+  },
+  {
+   "a": 34.78,
+   "kind": "img",
+   "src": "img/poster.jpg",
+   "mv": "push",
+   "m": [
+    1.0,
+    1.08,
+    0,
+    0,
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "srcbox": [
+    43,
+    0,
+    637,
+    1056
+   ],
+   "srcimg": "poster_o.jpg",
    "b": 38.85
   },
   {
@@ -1012,9 +1012,15 @@
  "stillScale": 0.5,
  "tags": [
   {
+   "a": 6.44,
+   "b": 10.79,
+   "t": "Bobby Leach, 1911",
+   "pos": "bl"
+  },
+  {
    "a": 10.79,
    "b": 16.17,
-   "t": "Bobby Leach, 1911",
+   "t": "Horseshoe Falls",
    "pos": "bl"
   },
   {
@@ -1025,44 +1031,48 @@
   },
   {
    "a": 21.64,
-   "b": 26.13,
-   "t": "Horseshoe Falls",
+   "b": 27.95,
+   "t": "New York Times, 26 July 1911",
    "pos": "bl"
   },
   {
-   "a": 26.13,
+   "a": 27.95,
    "b": 31.54,
-   "t": "New York Times, 26 July 1911",
+   "t": "Bobby Leach, 25 July 1911",
    "pos": "bl"
   },
   {
    "a": 31.54,
    "b": 34.78,
-   "t": "Bobby Leach, 25 July 1911",
+   "t": "New York Times, 30 April 1926",
    "pos": "bl"
   },
   {
    "a": 34.78,
    "b": 38.85,
-   "t": "New York Times, 30 April 1926",
+   "t": "His touring bill",
    "pos": "bl"
   },
   {
    "a": 43.33,
    "b": 45.39,
    "t": "His grave",
-   "pos": "bl"
+   "pos": "tr"
   }
  ],
  "rings": [],
  "capFrom": 2.2,
  "capBand": [
   [
-   26.13,
-   31.54
+   21.64,
+   27.95
   ],
   [
-   34.78,
+   31.54,
+   34.78
+  ],
+  [
+   38.85,
    43.33
   ],
   [
