@@ -1,0 +1,1239 @@
+{
+"end": 72.0,
+"vo": "mix.wav",
+"words": [],
+"shots": [
+{
+"a": 0.0,
+"b": 1.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=35.0/37.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 1.0,
+"b": 2.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=35.5/37.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 2.0,
+"b": 3.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=36.0/38.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 3.0,
+"b": 4.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=36.5/38.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 4.0,
+"b": 5.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=37.0/39.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 5.0,
+"b": 6.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=37.5/39.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 6.0,
+"b": 7.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=38.0/40.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 7.0,
+"b": 8.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=38.5/40.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 8.0,
+"b": 9.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=39.0/41.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 9.0,
+"b": 10.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=39.5/41.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 10.0,
+"b": 11.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=40.0/42.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 11.0,
+"b": 12.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=40.5/42.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 12.0,
+"b": 13.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=41.0/43.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 13.0,
+"b": 14.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=41.5/43.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 14.0,
+"b": 15.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=42.0/44.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 15.0,
+"b": 16.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=42.5/44.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 16.0,
+"b": 17.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=43.0/45.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 17.0,
+"b": 18.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=43.5/45.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 18.0,
+"b": 19.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=44.0/46.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 19.0,
+"b": 20.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=44.5/46.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 20.0,
+"b": 21.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=45.0/47.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 21.0,
+"b": 22.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=45.5/47.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 22.0,
+"b": 23.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=46.0/48.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 23.0,
+"b": 24.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=46.5/48.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 24.0,
+"b": 25.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=47.0/49.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 25.0,
+"b": 26.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=47.5/49.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 26.0,
+"b": 27.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=48.0/50.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 27.0,
+"b": 28.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=48.5/50.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 28.0,
+"b": 29.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=49.0/51.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 29.0,
+"b": 30.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=49.5/51.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 30.0,
+"b": 31.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=50.0/52.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 31.0,
+"b": 32.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=50.5/52.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 32.0,
+"b": 33.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=51.0/53.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 33.0,
+"b": 34.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=51.5/53.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 34.0,
+"b": 35.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=52.0/54.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 35.0,
+"b": 36.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=52.5/54.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 36.0,
+"b": 37.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=53.0/55.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 37.0,
+"b": 38.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=53.5/55.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 38.0,
+"b": 39.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=54.0/56.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 39.0,
+"b": 40.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=54.5/56.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 40.0,
+"b": 41.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=55.0/57.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 41.0,
+"b": 42.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=55.5/57.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 42.0,
+"b": 43.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=56.0/58.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 43.0,
+"b": 44.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=56.5/58.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 44.0,
+"b": 45.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=57.0/59.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 45.0,
+"b": 46.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=57.5/59.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 46.0,
+"b": 47.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=58.0/60.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 47.0,
+"b": 48.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=58.5/60.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 48.0,
+"b": 49.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=59.0/61.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 49.0,
+"b": 50.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=59.5/61.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 50.0,
+"b": 51.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=60.0/62.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 51.0,
+"b": 52.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=60.5/62.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 52.0,
+"b": 53.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=61.0/63.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 53.0,
+"b": 54.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=61.5/63.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 54.0,
+"b": 55.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=62.0/64.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 55.0,
+"b": 56.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=62.5/64.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 56.0,
+"b": 57.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=63.0/65.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 57.0,
+"b": 58.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=63.5/65.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 58.0,
+"b": 59.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=64.0/66.0",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 59.0,
+"b": 60.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=64.5/66.5",
+"pos": "45% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 60.0,
+"b": 61.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=21/23",
+"pos": "45% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 61.0,
+"b": 62.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=22.5/24.5",
+"pos": "45% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 62.0,
+"b": 63.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=24/26",
+"pos": "45% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 63.0,
+"b": 64.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=41/43",
+"pos": "45% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 64.0,
+"b": 65.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=43/45",
+"pos": "45% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 65.0,
+"b": 66.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=45/47",
+"pos": "45% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 66.0,
+"b": 67.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=47/49",
+"pos": "45% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 67.0,
+"b": 68.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=49/51",
+"pos": "45% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 68.0,
+"b": 69.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=53/55",
+"pos": "45% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 69.0,
+"b": 70.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=58/60",
+"pos": "45% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 70.0,
+"b": 71.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=61/63",
+"pos": "45% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 71.0,
+"b": 72.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=63/65",
+"pos": "45% 50%",
+"fit": "cover",
+"filter": "none"
+}
+],
+"text": [],
+"hooks": [],
+"tags": [
+{
+"a": 0.0,
+"b": 1.0,
+"top": "VG",
+"bottom": "35.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 1.0,
+"b": 2.0,
+"top": "VG",
+"bottom": "35.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 2.0,
+"b": 3.0,
+"top": "VG",
+"bottom": "36.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 3.0,
+"b": 4.0,
+"top": "VG",
+"bottom": "36.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 4.0,
+"b": 5.0,
+"top": "VG",
+"bottom": "37.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 5.0,
+"b": 6.0,
+"top": "VG",
+"bottom": "37.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 6.0,
+"b": 7.0,
+"top": "VG",
+"bottom": "38.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 7.0,
+"b": 8.0,
+"top": "VG",
+"bottom": "38.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 8.0,
+"b": 9.0,
+"top": "VG",
+"bottom": "39.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 9.0,
+"b": 10.0,
+"top": "VG",
+"bottom": "39.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 10.0,
+"b": 11.0,
+"top": "VG",
+"bottom": "40.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 11.0,
+"b": 12.0,
+"top": "VG",
+"bottom": "40.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 12.0,
+"b": 13.0,
+"top": "VG",
+"bottom": "41.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 13.0,
+"b": 14.0,
+"top": "VG",
+"bottom": "41.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 14.0,
+"b": 15.0,
+"top": "VG",
+"bottom": "42.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 15.0,
+"b": 16.0,
+"top": "VG",
+"bottom": "42.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 16.0,
+"b": 17.0,
+"top": "VG",
+"bottom": "43.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 17.0,
+"b": 18.0,
+"top": "VG",
+"bottom": "43.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 18.0,
+"b": 19.0,
+"top": "VG",
+"bottom": "44.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 19.0,
+"b": 20.0,
+"top": "VG",
+"bottom": "44.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 20.0,
+"b": 21.0,
+"top": "VG",
+"bottom": "45.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 21.0,
+"b": 22.0,
+"top": "VG",
+"bottom": "45.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 22.0,
+"b": 23.0,
+"top": "VG",
+"bottom": "46.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 23.0,
+"b": 24.0,
+"top": "VG",
+"bottom": "46.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 24.0,
+"b": 25.0,
+"top": "VG",
+"bottom": "47.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 25.0,
+"b": 26.0,
+"top": "VG",
+"bottom": "47.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 26.0,
+"b": 27.0,
+"top": "VG",
+"bottom": "48.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 27.0,
+"b": 28.0,
+"top": "VG",
+"bottom": "48.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 28.0,
+"b": 29.0,
+"top": "VG",
+"bottom": "49.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 29.0,
+"b": 30.0,
+"top": "VG",
+"bottom": "49.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 30.0,
+"b": 31.0,
+"top": "VG",
+"bottom": "50.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 31.0,
+"b": 32.0,
+"top": "VG",
+"bottom": "50.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 32.0,
+"b": 33.0,
+"top": "VG",
+"bottom": "51.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 33.0,
+"b": 34.0,
+"top": "VG",
+"bottom": "51.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 34.0,
+"b": 35.0,
+"top": "VG",
+"bottom": "52.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 35.0,
+"b": 36.0,
+"top": "VG",
+"bottom": "52.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 36.0,
+"b": 37.0,
+"top": "VG",
+"bottom": "53.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 37.0,
+"b": 38.0,
+"top": "VG",
+"bottom": "53.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 38.0,
+"b": 39.0,
+"top": "VG",
+"bottom": "54.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 39.0,
+"b": 40.0,
+"top": "VG",
+"bottom": "54.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 40.0,
+"b": 41.0,
+"top": "VG",
+"bottom": "55.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 41.0,
+"b": 42.0,
+"top": "VG",
+"bottom": "55.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 42.0,
+"b": 43.0,
+"top": "VG",
+"bottom": "56.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 43.0,
+"b": 44.0,
+"top": "VG",
+"bottom": "56.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 44.0,
+"b": 45.0,
+"top": "VG",
+"bottom": "57.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 45.0,
+"b": 46.0,
+"top": "VG",
+"bottom": "57.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 46.0,
+"b": 47.0,
+"top": "VG",
+"bottom": "58.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 47.0,
+"b": 48.0,
+"top": "VG",
+"bottom": "58.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 48.0,
+"b": 49.0,
+"top": "VG",
+"bottom": "59.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 49.0,
+"b": 50.0,
+"top": "VG",
+"bottom": "59.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 50.0,
+"b": 51.0,
+"top": "VG",
+"bottom": "60.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 51.0,
+"b": 52.0,
+"top": "VG",
+"bottom": "60.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 52.0,
+"b": 53.0,
+"top": "VG",
+"bottom": "61.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 53.0,
+"b": 54.0,
+"top": "VG",
+"bottom": "61.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 54.0,
+"b": 55.0,
+"top": "VG",
+"bottom": "62.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 55.0,
+"b": 56.0,
+"top": "VG",
+"bottom": "62.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 56.0,
+"b": 57.0,
+"top": "VG",
+"bottom": "63.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 57.0,
+"b": 58.0,
+"top": "VG",
+"bottom": "63.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 58.0,
+"b": 59.0,
+"top": "VG",
+"bottom": "64.0s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 59.0,
+"b": 60.0,
+"top": "VG",
+"bottom": "64.5s contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 60.0,
+"b": 61.0,
+"top": "VG",
+"bottom": "21s cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 61.0,
+"b": 62.0,
+"top": "VG",
+"bottom": "22.5s cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 62.0,
+"b": 63.0,
+"top": "VG",
+"bottom": "24s cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 63.0,
+"b": 64.0,
+"top": "VG",
+"bottom": "41s cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 64.0,
+"b": 65.0,
+"top": "VG",
+"bottom": "43s cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 65.0,
+"b": 66.0,
+"top": "VG",
+"bottom": "45s cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 66.0,
+"b": 67.0,
+"top": "VG",
+"bottom": "47s cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 67.0,
+"b": 68.0,
+"top": "VG",
+"bottom": "49s cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 68.0,
+"b": 69.0,
+"top": "VG",
+"bottom": "53s cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 69.0,
+"b": 70.0,
+"top": "VG",
+"bottom": "58s cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 70.0,
+"b": 71.0,
+"top": "VG",
+"bottom": "61s cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 71.0,
+"b": 72.0,
+"top": "VG",
+"bottom": "63s cover",
+"y": 60,
+"spd": 99
+}
+],
+"capup": [],
+"capFrom": 0,
+"extra": [],
+"stillScale": 0.5
+}
