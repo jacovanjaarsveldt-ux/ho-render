@@ -1,0 +1,899 @@
+{
+"end": 52.0,
+"vo": "mix.wav",
+"words": [],
+"shots": [
+{
+"a": 0.0,
+"b": 1.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=455/457",
+"pos": "25% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 1.0,
+"b": 2.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=455/457",
+"pos": "50% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 2.0,
+"b": 3.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=455/457",
+"pos": "75% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 3.0,
+"b": 4.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=456.5/458.5",
+"pos": "25% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 4.0,
+"b": 5.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=456.5/458.5",
+"pos": "50% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 5.0,
+"b": 6.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=456.5/458.5",
+"pos": "75% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 6.0,
+"b": 7.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=458/460",
+"pos": "25% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 7.0,
+"b": 8.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=458/460",
+"pos": "50% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 8.0,
+"b": 9.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=458/460",
+"pos": "75% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 9.0,
+"b": 10.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=459.5/461.5",
+"pos": "25% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 10.0,
+"b": 11.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=459.5/461.5",
+"pos": "50% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 11.0,
+"b": 12.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=459.5/461.5",
+"pos": "75% 50%",
+"fit": "cover",
+"filter": "none"
+},
+{
+"a": 12.0,
+"b": 13.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=420/422",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 13.0,
+"b": 14.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=422/424",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 14.0,
+"b": 15.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=453/455",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 15.0,
+"b": 16.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=455/457",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 16.0,
+"b": 17.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=457/459",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 17.0,
+"b": 18.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=459/461",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 18.0,
+"b": 19.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=461/463",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 19.0,
+"b": 20.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=462.5/464.5",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 20.0,
+"b": 21.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=464/466",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 21.0,
+"b": 22.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=470/472",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 22.0,
+"b": 23.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=472/474",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 23.0,
+"b": 24.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=474/476",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 24.0,
+"b": 25.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=510/512",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 25.0,
+"b": 26.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=645/647",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 26.0,
+"b": 27.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=690/692",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 27.0,
+"b": 28.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=750/752",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 28.0,
+"b": 29.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=868/870",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 29.0,
+"b": 30.0,
+"kind": "clip",
+"src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=870/872",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 30.0,
+"b": 31.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=0/2",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 31.0,
+"b": 32.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=3/5",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 32.0,
+"b": 33.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=6/8",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 33.0,
+"b": 34.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=9/11",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 34.0,
+"b": 35.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=12/14",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 35.0,
+"b": 36.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=15/17",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 36.0,
+"b": 37.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=18/20",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 37.0,
+"b": 38.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=21/23",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 38.0,
+"b": 39.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=24/26",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 39.0,
+"b": 40.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=27/29",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 40.0,
+"b": 41.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=30/32",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 41.0,
+"b": 42.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=33/35",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 42.0,
+"b": 43.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=36/38",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 43.0,
+"b": 44.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=39/41",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 44.0,
+"b": 45.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=42/44",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 45.0,
+"b": 46.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=45/47",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 46.0,
+"b": 47.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=48/50",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 47.0,
+"b": 48.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=51/53",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 48.0,
+"b": 49.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=54/56",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 49.0,
+"b": 50.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=57/59",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 50.0,
+"b": 51.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=60/62",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+},
+{
+"a": 51.0,
+"b": 52.0,
+"kind": "clip",
+"src": "https://archive.org/download/1957-12-09_Satellite_A_Bust/1957-12-09_Satellite_A_Bust.mp4?t=63/65",
+"pos": "50% 50%",
+"fit": "contain",
+"filter": "none"
+}
+],
+"text": [],
+"hooks": [],
+"tags": [
+{
+"a": 0.0,
+"b": 1.0,
+"top": "DT",
+"bottom": "455s 25% 50% cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 1.0,
+"b": 2.0,
+"top": "DT",
+"bottom": "455s 50% 50% cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 2.0,
+"b": 3.0,
+"top": "DT",
+"bottom": "455s 75% 50% cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 3.0,
+"b": 4.0,
+"top": "DT",
+"bottom": "456.5s 25% 50% cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 4.0,
+"b": 5.0,
+"top": "DT",
+"bottom": "456.5s 50% 50% cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 5.0,
+"b": 6.0,
+"top": "DT",
+"bottom": "456.5s 75% 50% cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 6.0,
+"b": 7.0,
+"top": "DT",
+"bottom": "458s 25% 50% cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 7.0,
+"b": 8.0,
+"top": "DT",
+"bottom": "458s 50% 50% cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 8.0,
+"b": 9.0,
+"top": "DT",
+"bottom": "458s 75% 50% cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 9.0,
+"b": 10.0,
+"top": "DT",
+"bottom": "459.5s 25% 50% cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 10.0,
+"b": 11.0,
+"top": "DT",
+"bottom": "459.5s 50% 50% cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 11.0,
+"b": 12.0,
+"top": "DT",
+"bottom": "459.5s 75% 50% cover",
+"y": 60,
+"spd": 99
+},
+{
+"a": 12.0,
+"b": 13.0,
+"top": "DT",
+"bottom": "420s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 13.0,
+"b": 14.0,
+"top": "DT",
+"bottom": "422s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 14.0,
+"b": 15.0,
+"top": "DT",
+"bottom": "453s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 15.0,
+"b": 16.0,
+"top": "DT",
+"bottom": "455s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 16.0,
+"b": 17.0,
+"top": "DT",
+"bottom": "457s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 17.0,
+"b": 18.0,
+"top": "DT",
+"bottom": "459s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 18.0,
+"b": 19.0,
+"top": "DT",
+"bottom": "461s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 19.0,
+"b": 20.0,
+"top": "DT",
+"bottom": "462.5s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 20.0,
+"b": 21.0,
+"top": "DT",
+"bottom": "464s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 21.0,
+"b": 22.0,
+"top": "DT",
+"bottom": "470s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 22.0,
+"b": 23.0,
+"top": "DT",
+"bottom": "472s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 23.0,
+"b": 24.0,
+"top": "DT",
+"bottom": "474s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 24.0,
+"b": 25.0,
+"top": "DT",
+"bottom": "510s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 25.0,
+"b": 26.0,
+"top": "DT",
+"bottom": "645s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 26.0,
+"b": 27.0,
+"top": "DT",
+"bottom": "690s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 27.0,
+"b": 28.0,
+"top": "DT",
+"bottom": "750s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 28.0,
+"b": 29.0,
+"top": "DT",
+"bottom": "868s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 29.0,
+"b": 30.0,
+"top": "DT",
+"bottom": "870s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 30.0,
+"b": 31.0,
+"top": "VG",
+"bottom": "0s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 31.0,
+"b": 32.0,
+"top": "VG",
+"bottom": "3s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 32.0,
+"b": 33.0,
+"top": "VG",
+"bottom": "6s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 33.0,
+"b": 34.0,
+"top": "VG",
+"bottom": "9s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 34.0,
+"b": 35.0,
+"top": "VG",
+"bottom": "12s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 35.0,
+"b": 36.0,
+"top": "VG",
+"bottom": "15s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 36.0,
+"b": 37.0,
+"top": "VG",
+"bottom": "18s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 37.0,
+"b": 38.0,
+"top": "VG",
+"bottom": "21s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 38.0,
+"b": 39.0,
+"top": "VG",
+"bottom": "24s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 39.0,
+"b": 40.0,
+"top": "VG",
+"bottom": "27s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 40.0,
+"b": 41.0,
+"top": "VG",
+"bottom": "30s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 41.0,
+"b": 42.0,
+"top": "VG",
+"bottom": "33s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 42.0,
+"b": 43.0,
+"top": "VG",
+"bottom": "36s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 43.0,
+"b": 44.0,
+"top": "VG",
+"bottom": "39s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 44.0,
+"b": 45.0,
+"top": "VG",
+"bottom": "42s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 45.0,
+"b": 46.0,
+"top": "VG",
+"bottom": "45s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 46.0,
+"b": 47.0,
+"top": "VG",
+"bottom": "48s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 47.0,
+"b": 48.0,
+"top": "VG",
+"bottom": "51s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 48.0,
+"b": 49.0,
+"top": "VG",
+"bottom": "54s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 49.0,
+"b": 50.0,
+"top": "VG",
+"bottom": "57s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 50.0,
+"b": 51.0,
+"top": "VG",
+"bottom": "60s 50% 50% contain",
+"y": 60,
+"spd": 99
+},
+{
+"a": 51.0,
+"b": 52.0,
+"top": "VG",
+"bottom": "63s 50% 50% contain",
+"y": 60,
+"spd": 99
+}
+],
+"capup": [],
+"capFrom": 0,
+"extra": [],
+"stillScale": 0.5
+}
