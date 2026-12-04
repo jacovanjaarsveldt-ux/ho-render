@@ -115,7 +115,7 @@ const Tag: React.FC<{ t: string; pos: string; c?: string; instant?: boolean }> =
   const op = instant ? 1 : interpolate(fr, [0, 4], [0, 1], { extrapolateRight: "clamp" });
   const tr = pos === "tr";
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
-    <div style={{ position: "absolute", ...(tr ? { top: 318, right: 120 } : { bottom: 600, left: 120 }), opacity: tr ? 1 : op,
+    <div style={{ position: "absolute", ...(tr ? { top: 318, right: 120 } : { top: 300, left: 110 }), opacity: tr ? 1 : op,
       fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: tr ? 58 : 34, letterSpacing: "0.04em", color: "#fff",
       background: tr && c !== "white" ? C.gold : "rgba(21,17,12,.78)", padding: "6px 14px", borderRadius: 6 }}>{t}</div>
   </AbsoluteFill>;
@@ -131,8 +131,9 @@ const Captions: React.FC = () => {
   if (cur.length) groups.push(cur);
   const g = groups.find((gr, i) => t >= gr[0].s - 0.05 && t < Math.min(groups[i + 1]?.[0].s ?? 1e9, gr[gr.length - 1].e + 0.6));
   if (!g) return null;
+  const band = ((TL as any).shots as any[]).some((s) => s.band && t >= s.a && t < s.b); // 4 Dec critic: dark band behind captions on newsprint
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 500 }}>
-    <div style={{ ...DISPLAY, fontSize: 66, textAlign: "center", maxWidth: 860, WebkitTextStroke: "3px #000", paintOrder: "stroke fill", lineHeight: 1.1 }}>
+    <div style={{ ...DISPLAY, fontSize: 66, textAlign: "center", maxWidth: 860, WebkitTextStroke: "3px #000", paintOrder: "stroke fill", lineHeight: 1.1, ...(band ? { background: "rgba(12,10,8,.82)", borderRadius: 16, padding: "10px 26px" } : {}) }}>
       {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? C.gold : "#fff", textShadow: "0 4px 0 #000, 0 0 16px rgba(0,0,0,.85)", marginRight: 16, whiteSpace: "nowrap", display: "inline-block" }}>{w.w}</span>)}
     </div>
   </AbsoluteFill>;
