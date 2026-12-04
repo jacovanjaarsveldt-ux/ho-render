@@ -38,7 +38,7 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
   </AbsoluteFill>;
 };
 const Clip: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background: C.ink }}>
-  <OffthreadVideo src={staticFile(s.src)} muted playbackRate={s.rate ?? 1} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "contrast(1.05) saturate(1.06)" }} />
+  <OffthreadVideo src={staticFile(s.src)} muted startFrom={Math.round(((s as any).from ?? 0) * FPS)} playbackRate={s.rate ?? 1} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "contrast(1.05) saturate(1.06)" }} />
 </AbsoluteFill>;
 // 4 Dec 2026: film plays straight from the source URL in the cloud (no local cutting). f = {url, w, h, fs, rate, ch, c:[x0,x1], cy, z:[z0,z1]}
 const Film: React.FC<{ s: Shot }> = ({ s }) => {
