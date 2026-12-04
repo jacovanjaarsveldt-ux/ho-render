@@ -756,15 +756,18 @@
    "a": 12.25,
    "b": 15.75,
    "kind": "img",
-   "src": "img/csm2.jpg",
-   "mv": "push"
+   "src": "img/cabin_r.jpg",
+   "mv": "push",
+   "ox": 40,
+   "oy": 40
   },
   {
    "a": 15.75,
    "b": 18.6,
    "kind": "img",
-   "src": "img/crew.jpg",
-   "mv": "pull"
+   "src": "img/crew3.jpg",
+   "mv": "pull",
+   "oy": 35
   },
   {
    "a": 18.6,
@@ -798,7 +801,7 @@
    "kind": "img",
    "src": "img/napkin.jpg",
    "mv": "push",
-   "ox": 58,
+   "ox": 50,
    "oy": 45
   },
   {
@@ -857,7 +860,7 @@
    "kind": "img",
    "src": "img/sticky.jpg",
    "mv": "push",
-   "ox": 59,
+   "ox": 50,
    "oy": 31
   },
   {
@@ -874,7 +877,7 @@
    "kind": "img",
    "src": "img/claim.jpg",
    "mv": "push",
-   "ox": 52,
+   "ox": 45,
    "oy": 36
   }
  ],
@@ -901,11 +904,11 @@
    "b": 2.35,
    "label": "Who did it?",
    "lx": 560,
-   "ly": 300,
+   "ly": 170,
    "fs": 96,
    "seed": 5,
    "ringFrom": -30,
-   "arrow": "M 620 470 C 640 560, 640 640, 610 720 M 610 720 C 606 696, 604 682, 600 664 M 610 720 C 626 702, 636 694, 652 684",
+   "arrow": "M 620 330 C 700 450, 770 580, 810 740 M 810 740 C 796 718, 788 704, 780 686 M 810 740 C 812 716, 816 702, 824 684",
    "ring": [
     0,
     0,
@@ -958,9 +961,9 @@
    "fadeOut": false,
    "arrow": "",
    "ring": [
-    585,
+    567,
     880,
-    455,
+    470,
     62
    ]
   },
@@ -1026,9 +1029,9 @@
    "fadeOut": false,
    "arrow": "",
    "ring": [
-    641,
+    586,
     607,
-    490,
+    480,
     62
    ]
   },
@@ -1043,10 +1046,10 @@
    "fadeOut": false,
    "arrow": "",
    "ring": [
-    567,
+    540,
     700,
-    520,
-    66
+    500,
+    62
    ]
   }
  ],
@@ -1078,8 +1081,8 @@
   {
    "a": 12.4,
    "b": 15.7,
-   "top": "Command module",
-   "bottom": "three men inside"
+   "top": "Inside the cabin",
+   "bottom": "NASA TV, 1969"
   },
   {
    "a": 21.6,
@@ -1115,7 +1118,7 @@
    "a": 50.6,
    "b": 52.25,
    "top": "Gene Cernan",
-   "bottom": "after landing"
+   "bottom": "after splashdown"
   },
   {
    "a": 52.45,
