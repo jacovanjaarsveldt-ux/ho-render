@@ -1,5 +1,5 @@
 {
- "end": 18,
+ "end": 16,
  "shots": [
   {
    "kind": "full",
@@ -30,21 +30,12 @@
   },
   {
    "kind": "full",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Castle_Bravo_Detonation_USDE.ogv",
-   "t": 46,
-   "off": false,
-   "label": "ogv html5 46",
-   "a": 6,
-   "b": 8
-  },
-  {
-   "kind": "full",
    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/82/Castle_Bravo_Detonation_USDE.ogv/Castle_Bravo_Detonation_USDE.ogv.480p.vp9.webm",
    "t": 46,
    "off": false,
    "label": "480p webm 46",
-   "a": 8,
-   "b": 10
+   "a": 6,
+   "b": 8
   },
   {
    "kind": "grid",
@@ -61,8 +52,8 @@
     32
    ],
    "off": true,
-   "a": 10,
-   "b": 12
+   "a": 8,
+   "b": 10
   },
   {
    "kind": "grid",
@@ -79,8 +70,8 @@
     59
    ],
    "off": true,
-   "a": 12,
-   "b": 14
+   "a": 10,
+   "b": 12
   },
   {
    "kind": "grid",
@@ -96,8 +87,8 @@
     454,
     457
    ],
-   "a": 14,
-   "b": 16
+   "a": 12,
+   "b": 14
   },
   {
    "kind": "grid",
@@ -113,8 +104,8 @@
     871.5,
     875
    ],
-   "a": 16,
-   "b": 18
+   "a": 14,
+   "b": 16
   }
  ],
  "text": [],
