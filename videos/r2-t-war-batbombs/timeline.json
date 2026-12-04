@@ -629,17 +629,18 @@
    "b": 3.99,
    "kind": "img",
    "src": "img/f1.jpg",
-   "mv": "push"
+   "mv": "zoom",
+   "o": "20% 80%"
   },
   {
    "a": 3.99,
-   "b": 7.15,
+   "b": 5.35,
    "kind": "img",
    "src": "img/bomb1.jpg",
    "mv": "push"
   },
   {
-   "a": 7.15,
+   "a": 5.35,
    "b": 10.1,
    "kind": "img",
    "src": "img/b25f.jpg",
@@ -671,7 +672,7 @@
    "b": 25.1,
    "kind": "img",
    "src": "img/vill.jpg",
-   "mv": "push"
+   "mv": "pull"
   },
   {
    "a": 25.1,
@@ -765,7 +766,7 @@
  "tags": [
   {
    "a": 4.29,
-   "b": 7.050000000000001,
+   "b": 5.25,
    "top": "Carlsbad Army Airfield",
    "bottom": "New Mexico, 1943",
    "y": 1600
@@ -780,8 +781,8 @@
   {
    "a": 19.560000000000002,
    "b": 25.0,
-   "top": "Dugway, Utah, 1943",
-   "bottom": "German and Japanese test villages",
+   "top": "Dugway test site, Utah",
+   "bottom": "1943",
    "y": 1600
   },
   {
