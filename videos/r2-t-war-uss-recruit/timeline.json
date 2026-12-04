@@ -639,10 +639,17 @@
   },
   {
    "a": 8.1,
+   "b": 10.94,
+   "kind": "img",
+   "src": "img/flag.jpg",
+   "mv": "down"
+  },
+  {
+   "a": 10.94,
    "b": 13.6,
    "kind": "img",
    "src": "img/poster.jpg",
-   "mv": "down"
+   "mv": "push"
   },
   {
    "a": 13.6,
@@ -660,24 +667,31 @@
   },
   {
    "a": 20.88,
+   "b": 24.58,
+   "kind": "img",
+   "src": "img/scrub.jpg",
+   "mv": "right"
+  },
+  {
+   "a": 24.58,
    "b": 26.76,
    "kind": "img",
    "src": "img/wash.jpg",
-   "mv": "right"
+   "mv": "push"
   },
   {
    "a": 26.76,
    "b": 29.28,
    "kind": "img",
-   "src": "img/enlist.jpg",
-   "mv": "left"
+   "src": "img/sign.jpg",
+   "mv": "push"
   },
   {
    "a": 29.28,
    "b": 33.1,
    "kind": "img",
-   "src": "img/crowd.jpg",
-   "mv": "push"
+   "src": "img/exam.jpg",
+   "mv": "pull"
   },
   {
    "a": 33.1,
@@ -691,7 +705,7 @@
    "b": 38.04,
    "kind": "img",
    "src": "img/apart.jpg",
-   "mv": "right"
+   "mv": "push"
   },
   {
    "a": 38.04,
@@ -712,12 +726,12 @@
   {
    "a": 31.08,
    "b": 33.050000000000004,
-   "t": "25,000\nMEN"
+   "t": "25,000\nSIGNED UP"
   },
   {
    "a": 36.6,
    "b": 37.99,
-   "t": "TAKEN\nAPART"
+   "t": "1920:\nTAKEN APART"
   }
  ],
  "hooks": [
@@ -778,50 +792,64 @@
    "a": 0.3,
    "b": 2.29,
    "top": "Union Square, New York",
-   "bottom": "1918",
-   "y": 1560
+   "bottom": "camouflage paint, 1918",
+   "y": 1600
   },
   {
    "a": 8.299999999999999,
    "b": 13.6,
    "top": "April 1917",
    "bottom": "America enters the war",
-   "y": 1560
+   "y": 1600
   },
   {
    "a": 13.799999999999999,
    "b": 17.8,
    "top": "Union Square, May 1917",
    "bottom": "Built in about three weeks",
-   "y": 1560
+   "y": 1600
   },
   {
    "a": 21.08,
-   "b": 26.76,
+   "b": 24.529999999999998,
    "top": "Ship's routine",
    "bottom": "Up at six, scrub the decks",
-   "y": 1560
+   "y": 1600
+  },
+  {
+   "a": 26.96,
+   "b": 29.23,
+   "top": "On board the Recruit",
+   "bottom": "Signing up",
+   "y": 1600
+  },
+  {
+   "a": 32.26,
+   "b": 33.050000000000004,
+   "top": "The Navy's count",
+   "bottom": "1917 to 1920",
+   "y": 1600
   },
   {
    "a": 33.300000000000004,
    "b": 36.5,
    "top": "Ship's log, 1917 to 1920",
    "bottom": "Days at sea: 0",
-   "y": 1560
+   "y": 1600
   },
   {
    "a": 38.24,
    "b": 41.1,
    "top": "Luna Park, Coney Island",
    "bottom": "earlier photo",
-   "y": 1560
+   "y": 1600
   },
   {
    "a": 36.7,
    "b": 37.99,
    "top": "Union Square",
    "bottom": "1917",
-   "y": 1560
+   "y": 1600
   }
  ],
  "capup": [],
