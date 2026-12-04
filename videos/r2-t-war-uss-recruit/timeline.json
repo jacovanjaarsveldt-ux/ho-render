@@ -812,8 +812,15 @@
   {
    "a": 38.24,
    "b": 41.1,
-   "top": "Luna Park",
-   "bottom": "Coney Island",
+   "top": "Luna Park, Coney Island",
+   "bottom": "earlier photo",
+   "y": 1560
+  },
+  {
+   "a": 36.7,
+   "b": 37.99,
+   "top": "Union Square",
+   "bottom": "1917",
    "y": 1560
   }
  ],
