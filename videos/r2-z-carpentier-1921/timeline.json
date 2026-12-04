@@ -766,25 +766,25 @@
   {
    "a": 0.0,
    "kind": "img",
-   "src": "img/terre.jpg",
+   "src": "img/ko.jpg",
    "mv": "push",
    "m": [
     1.0,
-    1.12,
+    1.1,
     0,
     0,
     0,
-    -90,
+    -40,
     1080,
     1920
    ],
    "srcbox": [
-    1873,
-    660,
-    2886,
-    2460
+    936,
+    230,
+    1443,
+    1130
    ],
-   "srcimg": "terre.jpg",
+   "srcimg": "ko.jpg",
    "b": 4.46
   },
   {
@@ -813,35 +813,36 @@
   },
   {
    "a": 7.66,
-   "kind": "film",
-   "src": "film@37.6",
-   "film": {
-    "url": "https://archive.org/download/44123c/dempsey_carpentier.mp4",
-    "w": 640,
-    "h": 480,
-    "fs": 37.6,
-    "rate": 1.0,
-    "ch": 480,
-    "c": [
-     0.42,
-     0.42
-    ],
-    "cy": 0.5,
-    "z": [
-     1.0,
-     1.05
-    ]
-   },
+   "kind": "img",
+   "src": "img/dport.jpg",
+   "mv": "push",
+   "m": [
+    1.0,
+    1.08,
+    0,
+    0,
+    0,
+    60,
+    1080,
+    1920
+   ],
+   "srcbox": [
+    920,
+    250,
+    2830,
+    3645
+   ],
+   "srcimg": "dport.jpg",
    "b": 10.56
   },
   {
    "a": 10.56,
    "kind": "img",
-   "src": "img/bain.jpg",
+   "src": "img/crowd_air.jpg",
    "mv": "push",
    "m": [
     1.0,
-    1.08,
+    1.1,
     0,
     0,
     0,
@@ -850,12 +851,12 @@
     1920
    ],
    "srcbox": [
-    379,
+    570,
     0,
-    900,
-    926
+    1349,
+    1384
    ],
-   "srcimg": "bain.jpg",
+   "srcimg": "sfa1591.jpg",
    "b": 14.4
   },
   {
@@ -885,25 +886,25 @@
   {
    "a": 17.8,
    "kind": "img",
-   "src": "img/loc.jpg",
+   "src": "img/ring_air.jpg",
    "mv": "push",
    "m": [
     1.0,
-    1.1,
+    1.0,
+    650,
+    -650,
     0,
     0,
-    0,
-    0,
-    1080,
+    2634,
     1920
    ],
    "srcbox": [
-    366,
     0,
-    913,
-    970
+    0,
+    1920,
+    1399
    ],
-   "srcimg": "loc.jpg",
+   "srcimg": "sfa1399.jpg",
    "b": 22.6
   },
   {
@@ -933,25 +934,25 @@
   {
    "a": 26.33,
    "kind": "img",
-   "src": "img/bnf1.jpg",
+   "src": "img/loc.jpg",
    "mv": "push",
    "m": [
     1.0,
-    1.0,
-    600,
-    -600,
+    1.12,
     0,
     0,
-    2705,
+    0,
+    0,
+    1080,
     1920
    ],
    "srcbox": [
-    400,
-    250,
-    3500,
-    2450
+    366,
+    0,
+    913,
+    970
    ],
-   "srcimg": "bnf1.jpg",
+   "srcimg": "loc.jpg",
    "b": 30.52
   },
   {
@@ -1004,71 +1005,50 @@
   },
   {
    "a": 37.85,
-   "kind": "film",
-   "src": "film@40.0",
-   "film": {
-    "url": "https://archive.org/download/44123c/dempsey_carpentier.mp4",
-    "w": 640,
-    "h": 480,
-    "fs": 40.0,
-    "rate": 1.0,
-    "ch": 480,
-    "c": [
-     0.72,
-     0.72
-    ],
-    "cy": 0.5,
-    "z": [
-     1.0,
-     1.05
-    ]
-   },
+   "kind": "img",
+   "src": "img/knees.jpg",
+   "mv": "push",
+   "m": [
+    1.0,
+    1.1,
+    0,
+    0,
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "srcbox": [
+    684,
+    50,
+    1415,
+    1350
+   ],
+   "srcimg": "sfa1031.jpg",
    "b": 41.46
   },
   {
    "a": 41.46,
-   "kind": "film",
-   "src": "film@50.2",
-   "film": {
-    "url": "https://archive.org/download/44123c/dempsey_carpentier.mp4",
-    "w": 640,
-    "h": 480,
-    "fs": 50.2,
-    "rate": 1.0,
-    "ch": 480,
-    "c": [
-     0.42,
-     0.42
-    ],
-    "cy": 0.5,
-    "z": [
-     1.0,
-     1.05
-    ]
-   },
-   "b": 44.3
-  },
-  {
-   "a": 44.3,
-   "kind": "film",
-   "src": "film@56.2",
-   "film": {
-    "url": "https://archive.org/download/44123c/dempsey_carpentier.mp4",
-    "w": 640,
-    "h": 480,
-    "fs": 56.2,
-    "rate": 1.0,
-    "ch": 480,
-    "c": [
-     0.55,
-     0.55
-    ],
-    "cy": 0.5,
-    "z": [
-     1.0,
-     1.05
-    ]
-   },
+   "kind": "img",
+   "src": "img/count.jpg",
+   "mv": "push",
+   "m": [
+    1.0,
+    1.12,
+    0,
+    0,
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "srcbox": [
+    662,
+    50,
+    1337,
+    1250
+   ],
+   "srcimg": "sfa1033.jpg",
    "b": 45.69
   },
   {
@@ -1139,7 +1119,7 @@
   {
    "a": 7.66,
    "b": 10.56,
-   "t": "Jack Dempsey (standing)",
+   "t": "Jack Dempsey",
    "pos": "bl"
   },
   {
@@ -1156,5 +1136,11 @@
   }
  ],
  "rings": [],
- "capFrom": 2.9
+ "capFrom": 2.9,
+ "capBand": [
+  [
+   45.69,
+   50.71
+  ]
+ ]
 }
