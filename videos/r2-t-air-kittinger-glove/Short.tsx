@@ -75,7 +75,7 @@ const Film: React.FC<{ s: Shot }> = ({ s }) => {
   const src = x.url.includes("archive.org") ? `${x.url}?t=${T0.toFixed(2)}/${(T0 + d).toFixed(2)}` : x.url;
   return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
     <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: x.o ?? "50% 50%" }}>
-      <OffthreadVideo src={src} muted startFrom={x.url.includes("archive.org") ? 0 : Math.round(T0 * FPS)} playbackRate={x.rate ?? 1} style={{ position: "absolute", left: -cx * k, top: -cy * k, width: x.w * k, height: x.h * k, maxWidth: "none", filter: x.filter ?? "contrast(1.1) brightness(1.03)" }} />
+      <OffthreadVideo src={src} muted delayRenderTimeoutInMilliseconds={150000} delayRenderRetries={2} startFrom={x.url.includes("archive.org") ? 0 : Math.round(T0 * FPS)} playbackRate={x.rate ?? 1} style={{ position: "absolute", left: -cx * k, top: -cy * k, width: x.w * k, height: x.h * k, maxWidth: "none", filter: x.filter ?? "contrast(1.1) brightness(1.03)" }} />
     </AbsoluteFill>
   </AbsoluteFill>;
 };
