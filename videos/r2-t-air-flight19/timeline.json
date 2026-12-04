@@ -725,7 +725,8 @@
    "b": 36.38,
    "kind": "img",
    "src": "img/jato.jpg",
-   "mv": "right"
+   "mv": "zoom",
+   "o": "62% 62%"
   },
   {
    "a": 36.38,
@@ -757,19 +758,19 @@
    "b": 5.22,
    "t": "WHERE DID\nTHEY GO?",
    "now": true,
-   "y": 1250,
+   "y": 1470,
    "fs": 128
   },
   {
    "a": 24.1,
    "b": 26.56,
-   "t": "10 GALLONS\nLEFT",
+   "t": "BELOW\n10 GALLONS",
    "y": 300
   },
   {
    "a": 40.19,
    "b": 43.260000000000005,
-   "t": "27 MEN",
+   "t": "14 + 13 = 27",
    "y": 300
   }
  ],
@@ -827,8 +828,15 @@
   {
    "a": 36.68,
    "b": 40.089999999999996,
-   "top": "A PBM-5",
-   "bottom": "same model as the lost plane",
+   "top": "A Mariner in flight",
+   "bottom": "not the lost plane",
+   "y": 1600
+  },
+  {
+   "a": 40.489999999999995,
+   "b": 43.21,
+   "top": "Navy airmen, Banana River",
+   "bottom": "not the lost crews",
    "y": 1600
   },
   {
