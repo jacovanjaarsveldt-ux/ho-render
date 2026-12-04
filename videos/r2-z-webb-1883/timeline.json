@@ -750,9 +750,9 @@
    "mv": "push",
    "m": [
     1.0,
-    1.04,
-    340,
-    -340,
+    1.03,
+    350,
+    0,
     0,
     0,
     1794,
@@ -856,41 +856,42 @@
     1920
    ],
    "srcbox": [
-    1156,
-    0,
-    2844,
-    3000
+    520,
+    50,
+    3320,
+    5028
    ],
    "srcimg": "iln.jpg",
    "b": 28.87
   },
   {
    "a": 28.87,
-   "kind": "film",
-   "src": "film@10.2",
-   "film": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Whirlpool_rapids_panorama_from_the_Gorge_Railroad.webm",
-    "w": 1440,
-    "h": 1080,
-    "fs": 10.2,
-    "rate": 1.0,
-    "ch": 900,
-    "c": [
-     0.5,
-     0.5
-    ],
-    "cy": 0.6,
-    "z": [
-     1.0,
-     1.05
-    ]
-   },
+   "kind": "img",
+   "src": "img/bridge_wide.jpg",
+   "mv": "push",
+   "m": [
+    1.0,
+    1.03,
+    600,
+    -600,
+    0,
+    0,
+    2891,
+    1920
+   ],
+   "srcbox": [
+    0,
+    150,
+    3840,
+    2700
+   ],
+   "srcimg": "bridge.jpg",
    "b": 33.42
   },
   {
    "a": 33.42,
    "kind": "img",
-   "src": "img/bridge.jpg",
+   "src": "img/barker.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -903,12 +904,12 @@
     1920
    ],
    "srcbox": [
-    670,
-    100,
-    2132,
-    2700
+    300,
+    40,
+    761,
+    860
    ],
-   "srcimg": "bridge.jpg",
+   "srcimg": "barker.jpg",
    "b": 38.01
   },
   {
@@ -1021,19 +1022,31 @@
   {
    "a": 25.16,
    "b": 28.87,
-   "t": "Matthew Webb, 1883",
+   "t": "Illustrated London News, 1883",
+   "pos": "bl"
+  },
+  {
+   "a": 6.35,
+   "b": 9.25,
+   "t": "Matthew Webb at 27 (Strand, 1892)",
+   "pos": "bl"
+  },
+  {
+   "a": 20.75,
+   "b": 25.16,
+   "t": "Matthew Webb at 31 (Strand, 1892)",
    "pos": "bl"
   },
   {
    "a": 28.87,
    "b": 33.42,
-   "t": "Whirlpool Rapids, 1900",
+   "t": "Whirlpool Rapids, 1898",
    "pos": "bl"
   },
   {
    "a": 33.42,
    "b": 38.01,
-   "t": "Whirlpool Rapids, 1898",
+   "t": "Whirlpool Rapids, 1870s",
    "pos": "bl"
   },
   {
@@ -1046,7 +1059,8 @@
    "a": 41.78,
    "b": 44.97,
    "t": "New York Times, 29 July 1883",
-   "pos": "bl"
+   "pos": "bl",
+   "y": 1150
   },
   {
    "a": 44.97,
