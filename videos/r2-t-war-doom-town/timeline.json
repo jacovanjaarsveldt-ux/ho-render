@@ -703,14 +703,14 @@
    "a": 0.0,
    "b": 4.35,
    "kind": "clip",
-   "src": "clips/ca9c4cd25.mp4",
+   "src": "clips/ce4a0e49b.mp4",
    "pos": "72.5% 50%",
    "z0": 1.0,
    "z1": 1.1,
-   "rate": 0.88,
+   "rate": 0.78,
    "o": "50% 50%",
    "filter": "contrast(1.10) saturate(1.08)",
-   "url": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=454.6/459.03"
+   "url": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=455.4/459.39"
   },
   {
    "a": 4.35,
@@ -801,19 +801,19 @@
   },
   {
    "a": 29.09,
-   "b": 31.41,
+   "b": 30.88,
    "kind": "clip",
-   "src": "clips/c2f28c2bf.mp4",
+   "src": "clips/c5cf1b763.mp4",
    "pos": "41.4% 50%",
    "z0": 1.0,
    "z1": 1.06,
    "rate": 0.85,
    "o": "50% 50%",
    "filter": "contrast(1.10) saturate(1.08)",
-   "url": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=461.6/464.17"
+   "url": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=461.6/463.72"
   },
   {
-   "a": 31.41,
+   "a": 30.88,
    "b": 34.41,
    "kind": "img",
    "src": "img/child.jpg",
@@ -846,8 +846,7 @@
    "b": 51.79,
    "kind": "img",
    "src": "img/fig.jpg",
-   "mv": "zoom",
-   "o": "50.0% 62.3%"
+   "mv": "push"
   }
  ],
  "text": [
@@ -868,12 +867,6 @@
    "a": 19.63,
    "b": 21.08,
    "t": "1 MILE AWAY",
-   "y": 1250
-  },
-  {
-   "a": 44.81,
-   "b": 47.169999999999995,
-   "t": "1,270 FT",
    "y": 1250
   }
  ],
@@ -911,13 +904,13 @@
   },
   {
    "a": 29.39,
-   "b": 31.31,
+   "b": 30.78,
    "top": "Film, before the blast",
    "bottom": "",
    "y": 1600
   },
   {
-   "a": 31.61,
+   "a": 31.08,
    "b": 34.309999999999995,
    "top": "After the blast",
    "bottom": "a child mannequin",
@@ -958,7 +951,7 @@
   25.19,
   29.01,
   29.14,
-  31.33
+  30.8
  ],
  "stillScale": 0.5
 }
