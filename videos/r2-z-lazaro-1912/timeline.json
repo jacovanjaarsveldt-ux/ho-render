@@ -882,10 +882,10 @@
     1920
    ],
    "srcbox": [
-    1156,
+    231,
     0,
-    1443,
-    510
+    568,
+    600
    ],
    "srcimg": "start.jpg",
    "b": 45.25
@@ -904,8 +904,9 @@
    "a": 32.33,
    "b": 33.73,
    "t": "41\u00b0C",
-   "c": "white",
-   "hc": 1
+   "c": "gold",
+   "hc": 1,
+   "y": 1000
   },
   {
    "a": 41.27,
@@ -942,13 +943,13 @@
   {
    "a": 14.75,
    "b": 16.87,
-   "t": "Same race: Gaston Strobino",
+   "t": "Same race: G. Strobino",
    "pos": "bl"
   },
   {
    "a": 19.12,
    "b": 24.08,
-   "t": "Leaving the stadium, 14 July 1912",
+   "t": "Stockholm, 14 July 1912",
    "pos": "bl"
   },
   {
@@ -960,7 +961,7 @@
   {
    "a": 39.35,
    "b": 45.25,
-   "t": "Olympic Stadium, Stockholm, 1912",
+   "t": "Stockholm stadium, 1912",
    "pos": "bl"
   }
  ],
