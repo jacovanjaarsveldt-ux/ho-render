@@ -665,13 +665,13 @@
   {
    "a": 0.0,
    "kind": "film",
-   "src": "film@4593.5",
+   "src": "film@4594.3",
    "film": {
     "url": "clips/A.mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 5.5,
-    "rate": 0.72,
+    "fs": 6.3,
+    "rate": 0.6,
     "ch": 1000,
     "c": [
      0.5,
@@ -1007,7 +1007,7 @@
   "dy": 0,
   "fs": 72,
   "until": 4.1,
-  "top": 330
+  "top": 1250
  },
  "popup": null,
  "stillScale": 0.5,
