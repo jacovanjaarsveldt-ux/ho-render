@@ -640,8 +640,8 @@
    "a": 4.87,
    "b": 8.27,
    "kind": "img",
-   "src": "img/post.jpg",
-   "mv": "down"
+   "src": "img/crowd.jpg",
+   "mv": "right"
   },
   {
    "a": 8.27,
@@ -654,8 +654,8 @@
    "a": 13.17,
    "b": 18.16,
    "kind": "img",
-   "src": "img/crowd.jpg",
-   "mv": "right"
+   "src": "img/post.jpg",
+   "mv": "push"
   },
   {
    "a": 18.16,
@@ -669,7 +669,7 @@
    "b": 27.02,
    "kind": "img",
    "src": "img/wreck.jpg",
-   "mv": "push"
+   "mv": "pull"
   },
   {
    "a": 27.02,
@@ -718,9 +718,9 @@
   {
    "a": 0.0,
    "b": 4.82,
-   "t": "THE ARMY'S\nTEST FLIGHT",
+   "t": "ARMY TEST\nFLIGHT CRASH",
    "now": true,
-   "y": 250,
+   "y": 1180,
    "fs": 124
   },
   {
@@ -728,11 +728,6 @@
    "b": 22.68,
    "t": "150 FEET",
    "y": 1000
-  },
-  {
-   "a": 29.58,
-   "b": 32.650000000000006,
-   "t": "FIRST AIR\nDEATH"
   },
   {
    "a": 42.04,
@@ -747,14 +742,15 @@
    "a": 3.1,
    "b": 4.82,
    "top": "Fort Myer, Virginia",
-   "bottom": "17 September 1908",
-   "y": 1600
+   "bottom": "17 Sept 1908",
+   "y": 1600,
+   "spd": 4.5
   },
   {
    "a": 5.07,
    "b": 8.219999999999999,
    "top": "Fort Myer",
-   "bottom": "Army trials, 1908",
+   "bottom": "Army trials, September 1908",
    "y": 1600
   },
   {
@@ -767,8 +763,8 @@
   {
    "a": 13.37,
    "b": 18.11,
-   "top": "Fort Myer",
-   "bottom": "September 1908",
+   "top": "Over Fort Myer",
+   "bottom": "1908 postcard",
    "y": 1600
   },
   {
