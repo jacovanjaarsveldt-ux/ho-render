@@ -418,7 +418,7 @@
    "e": 30.19
   },
   {
-   "w": "window:",
+   "w": "window,",
    "s": 30.27,
    "e": 31.23
   },
@@ -661,21 +661,21 @@
  "shots": [
   {
    "a": 0.0,
-   "b": 4.89,
+   "b": 3.0,
    "kind": "img",
    "src": "img/f1.jpg",
-   "mv": "zoom",
+   "mv": "zoom2",
    "o": "52% 30%"
   },
   {
-   "a": 4.89,
-   "b": 9.76,
+   "a": 3.0,
+   "b": 8.01,
    "kind": "img",
    "src": "img/prof.jpg",
    "mv": "push"
   },
   {
-   "a": 9.76,
+   "a": 8.01,
    "b": 13.6,
    "kind": "img",
    "src": "img/sun1.jpg",
@@ -750,7 +750,7 @@
   {
    "a": 0.0,
    "b": 4.84,
-   "t": "WHAT ARE\nTHEY?",
+   "t": "GLOWING SPECKS\nIN ORBIT?",
    "open": true,
    "y": 1240
   },
@@ -770,7 +770,7 @@
  "hooks": [],
  "tags": [
   {
-   "a": 9.959999999999999,
+   "a": 8.209999999999999,
    "b": 13.549999999999999,
    "top": "Glenn's own photo",
    "bottom": "sunset from orbit",
@@ -805,6 +805,13 @@
    "y": 1600
   },
   {
+   "a": 33.53,
+   "b": 35.230000000000004,
+   "top": "Friendship 7",
+   "bottom": "splashdown",
+   "y": 1600
+  },
+  {
    "a": 35.480000000000004,
    "b": 39.410000000000004,
    "top": "Scott Carpenter",
@@ -813,7 +820,7 @@
   },
   {
    "a": 44.7,
-   "b": 45.85,
+   "b": 49.99,
    "top": "A Mercury capsule's skin",
    "bottom": "Friendship 7, after the flight",
    "y": 1600
