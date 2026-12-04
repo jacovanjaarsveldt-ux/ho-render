@@ -723,12 +723,12 @@
    "kind": "clip",
    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b4/Chuck_Yeager_Breaking_The_Sound_Barrier_1947.webm/Chuck_Yeager_Breaking_The_Sound_Barrier_1947.webm.480p.vp9.webm",
    "h5": true,
-   "rate": 0.5,
+   "rate": 0.48,
    "pos": "40% 50%",
    "push": 0.1,
    "a": 24.28,
    "b": 28.34,
-   "from": 118.2
+   "from": 117.9
   },
   {
    "kind": "img",
@@ -874,8 +874,12 @@
   3.5,
   8.82,
   13.81,
+  24.35,
   24.43,
+  27.9,
   28.19,
+  28.2,
+  28.3,
   38.99,
   40.82,
   45.68
