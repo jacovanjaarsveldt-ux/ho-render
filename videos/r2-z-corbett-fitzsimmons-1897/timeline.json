@@ -668,10 +668,10 @@
     "rate": 1.0,
     "ch": 1000,
     "c": [
-     0.52,
-     0.55
+     0.45,
+     0.48
     ],
-    "cy": 0.52,
+    "cy": 0.45,
     "z": [
      1.0,
      1.05
@@ -855,12 +855,12 @@
     "h": 1080,
     "fs": 150.0,
     "rate": 1.0,
-    "ch": 640,
+    "ch": 880,
     "c": [
-     0.62,
-     0.66
+     0.6,
+     0.64
     ],
-    "cy": 0.78,
+    "cy": 0.62,
     "z": [
      1.0,
      1.03
@@ -895,17 +895,17 @@
   {
    "a": 35.64,
    "kind": "film",
-   "src": "film@155.0",
+   "src": "film@119.5",
    "film": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/The_Corbett%E2%80%93_Fitzsimmons_Fight_%281897%29.webm",
     "w": 1440,
     "h": 1080,
-    "fs": 155.0,
+    "fs": 119.5,
     "rate": 1.0,
     "ch": 1000,
     "c": [
-     0.3,
-     0.36
+     0.34,
+     0.37
     ],
     "cy": 0.52,
     "z": [
@@ -918,17 +918,17 @@
   {
    "a": 40.09,
    "kind": "film",
-   "src": "film@119.5",
+   "src": "film@155.0",
    "film": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/The_Corbett%E2%80%93_Fitzsimmons_Fight_%281897%29.webm",
     "w": 1440,
     "h": 1080,
-    "fs": 119.5,
+    "fs": 155.0,
     "rate": 1.0,
     "ch": 1000,
     "c": [
-     0.3,
-     0.34
+     0.22,
+     0.25
     ],
     "cy": 0.52,
     "z": [
@@ -936,10 +936,10 @@
      1.04
     ]
    },
-   "b": 42.49
+   "b": 41.57
   },
   {
-   "a": 42.49,
+   "a": 41.57,
    "kind": "img",
    "src": "img/fitz_champ.jpg",
    "mv": "push",
@@ -968,21 +968,16 @@
    "a": 31.79,
    "b": 33.39,
    "t": "HIT HIM IN THE SLATS!",
-   "c": "gold"
-  },
-  {
-   "a": 33.79,
-   "b": 35.19,
-   "t": "SLATS = RIBS",
-   "c": "white",
-   "y": 1130
+   "c": "gold",
+   "hc": 1
   },
   {
    "a": 43.93,
    "b": 45.99,
    "t": "NEW CHAMPION",
    "c": "gold",
-   "y": 1000
+   "y": 1000,
+   "hc": 1
   }
  ],
  "sfx": [],
@@ -1023,7 +1018,7 @@
   {
    "a": 26.99,
    "b": 30.19,
-   "t": "Rose Fitzsimmons",
+   "t": "Rose Fitzsimmons, 1902",
    "pos": "bl"
   },
   {
@@ -1033,9 +1028,9 @@
    "pos": "bl"
   },
   {
-   "a": 42.49,
+   "a": 41.57,
    "b": 45.99,
-   "t": "Bob Fitzsimmons, 1902",
+   "t": "Bob Fitzsimmons (photo 1902)",
    "pos": "bl"
   }
  ],
