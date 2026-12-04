@@ -124,6 +124,7 @@ const TagC: React.FC<{ g: Tag }> = ({ g }) => {
 const Captions: React.FC = () => {
   const t = useCurrentFrame() / FPS;
   if (t < (tl.capFrom ?? 0)) return null;  // clean opening: one text element in the first 3 s, captions start after the card
+  if ((tl.text as any[]).some((x) => t >= x.a && t < x.b)) return null;  // one text element at a time: no caption under a big card (critic 4 Dec)
   const groups: Wd[][] = []; let cur: Wd[] = [];
   for (const w of words) { cur.push(w); if (cur.length >= 3 || /[.,!?…:]$/.test(w.w)) { groups.push(cur); cur = []; } }
   if (cur.length) groups.push(cur);
