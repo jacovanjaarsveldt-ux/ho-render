@@ -850,17 +850,10 @@
   },
   {
    "a": 50.69,
-   "b": 53.93,
-   "kind": "img",
-   "src": "img/card2.jpg",
-   "mv": "push"
-  },
-  {
-   "a": 53.93,
    "b": 58.84,
    "kind": "img",
-   "src": "img/card.jpg",
-   "mv": "zoom",
+   "src": "img/card2.jpg",
+   "mv": "slow",
    "o": "55% 40%"
   }
  ],
