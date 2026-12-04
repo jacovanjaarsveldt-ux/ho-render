@@ -697,8 +697,8 @@
     "cx": 0.43,
     "cy": 0.5,
     "z": [
-     1.0,
-     1.15
+     1.03,
+     1.18
     ],
     "rate": 1.0
    },
@@ -823,7 +823,7 @@
      1.1
     ],
     "rate": 1.0,
-    "filter": "contrast(1.6) brightness(0.92)"
+    "filter": "contrast(1.9) brightness(0.88)"
    },
    "src": ""
   },
@@ -846,7 +846,7 @@
  "text": [
   {
    "a": 0.0,
-   "b": 4.72,
+   "b": 3.0,
    "t": "19 MILES UP",
    "open": true,
    "y": 1300
@@ -910,7 +910,7 @@
   }
  ],
  "capup": [],
- "capFrom": 4.77,
+ "capFrom": 3.05,
  "extra": [
   0.0,
   0.5,
