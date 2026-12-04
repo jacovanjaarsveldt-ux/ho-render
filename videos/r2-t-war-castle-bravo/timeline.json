@@ -702,7 +702,7 @@
    "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Castle_Bravo_Detonation_USDE.ogv",
    "pos": "50% 50%",
    "push": 0.08,
-   "filter": "contrast(1.15) saturate(0.85)",
+   "filter": "contrast(1.35) saturate(1.1) brightness(0.85)",
    "a": 13.49,
    "b": 18.06,
    "from": 49.3
@@ -714,7 +714,7 @@
    "pos": "40% 50%",
    "a": 18.06,
    "b": 22.66,
-   "from": 444.3
+   "from": 446.0
   },
   {
    "kind": "clip",
@@ -723,7 +723,7 @@
    "pos": "45% 50%",
    "a": 22.66,
    "b": 25.9,
-   "from": 414.9
+   "from": 416.6
   },
   {
    "kind": "clip",
@@ -732,7 +732,7 @@
    "pos": "50% 50%",
    "a": 25.9,
    "b": 28.28,
-   "from": 419.2
+   "from": 420.9
   },
   {
    "kind": "clip",
@@ -741,23 +741,14 @@
    "pos": "45% 50%",
    "a": 28.28,
    "b": 31.86,
-   "from": 450.2
-  },
-  {
-   "kind": "clip",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Castle_Bravo_Detonation_USDE.ogv",
-   "pos": "50% 50%",
-   "push": 0.05,
-   "a": 31.86,
-   "b": 33.94,
-   "from": 16.3
+   "from": 452.0
   },
   {
    "kind": "img",
    "src": "img/boat.jpg",
    "mv": "zoom",
    "o": "50% 35%",
-   "a": 33.94,
+   "a": 31.86,
    "b": 38.0
   },
   {
@@ -838,7 +829,7 @@
    "y": 1600
   },
   {
-   "a": 34.239999999999995,
+   "a": 33.94,
    "b": 37.9,
    "top": "The Lucky Dragon No. 5",
    "bottom": "kept in Tokyo today",
@@ -887,8 +878,6 @@
   28.13,
   28.43,
   31.71,
-  32.01,
-  33.79,
   42.75,
   44.96,
   50.300000000000004
