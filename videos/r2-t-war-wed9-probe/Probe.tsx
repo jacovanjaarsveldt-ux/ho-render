@@ -9,7 +9,7 @@ const Tile: React.FC<{ url: string; t: number; fw: number; fh: number; x: number
   else { k = Math.min(w / fw, h / fh); left = 0; top = 0; }
   const src = url.includes("archive.org") ? `${url}?t=${t.toFixed(1)}/${(t + 1).toFixed(1)}` : url;
   return <div style={{ position: "absolute", left: x, top: y, width: w, height: h, overflow: "hidden", background: "#000" }}>
-    <OffthreadVideo src={src} muted startFrom={url.includes("archive.org") ? 0 : Math.round(t * 30)} style={{ position: "absolute", left, top, width: fw * k, height: fh * k, maxWidth: "none" }} />
+    <OffthreadVideo src={src} muted delayRenderTimeoutInMilliseconds={240000} delayRenderRetries={2} startFrom={url.includes("archive.org") ? 0 : Math.round(t * 30)} style={{ position: "absolute", left, top, width: fw * k, height: fh * k, maxWidth: "none" }} />
     <div style={{ position: "absolute", left: 6, top: 4, color: "#ff0", fontSize: 30, fontFamily: "monospace", textShadow: "0 0 4px #000" }}>{(t + 0.5).toFixed(1)}</div>
   </div>;
 };
