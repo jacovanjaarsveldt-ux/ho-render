@@ -676,17 +676,17 @@
   {
    "a": 8.1,
    "kind": "film",
-   "src": "film@66.0",
+   "src": "film@150.0",
    "film": {
     "url": "https://archive.org/download/JackDempseyVsGeneTunney/JackDempseyVsGeneTunney.mp4",
     "w": 640,
     "h": 480,
-    "fs": 66.0,
+    "fs": 150.0,
     "rate": 1.0,
     "ch": 480,
     "c": [
-     0.4,
-     0.4
+     0.55,
+     0.55
     ],
     "cy": 0.5,
     "z": [
@@ -694,7 +694,7 @@
      1.05
     ],
     "clip": true,
-    "local": "clips/ff63cfbb6.mp4"
+    "local": "clips/f12908da1.mp4"
    },
    "b": 11.94
   },
@@ -774,25 +774,25 @@
   {
    "a": 24.01,
    "kind": "film",
-   "src": "film@36.0",
+   "src": "film@156.0",
    "film": {
     "url": "https://archive.org/download/JackDempseyVsGeneTunney/JackDempseyVsGeneTunney.mp4",
     "w": 640,
     "h": 480,
-    "fs": 36.0,
+    "fs": 156.0,
     "rate": 1.0,
     "ch": 480,
     "c": [
-     0.5,
-     0.5
+     0.35,
+     0.35
     ],
     "cy": 0.5,
     "z": [
      1.0,
-     1.06
+     1.05
     ],
     "clip": true,
-    "local": "clips/fd9d9fd79.mp4"
+    "local": "clips/fece980ff.mp4"
    },
    "b": 26.34
   },
