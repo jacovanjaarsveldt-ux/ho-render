@@ -661,12 +661,12 @@
   {
    "a": 0.0,
    "kind": "film",
-   "src": "film@20.5",
+   "src": "film@21.8",
    "film": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Corbett_and_Courtney_Before_the_Kinetograph_%281894%29%2C_Best_Quality%2C_HD.webm",
     "w": 1440,
     "h": 1080,
-    "fs": 20.5,
+    "fs": 21.8,
     "rate": 1.0,
     "ch": 1000,
     "c": [
@@ -684,19 +684,19 @@
   {
    "a": 5.14,
    "kind": "film",
-   "src": "film@26.8",
+   "src": "film@28.4",
    "film": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Corbett_and_Courtney_Before_the_Kinetograph_%281894%29%2C_Best_Quality%2C_HD.webm",
     "w": 1440,
     "h": 1080,
-    "fs": 26.8,
+    "fs": 28.4,
     "rate": 1.0,
-    "ch": 1000,
+    "ch": 900,
     "c": [
-     0.5,
-     0.52
+     0.45,
+     0.47
     ],
-    "cy": 0.55,
+    "cy": 0.58,
     "z": [
      1.0,
      1.04
@@ -782,7 +782,7 @@
    "mv": "push",
    "m": [
     1.0,
-    1.08,
+    1.1,
     0,
     0,
     0,
@@ -791,12 +791,12 @@
     1920
    ],
    "srcbox": [
-    351,
-    330,
-    1308,
-    2030
+    548,
+    1050,
+    1111,
+    2050
    ],
-   "srcimg": "camera.jpg",
+   "srcimg": "camera_c.jpg",
    "b": 26.19
   },
   {
@@ -876,19 +876,19 @@
    "mv": "push",
    "m": [
     1.0,
-    1.25,
+    1.06,
     0,
     0,
     0,
-    -200,
+    0,
     1080,
     1920
    ],
    "srcbox": [
-    1404,
-    1940,
-    1865,
-    2760
+    1386,
+    1949,
+    1893,
+    2849
    ],
    "srcimg": "sp1894.jpg",
    "b": 38.94
@@ -989,7 +989,7 @@
    "a": 36.73,
    "b": 38.94,
    "t": "Stevens Point Gazette, 12 Sept 1894",
-   "pos": "bl"
+   "pos": "tr"
   }
  ],
  "rings": [],
