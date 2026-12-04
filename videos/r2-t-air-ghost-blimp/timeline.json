@@ -600,10 +600,17 @@
   },
   {
    "a": 5.0,
-   "b": 10.38,
+   "b": 9.12,
    "kind": "img",
    "src": "img/low.jpg",
    "mv": "left"
+  },
+  {
+   "a": 9.12,
+   "b": 10.38,
+   "kind": "img",
+   "src": "img/bag.jpg",
+   "mv": "push"
   },
   {
    "a": 10.38,
@@ -698,10 +705,10 @@
    "fs": 104,
    "seed": 5,
    "ringFrom": 36,
-   "arrow": "M 600 470 C 640 560, 414 665, 364 795 M 364 795 C 360 761, 356 747, 348 735 M 364 795 C 388 775, 402 767, 416 761",
+   "arrow": "M 600 470 C 640 560, 390 654, 340 784 M 340 784 C 336 750, 332 736, 324 724 M 340 784 C 364 764, 378 756, 392 750",
    "ring": [
-    354,
-    865,
+    330,
+    854,
     95,
     70
    ]
@@ -747,56 +754,63 @@
    "b": 2.35,
    "top": "Daly City, California",
    "bottom": "16 August 1942",
-   "y": 1560
+   "y": 1600
   },
   {
    "a": 5.2,
    "b": 7.97,
    "top": "Crew: 2",
    "bottom": "Lt Ernest Cody, Ensign Charles Adams",
-   "y": 1560
+   "y": 1600
   },
   {
    "a": 10.58,
    "b": 14.72,
    "top": "6:03 AM, take-off",
    "bottom": "A Navy patrol blimp, 1943 photo",
-   "y": 1560
+   "y": 1600
   },
   {
    "a": 14.92,
    "b": 17.36,
    "top": "Last radio call: an oil slick",
    "bottom": "Coast Guard lookout, 1942 photo",
-   "y": 1560
+   "y": 1600
   },
   {
    "a": 17.56,
    "b": 21.68,
    "top": "A Navy blimp over ships",
    "bottom": "1942",
-   "y": 1560
+   "y": 1600
   },
   {
    "a": 24.16,
    "b": 29.07,
    "top": "The L-8",
    "bottom": "on another day, 1942",
-   "y": 1560
+   "y": 1600
+  },
+  {
+   "a": 21.88,
+   "b": 23.91,
+   "top": "A Navy blimp over ships, 1942",
+   "bottom": "not the L-8",
+   "y": 1600
   },
   {
    "a": 32.160000000000004,
    "b": 34.36,
    "top": "Crew: 0",
    "bottom": "Still drifting",
-   "y": 1560
+   "y": 1600
   },
   {
    "a": 39.02,
    "b": 44.43,
    "top": "Found aboard",
    "bottom": "Radio: working",
-   "y": 270,
+   "y": 1100,
    "big": 1.4,
    "spd": 2.6
   },
@@ -805,7 +819,7 @@
    "b": 44.43,
    "top": "",
    "bottom": "Life raft: aboard",
-   "y": 395,
+   "y": 1225,
    "big": 1.4,
    "spd": 2.6
   },
@@ -813,8 +827,8 @@
    "a": 42.12,
    "b": 44.43,
    "top": "",
-   "bottom": "Parachutes: 3 of 3",
-   "y": 460,
+   "bottom": "Parachutes: all 3",
+   "y": 1290,
    "big": 1.4,
    "spd": 2.6
   }

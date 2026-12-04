@@ -53,7 +53,7 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
   const t = interpolate(fr, [0, f(s.b - s.a)], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
   // moves (critic lesson 30 Nov: no static hold): push in, pull out, pan up/down/left/right, always with a slow scale
   const mv = s.mv ?? "push";
-  const scl = mv === "hold" ? 1.0 + 0.035 * t : mv === "pull" ? 1.10 - 0.07 * t : 1.03 + 0.07 * t;
+  const scl = mv === "hold" ? 1.0 + 0.05 * t : mv === "pull" ? 1.10 - 0.07 * t : 1.03 + 0.07 * t;
   const dx = mv === "left" ? 30 - 60 * t : mv === "right" ? -30 + 60 * t : 0;
   const dy = mv === "up" ? 40 - 80 * t : mv === "down" ? -40 + 80 * t : 0;
   return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
@@ -91,8 +91,8 @@ const HookArrow: React.FC<{ h: Hook }> = ({ h }) => {
         <g fill="none" strokeLinecap="round" strokeLinejoin="round">
           <path d={h.arrow} stroke="rgba(0,0,0,.55)" strokeWidth={17} />
           <path d={h.arrow} stroke="#fbf7ee" strokeWidth={9} />
-          {rx > 0 && <path d={ring} pathLength={1} strokeDasharray={`${ringK} 1`} stroke="rgba(0,0,0,.5)" strokeWidth={15} />}
-          {rx > 0 && <path d={ring} pathLength={1} strokeDasharray={`${ringK} 1`} stroke={BLUE} strokeWidth={8} />}
+          {rx > 0 && ringK > 0.01 && <path d={ring} pathLength={1} strokeDasharray={`${ringK} 1`} stroke="rgba(0,0,0,.5)" strokeWidth={15} />}
+          {rx > 0 && ringK > 0.01 && <path d={ring} pathLength={1} strokeDasharray={`${ringK} 1`} stroke={BLUE} strokeWidth={8} />}
         </g>
       </svg>
     </Boil>
@@ -107,7 +107,7 @@ const HookArrow: React.FC<{ h: Hook }> = ({ h }) => {
 // tiny typewriter tag (dates, names, sources): first line in spaced capitals, then the second line; types on, holds, fades.
 type Tag = { a: number; b: number; top: string; bottom: string; x?: number; y?: number; spd?: number; big?: number };
 const TagC: React.FC<{ g: Tag }> = ({ g }) => {
-  const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = Math.floor(fr * (g.spd ?? 1.4)); const z = g.big ?? 1.25;
+  const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = Math.floor(fr * (g.spd ?? 2.6)); const z = g.big ?? 1.25;
   const p = g.top.slice(0, a); const w = g.bottom.slice(0, Math.max(0, a - (g.top === "" ? 0 : g.top.length + 2)));
   const op = interpolate(fr, [0, 3, dur - 8, dur], [0, 1, 1, 0], clamp);
   const sh = "0 1px 1px rgba(0,0,0,.95), 0 0 8px rgba(0,0,0,.8)";
@@ -128,7 +128,7 @@ const Captions: React.FC = () => {
   if (!g) return null;
   const up = ((tl.capup ?? []) as any[]).some((c) => t >= c.a && t < c.b);
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: up ? 1340 : 440 }}>
-    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 56, textAlign: "center", maxWidth: 800, lineHeight: 1.1 }}>
+    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 66, textAlign: "center", maxWidth: 880, lineHeight: 1.1 }}>
       {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? BLUE : "#fff", WebkitTextStroke: "6px #000", paintOrder: "stroke fill", textShadow: "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)", marginRight: 14 }}>{w.w}</span>)}
     </div>
   </AbsoluteFill>;
