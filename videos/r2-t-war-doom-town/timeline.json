@@ -739,7 +739,7 @@
    "a": 9.23,
    "b": 11.95,
    "kind": "clip",
-   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=470.1/473.42",
+   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=470.6/473.92",
    "pos": "41.4% 50%",
    "z0": 1.0,
    "z1": 1.06,
@@ -795,18 +795,18 @@
   },
   {
    "a": 29.09,
-   "b": 32.57,
+   "b": 31.41,
    "kind": "clip",
-   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=461.0/464.21",
+   "src": "https://archive.org/download/Operatio1955/Operatio1955.mp4?t=461.6/464.17",
    "pos": "41.4% 50%",
    "z0": 1.0,
    "z1": 1.06,
-   "rate": 0.75,
+   "rate": 0.85,
    "o": "50% 50%",
    "filter": "contrast(1.10) saturate(1.08)"
   },
   {
-   "a": 32.57,
+   "a": 31.41,
    "b": 34.41,
    "kind": "img",
    "src": "img/child.jpg",
@@ -904,13 +904,13 @@
   },
   {
    "a": 29.39,
-   "b": 32.47,
+   "b": 31.31,
    "top": "Film, before the blast",
    "bottom": "",
    "y": 1600
   },
   {
-   "a": 32.77,
+   "a": 31.61,
    "b": 34.309999999999995,
    "top": "After the blast",
    "bottom": "a child mannequin",
@@ -951,7 +951,7 @@
   25.19,
   29.01,
   29.14,
-  32.49
+  31.33
  ],
  "stillScale": 0.5
 }
