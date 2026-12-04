@@ -123,7 +123,8 @@ const Tag: React.FC<{ t: string; pos: string; c?: string; instant?: boolean }> =
 const Captions: React.FC = () => {
   const t = useCurrentFrame() / FPS;
   if (t >= END) return null;
-  if (t < ((TL as any).capFrom ?? 0)) return null; // 4 Dec clean opening: one text element in the first 3 s, captions start after the headline card
+  if (t < ((TL as any).capFrom ?? 0)) return null;
+  if (((TL as any).text as any[]).some((x) => x.hc && t >= x.a && t < x.b)) return null; // 6 Dec critic: no caption under a headline that says the same words // 4 Dec clean opening: one text element in the first 3 s, captions start after the headline card
   const groups: Wd[][] = [];
   let cur: Wd[] = [];
   for (const w of words) { if ((w as any).br && cur.length) { groups.push(cur); cur = []; } cur.push(w); } // 4 Dec critic: phrase breaks set in build.py (br)
