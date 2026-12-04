@@ -62,7 +62,7 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
   </AbsoluteFill>;
 };
 const Clip: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background: INK }}>
-  <OffthreadVideo src={staticFile(s.src)} muted style={{ width: "100%", height: "100%", objectFit: "cover", filter: "contrast(1.05)" }} />
+  <OffthreadVideo src={s.src.startsWith("http") ? s.src : staticFile(s.src)} muted style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: (s as any).pos ?? "50% 50%", filter: "contrast(1.08)", transform: `scale(${(s as any).zoom ?? 1})` }} />
 </AbsoluteFill>;
 
 // heavy label: 1-3 words, Anton with a dark stroke, lands with a short spring, top zone (y >= 300)

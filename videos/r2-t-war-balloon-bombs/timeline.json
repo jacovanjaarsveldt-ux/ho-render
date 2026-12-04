@@ -738,9 +738,10 @@
   {
    "a": 14.65,
    "b": 18.52,
-   "kind": "img",
-   "src": "img/flight.jpg",
-   "mv": "right"
+   "kind": "clip",
+   "src": "https://archive.org/download/gov.archives.arc.13084/gov.archives.arc.13084_512kb.mp4?t=56/62",
+   "pos": "28% 50%",
+   "zoom": 1.0
   },
   {
    "a": 18.52,
@@ -837,6 +838,13 @@
  ],
  "hooks": [],
  "tags": [
+  {
+   "a": 14.950000000000001,
+   "b": 18.419999999999998,
+   "top": "US Navy film",
+   "bottom": "Japanese paper balloon, 1945",
+   "y": 1600
+  },
   {
    "a": 25.3,
    "b": 31.02,
