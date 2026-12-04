@@ -956,17 +956,17 @@
   {
    "a": 29.72,
    "kind": "film",
-   "src": "film@574.0",
+   "src": "film@578.0",
    "film": {
     "url": "https://archive.org/download/JackDempseyVsJackSharkey/JackDempseyVsJackSharkey.mp4",
     "w": 640,
     "h": 480,
-    "fs": 574.0,
+    "fs": 578.0,
     "rate": 1.0,
     "ch": 480,
     "c": [
-     0.5,
-     0.6
+     0.45,
+     0.55
     ],
     "cy": 0.5,
     "z": [
@@ -986,15 +986,15 @@
     "h": 480,
     "fs": 586.9,
     "rate": 0.45,
-    "ch": 380,
+    "ch": 480,
     "c": [
      0.42,
-     0.5
+     0.52
     ],
-    "cy": 0.45,
+    "cy": 0.5,
     "z": [
      1.0,
-     1.06
+     1.04
     ]
    },
    "b": 36.92
@@ -1025,12 +1025,12 @@
   {
    "a": 40.63,
    "kind": "film",
-   "src": "film@592.0",
+   "src": "film@643.0",
    "film": {
     "url": "https://archive.org/download/JackDempseyVsJackSharkey/JackDempseyVsJackSharkey.mp4",
     "w": 640,
     "h": 480,
-    "fs": 592.0,
+    "fs": 643.0,
     "rate": 1.0,
     "ch": 480,
     "c": [
@@ -1053,8 +1053,8 @@
    "m": [
     1.0,
     1.0,
-    470,
-    -470,
+    560,
+    100,
     0,
     0,
     2240,
@@ -1072,17 +1072,17 @@
   {
    "a": 47.47,
    "kind": "film",
-   "src": "film@683.0",
+   "src": "film@590.6",
    "film": {
     "url": "https://archive.org/download/JackDempseyVsJackSharkey/JackDempseyVsJackSharkey.mp4",
     "w": 640,
     "h": 480,
-    "fs": 683.0,
+    "fs": 590.6,
     "rate": 1.0,
     "ch": 480,
     "c": [
-     0.62,
-     0.65
+     0.22,
+     0.3
     ],
     "cy": 0.5,
     "z": [
@@ -1098,7 +1098,7 @@
    "a": 30.68,
    "b": 31.98,
    "t": "ROUND 7",
-   "c": "white",
+   "c": "gold",
    "hc": 1
   },
   {
@@ -1106,7 +1106,8 @@
    "b": 39.16,
    "t": "LEFT HOOK",
    "c": "gold",
-   "hc": 1
+   "hc": 1,
+   "y": 1250
   },
   {
    "a": 42.79,
@@ -1137,7 +1138,7 @@
   {
    "a": 11.9,
    "b": 17.34,
-   "t": "Jack Dempsey (centre), 1924",
+   "t": "Jack Dempsey, 1924",
    "pos": "bl"
   },
   {
