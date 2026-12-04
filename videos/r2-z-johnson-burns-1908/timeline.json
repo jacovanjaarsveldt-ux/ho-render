@@ -714,17 +714,17 @@
   {
    "a": 0.0,
    "kind": "film",
-   "src": "film@104.0",
+   "src": "film@600.0",
    "film": {
     "url": "https://archive.org/download/JackJohnsonVsTommyBurns/JackJohnsonVsTommyBurns.avi",
     "w": 704,
     "h": 528,
-    "fs": 104.0,
+    "fs": 600.0,
     "rate": 1.0,
     "ch": 528,
     "c": [
-     0.47,
-     0.53
+     0.73,
+     0.7
     ],
     "cy": 0.5,
     "z": [
@@ -754,17 +754,17 @@
   {
    "a": 4.04,
    "kind": "film",
-   "src": "film@216.0",
+   "src": "film@264.0",
    "film": {
     "url": "https://archive.org/download/JackJohnsonVsTommyBurns/JackJohnsonVsTommyBurns.avi",
     "w": 704,
     "h": 528,
-    "fs": 216.0,
+    "fs": 264.0,
     "rate": 1.0,
     "ch": 528,
     "c": [
-     0.45,
-     0.52
+     0.32,
+     0.4
     ],
     "cy": 0.5,
     "z": [
@@ -811,17 +811,17 @@
   {
    "a": 13.03,
    "kind": "film",
-   "src": "film@344.0",
+   "src": "film@320.0",
    "film": {
     "url": "https://archive.org/download/JackJohnsonVsTommyBurns/JackJohnsonVsTommyBurns.avi",
     "w": 704,
     "h": 528,
-    "fs": 344.0,
+    "fs": 320.0,
     "rate": 1.0,
     "ch": 528,
     "c": [
-     0.4,
-     0.6
+     0.3,
+     0.4
     ],
     "cy": 0.5,
     "z": [
@@ -983,17 +983,17 @@
   {
    "a": 43.17,
    "kind": "film",
-   "src": "film@544.0",
+   "src": "film@104.0",
    "film": {
     "url": "https://archive.org/download/JackJohnsonVsTommyBurns/JackJohnsonVsTommyBurns.avi",
     "w": 704,
     "h": 528,
-    "fs": 544.0,
+    "fs": 104.0,
     "rate": 1.0,
     "ch": 528,
     "c": [
-     0.3,
-     0.4
+     0.47,
+     0.5
     ],
     "cy": 0.5,
     "z": [
