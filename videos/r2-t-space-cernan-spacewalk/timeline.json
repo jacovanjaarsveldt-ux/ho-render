@@ -574,7 +574,7 @@
    "b": 4.08,
    "kind": "img",
    "src": "img/f1.jpg",
-   "mv": "push"
+   "mv": "hold"
   },
   {
    "a": 4.08,
@@ -669,7 +669,7 @@
    "t": "NOTHING\nTO HOLD"
   },
   {
-   "a": 23.63,
+   "a": 22.67,
    "b": 24.22,
    "t": "HEART: 180"
   },
