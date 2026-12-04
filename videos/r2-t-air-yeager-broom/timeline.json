@@ -690,7 +690,7 @@
   {
    "kind": "img",
    "src": "img/port.jpg",
-   "mv": "push",
+   "mv": "zoom",
    "o": "50% 30%",
    "a": 3.8,
    "b": 8.67
@@ -723,10 +723,12 @@
    "kind": "clip",
    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b4/Chuck_Yeager_Breaking_The_Sound_Barrier_1947.webm/Chuck_Yeager_Breaking_The_Sound_Barrier_1947.webm.480p.vp9.webm",
    "h5": true,
-   "pos": "45% 50%",
+   "rate": 0.5,
+   "pos": "40% 50%",
+   "push": 0.1,
    "a": 24.28,
    "b": 28.34,
-   "from": 217.4
+   "from": 118.2
   },
   {
    "kind": "img",
@@ -739,7 +741,8 @@
   {
    "kind": "img",
    "src": "img/broom.jpg",
-   "mv": "up",
+   "mv": "zoom",
+   "o": "48% 72%",
    "a": 31.42,
    "b": 33.6
   },
@@ -748,22 +751,25 @@
    "src": "img/fly.jpg",
    "mv": "right",
    "a": 33.6,
-   "b": 36.56
+   "b": 38.84
   },
   {
    "kind": "clip",
    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b4/Chuck_Yeager_Breaking_The_Sound_Barrier_1947.webm/Chuck_Yeager_Breaking_The_Sound_Barrier_1947.webm.480p.vp9.webm",
    "h5": true,
-   "pos": "60% 50%",
-   "a": 36.56,
+   "pos": "78% 50%",
+   "zoom": 1.6,
+   "o": "75% 70%",
+   "push": 0.15,
+   "a": 38.84,
    "b": 40.97,
-   "from": 263.0
+   "from": 264.0
   },
   {
    "kind": "img",
    "src": "img/today.jpg",
    "mv": "zoom",
-   "o": "45% 45%",
+   "o": "40% 30%",
    "a": 40.97,
    "b": 46.08
   }
@@ -817,7 +823,7 @@
   {
    "a": 24.580000000000002,
    "b": 28.24,
-   "top": "Climbing in",
+   "top": "In the X-1 cockpit",
    "bottom": "USAF film, 1947",
    "y": 1600
   },
@@ -870,7 +876,7 @@
   13.81,
   24.43,
   28.19,
-  36.71,
+  38.99,
   40.82,
   45.68
  ],

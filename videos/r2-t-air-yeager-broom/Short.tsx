@@ -72,7 +72,7 @@ const Clip: React.FC<{ s: Shot }> = ({ s }) => {
   const src = s.src.startsWith("http") ? s.src : staticFile(s.src);
   const st: any = { width: "100%", height: "100%", objectFit: "cover", objectPosition: x.pos ?? "50% 50%", filter: x.filter ?? "contrast(1.08)", transformOrigin: x.o ?? "50% 50%", transform: `scale(${sc})` };
   return <AbsoluteFill style={{ background: INK, overflow: "hidden" }}>
-    {x.h5 ? <H5 src={src} startFrom={f(x.from ?? 0)} muted style={st} /> : <OffthreadVideo src={src} startFrom={f(x.from ?? 0)} muted style={st} />}
+    {x.h5 ? <H5 src={src} startFrom={f(x.from ?? 0)} playbackRate={x.rate ?? 1} muted style={st} /> : <OffthreadVideo src={src} startFrom={f(x.from ?? 0)} muted style={st} />}
   </AbsoluteFill>;
 };
 
