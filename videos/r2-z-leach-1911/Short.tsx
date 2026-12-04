@@ -52,7 +52,7 @@ const Film: React.FC<{ s: Shot }> = ({ s }) => {
   const z = x.z ? x.z[0] + (x.z[1] - x.z[0]) * t : 1;
   return <AbsoluteFill style={{ overflow: "hidden", background: C.ink }}>
     <AbsoluteFill style={{ transform: `scale(${z})` }}>
-      <OffthreadVideo src={x.url} muted startFrom={Math.round(x.fs * FPS)} playbackRate={x.rate ?? 1} style={{ position: "absolute", left: -cx * k, top: -cy * k, width: x.w * k, height: x.h * k, maxWidth: "none", filter: "contrast(1.1) brightness(1.02)" }} />
+      <OffthreadVideo src={x.clip ? `${x.url}?t=${x.fs.toFixed(2)}/${(x.fs + (s.b - s.a) * (x.rate ?? 1) + 1).toFixed(2)}` : x.url} muted startFrom={x.clip ? 0 : Math.round(x.fs * FPS)} playbackRate={x.rate ?? 1} style={{ position: "absolute", left: -cx * k, top: -cy * k, width: x.w * k, height: x.h * k, maxWidth: "none", filter: "contrast(1.1) brightness(1.02)" }} />
     </AbsoluteFill>
   </AbsoluteFill>;
 };
@@ -115,7 +115,7 @@ const Tag: React.FC<{ t: string; pos: string; c?: string; instant?: boolean }> =
   const op = instant ? 1 : interpolate(fr, [0, 4], [0, 1], { extrapolateRight: "clamp" });
   const tr = pos === "tr";
   return <AbsoluteFill style={{ pointerEvents: "none" }}>
-    <div style={{ position: "absolute", ...(tr ? { top: 318, right: 120 } : { bottom: 600, left: 120 }), opacity: tr ? 1 : op,
+    <div style={{ position: "absolute", ...(tr ? { top: 318, right: 120 } : { bottom: 790, left: 120 }), opacity: tr ? 1 : op,
       fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: tr ? 58 : 34, letterSpacing: "0.04em", color: "#fff",
       background: tr && c !== "white" ? C.gold : "rgba(21,17,12,.78)", padding: "6px 14px", borderRadius: 6 }}>{t}</div>
   </AbsoluteFill>;
@@ -131,8 +131,9 @@ const Captions: React.FC = () => {
   if (cur.length) groups.push(cur);
   const g = groups.find((gr, i) => t >= gr[0].s - 0.05 && t < Math.min(groups[i + 1]?.[0].s ?? 1e9, gr[gr.length - 1].e + 0.6));
   if (!g) return null;
+  const band = ((TL as any).capBand ?? []).some((x: number[]) => t >= x[0] && t < x[1]); // critic 4 Dec: dark band under captions on newsprint
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 500 }}>
-    <div style={{ ...DISPLAY, fontSize: 66, textAlign: "center", maxWidth: 860, WebkitTextStroke: "3px #000", paintOrder: "stroke fill", lineHeight: 1.1 }}>
+    <div style={{ ...DISPLAY, fontSize: 66, textAlign: "center", maxWidth: 860, ...(band ? { background: "rgba(10,8,5,.78)", padding: "10px 26px", borderRadius: 14 } : {}), WebkitTextStroke: "3px #000", paintOrder: "stroke fill", lineHeight: 1.1 }}>
       {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? C.gold : "#fff", textShadow: "0 4px 0 #000, 0 0 16px rgba(0,0,0,.85)", marginRight: 16, whiteSpace: "nowrap", display: "inline-block" }}>{w.w}</span>)}
     </div>
   </AbsoluteFill>;
