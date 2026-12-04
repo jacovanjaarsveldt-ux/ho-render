@@ -47,7 +47,7 @@ const Clip: React.FC<{ s: Shot }> = ({ s }) => {
   const W = 1080 / c[2], H = W * 480 / 610;
   const top = Math.min(0, Math.max(1920 - H, 960 - c[1] * H));
   const T0 = (s as any).T ?? 0; const src = `${FILM}?t=${T0}/${(T0 + (s.b - s.a) * (s.rate ?? 1) + 1).toFixed(2)}`; // archive.org cuts the clip server-side
-  const v = { filter: "contrast(1.12) brightness(1.04)" };
+  const v = { filter: `contrast(1.12) brightness(${(s as any).br ?? 1.04})` };
   return <AbsoluteFill style={{ background: C.ink, overflow: "hidden" }}>
     {H < 1920 && <OffthreadVideo src={src} muted playbackRate={s.rate ?? 1} style={{ position: "absolute", left: -200, top: -100, width: 1480, height: 2120, objectFit: "cover", filter: "blur(28px) brightness(0.55)" }} />}
     <div style={{ position: "absolute", left: 540 - c[0] * W, top: H < 1920 ? (1920 - H) / 2 : top, width: W, height: H, transformOrigin: `${c[0] * 100}% ${c[1] * 100}%`, transform: `scale(${zz[0] + (zz[1] - zz[0]) * t})` }}>
