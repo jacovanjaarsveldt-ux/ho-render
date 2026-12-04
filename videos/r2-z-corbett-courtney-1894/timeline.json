@@ -661,12 +661,12 @@
   {
    "a": 0.0,
    "kind": "film",
-   "src": "film@19.9",
+   "src": "film@20.5",
    "film": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Corbett_and_Courtney_Before_the_Kinetograph_%281894%29%2C_Best_Quality%2C_HD.webm",
     "w": 1440,
     "h": 1080,
-    "fs": 19.9,
+    "fs": 20.5,
     "rate": 1.0,
     "ch": 1000,
     "c": [
@@ -849,17 +849,17 @@
   {
    "a": 33.41,
    "kind": "film",
-   "src": "film@8.4",
+   "src": "film@41.6",
    "film": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Corbett_and_Courtney_Before_the_Kinetograph_%281894%29%2C_Best_Quality%2C_HD.webm",
     "w": 1440,
     "h": 1080,
-    "fs": 8.4,
+    "fs": 41.6,
     "rate": 1.0,
     "ch": 900,
     "c": [
-     0.33,
-     0.36
+     0.44,
+     0.46
     ],
     "cy": 0.6,
     "z": [
@@ -896,22 +896,22 @@
   {
    "a": 38.94,
    "kind": "film",
-   "src": "film@12.8",
+   "src": "film@9.7",
    "film": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Corbett_and_Courtney_Before_the_Kinetograph_%281894%29%2C_Best_Quality%2C_HD.webm",
     "w": 1440,
     "h": 1080,
-    "fs": 12.8,
+    "fs": 9.7,
     "rate": 1.0,
     "ch": 1000,
     "c": [
-     0.31,
-     0.31
+     0.34,
+     0.34
     ],
     "cy": 0.56,
     "z": [
      1.0,
-     1.03
+     1.04
     ]
    },
    "b": 40.47
