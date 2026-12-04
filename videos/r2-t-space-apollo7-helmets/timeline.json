@@ -853,10 +853,10 @@
    "a": 23.8,
    "b": 25.6,
    "kind": "img",
-   "src": "img/schirra_close.jpg",
+   "src": "img/schirra_1558.jpg",
    "mv": "push",
-   "ox": 50,
-   "oy": 40
+   "ox": 35,
+   "oy": 60
   },
   {
    "a": 25.6,
@@ -956,8 +956,8 @@
    "t": "FIRST CREW"
   },
   {
-   "a": 18.7,
-   "b": 20.9,
+   "a": 16.6,
+   "b": 18.55,
    "t": "HEAD COLDS"
   },
   {
