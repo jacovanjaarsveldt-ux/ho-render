@@ -684,15 +684,15 @@
    "b": 6.86,
    "kind": "img",
    "src": "img/f1.jpg",
-   "mv": "zoom",
+   "mv": "zoomf",
    "o": "50% 35%"
   },
   {
    "a": 6.86,
    "b": 10.57,
    "kind": "img",
-   "src": "img/mast.jpg",
-   "mv": "up"
+   "src": "img/sky.jpg",
+   "mv": "push"
   },
   {
    "a": 10.57,
@@ -712,15 +712,15 @@
    "a": 20.85,
    "b": 26.99,
    "kind": "img",
-   "src": "img/sky.jpg",
-   "mv": "push"
+   "src": "img/mast.jpg",
+   "mv": "up"
   },
   {
    "a": 26.99,
    "b": 33.1,
    "kind": "img",
-   "src": "img/tracks.jpg",
-   "mv": "right"
+   "src": "img/plate.jpg",
+   "mv": "push"
   },
   {
    "a": 33.1,
@@ -733,8 +733,8 @@
    "a": 37.14,
    "b": 43.09,
    "kind": "img",
-   "src": "img/dome.jpg",
-   "mv": "pull"
+   "src": "img/bowsec.jpg",
+   "mv": "push"
   },
   {
    "a": 43.09,
@@ -748,25 +748,25 @@
    "a": 48.86,
    "b": 53.01,
    "kind": "img",
-   "src": "img/break.jpg",
+   "src": "img/dome.jpg",
    "mv": "zoom",
-   "o": "45% 50%"
+   "o": "45% 45%"
   }
  ],
  "text": [
   {
    "a": 0.0,
    "b": 6.81,
-   "t": "129 ABOARD",
+   "t": "NEVER\nCAME UP",
    "open": true,
    "y": 130,
    "fs": 140
   },
   {
-   "a": 25.65,
+   "a": 24.85,
    "b": 26.939999999999998,
    "t": "\"TEST DEPTH\"",
-   "y": 300
+   "y": 150
   },
   {
    "a": 35.34,
@@ -805,10 +805,17 @@
    "y": 1600
   },
   {
+   "a": 21.150000000000002,
+   "b": 24.75,
+   "top": "USS Skylark's mast",
+   "bottom": "its radio and radar",
+   "y": 1600
+  },
+  {
    "a": 27.29,
    "b": 33.0,
-   "top": "The seabed at the wreck site",
-   "bottom": "Navy photo, 1964",
+   "top": "Thresher's hull plating",
+   "bottom": "on the seabed, Navy photo 1964",
    "y": 1600
   },
   {
@@ -816,6 +823,13 @@
    "b": 35.24,
    "top": "Debris on the bottom",
    "bottom": "Navy photo, 1963",
+   "y": 1600
+  },
+  {
+   "a": 37.44,
+   "b": 42.99,
+   "top": "Thresher's bow section",
+   "bottom": "on the seabed, Navy photo 1964",
    "y": 1600
   },
   {
@@ -828,8 +842,8 @@
   {
    "a": 49.16,
    "b": 52.91,
-   "top": "Thresher's broken hull",
-   "bottom": "8,400 feet down",
+   "top": "Thresher's torn sonar dome",
+   "bottom": "8,400 feet down, Navy photo",
    "y": 1600
   }
  ],
