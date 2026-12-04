@@ -763,8 +763,8 @@
     "rate": 1.0,
     "ch": 528,
     "c": [
-     0.32,
-     0.4
+     0.27,
+     0.33
     ],
     "cy": 0.5,
     "z": [
@@ -811,17 +811,17 @@
   {
    "a": 13.03,
    "kind": "film",
-   "src": "film@320.0",
+   "src": "film@240.0",
    "film": {
     "url": "https://archive.org/download/JackJohnsonVsTommyBurns/JackJohnsonVsTommyBurns.avi",
     "w": 704,
     "h": 528,
-    "fs": 320.0,
+    "fs": 240.0,
     "rate": 1.0,
     "ch": 528,
     "c": [
-     0.3,
-     0.4
+     0.45,
+     0.52
     ],
     "cy": 0.5,
     "z": [
