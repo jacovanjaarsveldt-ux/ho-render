@@ -700,14 +700,15 @@
    "kind": "img",
    "src": "img/f1.jpg",
    "mv": "zoom",
-   "o": "72% 58%"
+   "o": "50% 45%"
   },
   {
    "a": 4.91,
    "b": 9.05,
    "kind": "img",
    "src": "img/bare.jpg",
-   "mv": "push"
+   "mv": "zoom",
+   "o": "40% 52%"
   },
   {
    "a": 9.05,
@@ -752,14 +753,16 @@
    "b": 39.78,
    "kind": "img",
    "src": "img/lm.jpg",
-   "mv": "push"
+   "mv": "zoom",
+   "o": "45% 20%"
   },
   {
    "a": 39.78,
    "b": 43.85,
    "kind": "img",
    "src": "img/last.jpg",
-   "mv": "push"
+   "mv": "zoom",
+   "o": "30% 70%"
   },
   {
    "a": 43.85,
