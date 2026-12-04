@@ -604,7 +604,7 @@
    "b": 4.59,
    "kind": "img",
    "src": "img/f1.jpg",
-   "mv": "zoom",
+   "mv": "zoomf",
    "o": "55% 70%"
   },
   {
@@ -675,8 +675,7 @@
    "b": 44.21,
    "kind": "img",
    "src": "img/hand.jpg",
-   "mv": "zoom",
-   "o": "80% 86%"
+   "mv": "pull"
   }
  ],
  "text": [
@@ -692,7 +691,7 @@
    "a": 7.47,
    "b": 8.729999999999999,
    "t": "NIGHT\nCOMING",
-   "y": 300
+   "y": 160
   },
   {
    "a": 23.48,
@@ -734,8 +733,15 @@
   {
    "a": 28.89,
    "b": 33.769999999999996,
-   "top": "Ground test",
+   "top": "Gemini 4 chamber test",
    "bottom": "March 1965",
+   "y": 1600
+  },
+  {
+   "a": 39.32,
+   "b": 44.11,
+   "top": "Ed White on the spacewalk",
+   "bottom": "the lost glove was a spare",
    "y": 1600
   },
   {
