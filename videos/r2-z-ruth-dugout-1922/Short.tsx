@@ -83,8 +83,8 @@ const Ticker: React.FC = () => {
   if (cur < 0) return null;
   const since = fr - f(tk[cur].a);
   const pop = cur === 0 ? 1 : interpolate(since, [0, 4, 10], [1.35, 1.35, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const flash = cur > 0 && since < 18;
-  return <AbsoluteFill><div style={{ position: "absolute", right: 110, top: 230, transformOrigin: "100% 0%", transform: `scale(${pop})`, fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: 40, letterSpacing: "0.06em", whiteSpace: "pre", color: flash ? "#FFFFFF" : "#F4EFE4", background: flash ? "rgba(221,17,24,.92)" : "rgba(10,8,5,.70)", padding: "8px 18px", borderRadius: 6, opacity: cur === 0 ? Math.min(1, since / 6) : 1 }}>{tk[cur].t}</div></AbsoluteFill>;
+  const flash = cur > 0 && since < 18; const ex = tk[cur].t.startsWith("EX");
+  return <AbsoluteFill><div style={{ position: "absolute", right: 110, top: 230, transformOrigin: "100% 0%", transform: `scale(${pop * (ex ? 1.7 : 1)})`, fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: 40, letterSpacing: "0.06em", whiteSpace: "pre", color: flash ? "#FFFFFF" : "#F4EFE4", background: flash || ex ? "rgba(221,17,24,.95)" : "rgba(10,8,5,.70)", textDecoration: ex ? "line-through" : "none", textDecorationThickness: 5, padding: "8px 18px", borderRadius: 6, opacity: cur === 0 ? Math.min(1, since / 6) : 1 }}>{tk[cur].t}</div></AbsoluteFill>;
 };
 const Clip: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background: C.ink }}>
   <OffthreadVideo src={staticFile(s.src)} muted playbackRate={s.rate ?? 1} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "contrast(1.05) saturate(1.06)" }} />
