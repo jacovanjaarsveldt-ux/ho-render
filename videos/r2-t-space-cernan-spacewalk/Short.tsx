@@ -123,7 +123,8 @@ const Captions: React.FC = () => {
   const t = useCurrentFrame() / FPS;
   if (t < (tl.capFrom ?? 0)) return null; // clean opening (4 Dec): the headline card is the only text before captions start
   const groups: Wd[][] = []; let cur: Wd[] = [];
-  for (const w of words) { cur.push(w); if (cur.length >= 3 || /[.,!?…:]$/.test(w.w)) { groups.push(cur); cur = []; } }
+  const brk = new Set<number>((tl.capbreak ?? []) as number[]); // critic: break captions at phrase edges
+  words.forEach((w, i) => { if (brk.has(i) && cur.length) { groups.push(cur); cur = []; } cur.push(w); if (cur.length >= 3 || /[.,!?…:]$/.test(w.w)) { groups.push(cur); cur = []; } });
   if (cur.length) groups.push(cur);
   const g = groups.find((gr, i) => t >= gr[0].s - 0.08 && t < Math.min(groups[i + 1]?.[0].s ?? 1e9, gr[gr.length - 1].e + 0.5));
   if (!g) return null;
