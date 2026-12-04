@@ -660,7 +660,7 @@
    "b": 4.03,
    "t": "NEARLY BLIND\nIN OPEN SPACE",
    "now": true,
-   "y": 250,
+   "y": 150,
    "fs": 122
   },
   {
@@ -676,7 +676,8 @@
   {
    "a": 40.73,
    "b": 42.43,
-   "t": "A POUND\nIN EACH BOOT"
+   "t": "A POUND\nIN EACH BOOT",
+   "y": 110
   }
  ],
  "hooks": [
