@@ -704,7 +704,7 @@
    "b": 4.95,
    "kind": "img",
    "src": "img/f1.jpg",
-   "mv": "zoom",
+   "mv": "zoom2",
    "o": "40% 50%"
   },
   {
@@ -747,7 +747,7 @@
     "w": 640,
     "h": 480,
     "T": 232.5,
-    "cx": 0.45,
+    "cx": 0.4,
     "z": [
      1.02,
      1.1
@@ -780,8 +780,8 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/%22Nuclear_Power_Reactor_-_The_SL-1_Accident_Video-_Briefing_Film_Report%22_%281961%29.webm",
     "w": 640,
     "h": 480,
-    "T": 377.0,
-    "cx": 0.47,
+    "T": 380.0,
+    "cx": 0.45,
     "z": [
      1.02,
      1.1

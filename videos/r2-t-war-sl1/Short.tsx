@@ -55,7 +55,7 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
   const t = interpolate(fr, [0, f(s.b - s.a)], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
   // moves (critic lesson 30 Nov: no static hold): push in, pull out, pan up/down/left/right, always with a slow scale
   const mv = s.mv ?? "push";
-  const scl = mv === "zoom" ? 1.0 + 0.30 * t : mv === "hold" ? 1.0 + 0.05 * t : mv === "pull" ? 1.10 - 0.07 * t : 1.03 + 0.07 * t;  // zoom: strong push for the opening (critic 4 Dec)
+  const scl = mv === "zoom2" ? 1.0 + 0.42 * t : mv === "zoom" ? 1.0 + 0.30 * t : mv === "hold" ? 1.0 + 0.05 * t : mv === "pull" ? 1.10 - 0.07 * t : 1.03 + 0.07 * t;  // zoom: strong push for the opening (critic 4 Dec)
   const dx = mv === "left" ? 30 - 60 * t : mv === "right" ? -30 + 60 * t : 0;
   const dy = mv === "up" ? 40 - 80 * t : mv === "down" ? -40 + 80 * t : 0;
   return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
@@ -151,7 +151,7 @@ const Captions: React.FC = () => {
   if (!g) return null;
   const up = ((tl.capup ?? []) as any[]).some((c) => t >= c.a && t < c.b);
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: up ? 1340 : 440 }}>
-    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 66, textAlign: "center", maxWidth: 880, lineHeight: 1.1 }}>
+    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 66, textAlign: "center", maxWidth: 880, lineHeight: 1.1, background: "rgba(10,8,5,.42)", padding: "6px 22px 10px", borderRadius: 14 }}>
       {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? BLUE : "#fff", WebkitTextStroke: "6px #000", paintOrder: "stroke fill", textShadow: "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)", marginRight: 14 }}>{w.w}</span>)}
     </div>
   </AbsoluteFill>;
