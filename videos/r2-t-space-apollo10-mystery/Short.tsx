@@ -98,7 +98,7 @@ const Split: React.FC<{ s: any }> = ({ s }) => {
   const fx = 10 * sp + 15 * go, fy = -18 * sp - 70 * go, fr_ = -3 * sp - 1.6 * go;
   const bx = 18 * sp + 30 * go, by = 26 * sp + 95 * go * go, br = 4 * sp + 6 * go;
   const zoom = 1 + 0.03 * t;
-  const piece = (clip: string, x: number, y: number, rot: number, op: number) => <div style={{ position: "absolute", left: 540 - W / 2, top: (s.cy ?? 900) - H / 2, width: W, height: H, transform: `translate(${x}px, ${y}px) rotate(${(s.tilt ?? -12) + rot}deg) scale(${zoom})`, opacity: op, filter: "drop-shadow(0 18px 18px rgba(0,0,0,.6))" }}>
+  const piece = (clip: string, x: number, y: number, rot: number, op: number) => <div style={{ position: "absolute", left: (s.cx ?? 540) - W / 2, top: (s.cy ?? 900) - H / 2, width: W, height: H, transform: `translate(${x}px, ${y}px) rotate(${(s.tilt ?? -12) + rot}deg) scale(${zoom})`, opacity: op, filter: "drop-shadow(0 18px 18px rgba(0,0,0,.6))" }}>
     <div style={{ position: "absolute", inset: 0, clipPath: clip }}><Img src={staticFile(s.src)} style={{ width: "100%", height: "100%" }} /></div>
   </div>;
   return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
