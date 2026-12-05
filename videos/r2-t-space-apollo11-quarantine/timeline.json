@@ -734,10 +734,18 @@
   },
   {
    "kind": "img",
-   "src": "img/cap.jpg",
-   "mv": "right",
-   "o": "50% 47%",
+   "src": "img/win.jpg",
+   "mv": "push",
+   "o": "70% 35%",
    "a": 3.65,
+   "b": 7.01
+  },
+  {
+   "kind": "img",
+   "src": "img/cap.jpg",
+   "mv": "push",
+   "o": "45% 40%",
+   "a": 7.01,
    "b": 9.1
   },
   {
@@ -751,8 +759,8 @@
   {
    "kind": "img",
    "src": "img/walk.jpg",
-   "mv": "push",
-   "o": "50% 55%",
+   "mv": "zoom",
+   "o": "75% 55%",
    "a": 14.69,
    "b": 19.44
   },
@@ -807,8 +815,8 @@
   {
    "kind": "img",
    "src": "img/mice.jpg",
-   "mv": "zoom",
-   "o": "35% 55%",
+   "mv": "push",
+   "o": "40% 60%",
    "a": 38.61,
    "b": 41.94
   },
@@ -823,7 +831,7 @@
   {
    "kind": "img",
    "src": "img/hatch.jpg",
-   "mv": "zoom",
+   "mv": "zoomf",
    "o": "60% 55%",
    "a": 46.66,
    "b": 52.09
@@ -843,8 +851,15 @@
  "tags": [
   {
    "a": 3.95,
+   "b": 6.91,
+   "top": "The crew at the window",
+   "bottom": "USS Hornet, July 1969",
+   "y": 1600
+  },
+  {
+   "a": 7.31,
    "b": 9.0,
-   "top": "The Moon capsule",
+   "top": "Their Moon capsule",
    "bottom": "USS Hornet, July 1969",
    "y": 1600
   },
@@ -858,8 +873,8 @@
   {
    "a": 14.99,
    "b": 19.34,
-   "top": "USS Hornet",
-   "bottom": "hangar deck",
+   "top": "Into the trailer",
+   "bottom": "USS Hornet, 24 July 1969",
    "y": 1600
   },
   {
@@ -872,8 +887,8 @@
   {
    "a": 23.45,
    "b": 26.77,
-   "top": "Inside the trailer",
-   "bottom": "USS Hornet, 1969",
+   "top": "Aldrin and Armstrong",
+   "bottom": "inside the trailer",
    "y": 1600
   },
   {
