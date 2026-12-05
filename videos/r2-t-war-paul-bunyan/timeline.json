@@ -697,12 +697,20 @@
    "mv": "panx",
    "o": "50% 47%",
    "a": 20.48,
-   "b": 27.93,
+   "b": 24.88,
    "ar": 1.3206,
    "px0": 0.0,
    "px1": 0.85,
    "pe": "lin",
    "pz": 0.05
+  },
+  {
+   "kind": "img",
+   "src": "img/saw.jpg",
+   "mv": "push",
+   "o": "50% 40%",
+   "a": 24.88,
+   "b": 27.93
   },
   {
    "kind": "img",
@@ -765,10 +773,11 @@
    "a": 46.3,
    "b": 53.25,
    "ar": 1.7447,
-   "px0": 0.0,
-   "px1": 1.0,
+   "px0": 0.07,
+   "px1": 0.81,
+   "pd": 5.24,
    "pe": "lin",
-   "pz": 0.04
+   "pz": 0.03
   }
  ],
  "text": [
@@ -791,30 +800,37 @@
  "tags": [
   {
    "a": 3.44,
-   "b": 8.49,
+   "b": 6.44,
    "top": "Panmunjom, 1976",
    "bottom": "the border truce village",
    "y": 1600
   },
   {
    "a": 8.89,
-   "b": 15.57,
+   "b": 11.89,
    "top": "The work crew",
    "bottom": "18 August 1976",
    "y": 1600
   },
   {
    "a": 15.97,
-   "b": 20.38,
+   "b": 18.97,
    "top": "Yokota Air Base, Japan",
    "bottom": "19 August 1976",
    "y": 1600
   },
   {
    "a": 20.78,
-   "b": 27.83,
+   "b": 23.78,
    "top": "The same poplar",
-   "bottom": "US Army photo, 18 Aug",
+   "bottom": "three days before, US Army",
+   "y": 1600
+  },
+  {
+   "a": 25.18,
+   "b": 27.83,
+   "top": "The chainsaw team",
+   "bottom": "Korean govt. photo, 1976",
    "y": 1600
   },
   {
@@ -840,7 +856,7 @@
   },
   {
    "a": 36.47,
-   "b": 39.49,
+   "b": 39.47,
    "top": "USS Midway",
    "bottom": "",
    "y": 1600
@@ -854,7 +870,7 @@
   },
   {
    "a": 46.6,
-   "b": 53.15,
+   "b": 49.6,
    "top": "Caps of the two officers killed",
    "bottom": "Photo istolethetv, CC BY 2.0",
    "y": 1600
