@@ -753,16 +753,8 @@
    "kind": "img",
    "src": "img/f1.jpg",
    "mv": "zoom",
-   "o": "50% 66%",
+   "o": "50% 62%",
    "a": 0.0,
-   "b": 4.58
-  },
-  {
-   "kind": "img",
-   "src": "img/plate.jpg",
-   "mv": "push",
-   "o": "50% 50%",
-   "a": 4.58,
    "b": 9.36
   },
   {
@@ -829,8 +821,8 @@
    "a": 44.65,
    "b": 48.65,
    "ar": 1.798,
-   "px0": 0.15,
-   "px1": 0.55,
+   "px0": 0.35,
+   "px1": 0.66,
    "pe": "lin",
    "pz": 0.05
   },
@@ -840,20 +832,15 @@
    "mv": "zoom",
    "o": "45% 22%",
    "a": 48.65,
-   "b": 52.73
+   "b": 50.21
   },
   {
    "kind": "img",
-   "src": "img/creww.jpg",
-   "mv": "panx",
-   "o": "50% 47%",
-   "a": 52.73,
-   "b": 54.35,
-   "ar": 1.7358,
-   "px0": 0.35,
-   "px1": 0.6,
-   "pe": "lin",
-   "pz": 0.03
+   "src": "img/plate.jpg",
+   "mv": "push",
+   "o": "50% 52%",
+   "a": 50.21,
+   "b": 54.35
   }
  ],
  "text": [
@@ -868,13 +855,6 @@
  ],
  "hooks": [],
  "tags": [
-  {
-   "a": 4.88,
-   "b": 8.18,
-   "top": "The missing tile",
-   "bottom": "NASA, after landing",
-   "y": 1600
-  },
   {
    "a": 9.66,
    "b": 12.96,
@@ -892,7 +872,7 @@
   {
    "a": 21.36,
    "b": 24.66,
-   "top": "Atlantis on the pad",
+   "top": "Atlantis before the secret launch",
    "bottom": "Nov 1988",
    "y": 1600
   },
@@ -900,7 +880,7 @@
    "a": 27.45,
    "b": 30.64,
    "top": "Mike Mullane",
-   "bottom": "NASA, STS-27",
+   "bottom": "he flew the arm survey",
    "y": 1600
   },
   {
@@ -933,9 +913,16 @@
   },
   {
    "a": 48.95,
-   "b": 52.25,
+   "b": 50.11,
    "top": "The missing tile (red ring)",
    "bottom": "NASA damage map, redrawn",
+   "y": 1600
+  },
+  {
+   "a": 50.51,
+   "b": 53.81,
+   "top": "The antenna plate under it",
+   "bottom": "NASA, after landing",
    "y": 1600
   }
  ],
