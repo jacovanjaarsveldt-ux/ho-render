@@ -20,6 +20,8 @@
   27.44,
   30.74,
   30.96,
+  33.78,
+  34.0,
   35.3,
   35.52,
   40.12,
@@ -1013,13 +1015,37 @@
   },
   {
    "a": 30.86,
+   "kind": "img",
+   "src": "img/p4.jpg",
+   "mv": "push",
+   "m": [
+    1.0,
+    1.06,
+    0,
+    0,
+    0,
+    30,
+    1080,
+    1920
+   ],
+   "srcbox": [
+    351,
+    450,
+    1138,
+    1850
+   ],
+   "srcimg": "p4.jpg",
+   "b": 33.9
+  },
+  {
+   "a": 33.9,
    "kind": "film",
-   "src": "P@1999.5",
+   "src": "P@2000.0",
    "film": {
     "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 1999.5,
+    "fs": 2000.0,
     "rate": 1.0,
     "ch": 1080,
     "c": [
@@ -1142,7 +1168,7 @@
   },
   {
    "a": 52.42,
-   "b": 54.88,
+   "b": 55.38,
    "t": "PETRUS JOHN\nWEISSMULLER",
    "c": "gold",
    "y": 420
@@ -1155,7 +1181,7 @@
   "dy": 0,
   "fs": 72,
   "until": 3.0,
-  "top": 300
+  "top": 1180
  },
  "popup": null,
  "stillScale": 0.5,
@@ -1163,6 +1189,12 @@
   {
    "a": 11.56,
    "b": 17.02,
+   "t": "Johnny Weissmuller",
+   "pos": "bl"
+  },
+  {
+   "a": 30.86,
+   "b": 33.9,
    "t": "Johnny Weissmuller",
    "pos": "bl"
   },
