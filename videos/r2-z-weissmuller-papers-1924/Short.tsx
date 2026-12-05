@@ -54,7 +54,7 @@ const Film: React.FC<{ s: Shot }> = ({ s }) => {
   const z = x.z ? x.z[0] + (x.z[1] - x.z[0]) * t : 1;
   return <AbsoluteFill style={{ overflow: "hidden", background: C.ink }}>
     <AbsoluteFill style={{ transform: `scale(${z})` }}>
-      {x.h5 ? <H5 src={x.url} muted startFrom={Math.round(x.fs * FPS)} playbackRate={x.rate ?? 1} style={{ position: "absolute", left: -cx * k, top: -cy * k, width: x.w * k, height: x.h * k, maxWidth: "none", filter: x.f ?? "contrast(1.1) brightness(1.02)" }} /> :
+      {x.h5 ? <H5 src={x.url} muted delayRenderTimeoutInMilliseconds={120000} delayRenderRetries={3} startFrom={Math.round(x.fs * FPS)} playbackRate={x.rate ?? 1} style={{ position: "absolute", left: -cx * k, top: -cy * k, width: x.w * k, height: x.h * k, maxWidth: "none", filter: x.f ?? "contrast(1.1) brightness(1.02)" }} /> :
     <OffthreadVideo src={x.static ? staticFile(x.url) : x.clip ? `${x.url}?t=${x.fs.toFixed(2)}/${(x.fs + (s.b - s.a) * (x.rate ?? 1) + 1).toFixed(2)}` : x.url} muted startFrom={x.clip && !x.static ? 0 : Math.round(x.fs * FPS)} playbackRate={x.rate ?? 1} style={{ position: "absolute", left: -cx * k, top: -cy * k, width: x.w * k, height: x.h * k, maxWidth: "none", filter: x.f ?? "contrast(1.1) brightness(1.02)" }} />}
     </AbsoluteFill>
   </AbsoluteFill>;
