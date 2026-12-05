@@ -815,39 +815,39 @@
   },
   {
    "kind": "img",
-   "src": "img/george.jpg",
-   "mv": "push",
-   "o": "55% 45%",
+   "src": "img/enc1953.jpg",
+   "mv": "zoom",
+   "o": "45% 45%",
    "a": 38.02,
    "b": 41.13
   },
   {
    "kind": "img",
-   "src": "img/enc002.jpg",
+   "src": "img/mg.jpg",
    "mv": "push",
-   "o": "50% 70%",
+   "o": "50% 45%",
    "a": 41.13,
    "b": 46.06
   },
   {
    "kind": "img",
-   "src": "img/simon.jpg",
+   "src": "img/lying.jpg",
    "mv": "push",
-   "o": "50% 45%",
+   "o": "50% 40%",
    "a": 46.06,
-   "b": 49.7
+   "b": 50.38
   },
   {
    "kind": "img",
-   "src": "img/enc1953.jpg",
+   "src": "img/simoncloud.jpg",
    "mv": "zoom",
-   "o": "45% 45%",
-   "a": 49.7,
+   "o": "50% 50%",
+   "a": 50.38,
    "b": 54.14
   },
   {
    "kind": "img",
-   "src": "img/mg.jpg",
+   "src": "img/simon.jpg",
    "mv": "push",
    "o": "50% 45%",
    "a": 54.14,
@@ -911,29 +911,22 @@
   {
    "a": 38.32,
    "b": 41.03,
-   "top": "Desert Rock IV, 1 June 1952",
-   "bottom": "troops attack toward the blast",
-   "y": 1600
-  },
-  {
-   "a": 41.43,
-   "b": 44.53,
-   "top": "Officers watching shot Encore",
-   "bottom": "8 May 1953",
-   "y": 1600
-  },
-  {
-   "a": 46.36,
-   "b": 49.46,
-   "top": "Shot Simon",
-   "bottom": "25 April 1953",
-   "y": 1600
-  },
-  {
-   "a": 50.0,
-   "b": 53.1,
-   "top": "Nevada, 1953",
+   "top": "Upshot-Knothole tests, 1953",
    "bottom": "NNSA photo",
+   "y": 1600
+  },
+  {
+   "a": 50.68,
+   "b": 53.78,
+   "top": "Shot Simon, 25 April 1953",
+   "bottom": "NNSA photo",
+   "y": 1600
+  },
+  {
+   "a": 54.44,
+   "b": 57.54,
+   "top": "Troops at shot Simon",
+   "bottom": "25 April 1953",
    "y": 1600
   }
  ],
