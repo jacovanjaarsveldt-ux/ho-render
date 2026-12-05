@@ -62,7 +62,7 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
   const dy = mv === "up" ? 40 - 80 * t : mv === "down" ? -40 + 80 * t : 0;
   if (mv === "panx") {  // wide image at full frame height; window slides from px0 to px1 (fractions of the overflow) over pd s, ease-out, then a slow push
     const x: any = s; const iw = 1920 * x.ar; const ov = iw - 1080;
-    const k = interpolate(fr, [0, f(x.pd ?? (s.b - s.a))], [0, 1], { ...clamp, easing: x.pe === "lin" ? Easing.inOut(Easing.sin) : Easing.out(Easing.cubic) });
+    const k = interpolate(fr, [0, f(x.pd ?? (s.b - s.a))], [0, 1], { ...clamp, easing: x.pe === "linear" ? Easing.linear : x.pe === "lin" ? Easing.inOut(Easing.sin) : Easing.out(Easing.cubic) });
     const off = ov * (x.px0 + (x.px1 - x.px0) * k); const z = 1 + (x.pz ?? 0.06) * interpolate(fr, [0, f(s.b - s.a)], [0, 1], clamp);
     return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
       <Img src={staticFile(s.src)} style={{ position: "absolute", top: 0, left: 0, height: 1920, width: iw, transformOrigin: `${off + 540}px 50%`, transform: `translateX(${-off}px) scale(${z})` }} />

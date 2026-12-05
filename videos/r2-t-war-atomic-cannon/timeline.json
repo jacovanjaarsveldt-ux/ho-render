@@ -758,9 +758,10 @@
    "src": "img/f1w.jpg",
    "mv": "panx",
    "ar": 1.2479,
-   "px0": 0.03,
+   "px0": 0.25,
    "px1": 1.0,
-   "pd": 2.3,
+   "pd": 3.9,
+   "pe": "linear",
    "pz": 0.06,
    "kind": "img",
    "a": 0.0,
@@ -771,6 +772,7 @@
    "src": "clips/upshot.ogv",
    "pos": "96% 50%",
    "push": 0.06,
+   "filter": "grayscale(1) contrast(1.25) brightness(0.95)",
    "a": 4.03,
    "b": 6.51,
    "from": 0.2
@@ -789,6 +791,14 @@
    "o": "55% 40%",
    "kind": "img",
    "a": 9.91,
+   "b": 13.71
+  },
+  {
+   "src": "img/behind.jpg",
+   "mv": "zoom",
+   "o": "55% 35%",
+   "kind": "img",
+   "a": 13.71,
    "b": 16.14
   },
   {
@@ -828,49 +838,49 @@
    "b": 27.81
   },
   {
-   "src": "img/behind.jpg",
-   "mv": "zoom",
-   "o": "75% 70%",
+   "src": "img/n554.jpg",
+   "mv": "push",
+   "o": "50% 60%",
    "kind": "img",
    "a": 27.81,
    "b": 32.11
-  },
-  {
-   "src": "img/okinawa.jpg",
-   "mv": "push",
-   "o": "45% 45%",
-   "kind": "img",
-   "a": 32.11,
-   "b": 37.8
   },
   {
    "src": "img/yuma.jpg",
    "mv": "push",
    "o": "60% 45%",
    "kind": "img",
-   "a": 37.8,
+   "a": 32.11,
+   "b": 36.67
+  },
+  {
+   "src": "img/okinawa.jpg",
+   "mv": "push",
+   "o": "45% 45%",
+   "kind": "img",
+   "a": 36.67,
    "b": 40.94
   },
   {
    "src": "img/gun64.jpg",
-   "mv": "zoom",
-   "o": "60% 45%",
+   "mv": "zoomf",
+   "o": "55% 40%",
    "kind": "img",
    "a": 40.94,
    "b": 46.99
   },
   {
-   "src": "img/testgun.jpg",
-   "mv": "zoom",
-   "o": "70% 70%",
+   "src": "img/n504.jpg",
+   "mv": "push",
+   "o": "45% 75%",
    "kind": "img",
    "a": 46.99,
    "b": 50.66
   },
   {
    "src": "img/sill.jpg",
-   "mv": "push",
-   "o": "45% 50%",
+   "mv": "zoomf",
+   "o": "68% 30%",
    "kind": "img",
    "a": 50.66,
    "b": 55.29
@@ -904,9 +914,16 @@
   },
   {
    "a": 10.21,
-   "b": 16.04,
+   "b": 13.61,
    "top": "The Grable cloud",
    "bottom": "15 kilotons",
+   "y": 1600
+  },
+  {
+   "a": 14.01,
+   "b": 16.04,
+   "top": "The Grable cloud",
+   "bottom": "25 May 1953",
    "y": 1600
   },
   {
@@ -946,16 +963,16 @@
   },
   {
    "a": 32.41,
-   "b": 37.7,
-   "top": "A 280 mm gun crew",
-   "bottom": "Okinawa, 1955",
+   "b": 36.57,
+   "top": "One of the 20 guns",
+   "bottom": "Photo V. Jackson, CC BY-SA 4.0",
    "y": 1600
   },
   {
-   "a": 38.1,
+   "a": 36.97,
    "b": 40.84,
-   "top": "One of the 20 guns",
-   "bottom": "Photo V. Jackson, CC BY-SA 4.0",
+   "top": "A 280 mm gun crew",
+   "bottom": "Okinawa, 1955",
    "y": 1600
   },
   {
@@ -968,8 +985,8 @@
   {
    "a": 47.29,
    "b": 50.56,
-   "top": "The test, 25 May 1953",
-   "bottom": "gun in front",
+   "top": "The test gun",
+   "bottom": "25 May 1953",
    "y": 1600
   },
   {
