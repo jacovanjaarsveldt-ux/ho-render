@@ -782,28 +782,20 @@
    "mv": "push",
    "o": "50% 45%",
    "a": 20.63,
-   "b": 23.67
+   "b": 25.19
   },
   {
    "kind": "img",
    "src": "img/panelw.jpg",
    "mv": "panx",
    "o": "50% 47%",
-   "a": 23.67,
-   "b": 27.62,
+   "a": 25.19,
+   "b": 32.61,
    "ar": 1.2204,
-   "px0": 0.2,
-   "px1": 0.6,
+   "px0": 0.1,
+   "px1": 0.7,
    "pe": "lin",
    "pz": 0.08
-  },
-  {
-   "kind": "img",
-   "src": "img/earth2.jpg",
-   "mv": "push",
-   "o": "40% 50%",
-   "a": 27.62,
-   "b": 32.61
   },
   {
    "kind": "img",
@@ -881,23 +873,16 @@
   },
   {
    "a": 20.93,
-   "b": 23.57,
+   "b": 25.09,
    "top": "Inside a Mercury capsule",
    "bottom": "not his capsule",
    "y": 1600
   },
   {
-   "a": 23.97,
-   "b": 27.52,
+   "a": 25.49,
+   "b": 32.51,
    "top": "A chimp lever panel",
    "bottom": "NASA report photo",
-   "y": 1600
-  },
-  {
-   "a": 27.92,
-   "b": 32.51,
-   "top": "Enos in orbit",
-   "bottom": "MA-5 flight film, 29 Nov 1961",
    "y": 1600
   },
   {
