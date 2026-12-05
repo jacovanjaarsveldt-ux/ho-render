@@ -788,40 +788,48 @@
    "kind": "img",
    "src": "img/panel.jpg",
    "mv": "zoomf",
-   "o": "50% 40%",
+   "o": "50% 22%",
    "a": 23.67,
    "b": 27.62
+  },
+  {
+   "kind": "img",
+   "src": "img/ham.jpg",
+   "mv": "zoomf",
+   "o": "50% 62%",
+   "a": 27.62,
+   "b": 32.61
+  },
+  {
+   "kind": "img",
+   "src": "img/enos2.jpg",
+   "mv": "push",
+   "o": "50% 45%",
+   "a": 32.61,
+   "b": 35.33
   },
   {
    "kind": "img",
    "src": "img/capsule.jpg",
    "mv": "push",
    "o": "50% 50%",
-   "a": 27.62,
-   "b": 32.61
-  },
-  {
-   "kind": "img",
-   "src": "img/earth2.jpg",
-   "mv": "push",
-   "o": "40% 50%",
-   "a": 32.61,
-   "b": 35.33
+   "a": 35.33,
+   "b": 40.08
   },
   {
    "kind": "img",
    "src": "img/mcc.jpg",
    "mv": "push",
    "o": "45% 40%",
-   "a": 35.33,
-   "b": 40.08
+   "a": 40.08,
+   "b": 41.88
   },
   {
    "kind": "img",
    "src": "img/kraft.jpg",
    "mv": "push",
    "o": "60% 35%",
-   "a": 40.08,
+   "a": 41.88,
    "b": 44.33
   },
   {
@@ -847,7 +855,7 @@
    "b": 4.23,
    "t": "36 SHOCKS\nIN A ROW",
    "now": true,
-   "y": 1260,
+   "y": 170,
    "fs": 140
   }
  ],
@@ -863,7 +871,7 @@
   {
    "a": 10.23,
    "b": 14.85,
-   "top": "Mercury-Atlas 5",
+   "top": "Mercury-Atlas 5, carrying Enos",
    "bottom": "29 Nov 1961",
    "y": 1600
   },
@@ -884,33 +892,40 @@
   {
    "a": 23.97,
    "b": 27.52,
-   "top": "A Mercury chimp at the levers",
-   "bottom": "NASA test photo",
+   "top": "A chimp lever panel",
+   "bottom": "NASA report photo",
    "y": 1600
   },
   {
    "a": 27.92,
    "b": 32.51,
-   "top": "Enos's capsule today",
-   "bottom": "Photo J. E. Scarborough, CC BY-SA 3.0",
+   "top": "Ham at his levers",
+   "bottom": "the chimp before Enos, Jan 1961",
    "y": 1600
   },
   {
    "a": 32.91,
    "b": 35.23,
-   "top": "Enos's flight film",
-   "bottom": "MA-5, 29 Nov 1961",
+   "top": "Enos in his couch",
+   "bottom": "NASA, 1961",
    "y": 1600
   },
   {
    "a": 35.63,
    "b": 39.98,
+   "top": "Enos's capsule today",
+   "bottom": "Photo J. E. Scarborough, CC BY-SA 3.0",
+   "y": 1600
+  },
+  {
+   "a": 40.38,
+   "b": 41.78,
    "top": "Mercury Control, 1961",
    "bottom": "another flight",
    "y": 1600
   },
   {
-   "a": 40.38,
+   "a": 42.18,
    "b": 44.23,
    "top": "Chris Kraft, flight director",
    "bottom": "NASA",
