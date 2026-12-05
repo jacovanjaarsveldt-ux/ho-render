@@ -1,0 +1,174 @@
+{
+ "end": 17.0,
+ "vo": "mix.wav",
+ "words": [],
+ "shots": [
+  {
+   "kind": "img",
+   "src": "img/f1w.jpg",
+   "mv": "panx",
+   "ar": 1.2479,
+   "px0": 0.03,
+   "px1": 1.0,
+   "pd": 2.3,
+   "pz": 0.06,
+   "a": 0,
+   "b": 4
+  },
+  {
+   "kind": "clip",
+   "src": "clips/upshot.ogv",
+   "from": 0.0,
+   "a": 4.0,
+   "b": 5.0,
+   "pos": "50% 50%",
+   "push": 0
+  },
+  {
+   "kind": "clip",
+   "src": "clips/upshot.ogv",
+   "from": 1.0,
+   "a": 5.0,
+   "b": 6.0,
+   "pos": "50% 50%",
+   "push": 0
+  },
+  {
+   "kind": "clip",
+   "src": "clips/upshot.ogv",
+   "from": 2.0,
+   "a": 6.0,
+   "b": 7.0,
+   "pos": "50% 50%",
+   "push": 0
+  },
+  {
+   "kind": "clip",
+   "src": "clips/upshot.ogv",
+   "from": 3.0,
+   "a": 7.0,
+   "b": 8.0,
+   "pos": "50% 50%",
+   "push": 0
+  },
+  {
+   "kind": "clip",
+   "src": "clips/upshot.ogv",
+   "from": 4.0,
+   "a": 8.0,
+   "b": 9.0,
+   "pos": "50% 50%",
+   "push": 0
+  },
+  {
+   "kind": "clip",
+   "src": "clips/upshot.ogv",
+   "from": 5.0,
+   "a": 9.0,
+   "b": 10.0,
+   "pos": "50% 50%",
+   "push": 0
+  },
+  {
+   "kind": "clip",
+   "src": "clips/upshot.ogv",
+   "from": 6.0,
+   "a": 10.0,
+   "b": 11.0,
+   "pos": "50% 50%",
+   "push": 0
+  },
+  {
+   "kind": "clip",
+   "src": "clips/upshot.ogv",
+   "from": 7.0,
+   "a": 11.0,
+   "b": 12.0,
+   "pos": "50% 50%",
+   "push": 0
+  },
+  {
+   "kind": "clip",
+   "src": "clips/upshot.ogv",
+   "from": 8.0,
+   "a": 12.0,
+   "b": 13.0,
+   "pos": "50% 50%",
+   "push": 0
+  },
+  {
+   "kind": "clip",
+   "src": "clips/upshot.ogv",
+   "from": 9.0,
+   "a": 13.0,
+   "b": 14.0,
+   "pos": "50% 50%",
+   "push": 0
+  },
+  {
+   "kind": "clip",
+   "src": "clips/upshot.ogv",
+   "from": 10.0,
+   "a": 14.0,
+   "b": 15.0,
+   "pos": "50% 50%",
+   "push": 0
+  },
+  {
+   "kind": "clip",
+   "src": "clips/upshot.ogv",
+   "from": 11.0,
+   "a": 15.0,
+   "b": 16.0,
+   "pos": "50% 50%",
+   "push": 0
+  },
+  {
+   "kind": "clip",
+   "src": "clips/upshot.ogv",
+   "from": 12.0,
+   "a": 16.0,
+   "b": 17.0,
+   "pos": "50% 50%",
+   "push": 0
+  }
+ ],
+ "text": [
+  {
+   "a": 0,
+   "b": 3.9,
+   "t": "ATOMIC CANNON",
+   "now": true,
+   "y": 300,
+   "fs": 130
+  }
+ ],
+ "hooks": [],
+ "tags": [],
+ "capFrom": 99,
+ "extra": [
+  0,
+  0.35,
+  0.5,
+  1.0,
+  1.5,
+  2.0,
+  2.5,
+  3.0,
+  3.9,
+  4.5,
+  5.5,
+  6.5,
+  7.5,
+  8.5,
+  9.5,
+  10.5,
+  11.5,
+  12.5,
+  13.5,
+  14.5,
+  15.5,
+  16.5
+ ],
+ "stillScale": 0.5
+}
