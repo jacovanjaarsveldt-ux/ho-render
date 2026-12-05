@@ -144,7 +144,8 @@ const TagC: React.FC<{ g: Tag }> = ({ g }) => {
 const Captions: React.FC = () => {
   const t = useCurrentFrame() / FPS;
   if (t < (tl.capFrom ?? 0)) return null; // clean opening (4 Dec): the headline card is the only text before captions start
-  if ((tl.text as any[]).some((x) => t >= x.a && t < x.b)) return null;  // no caption under a big card (critic 4 Dec)
+  if ((tl.text as any[]).some((x) => t >= x.a && t < x.b)) return null;
+  if (((tl.capoff ?? []) as any[]).some((x) => t >= x.a && t < x.b)) return null;  // Sedan: no caption over a drawn figure that already says the words  // no caption under a big card (critic 4 Dec)
   const groups: Wd[][] = []; let cur: Wd[] = [];
   const brk = new Set<number>((tl.capbreak ?? []) as number[]); // critic: break captions at phrase edges
   words.forEach((w, i) => { if (brk.has(i) && cur.length) { groups.push(cur); cur = []; } cur.push(w); if (cur.length >= 3 || /[.,!?…:]$/.test(w.w)) { groups.push(cur); cur = []; } });
