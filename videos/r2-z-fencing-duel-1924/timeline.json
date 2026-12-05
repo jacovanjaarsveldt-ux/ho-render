@@ -843,22 +843,22 @@
   {
    "a": 7.08,
    "kind": "film",
-   "src": "P@7742.5",
+   "src": "P@7743.0",
    "film": {
     "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 7742.5,
+    "fs": 7743.0,
     "rate": 1.0,
     "ch": 1080,
     "c": [
-     0.3,
-     0.7
+     0.29,
+     0.29
     ],
     "cy": 0.5,
     "z": [
      1.0,
-     1.05
+     1.08
     ],
     "h5": true
    },
@@ -915,12 +915,12 @@
   {
    "a": 18.16,
    "kind": "film",
-   "src": "P@7625.6",
+   "src": "P@7624.0",
    "film": {
     "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 7625.6,
+    "fs": 7624.0,
     "rate": 1.0,
     "ch": 1080,
     "c": [
