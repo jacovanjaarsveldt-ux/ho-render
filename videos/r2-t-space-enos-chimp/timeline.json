@@ -786,50 +786,47 @@
   },
   {
    "kind": "img",
-   "src": "img/panel.jpg",
-   "mv": "zoomf",
-   "o": "50% 22%",
+   "src": "img/panelw.jpg",
+   "mv": "panx",
+   "o": "50% 47%",
    "a": 23.67,
-   "b": 27.62
+   "b": 27.62,
+   "ar": 1.2204,
+   "px0": 0.2,
+   "px1": 0.6,
+   "pe": "lin",
+   "pz": 0.08
   },
   {
    "kind": "img",
-   "src": "img/ham.jpg",
-   "mv": "zoomf",
-   "o": "50% 62%",
+   "src": "img/earth2.jpg",
+   "mv": "push",
+   "o": "40% 50%",
    "a": 27.62,
    "b": 32.61
-  },
-  {
-   "kind": "img",
-   "src": "img/enos2.jpg",
-   "mv": "push",
-   "o": "50% 45%",
-   "a": 32.61,
-   "b": 35.33
   },
   {
    "kind": "img",
    "src": "img/capsule.jpg",
    "mv": "push",
    "o": "50% 50%",
-   "a": 35.33,
-   "b": 40.08
+   "a": 32.61,
+   "b": 35.33
   },
   {
    "kind": "img",
    "src": "img/mcc.jpg",
    "mv": "push",
    "o": "45% 40%",
-   "a": 40.08,
-   "b": 41.88
+   "a": 35.33,
+   "b": 40.08
   },
   {
    "kind": "img",
    "src": "img/kraft.jpg",
    "mv": "push",
    "o": "60% 35%",
-   "a": 41.88,
+   "a": 40.08,
    "b": 44.33
   },
   {
@@ -899,33 +896,26 @@
   {
    "a": 27.92,
    "b": 32.51,
-   "top": "Ham at his levers",
-   "bottom": "the chimp before Enos, Jan 1961",
+   "top": "Enos in orbit",
+   "bottom": "MA-5 flight film, 29 Nov 1961",
    "y": 1600
   },
   {
    "a": 32.91,
    "b": 35.23,
-   "top": "Enos in his couch",
-   "bottom": "NASA, 1961",
-   "y": 1600
-  },
-  {
-   "a": 35.63,
-   "b": 39.98,
    "top": "Enos's capsule today",
    "bottom": "Photo J. E. Scarborough, CC BY-SA 3.0",
    "y": 1600
   },
   {
-   "a": 40.38,
-   "b": 41.78,
+   "a": 35.63,
+   "b": 39.98,
    "top": "Mercury Control, 1961",
    "bottom": "another flight",
    "y": 1600
   },
   {
-   "a": 42.18,
+   "a": 40.38,
    "b": 44.23,
    "top": "Chris Kraft, flight director",
    "bottom": "NASA",
