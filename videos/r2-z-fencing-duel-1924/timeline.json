@@ -30,8 +30,8 @@
   38.13,
   41.86,
   42.08,
-  43.82,
-  44.04,
+  44.9,
+  45.12,
   47.55,
   47.77,
   49.61,
@@ -819,17 +819,17 @@
   {
    "a": 5.24,
    "kind": "film",
-   "src": "P@7648.5",
+   "src": "P@7814.6",
    "film": {
     "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 7648.5,
+    "fs": 7814.6,
     "rate": 1.0,
     "ch": 1080,
     "c": [
-     0.5,
-     0.5
+     0.42,
+     0.42
     ],
     "cy": 0.5,
     "z": [
@@ -843,22 +843,22 @@
   {
    "a": 7.08,
    "kind": "film",
-   "src": "P@7743.0",
+   "src": "P@7724.6",
    "film": {
     "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 7743.0,
+    "fs": 7724.6,
     "rate": 1.0,
     "ch": 1080,
     "c": [
-     0.29,
-     0.29
+     0.55,
+     0.55
     ],
     "cy": 0.5,
     "z": [
      1.0,
-     1.08
+     1.05
     ],
     "h5": true
    },
@@ -891,17 +891,17 @@
   {
    "a": 15.92,
    "kind": "film",
-   "src": "P@7684.3",
+   "src": "P@7702.0",
    "film": {
     "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 7684.3,
+    "fs": 7702.0,
     "rate": 1.0,
     "ch": 1080,
     "c": [
-     0.3,
-     0.3
+     0.42,
+     0.42
     ],
     "cy": 0.5,
     "z": [
@@ -939,22 +939,22 @@
   {
    "a": 21.2,
    "kind": "film",
-   "src": "P@7686.4",
+   "src": "P@7743.0",
    "film": {
     "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 7686.4,
-    "rate": 0.8,
+    "fs": 7743.0,
+    "rate": 1.0,
     "ch": 1080,
     "c": [
-     0.45,
-     0.45
+     0.5,
+     0.5
     ],
     "cy": 0.5,
     "z": [
      1.0,
-     1.05
+     1.08
     ],
     "h5": true
    },
@@ -963,17 +963,17 @@
   {
    "a": 26.03,
    "kind": "film",
-   "src": "P@7814.6",
+   "src": "P@7648.5",
    "film": {
     "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 7814.6,
+    "fs": 7648.5,
     "rate": 1.0,
     "ch": 1080,
     "c": [
-     0.42,
-     0.42
+     0.5,
+     0.5
     ],
     "cy": 0.5,
     "z": [
@@ -987,17 +987,17 @@
   {
    "a": 28.99,
    "kind": "film",
-   "src": "P@7724.6",
+   "src": "P@7686.4",
    "film": {
     "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 7724.6,
-    "rate": 1.0,
+    "fs": 7686.4,
+    "rate": 0.8,
     "ch": 1080,
     "c": [
-     0.55,
-     0.55
+     0.45,
+     0.45
     ],
     "cy": 0.5,
     "z": [
@@ -1102,28 +1102,28 @@
     2450
    ],
    "srcimg": "duel1.jpg",
-   "b": 43.94
+   "b": 45.02
   },
   {
-   "a": 43.94,
+   "a": 45.02,
    "kind": "img",
    "src": "img/duel3.jpg",
    "mv": "push",
    "m": [
     1.0,
-    1.06,
-    300,
-    -250,
+    1.12,
     0,
     0,
-    1832,
+    0,
+    0,
+    1080,
     1920
    ],
    "srcbox": [
-    1100,
-    450,
-    3200,
-    2650
+    1594,
+    600,
+    2606,
+    2400
    ],
    "srcimg": "duel3.jpg",
    "b": 47.67
@@ -1135,25 +1135,33 @@
    "mv": "push",
    "m": [
     1.0,
-    1.03,
-    300,
-    -420,
+    1.08,
     0,
     0,
-    2215,
+    0,
+    0,
+    1080,
     1920
    ],
    "srcbox": [
-    500,
+    1660,
     150,
-    3500,
-    2750
+    2448,
+    1550
    ],
    "srcimg": "puliti.jpg",
    "b": 49.73
   }
  ],
- "text": [],
+ "text": [
+  {
+   "a": 33.3,
+   "b": 35.9,
+   "t": "TWO DAYS LATER:\nA MUSIC HALL",
+   "c": "white",
+   "hc": 1
+  }
+ ],
  "sfx": [],
  "label": {
   "t": "HE THREATENED\nTHE JUDGE",
@@ -1169,13 +1177,7 @@
   {
    "a": 11.08,
    "b": 14.38,
-   "t": "Oreste Puliti, right, 1929",
-   "pos": "bl"
-  },
-  {
-   "a": 21.2,
-   "b": 24.5,
-   "t": "Fencing officials, Paris 1924",
+   "t": "Oreste Puliti, 1929",
    "pos": "bl"
   },
   {
@@ -1186,14 +1188,14 @@
   },
   {
    "a": 41.98,
-   "b": 43.88,
+   "b": 44.48,
    "t": "A sabre duel, 1914",
    "pos": "bl"
   },
   {
    "a": 47.67,
    "b": 49.73,
-   "t": "Puliti, right, 1929",
+   "t": "Oreste Puliti, 1929",
    "pos": "bl"
   }
  ],
