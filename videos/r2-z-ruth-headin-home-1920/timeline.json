@@ -906,12 +906,12 @@
   {
    "a": 5.66,
    "kind": "film",
-   "src": "R@2460.0",
+   "src": "R@2101.0",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 2460.0,
+    "fs": 2101.0,
     "rate": 1.0,
     "ch": 464,
     "c": [
@@ -930,17 +930,17 @@
   {
    "a": 8.22,
    "kind": "film",
-   "src": "R@2101.0",
+   "src": "R@2093.3",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 2101.0,
+    "fs": 2093.3,
     "rate": 1.0,
     "ch": 464,
     "c": [
-     0.5,
-     0.5
+     0.45,
+     0.45
     ],
     "cy": 0.5,
     "z": [
@@ -1002,12 +1002,12 @@
   {
    "a": 15.07,
    "kind": "film",
-   "src": "R@28.0",
+   "src": "R@39.8",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 28.0,
+    "fs": 39.8,
     "rate": 1.0,
     "ch": 464,
     "c": [
@@ -1026,12 +1026,12 @@
   {
    "a": 18.65,
    "kind": "film",
-   "src": "R@210.0",
+   "src": "R@2460.0",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 210.0,
+    "fs": 2460.0,
     "rate": 1.0,
     "ch": 464,
     "c": [
@@ -1074,12 +1074,12 @@
   {
    "a": 24.1,
    "kind": "film",
-   "src": "R@2085.0",
+   "src": "R@28.0",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 2085.0,
+    "fs": 28.0,
     "rate": 1.0,
     "ch": 464,
     "c": [
@@ -1098,13 +1098,13 @@
   {
    "a": 26.18,
    "kind": "film",
-   "src": "R@2444.5",
+   "src": "R@30.2",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 2444.5,
-    "rate": 1.0,
+    "fs": 30.2,
+    "rate": 0.9,
     "ch": 464,
     "c": [
      0.5,
@@ -1121,26 +1121,26 @@
   },
   {
    "a": 29.74,
-   "kind": "img",
-   "src": "img/bain.jpg",
-   "mv": "push",
-   "m": [
-    1.0,
-    1.08,
-    0,
-    0,
-    0,
-    0,
-    1080,
-    1920
-   ],
-   "srcbox": [
-    515,
-    520,
-    1584,
-    2420
-   ],
-   "srcimg": "bain.jpg",
+   "kind": "film",
+   "src": "R@62.3",
+   "film": {
+    "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
+    "w": 624,
+    "h": 464,
+    "fs": 62.3,
+    "rate": 1.0,
+    "ch": 464,
+    "c": [
+     0.5,
+     0.5
+    ],
+    "cy": 0.5,
+    "z": [
+     1.0,
+     1.05
+    ],
+    "h5": true
+   },
    "b": 32.78
   },
   {
@@ -1170,12 +1170,12 @@
   {
    "a": 34.81,
    "kind": "film",
-   "src": "R@39.8",
+   "src": "R@2085.0",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 39.8,
+    "fs": 2085.0,
     "rate": 0.8,
     "ch": 464,
     "c": [
@@ -1194,12 +1194,12 @@
   {
    "a": 38.01,
    "kind": "film",
-   "src": "R@219.0",
+   "src": "R@210.5",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 219.0,
+    "fs": 210.5,
     "rate": 1.0,
     "ch": 464,
     "c": [
@@ -1218,13 +1218,13 @@
   {
    "a": 40.08,
    "kind": "film",
-   "src": "R@228.3",
+   "src": "R@212.6",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 228.3,
-    "rate": 0.6,
+    "fs": 212.6,
+    "rate": 1.0,
     "ch": 464,
     "c": [
      0.5,
@@ -1242,13 +1242,13 @@
   {
    "a": 43.08,
    "kind": "film",
-   "src": "R@213.6",
+   "src": "R@228.3",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 213.6,
-    "rate": 1.0,
+    "fs": 228.3,
+    "rate": 0.6,
     "ch": 464,
     "c": [
      0.5,
@@ -1289,13 +1289,37 @@
   },
   {
    "a": 47.37,
+   "kind": "img",
+   "src": "img/bain.jpg",
+   "mv": "push",
+   "m": [
+    1.0,
+    1.08,
+    0,
+    0,
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "srcbox": [
+    515,
+    520,
+    1584,
+    2420
+   ],
+   "srcimg": "bain.jpg",
+   "b": 49.37
+  },
+  {
+   "a": 49.37,
    "kind": "film",
-   "src": "R@62.3",
+   "src": "R@219.0",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 62.3,
+    "fs": 219.0,
     "rate": 1.0,
     "ch": 464,
     "c": [
@@ -1307,31 +1331,8 @@
      1.0,
      1.05
     ],
-    "h5": true
-   },
-   "b": 49.37
-  },
-  {
-   "a": 49.37,
-   "kind": "film",
-   "src": "R@2093.3",
-   "film": {
-    "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
-    "w": 624,
-    "h": 464,
-    "fs": 2093.3,
-    "rate": 1.0,
-    "ch": 464,
-    "c": [
-     0.45,
-     0.45
-    ],
-    "cy": 0.5,
-    "z": [
-     1.0,
-     1.05
-    ],
-    "h5": true
+    "h5": true,
+    "f": "brightness(0.55)"
    },
    "b": 51.57
   },
@@ -1360,13 +1361,22 @@
    "b": 53.83
   }
  ],
- "text": [],
+ "text": [
+  {
+   "a": 49.37,
+   "b": 51.47,
+   "t": "THE $35,000\nCHECK",
+   "c": "white",
+   "hc": 1,
+   "y": 330
+  }
+ ],
  "sfx": [],
  "label": {
-  "t": "BABE RUTH, 1920",
+  "t": "WHAT DID THEY\nPAY RUTH WITH?",
   "dx": 0,
   "dy": 0,
-  "fs": 84,
+  "fs": 72,
   "until": 2.45,
   "top": 300
  },
@@ -1374,15 +1384,33 @@
  "stillScale": 0.5,
  "tags": [
   {
-   "a": 29.74,
-   "b": 32.73,
-   "t": "Babe Ruth, 1920",
+   "a": 18.65,
+   "b": 21.76,
+   "t": "From Headin' Home (1920)",
+   "pos": "bl"
+  },
+  {
+   "a": 24.1,
+   "b": 29.69,
+   "t": "From Headin' Home (1920)",
+   "pos": "bl"
+  },
+  {
+   "a": 38.01,
+   "b": 45.15,
+   "t": "From Headin' Home (1920)",
    "pos": "bl"
   },
   {
    "a": 45.2,
    "b": 47.32,
    "t": "Ruth at bat, 1920",
+   "pos": "bl"
+  },
+  {
+   "a": 47.37,
+   "b": 49.32,
+   "t": "Babe Ruth, 1920",
    "pos": "bl"
   },
   {
