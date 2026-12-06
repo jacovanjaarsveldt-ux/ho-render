@@ -87,12 +87,13 @@ const Clip: React.FC<{ s: Shot }> = ({ s }) => {
 };
 
 // heavy label: 1-3 words, Anton with a dark stroke, lands with a short spring, top zone (y >= 300)
-const Big: React.FC<{ t: string; dur: number; now?: boolean; y?: number; fs?: number }> = ({ t, dur, now, y, fs }) => {
+const Big: React.FC<{ t: string; dur: number; now?: boolean; y?: number; fs?: number; sub?: string }> = ({ t, dur, now, y, fs, sub }) => {
   const fr = useCurrentFrame();
   const sp = spring({ frame: fr, fps: FPS, config: { damping: 12, stiffness: 220 } });
   const out = interpolate(fr, [dur - 6, dur], [1, 0], clamp);
   return <AbsoluteFill style={{ alignItems: "center", paddingTop: y ?? 320 }}>
     <div style={{ whiteSpace: "pre-line", fontFamily: ANTON, textTransform: "uppercase", fontSize: fs ?? 112, lineHeight: 0.95, textAlign: "center", maxWidth: 960, color: "#fff", opacity: (now ? 1 : Math.min(1, fr / 3)) * out, transform: `scale(${now ? 1 : interpolate(sp, [0, 1], [1.5, 1])}) rotate(-2deg)`, WebkitTextStroke: "7px #15110C", paintOrder: "stroke fill", textShadow: "0 7px 0 rgba(0,0,0,.6), 0 0 30px rgba(0,0,0,.5)" }}>{t}</div>
+    {sub && <div style={{ marginTop: 26, padding: "10px 22px", borderRadius: 6, background: "rgba(10,8,5,.85)", fontFamily: TYPE, fontSize: 40, letterSpacing: "0.12em", color: "#f6efde", opacity: out }}>{sub}</div>}
   </AbsoluteFill>;
 };
 
@@ -129,11 +130,11 @@ const HookArrow: React.FC<{ h: Hook }> = ({ h }) => {
 // tiny typewriter tag (dates, names, sources): first line in spaced capitals, then the second line; types on, holds, fades.
 type Tag = { a: number; b: number; top: string; bottom: string; x?: number; y?: number; spd?: number; big?: number };
 const TagC: React.FC<{ g: Tag }> = ({ g }) => {
-  const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = Math.floor(fr * (g.spd ?? 2.6)); const z = g.big ?? 1.25;
+  const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = Math.floor(fr * (g.spd ?? 2.6)); const z = g.big ?? 1.5;
   const p = g.top.slice(0, a); const w = g.bottom.slice(0, Math.max(0, a - (g.top === "" ? 0 : g.top.length + 2)));
   const op = interpolate(fr, [0, 3, dur - 8, dur], [0, 1, 1, 0], clamp);
   const sh = "0 1px 1px rgba(0,0,0,.95), 0 0 8px rgba(0,0,0,.8)";
-  return <div style={{ position: "absolute", left: (g.x ?? 96) - 18, top: (g.y ?? 1290) - 12, padding: "12px 18px", borderRadius: 6, background: "rgba(12,9,5,.62)", opacity: op, fontFamily: TYPE, color: "rgba(246,239,222,.98)", textShadow: sh }}>
+  return <div style={{ position: "absolute", left: (g.x ?? 96) - 18, top: (g.y ?? 1290) - 12, padding: "12px 18px", borderRadius: 6, background: "rgba(10,8,5,.86)", border: "2px solid rgba(246,239,222,.35)", opacity: op, fontFamily: TYPE, color: "rgba(246,239,222,.98)", textShadow: sh }}>
     {g.top !== "" && <div style={{ fontSize: 22 * z, letterSpacing: "0.2em", textTransform: "uppercase" }}>{p}</div>}
     {g.top !== "" && <div style={{ width: Math.min(1, a / Math.max(1, g.top.length)) * 46, height: 2, background: BLUE, margin: "8px 0 7px", boxShadow: "0 1px 1px rgba(0,0,0,.6)" }} />}
     <div style={{ fontSize: 30 * z }}>{w}</div>
@@ -179,7 +180,7 @@ const Reel: React.FC = () => <AbsoluteFill style={{ background: INK }}>
   {(tl.shots as Shot[]).map((s, i) => <Sequence key={i} from={f(s.a)} durationInFrames={f(s.b) - f(s.a)}>{s.kind === "clip" ? <Clip s={s} /> : <Still s={s} />}</Sequence>)}
   <AbsoluteFill style={{ pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 60%, rgba(8,6,2,.30) 100%)" }} />
   {(tl.tags as Tag[]).map((g, i) => <Sequence key={`g${i}`} from={f(g.a)} durationInFrames={f(g.b) - f(g.a)}><TagC g={g} /></Sequence>)}
-  {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} dur={f(x.b) - f(x.a)} now={x.now} y={x.y} fs={x.fs} /></Sequence>)}
+  {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} dur={f(x.b) - f(x.a)} now={x.now} y={x.y} fs={x.fs} sub={x.sub} /></Sequence>)}
   {(tl.hooks as Hook[]).map((h, i) => <Sequence key={`h${i}`} from={f(h.a)} durationInFrames={f(h.b) - f(h.a)}><HookArrow h={h} /></Sequence>)}
   {((tl.vf ?? []) as any[]).map((v, i) => <Sequence key={`v${i}`} from={f(v.a)} durationInFrames={f(v.b) - f(v.a)}><VF /></Sequence>)}
   <Captions />
