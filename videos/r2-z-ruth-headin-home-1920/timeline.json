@@ -882,12 +882,12 @@
   {
    "a": 2.45,
    "kind": "film",
-   "src": "R@2452.0",
+   "src": "R@59.0",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 2452.0,
+    "fs": 59.0,
     "rate": 0.9,
     "ch": 464,
     "c": [
@@ -930,17 +930,17 @@
   {
    "a": 8.22,
    "kind": "film",
-   "src": "R@2099.0",
+   "src": "R@2101.0",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 2099.0,
+    "fs": 2101.0,
     "rate": 1.0,
     "ch": 464,
     "c": [
-     0.45,
-     0.45
+     0.5,
+     0.5
     ],
     "cy": 0.5,
     "z": [
@@ -1121,37 +1121,37 @@
   },
   {
    "a": 29.74,
-   "kind": "film",
-   "src": "R@59.5",
-   "film": {
-    "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
-    "w": 624,
-    "h": 464,
-    "fs": 59.5,
-    "rate": 1.0,
-    "ch": 464,
-    "c": [
-     0.5,
-     0.5
-    ],
-    "cy": 0.5,
-    "z": [
-     1.0,
-     1.05
-    ],
-    "h5": true
-   },
+   "kind": "img",
+   "src": "img/bain.jpg",
+   "mv": "push",
+   "m": [
+    1.0,
+    1.08,
+    0,
+    0,
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "srcbox": [
+    515,
+    520,
+    1584,
+    2420
+   ],
+   "srcimg": "bain.jpg",
    "b": 32.78
   },
   {
    "a": 32.78,
    "kind": "film",
-   "src": "R@2456.0",
+   "src": "R@44.0",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 2456.0,
+    "fs": 44.0,
     "rate": 1.0,
     "ch": 464,
     "c": [
@@ -1170,12 +1170,12 @@
   {
    "a": 34.81,
    "kind": "film",
-   "src": "R@2096.0",
+   "src": "R@39.8",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 2096.0,
+    "fs": 39.8,
     "rate": 0.8,
     "ch": 464,
     "c": [
@@ -1242,12 +1242,12 @@
   {
    "a": 43.08,
    "kind": "film",
-   "src": "R@2101.0",
+   "src": "R@213.6",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 2101.0,
+    "fs": 213.6,
     "rate": 1.0,
     "ch": 464,
     "c": [
@@ -1265,54 +1265,6 @@
   },
   {
    "a": 45.2,
-   "kind": "film",
-   "src": "R@216.0",
-   "film": {
-    "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
-    "w": 624,
-    "h": 464,
-    "fs": 216.0,
-    "rate": 1.0,
-    "ch": 464,
-    "c": [
-     0.5,
-     0.5
-    ],
-    "cy": 0.5,
-    "z": [
-     1.0,
-     1.05
-    ],
-    "h5": true
-   },
-   "b": 47.37
-  },
-  {
-   "a": 47.37,
-   "kind": "img",
-   "src": "img/bain.jpg",
-   "mv": "push",
-   "m": [
-    1.0,
-    1.08,
-    0,
-    0,
-    0,
-    0,
-    1080,
-    1920
-   ],
-   "srcbox": [
-    515,
-    520,
-    1584,
-    2420
-   ],
-   "srcimg": "bain.jpg",
-   "b": 49.37
-  },
-  {
-   "a": 49.37,
    "kind": "img",
    "src": "img/bat.jpg",
    "mv": "push",
@@ -1333,6 +1285,54 @@
     2400
    ],
    "srcimg": "bat.jpg",
+   "b": 47.37
+  },
+  {
+   "a": 47.37,
+   "kind": "film",
+   "src": "R@62.3",
+   "film": {
+    "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
+    "w": 624,
+    "h": 464,
+    "fs": 62.3,
+    "rate": 1.0,
+    "ch": 464,
+    "c": [
+     0.5,
+     0.5
+    ],
+    "cy": 0.5,
+    "z": [
+     1.0,
+     1.05
+    ],
+    "h5": true
+   },
+   "b": 49.37
+  },
+  {
+   "a": 49.37,
+   "kind": "film",
+   "src": "R@2093.3",
+   "film": {
+    "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
+    "w": 624,
+    "h": 464,
+    "fs": 2093.3,
+    "rate": 1.0,
+    "ch": 464,
+    "c": [
+     0.45,
+     0.45
+    ],
+    "cy": 0.5,
+    "z": [
+     1.0,
+     1.05
+    ],
+    "h5": true
+   },
    "b": 51.57
   },
   {
@@ -1374,14 +1374,14 @@
  "stillScale": 0.5,
  "tags": [
   {
-   "a": 47.37,
-   "b": 49.32,
+   "a": 29.74,
+   "b": 32.73,
    "t": "Babe Ruth, 1920",
    "pos": "bl"
   },
   {
-   "a": 49.37,
-   "b": 51.52,
+   "a": 45.2,
+   "b": 47.32,
    "t": "Ruth at bat, 1920",
    "pos": "bl"
   },
