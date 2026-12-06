@@ -11,7 +11,7 @@ const src = (u: string) => (u.startsWith("clips/") ? staticFile(u) : u);
 const Grid: React.FC<{ s: T; x: number; y: number }> = ({ s, x, y }) => {
   const w = 540, h = 405, k = Math.min(w / s.fw, h / s.fh), vw = s.fw * k, vh = s.fh * k;
   return <div style={{ position: "absolute", left: x, top: y, width: w, height: h, overflow: "hidden", background: "#000" }}>
-    <H5 src={src(s.u)} muted startFrom={Math.max(0, Math.round((s.fs - 0.5) * 30))} style={{ position: "absolute", left: (w - vw) / 2, top: (h - vh) / 2, width: vw, height: vh, maxWidth: "none" }} />
+    {s.u.startsWith("clips/") ? <OffthreadVideo src={src(s.u)} muted startFrom={Math.max(0, Math.round((s.fs - 0.5) * 30))} style={{ position: "absolute", left: (w - vw) / 2, top: (h - vh) / 2, width: vw, height: vh, maxWidth: "none" }} /> : <H5 src={src(s.u)} muted startFrom={Math.max(0, Math.round((s.fs - 0.5) * 30))} style={{ position: "absolute", left: (w - vw) / 2, top: (h - vh) / 2, width: vw, height: vh, maxWidth: "none" }} />}
     {(s.bx ?? []).map((b, i) => { const ch = b[2] * k, cw = ch * 9 / 16; return <div key={i} style={{ position: "absolute", left: (w - vw) / 2 + b[0] * vw - cw / 2, top: (h - vh) / 2 + b[1] * vh - ch / 2, width: cw, height: ch, border: `2px solid ${i ? "#0ff" : "#f0f"}` }} />; })}
     <div style={{ position: "absolute", left: 6, top: 4, color: "#ff0", fontSize: 26, fontFamily: "monospace", textShadow: "0 0 4px #000" }}>{s.lab}</div>
   </div>;
