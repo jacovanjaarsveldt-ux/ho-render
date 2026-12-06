@@ -66,7 +66,7 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
     const k = interpolate(fr, [f(x.pdl ?? 0), f((x.pdl ?? 0) + (x.pd ?? (s.b - s.a)))], [0, 1], { ...clamp, easing: x.pe === "linear" ? Easing.linear : x.pe === "lin" ? Easing.inOut(Easing.sin) : Easing.out(Easing.cubic) });
     const off = ov * (x.px0 + (x.px1 - x.px0) * k); const z = 1 + (x.pz ?? 0.06) * interpolate(fr, [0, f(s.b - s.a)], [0, 1], clamp);
     return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
-      <Img src={staticFile(s.src)} style={{ position: "absolute", top: 0, left: 0, height: 1920, width: iw, transformOrigin: `${off + 540}px 50%`, transform: `translateX(${-off}px) scale(${z})` }} />
+      <Img src={staticFile(s.src)} style={{ position: "absolute", top: 0, left: 0, height: 1920, width: iw, transformOrigin: `${off + 540}px ${x.poy ?? "50%"}`, transform: `translateX(${-off}px) scale(${z})` }} />
     </AbsoluteFill>;
   }
   return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
