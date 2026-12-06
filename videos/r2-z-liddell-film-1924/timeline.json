@@ -20,6 +20,9 @@
   22.22,
   22.44,
   22.74,
+  24.04,
+  24.26,
+  24.56,
   25.41,
   27.32,
   27.54,
@@ -35,9 +38,9 @@
   39.78,
   40.0,
   40.3,
-  44.15,
-  44.37,
-  44.67,
+  41.98,
+  42.2,
+  42.5,
   47.19,
   47.41,
   47.71,
@@ -660,13 +663,13 @@
   {
    "w": "four",
    "s": 38.26,
-   "e": 38.34
+   "e": 38.34,
+   "br": true
   },
   {
    "w": "hundred",
    "s": 38.42,
-   "e": 38.66,
-   "br": true
+   "e": 38.66
   },
   {
    "w": "metres",
@@ -847,12 +850,12 @@
   {
    "a": 0.0,
    "kind": "film",
-   "src": "P@3052.6",
+   "src": "P@3052.7",
    "film": {
     "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 3052.6,
+    "fs": 3052.7,
     "rate": 1.0,
     "ch": 1080,
     "c": [
@@ -967,17 +970,41 @@
   {
    "a": 22.34,
    "kind": "film",
-   "src": "P@2925.9",
+   "src": "P@2568.5",
    "film": {
     "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 2925.9,
+    "fs": 2568.5,
+    "rate": 1.0,
+    "ch": 1080,
+    "c": [
+     0.5,
+     0.5
+    ],
+    "cy": 0.5,
+    "z": [
+     1.0,
+     1.06
+    ],
+    "h5": true
+   },
+   "b": 24.16
+  },
+  {
+   "a": 24.16,
+   "kind": "film",
+   "src": "P@2927.6",
+   "film": {
+    "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
+    "w": 1438,
+    "h": 1080,
+    "fs": 2927.6,
     "rate": 0.8,
     "ch": 1080,
     "c": [
-     0.45,
-     0.45
+     0.28,
+     0.22
     ],
     "cy": 0.5,
     "z": [
@@ -1087,36 +1114,12 @@
   {
    "a": 39.9,
    "kind": "film",
-   "src": "P@3020.5",
+   "src": "P@3015.2",
    "film": {
     "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 3020.5,
-    "rate": 0.7,
-    "ch": 1080,
-    "c": [
-     0.28,
-     0.35
-    ],
-    "cy": 0.5,
-    "z": [
-     1.0,
-     1.06
-    ],
-    "h5": true
-   },
-   "b": 44.27
-  },
-  {
-   "a": 44.27,
-   "kind": "film",
-   "src": "P@3026.0",
-   "film": {
-    "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
-    "w": 1438,
-    "h": 1080,
-    "fs": 3026.0,
+    "fs": 3015.2,
     "rate": 1.0,
     "ch": 1080,
     "c": [
@@ -1130,27 +1133,51 @@
     ],
     "h5": true
    },
-   "b": 47.31
+   "b": 42.1
   },
   {
-   "a": 47.31,
+   "a": 42.1,
    "kind": "film",
-   "src": "P@3058.5",
+   "src": "P@3020.6",
    "film": {
     "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 3058.5,
-    "rate": 1.0,
+    "fs": 3020.6,
+    "rate": 0.6,
     "ch": 1080,
     "c": [
-     0.44,
-     0.4
+     0.28,
+     0.36
     ],
     "cy": 0.5,
     "z": [
      1.0,
      1.08
+    ],
+    "h5": true
+   },
+   "b": 47.31
+  },
+  {
+   "a": 47.31,
+   "kind": "film",
+   "src": "P@3057.4",
+   "film": {
+    "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
+    "w": 1438,
+    "h": 1080,
+    "fs": 3057.4,
+    "rate": 1.0,
+    "ch": 1080,
+    "c": [
+     0.42,
+     0.4
+    ],
+    "cy": 0.5,
+    "z": [
+     1.0,
+     1.04
     ],
     "h5": true
    },
@@ -1165,7 +1192,7 @@
   "dy": 0,
   "fs": 80,
   "until": 2.2,
-  "top": 1420
+  "top": 1580
  },
  "popup": null,
  "stillScale": 0.5,
@@ -1193,9 +1220,40 @@
    "b": 38.54,
    "t": "400 m final, Paris 1924",
    "pos": "bl"
+  },
+  {
+   "a": 18.1,
+   "b": 21.4,
+   "t": "Opening parade, Paris 1924",
+   "pos": "bl"
+  },
+  {
+   "a": 42.1,
+   "b": 44.89,
+   "t": "Liddell (451) leading",
+   "pos": "bl"
+  },
+  {
+   "a": 44.99,
+   "b": 47.21,
+   "t": "Liddell wins, 47.6 s",
+   "pos": "bl"
   }
  ],
  "rings": [],
  "capFrom": 2.35,
- "capBand": []
+ "capBand": [
+  [
+   0,
+   4.55
+  ],
+  [
+   14.2,
+   18.1
+  ],
+  [
+   47.31,
+   60
+  ]
+ ]
 }
