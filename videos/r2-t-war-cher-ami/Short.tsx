@@ -7,7 +7,7 @@ import * as RR from "remotion";
 import TL from "./timeline.json";
 const H5: any = (RR as any).Html5Video ?? (RR as any).Video;  // Chrome-streamed video (range requests) for big Commons webm files
 
-// 6 Dec 2026 HO batch-4 builder B: mv "doc" = two-stage push (1.0 -> z1 at t1 s -> z2 at end) toward o, for the document card.
+// 6 Dec 2026 HO batch-4 builder B: mv "doc" = two-stage push; shot.bars [{a,b,x,y,w,h}] = blue read-along bars drawn under typed lines, moving with the image; (1.0 -> z1 at t1 s -> z2 at end) toward o, for the document card.
 // Tue 8 Dec 2026 HO builder copy (r2-t-common-tue8): stills + film (OffthreadVideo or Html5 for big webm), clean opening, capbreak.
 // History Outscaled photo Short (4 Dec 2026 copy of the 30 Nov kit: stills only, PIL-prepped 1080x1920, mix.wav muxed by render.yml mode=final; First3 comp = first 3 s phone check).
 // History Outscaled Short, new rules (30 Nov 2026): frame-1 paper label + hand-drawn arrow + ring from 0.0 s, small captions from the first word,
@@ -69,8 +69,13 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
       <Img src={staticFile(s.src)} style={{ position: "absolute", top: 0, left: 0, height: 1920, width: iw, transformOrigin: `${off + 540}px 50%`, transform: `translateX(${-off}px) scale(${z})` }} />
     </AbsoluteFill>;
   }
+  const now = s.a + fr / FPS; const bars = ((s as any).bars ?? []) as any[];
   return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
-    <Img src={staticFile(s.src)} style={{ width: "100%", height: "100%", objectFit: "cover", transformOrigin: o, transform: `translate(${dx}px, ${dy}px) scale(${scl})` }} />
+    <div style={{ position: "absolute", inset: 0, transformOrigin: o, transform: `translate(${dx}px, ${dy}px) scale(${scl})` }}>
+      <Img src={staticFile(s.src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+      {bars.map((r, i) => { const k = interpolate(now, [r.a, r.a + 0.35], [0, 1], clamp); const op = interpolate(now, [r.a - 0.01, r.a, r.b, r.b + 0.25], [0, 1, 1, 0.35], clamp);
+        return now < r.a ? null : <div key={i} style={{ position: "absolute", left: r.x, top: r.y, width: r.w * k, height: r.h ?? 12, background: BLUE, opacity: op, borderRadius: 3, boxShadow: "0 2px 4px rgba(0,0,0,.5)" }} />; })}
+    </div>
   </AbsoluteFill>;
 };
 // film: src = URL or public path; from = seconds into the source; pos = objectPosition (9:16 crop window); zoom = base scale; push = extra scale over the shot;
