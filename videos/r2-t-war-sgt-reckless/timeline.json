@@ -793,15 +793,11 @@
   {
    "kind": "img",
    "src": "img/underfire.jpg",
-   "mv": "panx",
-   "o": "50% 47%",
+   "mv": "push",
+   "o": "50% 45%",
    "a": 36.66,
    "b": 38.98,
-   "ar": 1.6961,
-   "px0": 0.0,
-   "px1": 0.55,
-   "pe": "lin",
-   "pz": 0.04
+   "pz": 0.03
   },
   {
    "kind": "img",
@@ -978,13 +974,6 @@
    "b": 44.83,
    "top": "Her send-off from Korea",
    "bottom": "October 1954",
-   "y": 1600
-  },
-  {
-   "a": 46.23,
-   "b": 48.08,
-   "top": "Unloaded from her ship",
-   "bottom": "10 November 1954",
    "y": 1600
   },
   {
