@@ -9,8 +9,6 @@
   3.0,
   4.25,
   4.47,
-  6.81,
-  7.03,
   9.98,
   10.2,
   12.85,
@@ -38,6 +36,8 @@
   45.45,
   49.14,
   49.36,
+  51.38,
+  51.6,
   54.18,
   54.4,
   57.28,
@@ -868,30 +868,6 @@
   },
   {
    "a": 4.37,
-   "kind": "film",
-   "src": "P@6503.5",
-   "film": {
-    "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
-    "w": 1438,
-    "h": 1080,
-    "fs": 6503.5,
-    "rate": 1.0,
-    "ch": 1080,
-    "c": [
-     0.45,
-     0.45
-    ],
-    "cy": 0.5,
-    "z": [
-     1.0,
-     1.05
-    ],
-    "h5": true
-   },
-   "b": 6.93
-  },
-  {
-   "a": 6.93,
    "kind": "img",
    "src": "img/p1.jpg",
    "mv": "push",
@@ -969,11 +945,11 @@
    "mv": "push",
    "m": [
     1.0,
-    1.25,
+    1.1,
     0,
-    -120,
     0,
-    220,
+    0,
+    60,
     1080,
     1920
    ],
@@ -1013,12 +989,12 @@
   {
    "a": 29.84,
    "kind": "film",
-   "src": "P@7553.0",
+   "src": "P@7552.0",
    "film": {
     "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 7553.0,
+    "fs": 7552.0,
     "rate": 1.0,
     "ch": 1080,
     "c": [
@@ -1205,12 +1181,36 @@
   {
    "a": 49.26,
    "kind": "film",
-   "src": "P@7557.0",
+   "src": "P@7555.2",
    "film": {
     "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
     "w": 1438,
     "h": 1080,
-    "fs": 7557.0,
+    "fs": 7555.2,
+    "rate": 1.0,
+    "ch": 1080,
+    "c": [
+     0.5,
+     0.5
+    ],
+    "cy": 0.5,
+    "z": [
+     1.0,
+     1.05
+    ],
+    "h5": true
+   },
+   "b": 51.5
+  },
+  {
+   "a": 51.5,
+   "kind": "film",
+   "src": "P@7455.0",
+   "film": {
+    "url": "https://archive.org/download/the-olympic-games-in-paris-1924-1925-tmdb470830/The%20Olympic%20Games%20in%20Paris%201924%20(1925).mp4",
+    "w": 1438,
+    "h": 1080,
+    "fs": 7455.0,
     "rate": 1.0,
     "ch": 1080,
     "c": [
