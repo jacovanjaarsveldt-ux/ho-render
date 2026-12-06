@@ -1172,21 +1172,21 @@
    "mv": "push",
    "m": [
     1.0,
-    1.12,
+    1.15,
     0,
+    60,
     0,
-    0,
-    -40,
+    120,
     1080,
     1920
    ],
    "srcbox": [
-    709,
     0,
-    1404,
-    1235
+    0,
+    1687,
+    3000
    ],
-   "srcimg": "c2/boar.jpg",
+   "srcimg": "c2/deiker.jpg",
    "b": 44.84
   },
   {
@@ -1334,6 +1334,12 @@
    "pos": "bl"
   },
   {
+   "a": 29.88,
+   "b": 32.83,
+   "t": "Jenatzy, Mercedes, 1907",
+   "pos": "bl"
+  },
+  {
    "a": 32.93,
    "b": 36.23,
    "t": "Habay-la-Neuve, Ardennes",
@@ -1354,7 +1360,7 @@
   {
    "a": 42.87,
    "b": 44.74,
-   "t": "wild boar, painting c.1900",
+   "t": "Wild boar, Deiker painting, 1889",
    "pos": "bl"
   },
   {
