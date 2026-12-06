@@ -904,32 +904,32 @@
   },
   {
    "a": 2.4,
-   "kind": "film",
-   "src": "D@747.6",
-   "film": {
-    "url": "clips/d07449.avi",
-    "w": 640,
-    "h": 480,
-    "fs": 2.72,
-    "rate": 1.0,
-    "ch": 480,
-    "c": [
-     0.33,
-     0.33
-    ],
-    "cy": 0.5,
-    "z": [
-     1.0,
-     1.08
-    ],
-    "static": true
-   },
+   "kind": "img",
+   "src": "img/kbtg.jpg",
+   "mv": "push",
+   "m": [
+    1.0,
+    1.1,
+    0,
+    0,
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "srcbox": [
+    380,
+    150,
+    800,
+    897
+   ],
+   "srcimg": "kbt.jpg",
    "b": 4.79
   },
   {
    "a": 4.79,
    "kind": "img",
-   "src": "img/kearns.jpg",
+   "src": "img/dkk.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -937,17 +937,17 @@
     0,
     0,
     0,
-    40,
+    60,
     1080,
     1920
    ],
    "srcbox": [
-    172,
-    0,
-    1191,
-    1812
+    1884,
+    89,
+    3339,
+    2676
    ],
-   "srcimg": "kearns.jpg",
+   "srcimg": "dk.jpg",
    "b": 7.19
   },
   {
@@ -1049,25 +1049,25 @@
   {
    "a": 18.24,
    "kind": "img",
-   "src": "img/ko.jpg",
+   "src": "img/kbtw.jpg",
    "mv": "push",
    "m": [
     1.0,
-    1.03,
-    300,
-    -300,
+    1.1,
     0,
     0,
-    3058,
+    0,
+    0,
+    1080,
     1920
    ],
    "srcbox": [
     0,
-    0,
-    825,
-    518
+    66,
+    632,
+    1189
    ],
-   "srcimg": "ko.jpg",
+   "srcimg": "kbt.jpg",
    "b": 21.36
   },
   {
@@ -1097,6 +1097,30 @@
   {
    "a": 23.74,
    "kind": "img",
+   "src": "img/ko.jpg",
+   "mv": "push",
+   "m": [
+    1.0,
+    1.03,
+    300,
+    -300,
+    0,
+    0,
+    3058,
+    1920
+   ],
+   "srcbox": [
+    0,
+    0,
+    825,
+    518
+   ],
+   "srcimg": "ko.jpg",
+   "b": 26.38
+  },
+  {
+   "a": 26.38,
+   "kind": "img",
    "src": "img/ring2.jpg",
    "mv": "push",
    "m": [
@@ -1116,36 +1140,12 @@
     2433
    ],
    "srcimg": "ring.jpg",
-   "b": 26.38
-  },
-  {
-   "a": 26.38,
-   "kind": "img",
-   "src": "img/ring3.jpg",
-   "mv": "push",
-   "m": [
-    1.0,
-    1.08,
-    0,
-    0,
-    0,
-    0,
-    1080,
-    1920
-   ],
-   "srcbox": [
-    2500,
-    900,
-    3700,
-    2433
-   ],
-   "srcimg": "ring.jpg",
    "b": 30.34
   },
   {
    "a": 30.34,
    "kind": "img",
-   "src": "img/dkk.jpg",
+   "src": "img/kearns.jpg",
    "mv": "push",
    "m": [
     1.0,
@@ -1153,17 +1153,17 @@
     0,
     0,
     0,
-    60,
+    40,
     1080,
     1920
    ],
    "srcbox": [
-    1884,
-    89,
-    3339,
-    2676
+    172,
+    0,
+    1191,
+    1812
    ],
-   "srcimg": "dk.jpg",
+   "srcimg": "kearns.jpg",
    "b": 33.02
   },
   {
@@ -1187,18 +1187,18 @@
      1.08
     ],
     "static": true,
-    "f": "brightness(0.5) contrast(1.1)"
+    "f": "brightness(0.4) contrast(1.1)"
    },
    "b": 36.1
   },
   {
    "a": 36.1,
    "kind": "img",
-   "src": "img/kbtw.jpg",
+   "src": "img/ring3.jpg",
    "mv": "push",
    "m": [
     1.0,
-    1.1,
+    1.08,
     0,
     0,
     0,
@@ -1207,12 +1207,12 @@
     1920
    ],
    "srcbox": [
-    0,
-    66,
-    632,
-    1189
+    2500,
+    900,
+    3700,
+    2433
    ],
-   "srcimg": "kbt.jpg",
+   "srcimg": "ring.jpg",
    "b": 38.44
   },
   {
@@ -1241,54 +1241,31 @@
   },
   {
    "a": 42.08,
-   "kind": "img",
-   "src": "img/train.jpg",
-   "mv": "push",
-   "m": [
-    1.0,
-    1.08,
-    0,
-    0,
-    0,
-    0,
-    1080,
-    1920
-   ],
-   "srcbox": [
-    453,
-    0,
-    1063,
-    1085
-   ],
-   "srcimg": "train.jpg",
-   "b": 44.6
-  },
-  {
-   "a": 44.6,
    "kind": "film",
-   "src": "D@750.5",
+   "src": "D@1906.0",
    "film": {
-    "url": "clips/d07449.avi",
+    "url": "clips/d18814.avi",
     "w": 640,
     "h": 480,
-    "fs": 5.62,
+    "fs": 24.64,
     "rate": 1.0,
     "ch": 480,
     "c": [
-     0.3,
-     0.3
+     0.5,
+     0.5
     ],
     "cy": 0.5,
     "z": [
      1.0,
-     1.1
+     1.06
     ],
-    "static": true
+    "static": true,
+    "f": "brightness(0.4) contrast(1.1)"
    },
-   "b": 48.52
+   "b": 44.6
   },
   {
-   "a": 48.52,
+   "a": 44.6,
    "kind": "img",
    "src": "img/d19.jpg",
    "mv": "push",
@@ -1309,6 +1286,30 @@
     622
    ],
    "srcimg": "d19.jpg",
+   "b": 48.52
+  },
+  {
+   "a": 48.52,
+   "kind": "img",
+   "src": "img/train.jpg",
+   "mv": "push",
+   "m": [
+    1.0,
+    1.08,
+    0,
+    0,
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "srcbox": [
+    453,
+    0,
+    1063,
+    1085
+   ],
+   "srcimg": "train.jpg",
    "b": 51.54
   },
   {
@@ -1321,7 +1322,7 @@
     "h": 480,
     "fs": 4.64,
     "rate": 1.0,
-    "ch": 330,
+    "ch": 230,
     "c": [
      0.5,
      0.5
@@ -1329,7 +1330,7 @@
     "cy": 0.55,
     "z": [
      1.0,
-     1.06
+     1.04
     ],
     "static": true
    },
@@ -1345,7 +1346,7 @@
     "h": 480,
     "fs": 18.64,
     "rate": 1.0,
-    "ch": 330,
+    "ch": 230,
     "c": [
      0.5,
      0.5
@@ -1353,7 +1354,7 @@
     "cy": 0.55,
     "z": [
      1.0,
-     1.06
+     1.04
     ],
     "static": true
    },
@@ -1394,6 +1395,14 @@
    "y": 330
   },
   {
+   "a": 42.08,
+   "b": 44.5,
+   "t": "SPORTS ILLUSTRATED,\n1964",
+   "c": "white",
+   "hc": 1,
+   "y": 330
+  },
+  {
    "a": 44.92,
    "b": 48.42,
    "t": "PLASTER IN\nTHE HAND WRAPS?",
@@ -1417,21 +1426,15 @@
   "dy": 0,
   "fs": 84,
   "until": 2.3,
-  "top": 300
+  "top": 1250
  },
  "popup": null,
  "stillScale": 0.5,
  "tags": [
   {
    "a": 0.0,
-   "b": 2.35,
-   "t": "Dempsey, right, v Willard, 1919",
-   "pos": "bl"
-  },
-  {
-   "a": 2.4,
    "b": 4.74,
-   "t": "Dempsey's fist, 1919 film",
+   "t": "Dempsey, right, v Willard, 1919",
    "pos": "bl"
   },
   {
@@ -1455,11 +1458,23 @@
   {
    "a": 18.24,
    "b": 21.31,
-   "t": "Toledo, 4 July 1919",
+   "t": "Willard, left, 1919",
    "pos": "bl"
   },
   {
    "a": 21.36,
+   "b": 23.69,
+   "t": "Ringside, Toledo, 1919",
+   "pos": "bl"
+  },
+  {
+   "a": 23.74,
+   "b": 26.33,
+   "t": "Toledo, 4 July 1919",
+   "pos": "bl"
+  },
+  {
+   "a": 26.38,
    "b": 30.29,
    "t": "Ringside, Toledo, 1919",
    "pos": "bl"
@@ -1473,7 +1488,7 @@
   {
    "a": 36.1,
    "b": 38.39,
-   "t": "Willard, left, 1919",
+   "t": "Ringside, Toledo, 1919",
    "pos": "bl"
   },
   {
@@ -1483,15 +1498,15 @@
    "pos": "bl"
   },
   {
-   "a": 42.08,
-   "b": 44.55,
+   "a": 48.52,
+   "b": 51.49,
    "t": "Dempsey in training, 1919",
    "pos": "bl"
   },
   {
    "a": 51.54,
    "b": 56.81,
-   "t": "The 1919 fight film",
+   "t": "Before the bell, 1919 film",
    "pos": "bl"
   },
   {
