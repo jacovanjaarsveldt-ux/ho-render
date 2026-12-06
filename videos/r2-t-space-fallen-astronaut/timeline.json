@@ -829,23 +829,19 @@
   },
   {
    "kind": "img",
-   "src": "img/irwinsalute.jpg",
+   "src": "img/lmflag.jpg",
    "a": 42.18,
    "b": 46.35,
    "mv": "push",
-   "o": "50% 50%"
+   "o": "45% 40%"
   },
   {
    "kind": "img",
-   "src": "img/pano.jpg",
+   "src": "img/irwinsalute.jpg",
    "a": 46.35,
    "b": 49.23,
-   "mv": "panx",
-   "ar": 5.1658,
-   "px0": 0.276,
-   "px1": 0.635,
-   "pe": "lin",
-   "pz": 0.03
+   "mv": "push",
+   "o": "50% 50%"
   },
   {
    "kind": "img",
@@ -966,9 +962,6 @@
   30.98,
   32.75,
   34.52,
-  46.5,
-  47.79,
-  49.08,
   53.51
  ],
  "stillScale": 0.5
