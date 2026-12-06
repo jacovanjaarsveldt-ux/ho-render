@@ -751,17 +751,25 @@
    "kind": "img",
    "src": "img/memorial.jpg",
    "a": 3.6,
-   "b": 10.24,
+   "b": 6.5,
    "mv": "zoom",
-   "o": "50% 50%"
+   "o": "50% 52%"
   },
   {
    "kind": "img",
    "src": "img/rover.jpg",
+   "a": 6.5,
+   "b": 10.24,
+   "mv": "push",
+   "o": "40% 50%"
+  },
+  {
+   "kind": "img",
+   "src": "img/lm.jpg",
    "a": 10.24,
    "b": 16.1,
    "mv": "push",
-   "o": "40% 50%"
+   "o": "35% 30%"
   },
   {
    "kind": "img",
@@ -773,31 +781,31 @@
   },
   {
    "kind": "img",
-   "src": "img/irwinrover.jpg",
+   "src": "img/roverback.jpg",
    "a": 18.45,
    "b": 21.52,
    "mv": "push",
-   "o": "55% 50%"
-  },
-  {
-   "kind": "img",
-   "src": "img/plaque.jpg",
-   "a": 21.52,
-   "b": 26.0,
-   "mv": "zoom",
-   "o": "52% 42%"
+   "o": "50% 50%"
   },
   {
    "kind": "img",
    "src": "img/apollo1.jpg",
-   "a": 26.0,
-   "b": 30.83,
+   "a": 21.52,
+   "b": 26.0,
    "mv": "panx",
    "ar": 1.4231,
    "px0": 0,
    "px1": 0.698,
    "pe": "lin",
    "pz": 0.04
+  },
+  {
+   "kind": "img",
+   "src": "img/salute.jpg",
+   "a": 26.0,
+   "b": 30.83,
+   "mv": "push",
+   "o": "35% 45%"
   },
   {
    "kind": "img",
@@ -821,46 +829,45 @@
   },
   {
    "kind": "img",
-   "src": "img/salute.jpg",
+   "src": "img/dark.jpg",
    "a": 39.47,
    "b": 42.18,
-   "mv": "push",
-   "o": "50% 45%"
-  },
-  {
-   "kind": "img",
-   "src": "img/lmflag.jpg",
-   "a": 42.18,
-   "b": 46.35,
-   "mv": "push",
-   "o": "45% 40%"
-  },
-  {
-   "kind": "img",
-   "src": "img/irwinsalute.jpg",
-   "a": 46.35,
-   "b": 49.23,
    "mv": "push",
    "o": "50% 50%"
   },
   {
    "kind": "img",
-   "src": "img/lm.jpg",
-   "a": 49.23,
-   "b": 53.81,
+   "src": "img/site.jpg",
+   "a": 42.18,
+   "b": 46.35,
    "mv": "push",
-   "o": "40% 58%"
+   "o": "36% 30%"
+  },
+  {
+   "kind": "img",
+   "src": "img/payoff.jpg",
+   "a": 46.35,
+   "b": 53.81,
+   "mv": "zoom",
+   "o": "44% 52%"
   }
  ],
  "text": [
   {
    "a": 0.0,
    "b": 3.55,
-   "t": "ON THE MOON",
+   "t": "A STATUE\nON THE MOON",
    "now": true,
-   "y": 300,
-   "fs": 150,
+   "y": 230,
+   "fs": 140,
    "sub": "APOLLO 15 \u00b7 AUGUST 1971"
+  },
+  {
+   "a": 26.0,
+   "b": 30.779999999999998,
+   "t": "8 AMERICANS\n6 SOVIETS",
+   "y": 260,
+   "fs": 140
   },
   {
    "a": 37.19,
@@ -873,13 +880,13 @@
    "a": 39.47,
    "b": 42.13,
    "t": "$750 EACH",
-   "y": 300,
-   "fs": 150
+   "y": 760,
+   "fs": 170
   }
  ],
  "hooks": [
   {
-   "a": 0.25,
+   "a": 0.0,
    "b": 3.55,
    "label": " ",
    "lx": -3000,
@@ -891,22 +898,22 @@
     92,
     72
    ],
-   "ringFrom": 3,
+   "ringFrom": -6,
    "fadeOut": true
   }
  ],
  "tags": [
   {
    "a": 3.9,
-   "b": 7.2,
+   "b": 6.4,
    "top": "The memorial in the dust",
    "bottom": "Hadley, 2 August 1971",
    "y": 1600
   },
   {
-   "a": 10.54,
-   "b": 13.84,
-   "top": "The rover, parked",
+   "a": 6.8,
+   "b": 9.2,
+   "top": "The rover, parked beside it",
    "bottom": "Apollo 15, 1971",
    "y": 1600
   },
@@ -918,8 +925,15 @@
    "y": 1600
   },
   {
-   "a": 26.3,
-   "b": 30.3,
+   "a": 18.75,
+   "b": 21.42,
+   "top": "The back of the rover",
+   "bottom": "At the same stop",
+   "y": 1600
+  },
+  {
+   "a": 21.82,
+   "b": 25.82,
    "top": "Grissom, White, Chaffee",
    "bottom": "Three of the 14 names",
    "y": 1600
@@ -932,10 +946,10 @@
    "y": 1600
   },
   {
-   "a": 49.53,
-   "b": 52.83,
-   "top": "Hadley, the Moon",
-   "bottom": "Apollo 15 lander",
+   "a": 42.48,
+   "b": 45.78,
+   "top": "The memorial area",
+   "bottom": "The lander far off",
    "y": 1600
   }
  ],
@@ -956,9 +970,9 @@
   3.5,
   3.7,
   4.0,
-  26.15,
-  28.41,
-  30.68,
+  21.67,
+  23.76,
+  25.85,
   30.98,
   32.75,
   34.52,
