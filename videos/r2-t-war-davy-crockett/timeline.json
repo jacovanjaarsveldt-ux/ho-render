@@ -816,7 +816,8 @@
    "b": 50.97,
    "t": "A MILE AND\nA QUARTER",
    "y": 110,
-   "fs": 112
+   "fs": 112,
+   "shade": 0.72
   }
  ],
  "hooks": [],
@@ -899,7 +900,7 @@
    "y": 1600
   }
  ],
- "capFrom": 3.45,
+ "capFrom": 3.58,
  "capup": [],
  "capbreak": [
   61

@@ -7,7 +7,7 @@ import * as RR from "remotion";
 import TL from "./timeline.json";
 const H5: any = (RR as any).Html5Video ?? (RR as any).Video;  // Chrome-streamed video (range requests) for big Commons webm files
 
-// 6 Dec 2026 HO batch-4 builder C copy (gemini6): panx pdl = delay before the pan starts.
+// 6 Dec 2026 HO batch-4 builder C copy (gemini6); text.shade = dark top gradient behind a card (Davy fix r2): panx pdl = delay before the pan starts.
 // Tue 8 Dec 2026 HO builder copy (r2-t-common-tue8): stills + film (OffthreadVideo or Html5 for big webm), clean opening, capbreak.
 // History Outscaled photo Short (4 Dec 2026 copy of the 30 Nov kit: stills only, PIL-prepped 1080x1920, mix.wav muxed by render.yml mode=final; First3 comp = first 3 s phone check).
 // History Outscaled Short, new rules (30 Nov 2026): frame-1 paper label + hand-drawn arrow + ring from 0.0 s, small captions from the first word,
@@ -180,7 +180,7 @@ const Reel: React.FC = () => <AbsoluteFill style={{ background: INK }}>
   {(tl.shots as Shot[]).map((s, i) => <Sequence key={i} from={f(s.a)} durationInFrames={f(s.b) - f(s.a)}>{s.kind === "clip" ? <Clip s={s} /> : <Still s={s} />}</Sequence>)}
   <AbsoluteFill style={{ pointerEvents: "none", background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 60%, rgba(8,6,2,.30) 100%)" }} />
   {(tl.tags as Tag[]).map((g, i) => <Sequence key={`g${i}`} from={f(g.a)} durationInFrames={f(g.b) - f(g.a)}><TagC g={g} /></Sequence>)}
-  {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}><Big t={x.t} dur={f(x.b) - f(x.a)} now={x.now} y={x.y} fs={x.fs} sub={x.sub} /></Sequence>)}
+  {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={f(x.b) - f(x.a)}>{x.shade && <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(0,0,0,${x.shade}) 0px, rgba(0,0,0,${x.shade * 0.8}) 380px, rgba(0,0,0,0) 720px)` }} />}<Big t={x.t} dur={f(x.b) - f(x.a)} now={x.now} y={x.y} fs={x.fs} sub={x.sub} /></Sequence>)}
   {(tl.hooks as Hook[]).map((h, i) => <Sequence key={`h${i}`} from={f(h.a)} durationInFrames={f(h.b) - f(h.a)}><HookArrow h={h} /></Sequence>)}
   {((tl.vf ?? []) as any[]).map((v, i) => <Sequence key={`v${i}`} from={f(v.a)} durationInFrames={f(v.b) - f(v.a)}><VF /></Sequence>)}
   <Captions />
