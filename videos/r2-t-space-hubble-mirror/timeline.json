@@ -14,14 +14,6 @@
   {
    "a": 14.35,
    "b": 19.66
-  },
-  {
-   "a": 40.86,
-   "b": 45.95
-  },
-  {
-   "a": 45.95,
-   "b": 50.07
   }
  ],
  "vo": "mix.wav",
@@ -784,7 +776,16 @@
    "mv": "push",
    "o": "49% 55%",
    "a": 0.0,
-   "b": 3.2
+   "b": 1.0
+  },
+  {
+   "kind": "img",
+   "src": "img/starb.jpg",
+   "mv": "zoomk",
+   "o": "50% 66%",
+   "a": 1.0,
+   "b": 3.2,
+   "k": 0.05
   },
   {
    "kind": "img",
@@ -792,7 +793,7 @@
    "mv": "panx",
    "o": "50% 47%",
    "a": 3.2,
-   "b": 6.94,
+   "b": 6.6,
    "ar": 1.502,
    "px0": 0.45,
    "px1": 0.75,
@@ -804,7 +805,7 @@
    "src": "img/blurw.jpg",
    "mv": "panx",
    "o": "50% 47%",
-   "a": 6.94,
+   "a": 6.6,
    "b": 9.5,
    "ar": 1.0007,
    "px0": 0.35,
@@ -840,19 +841,21 @@
   },
   {
    "kind": "img",
-   "src": "img/limb.jpg",
-   "mv": "push",
-   "o": "50% 45%",
+   "src": "img/psf.jpg",
+   "mv": "zoomk",
+   "o": "50% 50%",
    "a": 19.66,
-   "b": 23.21
+   "b": 23.21,
+   "k": 0.08
   },
   {
    "kind": "img",
-   "src": "img/earth.jpg",
-   "mv": "push",
+   "src": "img/tuc.jpg",
+   "mv": "zoomk",
    "o": "50% 50%",
    "a": 23.21,
-   "b": 27.26
+   "b": 27.26,
+   "k": 0.06
   },
   {
    "kind": "img",
@@ -890,32 +893,33 @@
   },
   {
    "kind": "img",
-   "src": "img/polishw.jpg",
-   "mv": "panx",
-   "o": "50% 47%",
-   "a": 40.86,
-   "b": 45.95,
-   "ar": 1.2438,
-   "px0": 0.35,
-   "px1": 0.75,
-   "pe": "lin",
-   "pz": 0.03
-  },
-  {
-   "kind": "img",
-   "src": "img/clean.jpg",
-   "mv": "push",
-   "o": "45% 40%",
-   "a": 45.95,
-   "b": 50.07
-  },
-  {
-   "kind": "img",
    "src": "img/nullc.jpg",
    "mv": "push",
    "o": "50% 50%",
+   "a": 40.86,
+   "b": 45.95
+  },
+  {
+   "kind": "img",
+   "src": "img/pagew.jpg",
+   "mv": "panx",
+   "o": "50% 47%",
+   "a": 45.95,
+   "b": 50.07,
+   "ar": 0.8323,
+   "px0": 0.85,
+   "px1": 0.1,
+   "pe": "lin",
+   "pz": 0.0
+  },
+  {
+   "kind": "img",
+   "src": "img/cap.jpg",
+   "mv": "zoomk",
+   "o": "50% 40%",
    "a": 50.07,
-   "b": 55.61
+   "b": 55.61,
+   "k": 0.05
   }
  ],
  "text": [
@@ -931,7 +935,7 @@
    "a": 51.83,
    "b": 55.61,
    "t": "1.3 MM",
-   "y": 1250,
+   "y": 150,
    "fs": 170
   }
  ],
@@ -939,91 +943,99 @@
  "tags": [
   {
    "now": true,
+   "y": 1600,
    "a": 3.2,
    "b": 6.5,
    "top": "Hubble on the shuttle arm, 1990",
-   "bottom": "NASA photo",
-   "y": 1600
+   "bottom": "NASA photo"
   },
   {
    "now": false,
-   "a": 7.24,
+   "y": 1600,
+   "a": 6.9,
    "b": 9.4,
    "top": "Galaxy M100, Hubble before the repair",
-   "bottom": "NASA / STScI",
-   "y": 1600
+   "bottom": "NASA / STScI"
   },
   {
    "now": false,
+   "y": 1600,
    "a": 9.8,
    "b": 12.8,
    "top": "Hubble's main mirror, 1981",
-   "bottom": "NASA photo",
-   "y": 1600
+   "bottom": "NASA photo"
   },
   {
    "now": false,
+   "y": 1600,
    "a": 14.65,
    "b": 17.65,
    "top": "Grinding the mirror, 1979",
-   "bottom": "NASA photo",
-   "y": 1600
+   "bottom": "NASA photo"
   },
   {
    "now": false,
+   "y": 1600,
+   "a": 19.96,
+   "b": 22.96,
+   "top": "A star, as Hubble saw it before the repair",
+   "bottom": "NASA / ESA"
+  },
+  {
+   "now": false,
+   "y": 1600,
    "a": 23.51,
    "b": 26.51,
-   "top": "Hubble over Earth, 1990",
-   "bottom": "NASA photo",
-   "y": 1600
+   "top": "Star cluster 47 Tucanae, before the repair",
+   "bottom": "NASA / ESA"
   },
   {
    "now": false,
+   "y": 1600,
    "a": 27.56,
    "b": 30.56,
    "top": "Repair crew at work, December 1993",
-   "bottom": "NASA photo",
-   "y": 1600
+   "bottom": "NASA photo"
   },
   {
    "now": false,
+   "y": 1600,
    "a": 33.48,
    "b": 36.48,
    "top": "COSTAR, the corrective optics",
-   "bottom": "NASA photo, 1993",
-   "y": 1600
+   "bottom": "NASA photo, 1993"
   },
   {
    "now": false,
+   "y": 1600,
    "a": 38.78,
    "b": 40.76,
    "top": "Galaxy M100, Hubble after the repair",
-   "bottom": "NASA / STScI",
-   "y": 1600
+   "bottom": "NASA / STScI"
   },
   {
    "now": false,
+   "y": 1600,
    "a": 41.16,
    "b": 44.16,
-   "top": "The mirror, about 1981",
-   "bottom": "NASA photo",
-   "y": 1600
+   "top": "The test device",
+   "bottom": "NASA report, 1990"
   },
   {
    "now": false,
+   "y": 1600,
    "a": 46.25,
    "b": 49.25,
-   "top": "Hubble, 1985",
-   "bottom": "NASA photo",
-   "y": 1600
+   "top": "NASA investigation report, 1990",
+   "bottom": "Allen report, page iv"
   },
   {
    "now": false,
+   "y": 1790,
    "a": 50.37,
    "b": 53.37,
-   "top": "The test device",
-   "bottom": "NASA report, 1990",
-   "y": 1600
+   "top": "Field cap from the test device",
+   "bottom": "NASA report, 1990"
   }
  ],
  "capFrom": 3.2,
