@@ -693,14 +693,22 @@
    "kind": "img",
    "src": "img/f1.jpg",
    "a": 0.0,
-   "b": 4.41,
+   "b": 3.5,
    "mv": "zoomf",
    "o": "78% 46%"
   },
   {
    "kind": "img",
+   "src": "img/tripod.jpg",
+   "a": 3.5,
+   "b": 5.21,
+   "mv": "push",
+   "o": "40% 35%"
+  },
+  {
+   "kind": "img",
    "src": "img/jeep4.jpg",
-   "a": 4.41,
+   "a": 5.21,
    "b": 10.38,
    "mv": "push",
    "o": "45% 22%"
@@ -715,11 +723,15 @@
   },
   {
    "kind": "img",
-   "src": "img/tripod.jpg",
+   "src": "img/f1wide.jpg",
    "a": 14.31,
    "b": 19.22,
-   "mv": "push",
-   "o": "40% 35%"
+   "mv": "panx",
+   "ar": 1.2895,
+   "px0": 0.057,
+   "px1": 0.713,
+   "pe": "lin",
+   "pz": 0.04
   },
   {
    "kind": "img",
@@ -734,8 +746,12 @@
    "src": "img/carrier.jpg",
    "a": 22.59,
    "b": 28.56,
-   "mv": "push",
-   "o": "50% 45%"
+   "mv": "panx",
+   "ar": 1.2828,
+   "px0": 0.856,
+   "px1": 0.251,
+   "pe": "lin",
+   "pz": 0.05
   },
   {
    "kind": "img",
@@ -774,33 +790,47 @@
    "src": "img/m28.jpg",
    "a": 46.63,
    "b": 50.97,
-   "mv": "push",
-   "o": "50% 45%"
+   "mv": "panx",
+   "ar": 1.4366,
+   "px0": 0.434,
+   "px1": 0.829,
+   "pdl": 0.3,
+   "pd": 2.2,
+   "pe": "lin",
+   "pz": 0.04,
+   "poy": "60%"
   }
  ],
  "text": [
   {
    "a": 0.0,
-   "b": 4.36,
-   "t": "NUCLEAR WEAPON",
+   "b": 3.45,
+   "t": "A NUKE ON\nA TRIPOD",
    "now": true,
-   "y": 1180,
+   "y": 1120,
    "fs": 140,
    "sub": "US ARMY \u00b7 1963"
   },
   {
-   "a": 46.63,
+   "a": 49.06,
    "b": 50.97,
    "t": "A MILE AND\nA QUARTER",
-   "y": 150,
-   "fs": 130
+   "y": 110,
+   "fs": 112
   }
  ],
  "hooks": [],
  "tags": [
   {
-   "a": 4.71,
-   "b": 8.01,
+   "a": 3.6,
+   "b": 5.11,
+   "top": "Launcher on its tripod",
+   "bottom": "US Army photo, about 1960",
+   "y": 1600
+  },
+  {
+   "a": 5.51,
+   "b": 8.81,
    "top": "Davy Crockett on a jeep",
    "bottom": "30 December 1960",
    "y": 1600
@@ -815,8 +845,8 @@
   {
    "a": 14.61,
    "b": 17.91,
-   "top": "Launcher on its tripod",
-   "bottom": "US Army photo, about 1960",
+   "top": "Davy Crockett crew, 82nd Airborne",
+   "bottom": "Fort Bragg, 30 October 1963",
    "y": 1600
   },
   {
@@ -831,7 +861,7 @@
    "b": 26.19,
    "top": "Little Feller I launcher",
    "bottom": "Nevada, July 1962",
-   "y": 300
+   "y": 1600
   },
   {
    "a": 28.86,
@@ -866,10 +896,10 @@
    "b": 50.23,
    "top": "M28, the smaller launcher",
    "bottom": "Army manual, 1965",
-   "y": 1262
+   "y": 1600
   }
  ],
- "capFrom": 4.36,
+ "capFrom": 3.45,
  "capup": [],
  "capbreak": [
   61
@@ -882,9 +912,20 @@
   2.0,
   2.5,
   3.0,
-  3.5,
+  3.4,
+  3.6,
   4.0,
-  50.67
+  14.46,
+  16.77,
+  19.07,
+  22.74,
+  25.57,
+  28.41,
+  46.78,
+  48.8,
+  49.36,
+  50.67,
+  50.82
  ],
  "stillScale": 0.5
 }
