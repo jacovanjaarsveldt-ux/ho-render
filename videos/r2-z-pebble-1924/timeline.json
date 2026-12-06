@@ -17,21 +17,21 @@
   20.99,
   24.69,
   24.91,
+  26.73,
+  26.95,
   27.63,
   28.27,
   28.49,
-  33.95,
-  34.17,
+  31.75,
+  31.97,
   36.65,
   36.87,
   39.87,
   40.09,
-  42.51,
-  42.73,
   45.04,
   45.26,
-  48.52,
-  48.74,
+  48.12,
+  48.34,
   49.96,
   50.18,
   53.08,
@@ -998,10 +998,57 @@
     2250
    ],
    "srcimg": "lind2b.jpg",
+   "b": 26.85
+  },
+  {
+   "a": 26.85,
+   "kind": "film",
+   "src": "K@81.0",
+   "film": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e8/Senators_Win_World_Series_%281924%29.webm/Senators_Win_World_Series_%281924%29.webm.1080p.vp9.webm",
+    "w": 1440,
+    "h": 1080,
+    "fs": 81.0,
+    "rate": 1.0,
+    "ch": 1080,
+    "c": [
+     0.5,
+     0.5
+    ],
+    "cy": 0.5,
+    "z": [
+     1.0,
+     1.08
+    ]
+   },
    "b": 28.39
   },
   {
    "a": 28.39,
+   "kind": "img",
+   "src": "img/johnson.jpg",
+   "mv": "push",
+   "m": [
+    1.0,
+    1.1,
+    0,
+    0,
+    0,
+    70,
+    1080,
+    1920
+   ],
+   "srcbox": [
+    672,
+    450,
+    1628,
+    2150
+   ],
+   "srcimg": "johnson.jpg",
+   "b": 31.87
+  },
+  {
+   "a": 31.87,
    "kind": "film",
    "src": "K@162.0",
    "film": {
@@ -1009,7 +1056,7 @@
     "w": 1440,
     "h": 1080,
     "fs": 162.0,
-    "rate": 0.78,
+    "rate": 0.9,
     "ch": 1080,
     "c": [
      0.42,
@@ -1021,30 +1068,6 @@
      1.06
     ]
    },
-   "b": 34.07
-  },
-  {
-   "a": 34.07,
-   "kind": "img",
-   "src": "img/johnson.jpg",
-   "mv": "push",
-   "m": [
-    1.0,
-    1.09,
-    0,
-    0,
-    0,
-    60,
-    1080,
-    1920
-   ],
-   "srcbox": [
-    672,
-    450,
-    1628,
-    2150
-   ],
-   "srcimg": "johnson.jpg",
    "b": 36.77
   },
   {
@@ -1073,36 +1096,13 @@
   {
    "a": 39.99,
    "kind": "film",
-   "src": "K@41.0",
-   "film": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e8/Senators_Win_World_Series_%281924%29.webm/Senators_Win_World_Series_%281924%29.webm.1080p.vp9.webm",
-    "w": 1440,
-    "h": 1080,
-    "fs": 41.0,
-    "rate": 0.58,
-    "ch": 1080,
-    "c": [
-     0.5,
-     0.5
-    ],
-    "cy": 0.5,
-    "z": [
-     1.0,
-     1.08
-    ]
-   },
-   "b": 42.63
-  },
-  {
-   "a": 42.63,
-   "kind": "film",
    "src": "K@133.9",
    "film": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e8/Senators_Win_World_Series_%281924%29.webm/Senators_Win_World_Series_%281924%29.webm.1080p.vp9.webm",
     "w": 1440,
     "h": 1080,
     "fs": 133.9,
-    "rate": 1.0,
+    "rate": 0.8,
     "ch": 1080,
     "c": [
      0.5,
@@ -1111,7 +1111,7 @@
     "cy": 0.5,
     "z": [
      1.0,
-     1.08
+     1.1
     ]
    },
    "b": 45.16
@@ -1138,10 +1138,10 @@
     2950
    ],
    "srcimg": "ruelb.jpg",
-   "b": 48.64
+   "b": 48.24
   },
   {
-   "a": 48.64,
+   "a": 48.24,
    "kind": "img",
    "src": "img/mcneely.jpg",
    "mv": "push",
@@ -1197,15 +1197,15 @@
     "h": 1080,
     "fs": 193.0,
     "rate": 1.0,
-    "ch": 1080,
+    "ch": 900,
     "c": [
-     0.36,
-     0.36
+     0.38,
+     0.38
     ],
-    "cy": 0.5,
+    "cy": 0.55,
     "z": [
      1.0,
-     1.08
+     1.14
     ]
    },
    "b": 55.26
@@ -1214,11 +1214,11 @@
  "text": [],
  "sfx": [],
  "label": {
-  "t": "A PEBBLE?",
+  "t": "WON BY A PEBBLE?",
   "dx": 0,
   "dy": 0,
-  "fs": 90,
-  "until": 2.12,
+  "fs": 84,
+  "until": 1.08,
   "top": 330
  },
  "popup": null,
@@ -1249,25 +1249,31 @@
    "pos": "bl"
   },
   {
-   "a": 34.07,
-   "b": 36.77,
+   "a": 29.51,
+   "b": 31.77,
    "t": "Walter Johnson",
    "pos": "bl"
   },
   {
-   "a": 45.16,
-   "b": 48.64,
-   "t": "Muddy Ruel (left)",
+   "a": 31.87,
+   "b": 35.17,
+   "t": "Johnson in game seven",
    "pos": "bl"
   },
   {
-   "a": 48.64,
+   "a": 45.16,
+   "b": 48.24,
+   "t": "Muddy Ruel, the batter (left)",
+   "pos": "bl"
+  },
+  {
+   "a": 48.24,
    "b": 50.08,
    "t": "Earl McNeely",
    "pos": "bl"
   }
  ],
  "rings": [],
- "capFrom": 2.27,
+ "capFrom": 1.23,
  "capBand": []
 }
