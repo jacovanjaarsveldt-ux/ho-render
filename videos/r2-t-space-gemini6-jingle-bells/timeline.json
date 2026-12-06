@@ -754,19 +754,27 @@
   },
   {
    "kind": "img",
-   "src": "img/insert.jpg",
+   "src": "img/window7.jpg",
    "a": 2.78,
    "b": 4.25,
-   "mv": "push",
-   "o": "70% 40%"
+   "mv": "zoomf",
+   "o": "50% 55%"
   },
   {
    "kind": "img",
    "src": "img/g7horizon.jpg",
    "a": 4.25,
-   "b": 9.74,
+   "b": 7.73,
    "mv": "pull",
    "o": "62% 45%"
+  },
+  {
+   "kind": "img",
+   "src": "img/g7nose6.jpg",
+   "a": 7.73,
+   "b": 9.74,
+   "mv": "push",
+   "o": "55% 45%"
   },
   {
    "kind": "img",
@@ -886,18 +894,17 @@
   },
   {
    "a": 45.44,
-   "b": 49.0,
+   "b": 48.54,
    "t": "HARMONICA\n+ BELLS",
    "y": 1060,
    "fs": 140
   },
   {
-   "a": 49.0,
-   "b": 54.45,
-   "t": "HARMONICA\n+ BELLS",
-   "now": true,
-   "y": 960,
-   "fs": 140
+   "a": 51.94,
+   "b": 54.7,
+   "t": "JINGLE BELLS",
+   "y": 600,
+   "fs": 150
   }
  ],
  "hooks": [],
