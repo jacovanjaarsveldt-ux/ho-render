@@ -849,16 +849,12 @@
   },
   {
    "kind": "img",
-   "src": "img/falloutw.jpg",
-   "mv": "panx",
-   "o": "50% 47%",
+   "src": "img/fallout.jpg",
+   "mv": "zoomk",
+   "o": "55% 35%",
    "a": 39.27,
    "b": 44.48,
-   "ar": 2.7401,
-   "px0": 0.138,
-   "px1": 0.558,
-   "pe": "lin",
-   "pz": 0.0
+   "k": 0.14
   },
   {
    "kind": "img",
