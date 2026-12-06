@@ -1238,13 +1238,13 @@
   {
    "a": 43.08,
    "kind": "film",
-   "src": "R@220.0",
+   "src": "R@219.3",
    "film": {
     "url": "https://archive.org/download/silent-headin-home/Headin'%20Home.mp4",
     "w": 624,
     "h": 464,
-    "fs": 220.0,
-    "rate": 1.0,
+    "fs": 219.3,
+    "rate": 0.9,
     "ch": 464,
     "c": [
      0.5,
