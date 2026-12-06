@@ -153,8 +153,9 @@ const Captions: React.FC = () => {
   const g = groups.find((gr, i) => t >= gr[0].s - 0.08 && t < Math.min(groups[i + 1]?.[0].s ?? 1e9, gr[gr.length - 1].e + 0.5));
   if (!g) return null;
   const up = ((tl.capup ?? []) as any[]).some((c) => t >= c.a && t < c.b);
+  const bx = ((tl.capband ?? []) as any[]).some((c) => t >= c.a && t < c.b);  // critic r1: dark box behind captions on busy shots
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: up ? 1340 : 440 }}>
-    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 66, textAlign: "center", maxWidth: 880, lineHeight: 1.1 }}>
+    <div style={{ fontFamily: ANTON, textTransform: "uppercase", fontSize: 66, textAlign: "center", maxWidth: 880, lineHeight: 1.1, ...(bx ? { background: "rgba(10,8,6,.72)", padding: "6px 4px 10px 18px", borderRadius: 12 } : {}) }}>
       {g.map((w, i) => <span key={i} style={{ color: t >= w.s - 0.03 && t < w.e + 0.05 ? BLUE : "#fff", WebkitTextStroke: "6px #000", paintOrder: "stroke fill", textShadow: "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)", marginRight: 14 }}>{w.w}</span>)}
     </div>
   </AbsoluteFill>;

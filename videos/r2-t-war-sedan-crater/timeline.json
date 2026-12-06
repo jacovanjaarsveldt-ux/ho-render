@@ -6,6 +6,20 @@
    "b": 17.09
   }
  ],
+ "capband": [
+  {
+   "a": 20.75,
+   "b": 25.12
+  },
+  {
+   "a": 36.46,
+   "b": 39.27
+  },
+  {
+   "a": 39.27,
+   "b": 44.48
+  }
+ ],
  "vo": "mix.wav",
  "words": [
   {
@@ -737,29 +751,34 @@
  "shots": [
   {
    "kind": "img",
-   "src": "img/f1.jpg",
-   "mv": "zoomk",
-   "o": "50.6% 70%",
+   "src": "img/f1w.jpg",
+   "mv": "panx",
+   "o": "50% 47%",
    "a": 0.0,
-   "b": 3.84,
-   "k": 0.1
+   "b": 3.5,
+   "ar": 1.3196,
+   "px0": 0.673,
+   "px1": 0.555,
+   "pe": "lin",
+   "pz": 0.03
   },
   {
    "kind": "img",
    "src": "img/sign.jpg",
    "mv": "zoomk",
-   "o": "50% 30%",
-   "a": 3.84,
+   "o": "50% 45%",
+   "a": 3.5,
    "b": 8.3,
    "k": 0.1
   },
   {
    "kind": "img",
-   "src": "img/far.jpg",
-   "mv": "push",
-   "o": "50% 45%",
+   "src": "img/nevada.jpg",
+   "mv": "zoomk",
+   "o": "52% 58%",
    "a": 8.3,
-   "b": 13.74
+   "b": 13.74,
+   "k": 0.1
   },
   {
    "kind": "img",
@@ -830,11 +849,16 @@
   },
   {
    "kind": "img",
-   "src": "img/spread.jpg",
-   "mv": "push",
-   "o": "50% 50%",
+   "src": "img/falloutw.jpg",
+   "mv": "panx",
+   "o": "50% 47%",
    "a": 39.27,
-   "b": 44.48
+   "b": 44.48,
+   "ar": 2.7401,
+   "px0": 0.138,
+   "px1": 0.558,
+   "pe": "lin",
+   "pz": 0.0
   },
   {
    "kind": "img",
@@ -877,8 +901,8 @@
  "text": [
   {
    "a": 0.0,
-   "b": 3.79,
-   "t": "DUG BY A BOMB",
+   "b": 3.5,
+   "t": "DUG BY A NUKE",
    "now": true,
    "y": 110,
    "fs": 150
@@ -887,8 +911,8 @@
  "hooks": [],
  "tags": [
   {
-   "a": 4.14,
-   "b": 7.14,
+   "a": 3.8,
+   "b": 6.8,
    "top": "Sign at the crater",
    "bottom": "DOE photo",
    "y": 1600
@@ -896,8 +920,8 @@
   {
    "a": 8.6,
    "b": 11.6,
-   "top": "Yucca Flat, Nevada Test Site",
-   "bottom": "DOE photo",
+   "top": "Where Sedan was fired",
+   "bottom": "Nevada Test Site, July 1962",
    "y": 1600
   },
   {
@@ -943,6 +967,13 @@
    "y": 1600
   },
   {
+   "a": 39.57,
+   "b": 42.57,
+   "top": "Counties with the most fallout",
+   "bottom": "Sedan and Small Boy tests, 1962, NCI map",
+   "y": 1600
+  },
+  {
    "a": 44.78,
    "b": 47.72,
    "top": "Sedan crater from the air",
@@ -959,8 +990,8 @@
   {
    "a": 52.83,
    "b": 55.83,
-   "top": "Astronauts and geologists at Sedan",
-   "bottom": "February 1965, NNSA photo",
+   "top": "Armstrong, Aldrin and others",
+   "bottom": "at Sedan crater, Feb 1965, NNSA photo",
    "y": 1600
   },
   {
@@ -971,7 +1002,7 @@
    "y": 1600
   }
  ],
- "capFrom": 3.79,
+ "capFrom": 3.5,
  "extra": [
   0.0,
   0.5,
