@@ -805,11 +805,11 @@
    "o": "50% 47%",
    "a": 32.07,
    "b": 36.26,
-   "ar": 1.3637,
-   "px0": 0.25,
-   "px1": 0.65,
+   "ar": 1.6652,
+   "px0": 0.3,
+   "px1": 0.6,
    "pe": "lin",
-   "pz": 0.04
+   "pz": 0.12
   },
   {
    "kind": "img",
@@ -882,13 +882,15 @@
    "now": true
   },
   {
-   "a": 3.1,
+   "now": true,
+   "a": 2.8,
    "b": 6.1,
    "top": "F-89D firing its rockets",
    "bottom": "test firing, 1957, USAF photo",
    "y": 1600
   },
   {
+   "now": false,
    "a": 6.87,
    "b": 9.87,
    "top": "F6F-5K drone",
@@ -896,6 +898,7 @@
    "y": 1600
   },
   {
+   "now": false,
    "a": 12.48,
    "b": 15.48,
    "top": "Point Mugu, California",
@@ -903,6 +906,7 @@
    "y": 1600
   },
   {
+   "now": false,
    "a": 21.8,
    "b": 23.88,
    "top": "437th squadron F-89D",
@@ -910,6 +914,7 @@
    "y": 1600
   },
   {
+   "now": false,
    "a": 24.28,
    "b": 27.18,
    "top": "Mighty Mouse folding-fin rocket",
@@ -917,6 +922,7 @@
    "y": 1600
   },
   {
+   "now": false,
    "a": 36.56,
    "b": 39.68,
    "top": "Brush fire, Placerita Canyon, 2008",
@@ -924,6 +930,7 @@
    "y": 1600
   },
   {
+   "now": false,
    "a": 40.08,
    "b": 43.08,
    "top": "Palmdale, California, today",
@@ -931,6 +938,7 @@
    "y": 1600
   },
   {
+   "now": false,
    "a": 48.39,
    "b": 51.57,
    "top": "Antelope Valley desert near Palmdale",
