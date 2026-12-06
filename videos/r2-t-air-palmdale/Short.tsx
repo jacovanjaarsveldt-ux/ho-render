@@ -127,11 +127,11 @@ const HookArrow: React.FC<{ h: Hook }> = ({ h }) => {
 };
 
 // tiny typewriter tag (dates, names, sources): first line in spaced capitals, then the second line; types on, holds, fades.
-type Tag = { a: number; b: number; top: string; bottom: string; x?: number; y?: number; spd?: number; big?: number };
+type Tag = { a: number; b: number; top: string; bottom: string; x?: number; y?: number; spd?: number; big?: number; now?: boolean };
 const TagC: React.FC<{ g: Tag }> = ({ g }) => {
-  const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = Math.floor(fr * (g.spd ?? 2.6)); const z = g.big ?? 1.25;
+  const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = g.now ? 9999 : Math.floor(fr * (g.spd ?? 2.6)); const z = g.big ?? 1.25;
   const p = g.top.slice(0, a); const w = g.bottom.slice(0, Math.max(0, a - (g.top === "" ? 0 : g.top.length + 2)));
-  const op = interpolate(fr, [0, 3, dur - 8, dur], [0, 1, 1, 0], clamp);
+  const op = g.now ? interpolate(fr, [dur - 8, dur], [1, 0], clamp) : interpolate(fr, [0, 3, dur - 8, dur], [0, 1, 1, 0], clamp);
   const sh = "0 1px 1px rgba(0,0,0,.95), 0 0 8px rgba(0,0,0,.8)";
   return <div style={{ position: "absolute", left: (g.x ?? 96) - 18, top: (g.y ?? 1290) - 12, padding: "12px 18px", borderRadius: 6, background: "rgba(12,9,5,.62)", opacity: op, fontFamily: TYPE, color: "rgba(246,239,222,.98)", textShadow: sh }}>
     {g.top !== "" && <div style={{ fontSize: 22 * z, letterSpacing: "0.2em", textTransform: "uppercase" }}>{p}</div>}
