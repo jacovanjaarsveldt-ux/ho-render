@@ -68,8 +68,8 @@ export const Pair: React.FC<{ ch: Ch; a: CardProps & { imgH: number }; b: CardPr
     <EvidenceCard ch={ch} {...b} />
     {bracket && <Sequence from={f(gapAt)} layout="none"><AccentMark ch={ch} kind="bracket" pts={bracket} seed={4} /></Sequence>}
     {gap && <Sequence from={f(gapAt) + 6} layout="none">
-      <div style={{ position: "absolute", left: (gx ?? 540) - 150, width: 300, top: gy ?? 900, textAlign: "center", fontFamily: typeFace(ch), fontSize: 40, color: "#fff",
-        background: theme(ch).accent, padding: "6px 10px 3px", borderRadius: 4, boxShadow: "0 3px 8px rgba(0,0,0,.45)" }}>{gap}</div>
+      <div style={{ position: "absolute", left: gx ?? 540, top: gy ?? 900, transform: "translateX(-50%)", whiteSpace: "nowrap", textAlign: "center", fontFamily: typeFace(ch), fontSize: 40, color: "#fff",
+        background: theme(ch).accent, padding: "6px 16px 3px", borderRadius: 4, boxShadow: "0 3px 8px rgba(0,0,0,.45)" }}>{gap}</div>
     </Sequence>}
   </AbsoluteFill>;
 

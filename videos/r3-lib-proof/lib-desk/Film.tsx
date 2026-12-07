@@ -83,11 +83,15 @@ export const ProjectorStart: React.FC<{ frames?: number }> = ({ frames = 6 }) =>
 // Plays the film from film.fs at film.rate for playS seconds, then scrubs back `back` source seconds in scrubFrames frames
 // (counter shows "<<"), then replays from there at replayRate with `children` (the mark) shown during the replay.
 // Time-remap: the video sits inside <Freeze frame={map(frame)}> with playbackRate 1, so map() is in composition frames of source time.
+// holdFrom (s into the shot, optional): from then on the replay holds its frame (the final freeze on the payoff).
 export const Rewind: React.FC<{ film: FilmSrc; ch: Ch; playS: number; back: number; scrubFrames?: number; replayRate?: number; counter?: string; hot?: boolean;
-  markFrom?: number; children?: React.ReactNode }> =
-  ({ film, ch, playS, back, scrubFrames = 10, replayRate = 0.5, counter = "", hot, markFrom = 0, children }) => {
-    const fr = useCurrentFrame();
+  markFrom?: number; holdFrom?: number | null; children?: React.ReactNode }> =
+  ({ film, ch, playS, back, scrubFrames = 10, replayRate = 0.5, counter = "", hot, markFrom = 0, holdFrom = null, children }) => {
+    const fr0 = useCurrentFrame();
+    const fr = holdFrom != null ? Math.min(fr0, f(holdFrom)) : fr0;
     const r = film.rate ?? 1;
+    const S0 = Math.max(0, Math.round((film.fs - back - 0.2) * FPS)); // the video starts early enough that the scrub can go back past fs
+    const base = film.fs * FPS - S0;
     const pF = f(playS);                       // composition frames of normal play
     const top = pF * r;                        // source position (in 30 fps frames) reached at the end of normal play
     const backF = back * FPS;
@@ -95,13 +99,13 @@ export const Rewind: React.FC<{ film: FilmSrc; ch: Ch; playS: number; back: numb
     if (fr < pF) { m = fr * r; phase = "play"; }
     else if (fr < pF + scrubFrames) { m = top - backF * ((fr - pF + 1) / scrubFrames); phase = "scrub"; }
     else { m = top - backF + (fr - pF - scrubFrames) * replayRate; phase = "replay"; }
-    m = Math.max(0, Math.round(m));
+    m = Math.max(0, Math.round(base + m));
     const label = phase === "scrub" ? `${counter}  <<` : phase === "replay" ? `${counter}  ${replayRate.toFixed(1)}x` : (r < 0.99 ? `${counter}  ${r.toFixed(1)}x` : counter);
     const replayStart = pF + scrubFrames;
     return <AbsoluteFill>
-      <Gate weave={phase === "scrub" ? 3 : 1} flicker gate="full">
+      <Gate weave={phase === "scrub" ? 3 : fr0 !== fr ? 0 : 1} flicker gate="full">
         <Freeze frame={m}>
-          <OffthreadVideo src={film.url} muted startFrom={Math.round(film.fs * FPS)} playbackRate={1} style={cropStyle(film, 0)} />
+          <OffthreadVideo src={film.url} muted startFrom={S0} playbackRate={1} style={cropStyle(film, 0)} />
         </Freeze>
         {phase === "scrub" && <AbsoluteFill style={{ background: "rgba(255,255,255,.06)" }} />}
       </Gate>

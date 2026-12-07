@@ -33,11 +33,12 @@ export type MarkProps = {
   pts: number[];        // ring: [cx, cy, rx, ry]; arrow: [x0, y0, x1, y1] (tip at x1, y1); underline/strike: [x0, y, x1]; bracket: [x, y0, y1] (opens right if w>0 side=1);
                         // tick / x: [cx, cy, size]
   draw?: number;        // frames to draw (9); 0 = already drawn at frame 0
+  p0?: number;          // progress at frame 0 (0.5 = half drawn on frame 0, the frame-0 tease)
   seed?: number; w?: number; white?: boolean; ch: Ch;
 };
-export const AccentMark: React.FC<MarkProps> = ({ kind, pts, draw = 9, seed = 1, w = 14, white, ch }) => {
+export const AccentMark: React.FC<MarkProps> = ({ kind, pts, draw = 9, p0 = 0, seed = 1, w = 14, white, ch }) => {
   const fr = useCurrentFrame();
-  const p = draw <= 0 ? 1 : interpolate(fr, [0, draw], [0, 1], { extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) });
+  const p = draw <= 0 ? 1 : interpolate(fr, [0, draw], [p0, 1], { extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) });
   const col = white ? "#F4F1EA" : theme(ch).accent;
   const st = { fill: "none", stroke: col, strokeWidth: w, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
   const paths: string[] = [];
