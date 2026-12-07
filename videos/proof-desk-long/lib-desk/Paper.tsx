@@ -38,11 +38,15 @@ export const PageMarks: React.FC<{ ch: Ch; marks: PaperMark[]; w: number; h: num
 
 // Spotlight: everything outside the box goes dark (one soft-edged hole). In page px when used inside a paper, or screen px alone.
 export const Spotlight: React.FC<{ box: number[]; t: number; a: number; b?: number; dim?: number; feather?: number; scale?: number }> =
-  ({ box, t, a, b = 1e9, dim = 0.4, feather = 110, scale = 1 }) => {  // soft and shallow: a hard bright box reads as a UI highlight
+  ({ box, t, a, b = 1e9, dim = 0.42, feather = 120, scale = 1 }) => {
+    // a lamp, not a highlighter: one big dim layer with a soft oval hole (CSS mask), no edges, no bright box
     const o = clamp01(Math.min((t - a) * FPS / 8, (b - t) * FPS / 6));
     if (o <= 0) return null;
-    return <div style={{ position: "absolute", left: box[0], top: box[1], width: box[2], height: box[3], borderRadius: 30 / scale, pointerEvents: "none",
-      boxShadow: `0 0 ${feather / scale}px ${20000 / scale}px rgba(4,3,2,${dim * o})` }} />;
+    const [x, y, w, h] = box; const f = feather / scale; const P = 6000 / scale;
+    const cx = x + w / 2 + P, cy = y + h / 2 + P, rx = w / 2 + f, ry = h / 2 + f;
+    const mask = `radial-gradient(${rx}px ${ry}px at ${cx}px ${cy}px, transparent 0%, transparent ${Math.round(100 * (w / 2) / rx)}%, black 100%)`;
+    return <div style={{ position: "absolute", left: -P, top: -P, width: P * 2 + x + w + 4000 / scale, height: P * 2 + y + h + 4000 / scale, pointerEvents: "none",
+      background: `rgba(4,3,2,${dim * o})`, WebkitMaskImage: mask, maskImage: mask }} />;
   };
 
 export type DocProps = {
