@@ -1,0 +1,1086 @@
+{
+ "ch": "sr",
+ "end": 42.19,
+ "desk": "canvas",
+ "words": [
+  {
+   "w": "This",
+   "s": 0.0,
+   "e": 0.24
+  },
+  {
+   "w": "right",
+   "s": 0.32,
+   "e": 0.48
+  },
+  {
+   "w": "hand",
+   "s": 0.56,
+   "e": 0.8
+  },
+  {
+   "w": "is",
+   "s": 0.84,
+   "e": 0.88,
+   "br": true
+  },
+  {
+   "w": "about",
+   "s": 0.96,
+   "e": 1.12
+  },
+  {
+   "w": "to",
+   "s": 1.2,
+   "e": 1.28
+  },
+  {
+   "w": "floor",
+   "s": 1.44,
+   "e": 1.76,
+   "br": true
+  },
+  {
+   "w": "heavyweight",
+   "s": 1.84,
+   "e": 2.24,
+   "br": true
+  },
+  {
+   "w": "champion",
+   "s": 2.32,
+   "e": 2.72
+  },
+  {
+   "w": "Jack",
+   "s": 2.8,
+   "e": 2.96,
+   "br": true
+  },
+  {
+   "w": "Johnson,",
+   "s": 3.04,
+   "e": 3.84
+  },
+  {
+   "w": "and",
+   "s": 3.88,
+   "e": 3.92,
+   "br": true
+  },
+  {
+   "w": "it",
+   "s": 4.0,
+   "e": 4.04
+  },
+  {
+   "w": "reportedly",
+   "s": 4.08,
+   "e": 4.64
+  },
+  {
+   "w": "promised",
+   "s": 4.72,
+   "e": 5.12,
+   "br": true,
+   "key": true
+  },
+  {
+   "w": "not",
+   "s": 5.2,
+   "e": 5.44
+  },
+  {
+   "w": "to.",
+   "s": 5.56,
+   "e": 5.92
+  },
+  {
+   "w": "It",
+   "s": 6.3,
+   "e": 6.46,
+   "br": true
+  },
+  {
+   "w": "belongs",
+   "s": 6.66,
+   "e": 6.86
+  },
+  {
+   "w": "to",
+   "s": 6.9,
+   "e": 6.94
+  },
+  {
+   "w": "Stanley",
+   "s": 7.02,
+   "e": 7.42,
+   "br": true
+  },
+  {
+   "w": "Ketchel,",
+   "s": 7.46,
+   "e": 8.14
+  },
+  {
+   "w": "the",
+   "s": 8.22,
+   "e": 8.3,
+   "br": true
+  },
+  {
+   "w": "middleweight",
+   "s": 8.42,
+   "e": 8.7
+  },
+  {
+   "w": "champion,",
+   "s": 8.78,
+   "e": 9.42
+  },
+  {
+   "w": "and",
+   "s": 9.54,
+   "e": 9.66,
+   "br": true
+  },
+  {
+   "w": "a",
+   "s": 9.74,
+   "e": 9.86
+  },
+  {
+   "w": "much",
+   "s": 9.98,
+   "e": 10.22
+  },
+  {
+   "w": "smaller",
+   "s": 10.3,
+   "e": 10.62,
+   "br": true,
+   "key": true
+  },
+  {
+   "w": "man.",
+   "s": 10.78,
+   "e": 11.26
+  },
+  {
+   "w": "Johnson",
+   "s": 11.44,
+   "e": 11.84,
+   "br": true
+  },
+  {
+   "w": "later",
+   "s": 11.92,
+   "e": 12.16
+  },
+  {
+   "w": "wrote",
+   "s": 12.2,
+   "e": 12.48
+  },
+  {
+   "w": "that",
+   "s": 12.56,
+   "e": 12.64,
+   "br": true
+  },
+  {
+   "w": "they",
+   "s": 12.72,
+   "e": 12.8
+  },
+  {
+   "w": "had",
+   "s": 12.84,
+   "e": 12.88
+  },
+  {
+   "w": "an",
+   "s": 12.96,
+   "e": 13.04,
+   "br": true
+  },
+  {
+   "w": "understanding,",
+   "s": 13.2,
+   "e": 14.24
+  },
+  {
+   "w": "go",
+   "s": 14.32,
+   "e": 14.48,
+   "br": true
+  },
+  {
+   "w": "easy",
+   "s": 14.56,
+   "e": 14.96
+  },
+  {
+   "w": "and",
+   "s": 15.12,
+   "e": 15.2,
+   "br": true
+  },
+  {
+   "w": "let",
+   "s": 15.28,
+   "e": 15.36
+  },
+  {
+   "w": "him",
+   "s": 15.44,
+   "e": 15.52
+  },
+  {
+   "w": "last",
+   "s": 15.64,
+   "e": 15.76,
+   "br": true
+  },
+  {
+   "w": "twenty",
+   "s": 15.84,
+   "e": 16.08
+  },
+  {
+   "w": "rounds.",
+   "s": 16.16,
+   "e": 16.88
+  },
+  {
+   "w": "For",
+   "s": 17.1,
+   "e": 17.26,
+   "br": true
+  },
+  {
+   "w": "most",
+   "s": 17.34,
+   "e": 17.5
+  },
+  {
+   "w": "of",
+   "s": 17.58,
+   "e": 17.66
+  },
+  {
+   "w": "eleven",
+   "s": 17.78,
+   "e": 18.06,
+   "br": true
+  },
+  {
+   "w": "rounds,",
+   "s": 18.14,
+   "e": 18.78
+  },
+  {
+   "w": "a",
+   "s": 18.86,
+   "e": 18.94,
+   "br": true
+  },
+  {
+   "w": "world",
+   "s": 19.06,
+   "e": 19.18
+  },
+  {
+   "w": "title",
+   "s": 19.26,
+   "e": 19.5
+  },
+  {
+   "w": "fight",
+   "s": 19.58,
+   "e": 19.82
+  },
+  {
+   "w": "looks",
+   "s": 19.9,
+   "e": 20.06,
+   "br": true
+  },
+  {
+   "w": "like",
+   "s": 20.14,
+   "e": 20.22
+  },
+  {
+   "w": "sparring.",
+   "s": 20.3,
+   "e": 21.18
+  },
+  {
+   "w": "The",
+   "s": 21.37,
+   "e": 21.53,
+   "br": true
+  },
+  {
+   "w": "plan",
+   "s": 21.61,
+   "e": 21.85
+  },
+  {
+   "w": "is",
+   "s": 21.93,
+   "e": 22.09,
+   "br": true
+  },
+  {
+   "w": "working.",
+   "s": 22.17,
+   "e": 22.97
+  },
+  {
+   "w": "Then,",
+   "s": 23.44,
+   "e": 24.0,
+   "br": true
+  },
+  {
+   "w": "in",
+   "s": 24.04,
+   "e": 24.08
+  },
+  {
+   "w": "the",
+   "s": 24.16,
+   "e": 24.24
+  },
+  {
+   "w": "twelfth,",
+   "s": 24.32,
+   "e": 24.96,
+   "br": true,
+   "key": true
+  },
+  {
+   "w": "Ketchel",
+   "s": 25.04,
+   "e": 25.36,
+   "br": true
+  },
+  {
+   "w": "has",
+   "s": 25.44,
+   "e": 25.52
+  },
+  {
+   "w": "a",
+   "s": 25.57,
+   "e": 25.63,
+   "br": true
+  },
+  {
+   "w": "better",
+   "s": 25.68,
+   "e": 25.92
+  },
+  {
+   "w": "idea.",
+   "s": 26.0,
+   "e": 26.64,
+   "key": true
+  },
+  {
+   "w": "Rewind",
+   "s": 26.83,
+   "e": 27.31,
+   "br": true
+  },
+  {
+   "w": "that.",
+   "s": 27.43,
+   "e": 27.63
+  },
+  {
+   "w": "A",
+   "s": 27.88,
+   "e": 27.96,
+   "br": true
+  },
+  {
+   "w": "big",
+   "s": 28.2,
+   "e": 28.36
+  },
+  {
+   "w": "right",
+   "s": 28.44,
+   "e": 28.68,
+   "br": true
+  },
+  {
+   "w": "hand,",
+   "s": 28.76,
+   "e": 29.24
+  },
+  {
+   "w": "and",
+   "s": 29.28,
+   "e": 29.32,
+   "br": true
+  },
+  {
+   "w": "the",
+   "s": 29.4,
+   "e": 29.48
+  },
+  {
+   "w": "champion",
+   "s": 29.56,
+   "e": 29.96
+  },
+  {
+   "w": "is",
+   "s": 30.04,
+   "e": 30.2,
+   "br": true
+  },
+  {
+   "w": "on",
+   "s": 30.28,
+   "e": 30.44
+  },
+  {
+   "w": "the",
+   "s": 30.48,
+   "e": 30.52
+  },
+  {
+   "w": "floor.",
+   "s": 30.68,
+   "e": 31.4
+  },
+  {
+   "w": "Johnson",
+   "s": 32.15,
+   "e": 32.63,
+   "br": true
+  },
+  {
+   "w": "gets",
+   "s": 32.71,
+   "e": 32.95
+  },
+  {
+   "w": "up.",
+   "s": 33.03,
+   "e": 33.51,
+   "key": true
+  },
+  {
+   "w": "The",
+   "s": 33.97,
+   "e": 34.13,
+   "br": true
+  },
+  {
+   "w": "better",
+   "s": 34.25,
+   "e": 34.37
+  },
+  {
+   "w": "idea",
+   "s": 34.45,
+   "e": 34.85,
+   "key": true
+  },
+  {
+   "w": "lasts",
+   "s": 35.01,
+   "e": 35.41,
+   "br": true
+  },
+  {
+   "w": "a",
+   "s": 35.49,
+   "e": 35.57
+  },
+  {
+   "w": "few",
+   "s": 35.65,
+   "e": 35.73
+  },
+  {
+   "w": "more",
+   "s": 35.81,
+   "e": 35.97,
+   "br": true
+  },
+  {
+   "w": "seconds.",
+   "s": 36.05,
+   "e": 36.93,
+   "key": true
+  },
+  {
+   "w": "And",
+   "s": 37.33,
+   "e": 37.49,
+   "br": true
+  },
+  {
+   "w": "the",
+   "s": 37.53,
+   "e": 37.57
+  },
+  {
+   "w": "story",
+   "s": 37.73,
+   "e": 37.89
+  },
+  {
+   "w": "goes,",
+   "s": 37.97,
+   "e": 38.69
+  },
+  {
+   "w": "two",
+   "s": 38.77,
+   "e": 38.93,
+   "br": true
+  },
+  {
+   "w": "of",
+   "s": 38.97,
+   "e": 39.01
+  },
+  {
+   "w": "Ketchel's",
+   "s": 39.09,
+   "e": 39.57,
+   "br": true
+  },
+  {
+   "w": "teeth",
+   "s": 39.65,
+   "e": 39.89
+  },
+  {
+   "w": "were",
+   "s": 39.97,
+   "e": 40.13,
+   "br": true
+  },
+  {
+   "w": "stuck",
+   "s": 40.21,
+   "e": 40.45
+  },
+  {
+   "w": "in",
+   "s": 40.53,
+   "e": 40.61,
+   "br": true
+  },
+  {
+   "w": "Johnson's",
+   "s": 40.69,
+   "e": 41.09
+  },
+  {
+   "w": "glove.",
+   "s": 41.17,
+   "e": 41.89,
+   "key": true
+  }
+ ],
+ "shots": [
+  {
+   "a": 0.0,
+   "b": 2.8,
+   "kind": "film",
+   "film": {
+    "url": "https://archive.org/download/JackJohnsonVsStanleyKetchel/JackJohnsonVsStanleyKetchel.avi",
+    "w": 704,
+    "h": 528,
+    "fs": 613.73,
+    "rate": 0.5,
+    "ch": 480,
+    "c": [
+     0.5,
+     0.5
+    ],
+    "cy": 0.4
+   },
+   "counter": "RD 12 / 20",
+   "freezeAt": 1.6
+  },
+  {
+   "a": 2.8,
+   "b": 6.3,
+   "kind": "film",
+   "film": {
+    "url": "https://archive.org/download/JackJohnsonVsStanleyKetchel/JackJohnsonVsStanleyKetchel.avi",
+    "w": 704,
+    "h": 528,
+    "fs": 478.0,
+    "rate": 1.0,
+    "ch": 460,
+    "c": [
+     0.62,
+     0.62
+    ],
+    "cy": 0.45
+   },
+   "counter": null
+  },
+  {
+   "a": 6.3,
+   "b": 11.44,
+   "kind": "pair",
+   "pair": {
+    "a": {
+     "src": "img/k_print.jpg",
+     "name": "Stanley Ketchel",
+     "role": "middleweight champion",
+     "date": "1909",
+     "cx": 300,
+     "cy": 800,
+     "w": 350,
+     "imgH": 447,
+     "at": 0.72,
+     "rot": -1.5
+    },
+    "b": {
+     "src": "img/j_print.jpg",
+     "name": "Jack Johnson",
+     "role": "heavyweight champion",
+     "date": "1909",
+     "cx": 750,
+     "cy": 780,
+     "w": 440,
+     "imgH": 547,
+     "at": 3.68,
+     "rot": 1.2
+    },
+    "gap": "MUCH SMALLER",
+    "bracket": [
+     530,
+     610,
+     990
+    ],
+    "gapAt": 4.0,
+    "gx": 540,
+    "gy": 1215
+   }
+  },
+  {
+   "a": 11.44,
+   "b": 14.32,
+   "kind": "film",
+   "film": {
+    "url": "https://archive.org/download/JackJohnsonVsStanleyKetchel/JackJohnsonVsStanleyKetchel.avi",
+    "w": 704,
+    "h": 528,
+    "fs": 50.0,
+    "rate": 1.0,
+    "ch": 460,
+    "c": [
+     0.45,
+     0.45
+    ],
+    "cy": 0.45
+   },
+   "counter": "RD 1 / 20",
+   "projStart": true
+  },
+  {
+   "a": 14.32,
+   "b": 17.1,
+   "kind": "film",
+   "film": {
+    "url": "https://archive.org/download/JackJohnsonVsStanleyKetchel/JackJohnsonVsStanleyKetchel.avi",
+    "w": 704,
+    "h": 528,
+    "fs": 75.0,
+    "rate": 1.0,
+    "ch": 460,
+    "c": [
+     0.45,
+     0.45
+    ],
+    "cy": 0.45
+   },
+   "counter": "RD 1 / 20"
+  },
+  {
+   "a": 17.1,
+   "b": 19.06,
+   "kind": "film",
+   "film": {
+    "url": "https://archive.org/download/JackJohnsonVsStanleyKetchel/JackJohnsonVsStanleyKetchel.avi",
+    "w": 704,
+    "h": 528,
+    "fs": 141.0,
+    "rate": 1.0,
+    "ch": 460,
+    "c": [
+     0.62,
+     0.62
+    ],
+    "cy": 0.45
+   },
+   "counter": "RD 2 / 20"
+  },
+  {
+   "a": 19.06,
+   "b": 21.37,
+   "kind": "film",
+   "film": {
+    "url": "https://archive.org/download/JackJohnsonVsStanleyKetchel/JackJohnsonVsStanleyKetchel.avi",
+    "w": 704,
+    "h": 528,
+    "fs": 320.0,
+    "rate": 1.0,
+    "ch": 460,
+    "c": [
+     0.33,
+     0.33
+    ],
+    "cy": 0.45
+   },
+   "counter": "RD 8 / 20"
+  },
+  {
+   "a": 21.37,
+   "b": 24.32,
+   "kind": "film",
+   "film": {
+    "url": "https://archive.org/download/JackJohnsonVsStanleyKetchel/JackJohnsonVsStanleyKetchel.avi",
+    "w": 704,
+    "h": 528,
+    "fs": 445.0,
+    "rate": 1.0,
+    "ch": 460,
+    "c": [
+     0.52,
+     0.52
+    ],
+    "cy": 0.45
+   },
+   "counter": "RD 10 / 20",
+   "freezeAt": 1.65
+  },
+  {
+   "a": 24.32,
+   "b": 26.83,
+   "kind": "film",
+   "film": {
+    "url": "https://archive.org/download/JackJohnsonVsStanleyKetchel/JackJohnsonVsStanleyKetchel.avi",
+    "w": 704,
+    "h": 528,
+    "fs": 612.95,
+    "rate": 1.0,
+    "ch": 480,
+    "c": [
+     0.5,
+     0.5
+    ],
+    "cy": 0.4
+   },
+   "counter": "RD 12 / 20",
+   "hot": true
+  },
+  {
+   "a": 26.83,
+   "b": 32.15,
+   "kind": "rewind",
+   "film": {
+    "url": "https://archive.org/download/JackJohnsonVsStanleyKetchel/JackJohnsonVsStanleyKetchel.avi",
+    "w": 704,
+    "h": 528,
+    "fs": 615.46,
+    "rate": 1.0,
+    "ch": 480,
+    "c": [
+     0.5,
+     0.5
+    ],
+    "cy": 0.4
+   },
+   "playS": 0.0,
+   "back": 1.518,
+   "counter": "RD 12 / 20",
+   "hot": true,
+   "markFrom": 1.08,
+   "holdFrom": 4.57
+  },
+  {
+   "a": 32.15,
+   "b": 33.97,
+   "kind": "film",
+   "film": {
+    "url": "https://archive.org/download/JackJohnsonVsStanleyKetchel/JackJohnsonVsStanleyKetchel.avi",
+    "w": 704,
+    "h": 528,
+    "fs": 619.3,
+    "rate": 1.0,
+    "ch": 480,
+    "c": [
+     0.5,
+     0.5
+    ],
+    "cy": 0.4
+   },
+   "counter": "RD 12 / 20",
+   "hot": true
+  },
+  {
+   "a": 33.97,
+   "b": 36.05,
+   "kind": "film",
+   "film": {
+    "url": "https://archive.org/download/JackJohnsonVsStanleyKetchel/JackJohnsonVsStanleyKetchel.avi",
+    "w": 704,
+    "h": 528,
+    "fs": 622.52,
+    "rate": 1.0,
+    "ch": 480,
+    "c": [
+     0.5,
+     0.5
+    ],
+    "cy": 0.4
+   },
+   "counter": "RD 12 / 20",
+   "hot": true
+  },
+  {
+   "a": 36.05,
+   "b": 37.33,
+   "kind": "card",
+   "card": {
+    "title": "JOHNSON v KETCHEL",
+    "sub": "Colma, 16 Oct 1909",
+    "rows": 20,
+    "entries": {
+     "1": "TAME",
+     "4": "TAME",
+     "12": "KO"
+    },
+    "ring": 12,
+    "ringAt": 0.15,
+    "struck": [
+     13,
+     20
+    ],
+    "strikeAt": 0.93,
+    "y0": 280,
+    "rowH": 44
+   }
+  },
+  {
+   "a": 37.33,
+   "b": 42.19,
+   "kind": "photo",
+   "src": "img/p0_bleed.jpg",
+   "frame": "bleed",
+   "hard": true,
+   "push": [
+    1.0,
+    1.35,
+    234,
+    1860,
+    0.0
+   ],
+   "pushDur": 3.94
+  }
+ ],
+ "marks": [
+  {
+   "a": 0.0,
+   "b": 2.8,
+   "kind": "arrow",
+   "pts": [
+    180,
+    846,
+    524,
+    556
+   ],
+   "p0": 0.5,
+   "draw": 5,
+   "seed": 3
+  },
+  {
+   "a": 28.24,
+   "b": 32.15,
+   "kind": "ring",
+   "pts": [
+    860,
+    496,
+    120,
+    95
+   ],
+   "seed": 7
+  },
+  {
+   "a": 40.92,
+   "b": 42.19,
+   "kind": "ring",
+   "pts": [
+    564,
+    516,
+    95,
+    80
+   ],
+   "seed": 9
+  }
+ ],
+ "slugs": [
+  {
+   "a": 4.08,
+   "b": 6.3,
+   "t": "REPORTED DEAL",
+   "pos": "tl"
+  },
+  {
+   "a": 13.2,
+   "b": 17.08,
+   "t": "JOHNSON'S ACCOUNT",
+   "pos": "tl"
+  },
+  {
+   "a": 37.33,
+   "b": 42.19,
+   "t": "THE STORY GOES",
+   "pos": "tl"
+  }
+ ],
+ "tags": [
+  {
+   "a": 2.8,
+   "b": 4.08,
+   "t": "Colma, California, 1909",
+   "pos": "bl"
+  }
+ ],
+ "hide": [],
+ "label": {
+  "t": "WATCH THIS HAND",
+  "until": 2.8,
+  "fs": 72
+ },
+ "sfx": [
+  {
+   "k": "shutter",
+   "t": 7.02,
+   "db": -16
+  },
+  {
+   "k": "shutter",
+   "t": 9.98,
+   "db": -16
+  },
+  {
+   "k": "bell",
+   "t": 24.32,
+   "db": -14
+  },
+  {
+   "k": "rewind",
+   "t": 26.83,
+   "db": -15
+  },
+  {
+   "k": "hit",
+   "t": 35.33,
+   "db": -14
+  },
+  {
+   "k": "pencil",
+   "t": 36.98,
+   "db": -16
+  }
+ ],
+ "projector": [
+  [
+   0.0,
+   6.3
+  ],
+  [
+   11.44,
+   31.4
+  ],
+  [
+   32.15,
+   37.33
+  ]
+ ],
+ "music": [
+  {
+   "src": "dl/music/rag.wav",
+   "a": 13.1,
+   "b": 23.02,
+   "at": 8.0,
+   "db": -18,
+   "out": "cut"
+  }
+ ],
+ "silence": [
+  31.4,
+  32.15
+ ],
+ "style": {
+  "date": "2026-12-07",
+  "channel": "sr",
+  "slug": "r3-johnson-ketchel-1909",
+  "format": "short",
+  "A_open": "in the moment",
+  "B_first_shot": "film in gate",
+  "C_music": "period recording as the switch",
+  "D_turn": "Rewind",
+  "E_ending": "mark on the payoff object",
+  "F_desk": "ring canvas",
+  "G_mark": "ring",
+  "H_shape": "reversal",
+  "I_signature": "full Round Card at the payoff",
+  "J_one_off": "20-row card, rows 13-20 struck in silence",
+  "K_broken_rule": "a punchline with no words: the strike lands in the gap, no voice, no caption",
+  "L_length": "35 to 44 s",
+  "M": "the object about to act",
+  "N": "film stopped one frame before contact",
+  "O": "Rewind through contact",
+  "P": "last word names frame 0 object, eye-trace match",
+  "running_bit": "he has a plan (the plan is working / a better idea)",
+  "serious_beat": "none",
+  "silence_at_s": 31.4,
+  "answer_pct": 80.5
+ },
+ "extra": [
+  0.0,
+  0.5,
+  1.6,
+  2.6,
+  3.1,
+  8.0,
+  10.5,
+  12.0,
+  15.0,
+  18.0,
+  20.0,
+  22.5,
+  24.0,
+  25.9,
+  26.1,
+  27.0,
+  28.6,
+  30.0,
+  31.6,
+  32.6,
+  35.2,
+  36.3,
+  37.1,
+  38.0,
+  41.3,
+  42.14
+ ]
+}
