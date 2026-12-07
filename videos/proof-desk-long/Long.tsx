@@ -7,7 +7,7 @@
 //     film      film {url,w,h,fs,rate,ch,c,cy,z}, counter, hot, freezeAt, projStart, countdown {label,from,to,unit,steps,pos}
 //     rewind    film, playS, back, scrubFrames, replayRate, counter, hot, markFrom, holdFrom, mark {kind, pts, ...} (pencil, screen px)
 //     photo     src, frame (bleed|print), box, push, hard
-//     doc       DocumentCrop props: src, w, h, edge, cam, tilt, marks, lit, strip, negative, sig {x,y,label,fillWith,fillAt,at} (our typed slip, screen px)
+//     doc       DocumentCrop props: src, w, h, edge, cam, tilt, marks, lit, strip, negative, sig {x,y,label,fillWith,fillAt,at,fs} (our typed slip laid on the page, page px)
 //     cutting   NewspaperCutting props (same as doc). The round card replacement: the real cutting plus the red pencil ring.
 //     map       MapPrint props: src, w, h, cam, route, routeAt, routeDraw, x, xAt
 //     board     Board props: items, links, cam, surface, map
@@ -50,12 +50,10 @@ const Shot: React.FC<{ s: any }> = ({ s }) => {
       {s.countdown && <CountdownCard ch={ch} dur={dur} {...s.countdown} pos="corner" />}
       {s.projStart && <ProjectorStart />}
     </>;
-    case "rewind": return <GradeLayer ch={ch}>
-      <Rewind ch={ch} film={s.film} playS={s.playS} back={s.back} scrubFrames={s.scrubFrames ?? 10} replayRate={s.replayRate ?? 0.5} counter={s.counter} hot={s.hot}
-        markFrom={s.markFrom ?? 0.1} holdFrom={s.holdFrom ?? null}>{s.mark ? <RedPencil ch={ch} {...s.mark} /> : null}</Rewind>
-    </GradeLayer>;
+    case "rewind": return <Rewind ch={ch} film={s.film} playS={s.playS} back={s.back} scrubFrames={s.scrubFrames ?? 10} replayRate={s.replayRate ?? 0.5} counter={s.counter} hot={s.hot}
+        markFrom={s.markFrom ?? 0.1} holdFrom={s.holdFrom ?? null} grade>{s.mark ? <RedPencil ch={ch} {...s.mark} /> : null}</Rewind>;
     case "photo": return <GradeLayer ch={ch}><PhotoArrive src={s.src} dur={s.pushDur ?? dur} frame={s.frame ?? "bleed"} box={s.box} push={s.push ?? null} hard={s.hard} /></GradeLayer>;
-    case "doc": return <Desk surface={desk}><DocumentCrop ch={ch} {...s} />{s.sig ? <SignatureLine ch={ch} {...s.sig} /> : null}</Desk>;
+    case "doc": return <Desk surface={desk}><DocumentCrop ch={ch} {...s}>{s.sig ? <SignatureLine ch={ch} {...s.sig} /> : null}</DocumentCrop></Desk>; // sig in PAGE px: the slip lies on the page and moves with it
     case "cutting": return <Desk surface={desk}><NewspaperCutting ch={ch} {...s} /></Desk>;
     case "map": return <Desk surface={desk}><MapPrint ch={ch} {...s} /></Desk>;
     case "board": return <Board ch={ch} surface={desk} {...s} />;

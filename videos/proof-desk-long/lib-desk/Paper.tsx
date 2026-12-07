@@ -38,10 +38,10 @@ export const PageMarks: React.FC<{ ch: Ch; marks: PaperMark[]; w: number; h: num
 
 // Spotlight: everything outside the box goes dark (one soft-edged hole). In page px when used inside a paper, or screen px alone.
 export const Spotlight: React.FC<{ box: number[]; t: number; a: number; b?: number; dim?: number; feather?: number; scale?: number }> =
-  ({ box, t, a, b = 1e9, dim = 0.55, feather = 40, scale = 1 }) => {
+  ({ box, t, a, b = 1e9, dim = 0.4, feather = 110, scale = 1 }) => {  // soft and shallow: a hard bright box reads as a UI highlight
     const o = clamp01(Math.min((t - a) * FPS / 8, (b - t) * FPS / 6));
     if (o <= 0) return null;
-    return <div style={{ position: "absolute", left: box[0], top: box[1], width: box[2], height: box[3], borderRadius: 6 / scale, pointerEvents: "none",
+    return <div style={{ position: "absolute", left: box[0], top: box[1], width: box[2], height: box[3], borderRadius: 30 / scale, pointerEvents: "none",
       boxShadow: `0 0 ${feather / scale}px ${20000 / scale}px rgba(4,3,2,${dim * o})` }} />;
   };
 
@@ -106,7 +106,7 @@ export const WordMatch: React.FC<{ ch: Ch; crops: WordCrop[]; startFrames?: numb
     const c = crops[i]; const z = wordH / c.word[3];
     const cx = c.word[0] + c.word[2] / 2, cy = c.word[1] + c.word[3] / 2;
     return <AbsoluteFill style={{ overflow: "hidden" }}>
-      <div style={{ position: "absolute", left: W / 2 - cx * z, top: H / 2 - cy * z, width: c.w, height: c.h, transform: `scale(${z}) rotate(${c.rot ?? 0}deg)`,
+      <div style={{ position: "absolute", left: W / 2 - cx, top: H / 2 - cy, width: c.w, height: c.h, transform: `scale(${z}) rotate(${c.rot ?? 0}deg)`,
         transformOrigin: `${cx}px ${cy}px`, filter: `drop-shadow(0 ${8 / z}px ${10 / z}px rgba(0,0,0,.55))` }}>
         <Img src={staticFile(c.src)} style={{ width: c.w, height: c.h, display: "block" }} />
       </div>

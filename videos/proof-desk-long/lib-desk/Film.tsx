@@ -7,6 +7,7 @@
 import React from "react";
 import { AbsoluteFill, Easing, Freeze, interpolate, OffthreadVideo, Sequence, useCurrentFrame } from "remotion";
 import { Ch, f, FPS, rnd, theme, typeFace, useBox } from "./theme";
+import { GradeLayer } from "./Layers";
 
 export type FilmSrc = { url: string; w: number; h: number; fs: number; rate?: number; ch: number; c: number[]; cy?: number; z?: number[] };
 
@@ -86,8 +87,8 @@ export const ProjectorStart: React.FC<{ frames?: number }> = ({ frames = 6 }) =>
 // Time-remap: the video sits inside <Freeze frame={map(frame)}> with playbackRate 1, so map() is in composition frames of source time.
 // holdFrom (s into the shot, optional): from then on the replay holds its frame (the final freeze on the payoff).
 export const Rewind: React.FC<{ film: FilmSrc; ch: Ch; playS: number; back: number; scrubFrames?: number; replayRate?: number; counter?: string; hot?: boolean;
-  markFrom?: number; holdFrom?: number | null; children?: React.ReactNode }> =
-  ({ film, ch, playS, back, scrubFrames = 10, replayRate = 0.5, counter = "", hot, markFrom = 0, holdFrom = null, children }) => {
+  markFrom?: number; holdFrom?: number | null; grade?: boolean; children?: React.ReactNode }> =
+  ({ film, ch, playS, back, scrubFrames = 10, replayRate = 0.5, counter = "", hot, markFrom = 0, holdFrom = null, grade = false, children }) => {
     const fr0 = useCurrentFrame(); const bx = useBox();
     const fr = holdFrom != null ? Math.min(fr0, f(holdFrom)) : fr0;
     const r = film.rate ?? 1;
@@ -104,12 +105,14 @@ export const Rewind: React.FC<{ film: FilmSrc; ch: Ch; playS: number; back: numb
     const label = phase === "scrub" ? `${counter}  <<` : phase === "replay" ? `${counter}  ${replayRate.toFixed(1)}x` : (r < 0.99 ? `${counter}  ${r.toFixed(1)}x` : counter);
     const replayStart = pF + scrubFrames;
     return <AbsoluteFill>
-      <Gate weave={phase === "scrub" ? 3 : fr0 !== fr ? 0 : 1} flicker gate="full">
+      {(() => { const gate = <Gate weave={phase === "scrub" ? 3 : fr0 !== fr ? 0 : 1} flicker gate="full">
         <Freeze frame={m}>
           <OffthreadVideo src={film.url} muted startFrom={S0} playbackRate={1} style={cropStyle(film, 0, bx.W, bx.H)} />
         </Freeze>
         {phase === "scrub" && <AbsoluteFill style={{ background: "rgba(255,255,255,.06)" }} />}
-      </Gate>
+      </Gate>;
+        // grade: grade only the film here, so the pencil (children) keeps its red. Wrapping the whole Rewind in GradeLayer greys the mark.
+        return grade ? <GradeLayer ch={ch}>{gate}</GradeLayer> : gate; })()}
       <Sequence from={replayStart + f(markFrom)} layout="none">{children}</Sequence>
       {counter !== "" && <Counter ch={ch} t={label} hot={hot} />}
     </AbsoluteFill>;
