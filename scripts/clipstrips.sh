@@ -16,10 +16,10 @@ if [ -f "$D/framelog.txt" ]; then
     [ -z "$name" ] && continue; case "$name" in \#*) continue;; esac
     step=${step:-2}; grid=${grid:-5x8}; width=${width:-384}
     echo "== $name  $url  every ${step}s  grid $grid  width $width"
-    curl -sSL --retry 4 -o "dl/$name.src" "$url" || { echo "download failed: $name"; continue; }
-    ffprobe -v error -show_entries format=duration:stream=width,height,r_frame_rate -of compact "dl/$name.src" | sed "s/^/$name: /" >> out/strips/info.txt
+    curl -sSL --retry 4 </dev/null -o "dl/$name.src" "$url" || { echo "download failed: $name"; continue; }
+    ffprobe </dev/null -v error -show_entries format=duration:stream=width,height,r_frame_rate -of compact "dl/$name.src" | sed "s/^/$name: /" >> out/strips/info.txt
     mkdir -p "out/strips/$name"
-    ffmpeg -v error -y -i "dl/$name.src" -an -vf "select='isnan(prev_selected_t)+gte(t-prev_selected_t\,${step}-0.001)',scale=${width}:-2,drawtext=fontfile=${FONT}:text='%{pts\:hms}':x=6:y=6:fontsize=20:fontcolor=yellow:box=1:boxcolor=black@0.6:boxborderw=4,tile=${grid}:padding=4:color=white" -fps_mode vfr -q:v 3 "out/strips/$name/sheet_%03d.jpg"
+    ffmpeg -nostdin -v error -y -i "dl/$name.src" -an -vf "select='isnan(prev_selected_t)+gte(t-prev_selected_t\,${step}-0.001)',scale=${width}:-2,drawtext=fontfile=${FONT}:text='%{pts\:hms}':x=6:y=6:fontsize=20:fontcolor=yellow:box=1:boxcolor=black@0.6:boxborderw=4,tile=${grid}:padding=4:color=white" -fps_mode vfr -q:v 3 "out/strips/$name/sheet_%03d.jpg"
     ls "out/strips/$name" | wc -l | sed "s/^/$name sheets: /"
   done < "$D/framelog.txt"
 fi
