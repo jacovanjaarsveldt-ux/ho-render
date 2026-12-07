@@ -99,6 +99,6 @@ export const RoundCard: React.FC<{ ch: Ch; title: string; sub?: string; rows: nu
         </div>)}
       </AbsoluteFill>
       {ring && <Sequence from={f(ringAt)} layout="none"><AccentMark ch={ch} kind="ring" pts={[x0 + 200, rowY(ring) + rowH / 2, 210, 38]} seed={12} /></Sequence>}
-      {struck && <Sequence from={f(strikeAt)} layout="none"><AccentMark ch={ch} kind="slash" pts={[x0 + 30, rowY(struck[0]) + 8, x0 + wd - 30, rowY(struck[1]) + rowH - 8]} seed={21} w={16} /></Sequence>}
+      {struck && <Sequence from={f(strikeAt)} layout="none"><AccentMark ch={ch} kind="slash" pts={[x0 + 30, rowY(struck[0]) + 8, x0 + wd - 30, rowY(struck[1]) + rowH - 8]} seed={21} w={16} draw={6} /></Sequence>}
     </AbsoluteFill>;
   };

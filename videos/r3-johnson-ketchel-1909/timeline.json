@@ -158,8 +158,7 @@
    "w": "smaller",
    "s": 10.3,
    "e": 10.62,
-   "br": true,
-   "key": true
+   "br": true
   },
   {
    "w": "man.",
@@ -622,12 +621,12 @@
     "url": "https://archive.org/download/JackJohnsonVsStanleyKetchel/JackJohnsonVsStanleyKetchel.avi",
     "w": 704,
     "h": 528,
-    "fs": 478.0,
+    "fs": 100.0,
     "rate": 1.0,
     "ch": 460,
     "c": [
-     0.62,
-     0.62
+     0.56,
+     0.56
     ],
     "cy": 0.45
    },
@@ -701,12 +700,12 @@
     "url": "https://archive.org/download/JackJohnsonVsStanleyKetchel/JackJohnsonVsStanleyKetchel.avi",
     "w": 704,
     "h": 528,
-    "fs": 75.0,
+    "fs": 90.0,
     "rate": 1.0,
     "ch": 460,
     "c": [
-     0.45,
-     0.45
+     0.58,
+     0.58
     ],
     "cy": 0.45
    },
@@ -873,7 +872,7 @@
      13,
      20
     ],
-    "strikeAt": 0.93,
+    "strikeAt": 0.86,
     "y0": 280,
     "rowH": 44
    }
@@ -912,7 +911,7 @@
   },
   {
    "a": 28.24,
-   "b": 32.15,
+   "b": 29.34,
    "kind": "ring",
    "pts": [
     860,
@@ -963,7 +962,12 @@
    "pos": "bl"
   }
  ],
- "hide": [],
+ "hide": [
+  [
+   36.95,
+   37.33
+  ]
+ ],
  "label": {
   "t": "WATCH THIS HAND",
   "until": 2.8,
@@ -997,7 +1001,7 @@
   },
   {
    "k": "pencil",
-   "t": 36.98,
+   "t": 36.91,
    "db": -16
   }
  ],
