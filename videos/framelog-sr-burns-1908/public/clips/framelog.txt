@@ -1,0 +1,2 @@
+# name url step grid width  (frame log for the SR long, Burns v Johnson 1908, 7 Dec)
+burns1908 https://archive.org/download/JackJohnsonVsTommyBurns/JackJohnsonVsTommyBurns.avi 2 5x8 420

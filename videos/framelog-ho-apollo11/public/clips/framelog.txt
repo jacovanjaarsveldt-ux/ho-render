@@ -1,0 +1,6 @@
+# name url step grid width  (frame logs for the HO long, Apollo 11 close calls, 7 Dec)
+a11_descent16mm https://archive.org/download/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mxf/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mp4 2 5x8 420
+a11_nasatv_landing https://archive.org/download/nasa_tv-Apollo_11_-_Landing_on_the_Moon/Apollo_11_-_Landing_on_the_Moon.mp4 2 5x8 420
+a11_lm_landing_ascent https://archive.org/download/Apollo-11_LM-landing_US-Flag-lunar-surface_LM-ascent-lunar-orbit-approach.mxf/Apollo-11_LM-landing_US-Flag-lunar-surface_LM-ascent-lunar-orbit-approach.mp4 2 6x10 360
+a11_ksc_broll http://images-assets.nasa.gov/video/KSC-19690716-MH-NAS01-0001-Apollo_11_Historical_Footage_and_Broll-DVC_1560/KSC-19690716-MH-NAS01-0001-Apollo_11_Historical_Footage_and_Broll-DVC_1560~medium.mp4 2 6x10 360
+a11_onboard16mm_full https://archive.org/download/Apollo1116mmOnboardFilm/apollo11_6_1_512kb.mp4 2 6x10 360
