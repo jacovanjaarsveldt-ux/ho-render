@@ -93,11 +93,11 @@ const Clash: React.FC<{ impact: number; dur: number }> = ({ impact, dur }) => {
   const inE = Easing.out(Easing.cubic);
   // x of each figure's left edge: enter, square off, lunge, rebound
   const bx = t < impact - 0.32 ? interpolate(t, [0, 0.55, impact - 0.32], [-700, 250, 300], { easing: inE, extrapolateRight: "clamp" })
-    : t < impact ? interpolate(t, [impact - 0.32, impact], [300, 455], { easing: Easing.in(Easing.quad) })
-    : interpolate(t, [impact, impact + 0.5], [455, 400], { easing: inE, extrapolateRight: "clamp" });
+    : t < impact ? interpolate(t, [impact - 0.32, impact], [300, 470], { easing: Easing.in(Easing.quad) })
+    : interpolate(t, [impact, impact + 0.5], [470, 425], { easing: inE, extrapolateRight: "clamp" });
   const jx = t < impact - 0.32 ? interpolate(t, [0, 0.55, impact - 0.32], [2100, 1190, 1150], { easing: inE, extrapolateRight: "clamp" })
-    : t < impact ? interpolate(t, [impact - 0.32, impact], [1150, 975], { easing: Easing.in(Easing.quad) })
-    : interpolate(t, [impact, impact + 0.5], [975, 1040], { easing: inE, extrapolateRight: "clamp" });
+    : t < impact ? interpolate(t, [impact - 0.32, impact], [1150, 955], { easing: Easing.in(Easing.quad) })
+    : interpolate(t, [impact, impact + 0.5], [955, 1010], { easing: inE, extrapolateRight: "clamp" });
   const since = f - Math.round(impact * FPS);
   const shake = since >= 0 && since < 10 ? (10 - since) * 1.6 : 0;
   const sx = shake * (random(`sx${f}`) - 0.5) * 2, sy = shake * (random(`sy${f}`) - 0.5) * 2;
