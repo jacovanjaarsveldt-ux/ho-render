@@ -1,0 +1,7 @@
+[
+ {
+  "url": "https://archive.org/download/JackJohnsonVsTommyBurns/JackJohnsonVsTommyBurns.avi",
+  "fallback": "https://archive.org/download/JackJohnsonVsTommyBurns/JackJohnsonVsTommyBurns_512kb.mp4",
+  "out": "film/burns.mp4"
+ }
+]
