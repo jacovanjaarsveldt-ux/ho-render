@@ -2,7 +2,7 @@
 # QA strips for AI clips: every clip at 2 fps, tiled, plus a clip info line. Run on the Actions machine, not the laptop.
 # Frame logs (added 7 Dec, longs): if $D/framelog.txt exists, each line "name url [step_s] [cols]x[rows] [width]" is downloaded on the
 # runner and turned into contact sheets of one frame every step_s seconds (default 2), each frame stamped with its source time (h:mm:ss).
-D="$1"; mkdir -p out/strips
+D="$1"; mkdir -p out/strips; touch out/strips/info.txt
 FONT=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
 for f in "$D"/*.mp4; do
   [ -e "$f" ] || continue
