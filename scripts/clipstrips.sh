@@ -24,6 +24,6 @@ if [ -f "$D/framelog.txt" ]; then
   done < "$D/framelog.txt"
 fi
 if [ -d "$D/stt" ]; then   # speech to text (added 8 Dec): narration QA and mission-audio search, JSON per mp3 into out/strips/stt
-  python3 -m venv /tmp/sttv && /tmp/sttv/bin/pip install -q faster-whisper==1.0.3 && /tmp/sttv/bin/python scripts/stt.py "$D/stt" out/strips/stt
+  python3 -m venv /tmp/sttv && /tmp/sttv/bin/pip install -q "faster-whisper>=1.1.1" && /tmp/sttv/bin/python scripts/stt.py "$D/stt" out/strips/stt
 fi
 cat out/strips/info.txt
