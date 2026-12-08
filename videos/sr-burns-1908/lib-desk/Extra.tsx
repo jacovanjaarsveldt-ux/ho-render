@@ -138,7 +138,7 @@ export const Exhibit: React.FC<{ ch: Ch; src: string; imgW: number; imgH: number
       <div style={{ position: "absolute", left: lx, top: ly, fontFamily: typeFace(ch), color: th.paper, textShadow: "0 2px 5px rgba(0,0,0,.9)" }}>
         <div style={{ fontSize: 52, letterSpacing: "0.04em", whiteSpace: "nowrap" }}>{name}</div>
         {lines.map((l, i) => t >= l.at ? <div key={i} style={{ position: "absolute", top: 96 + i * lh, whiteSpace: "nowrap" }}>
-          <Typed ch={ch} t={l.t} fs={46} color={th.paper} typeFrames={8} start={f(l.at)} seed={20 + i * 4} /></div> : null)}
+          <Typed ch={ch} t={l.t} fs={46} color={th.paper} typeFrames={8} start={f(l.at)} seed={20 + i * 4} style={{ whiteSpace: "pre" }} /></div> : null)}
       </div>
       <AbsoluteFill style={{ pointerEvents: "none" }}>
         {lines.map((l, i) => {

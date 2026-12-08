@@ -120,7 +120,7 @@ export const WordMatch: React.FC<{ ch: Ch; crops: WordCrop[]; startFrames?: numb
 // Source tag for documents: typed on a paper chip, bottom left (paper, date). Names and dates only.
 export const SourceTag: React.FC<{ ch: Ch; t: string }> = ({ ch, t }) => {
   const th = theme(ch); const bx = useBox();
-  return <div style={{ position: "absolute", ...bx.bl, bottom: bx.long ? 110 : 640, fontFamily: typeFace(ch), fontSize: bx.long ? 30 : 34, color: th.ink, background: th.paper,
+  return <div style={{ position: "absolute", ...bx.bl, bottom: bx.long ? 215 : 640, fontFamily: typeFace(ch), fontSize: bx.long ? 30 : 34, color: th.ink, background: th.paper,
     padding: "6px 14px 3px", borderRadius: 2, transform: "rotate(-0.8deg)", boxShadow: "0 4px 10px rgba(0,0,0,.5)", whiteSpace: "pre",
     backgroundImage: "linear-gradient(180deg, rgba(255,255,255,.2), rgba(0,0,0,.08))" }}>{t}</div>;
 };
