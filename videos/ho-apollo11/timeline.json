@@ -1,0 +1,15850 @@
+{
+"ch": "ho",
+"end": 920.43,
+"desk": "slate",
+"chapters": [
+{
+"id": "open",
+"a": 0,
+"b": 67.502
+},
+{
+"id": "t0",
+"a": 67.502,
+"b": 169.559
+},
+{
+"id": "t2",
+"a": 169.559,
+"b": 305.124
+},
+{
+"id": "t4",
+"a": 305.124,
+"b": 455.872
+},
+{
+"id": "t6",
+"a": 455.872,
+"b": 543.685
+},
+{
+"id": "t8",
+"a": 543.685,
+"b": 670.929
+},
+{
+"id": "t10",
+"a": 670.929,
+"b": 703.645
+},
+{
+"id": "t11",
+"a": 703.645,
+"b": 774.383
+},
+{
+"id": "t13",
+"a": 774.383,
+"b": 920.43
+}
+],
+"shots": [
+{
+"a": 0.0,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s01.jpg",
+"w": 2400,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 1500,
+"cy": 1150,
+"z": 0.62
+},
+{
+"at": 7.942,
+"cx": 1500,
+"cy": 1050,
+"z": 0.7
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"edge": "print",
+"tilt": [
+0,
+0,
+0
+],
+"b": 3.97
+},
+{
+"a": 3.97,
+"kind": "doc",
+"ch": "ho",
+"src": "img/safire_memo_p1.jpg",
+"w": 2000,
+"h": 2611,
+"cam": [
+{
+"at": 0,
+"cx": 600,
+"cy": 593,
+"z": 1.55
+},
+{
+"at": 4.172,
+"cx": 600,
+"cy": 593,
+"z": 1.55
+},
+{
+"at": 6.649,
+"cx": 1400,
+"cy": 407,
+"z": 1.9
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+1250,
+438,
+1551
+],
+"at": 6.887,
+"seed": 8,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": true,
+"desk": "slate",
+"b": 14.365
+},
+{
+"a": 14.365,
+"kind": "doc",
+"ch": "ho",
+"src": "img/capcom.jpg",
+"w": 2400,
+"h": 1617,
+"cam": [
+{
+"at": 0,
+"cx": 1200.0,
+"cy": 808.5,
+"z": 0.808
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"tilt": [
+0,
+0,
+0
+],
+"b": 16.585
+},
+{
+"a": 16.585,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx312.jpg",
+"w": 1800,
+"h": 2241,
+"cam": [
+{
+"at": 0,
+"cx": 868,
+"cy": 2050,
+"z": 1.6
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+236.0,
+2017.0,
+777.0,
+79.0
+],
+"a": 0.1,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": true,
+"desk": "steel",
+"b": 19.018
+},
+{
+"a": 19.018,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s18.jpg",
+"w": 1520,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 900,
+"cy": 1100,
+"z": 0.62
+},
+{
+"at": 0.322,
+"cx": 900,
+"cy": 1100,
+"z": 0.62
+},
+{
+"at": 4.0,
+"cx": 672.0,
+"cy": 852.0,
+"z": 1.25
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"b": 23.648
+},
+{
+"a": 23.648,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s20.jpg",
+"w": 2400,
+"h": 1715,
+"cam": [
+{
+"at": 0,
+"cx": 1200.0,
+"cy": 857.5,
+"z": 0.4912
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"b": 28.741
+},
+{
+"a": 28.741,
+"kind": "footnote",
+"ch": "ho",
+"sentence": "Apollo 11 landed on the Moon and came home.",
+"marks": [],
+"typeFrames": 40,
+"desk": "manila",
+"b": 45.468
+},
+{
+"a": 45.468,
+"kind": "casefile",
+"ch": "ho",
+"fileLine": "FILE 11 / APOLLO 11 / JULY 1969",
+"mode": "pull",
+"src": "img/tec_idx313.jpg",
+"w": 1800,
+"h": 2250,
+"pullAt": 0.5,
+"desk": "slate",
+"b": 49.949
+},
+{
+"a": 49.949,
+"kind": "casefile",
+"ch": "ho",
+"fileLine": "FILE 11 / APOLLO 11 / JULY 1969",
+"mode": "pull",
+"src": "img/missionreport_idx288.jpg",
+"w": 1800,
+"h": 2247,
+"pullAt": 0.3,
+"desk": "slate",
+"b": 54.989
+},
+{
+"a": 54.989,
+"kind": "doc",
+"ch": "ho",
+"src": "img/safire_memo_p1.jpg",
+"w": 2000,
+"h": 2611,
+"cam": [
+{
+"at": 0,
+"cx": 938,
+"cy": 739,
+"z": 1.25
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"desk": "manila",
+"b": 58.602
+},
+{
+"a": 58.602,
+"kind": "footnote",
+"ch": "ho",
+"sentence": "Apollo 11 landed on the Moon and came home.",
+"marks": [],
+"desk": "manila",
+"b": 62.762
+},
+{
+"a": 62.762,
+"kind": "casefile",
+"ch": "ho",
+"fileLine": "FILE 11 / APOLLO 11 / JULY 1969",
+"mode": "tab",
+"desk": "slate",
+"b": 67.502
+},
+{
+"a": 67.502,
+"kind": "casefile",
+"ch": "ho",
+"fileLine": "FILE 11 / ONE ENGINE",
+"mode": "tab",
+"desk": "slate",
+"b": 70.052
+},
+{
+"a": 70.052,
+"kind": "typecard",
+"ch": "ho",
+"t": "$25.4 BILLION",
+"on": "card",
+"desk": "steel",
+"b": 75.455
+},
+{
+"a": 75.455,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s11.jpg",
+"w": 2400,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 1335,
+"cy": 1500,
+"z": 0.5
+}
+],
+"marks": [
+{
+"kind": "ring",
+"pts": [
+1052,
+1590,
+195,
+102
+],
+"at": 2.44,
+"seed": 12,
+"w": 12
+}
+],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"b": 79.928
+},
+{
+"a": 79.928,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s12.jpg",
+"w": 1600,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 800.0,
+"cy": 1200.0,
+"z": 0.378
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"b": 82.767
+},
+{
+"a": 82.767,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tnd7082_idx5.jpg",
+"w": 1800,
+"h": 2403,
+"cam": [
+{
+"at": 0,
+"cx": 986,
+"cy": 902,
+"z": 1.2
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+231.0,
+849.0,
+1509.0,
+107.0
+],
+"a": 0,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": true,
+"desk": "steel",
+"b": 87.967
+},
+{
+"a": 87.967,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tnd7082_idx5.jpg",
+"w": 1800,
+"h": 2403,
+"cam": [
+{
+"at": 0,
+"cx": 1002,
+"cy": 1288,
+"z": 1.05
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+524,
+1255,
+1717
+],
+"at": 91.186,
+"seed": 7,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": false,
+"desk": "steel",
+"b": 94.177
+},
+{
+"a": 94.177,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tnd7082_idx16.jpg",
+"w": 1800,
+"h": 2405,
+"cam": [
+{
+"at": 0,
+"cx": 852,
+"cy": 267,
+"z": 1.15
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+121,
+293,
+1558
+],
+"at": 96.057,
+"seed": 11,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": true,
+"desk": "steel",
+"b": 100.289
+},
+{
+"a": 100.289,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s02.jpg",
+"w": 2277,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 1138.5,
+"cy": 1200.0,
+"z": 0.2475
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"b": 106.303
+},
+{
+"a": 106.303,
+"kind": "doc",
+"ch": "ho",
+"src": "img/missionreport_idx0.jpg",
+"w": 1800,
+"h": 2265,
+"cam": [
+{
+"at": 0,
+"cx": 900.0,
+"cy": 1132.5,
+"z": 0.4291
+}
+],
+"desk": "manila",
+"sig": {
+"x": 560,
+"y": 1500,
+"fillWith": null,
+"at": 0.6,
+"fs": 70,
+"rot": -2.0
+},
+"b": 118.661
+},
+{
+"a": 118.661,
+"kind": "footnote",
+"ch": "ho",
+"sentence": "Apollo 11 landed on the Moon and came home.",
+"marks": [],
+"desk": "manila",
+"b": 124.247
+},
+{
+"a": 124.247,
+"kind": "doc",
+"ch": "ho",
+"src": "img/safire_memo_p1.jpg",
+"w": 2000,
+"h": 2611,
+"cam": [
+{
+"at": 0,
+"cx": 1000.0,
+"cy": 1305.5,
+"z": 0.393
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"desk": "slate",
+"b": 129.604
+},
+{
+"a": 129.604,
+"kind": "doc",
+"ch": "ho",
+"src": "img/safire_memo_p1.jpg",
+"w": 2000,
+"h": 2611,
+"cam": [
+{
+"at": 0,
+"cx": 539,
+"cy": 357,
+"z": 1.15
+},
+{
+"at": 134.484,
+"cx": 539,
+"cy": 357,
+"z": 1.15
+},
+{
+"at": 135.284,
+"cx": 600,
+"cy": 593,
+"z": 1.6
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"desk": "slate",
+"b": 137.402
+},
+{
+"a": 137.402,
+"kind": "doc",
+"ch": "ho",
+"src": "img/safire_memo_p1.jpg",
+"w": 2000,
+"h": 2611,
+"cam": [
+{
+"at": 0,
+"cx": 938,
+"cy": 739,
+"z": 1.2
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+241.0,
+653.0,
+1394.0,
+172.0
+],
+"a": 139.163,
+"b": 99,
+"dim": 0.5
+}
+],
+"arrive": false,
+"desk": "slate",
+"b": 146.347
+},
+{
+"a": 146.347,
+"kind": "doc",
+"ch": "ho",
+"src": "img/safire_memo_p1.jpg",
+"w": 2000,
+"h": 2611,
+"cam": [
+{
+"at": 0,
+"cx": 1215,
+"cy": 881,
+"z": 1.3
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+849.0,
+842.0,
+732.0,
+78.0
+],
+"a": 146.947,
+"b": 99,
+"dim": 0.5
+}
+],
+"arrive": false,
+"desk": "slate",
+"b": 149.827
+},
+{
+"a": 149.827,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s14.jpg",
+"w": 1920,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 960.0,
+"cy": 1200.0,
+"z": 0.36
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"edge": "print",
+"b": 153.947
+},
+{
+"a": 153.947,
+"kind": "doc",
+"ch": "ho",
+"src": "img/safire_memo_p2.jpg",
+"w": 2000,
+"h": 2606,
+"cam": [
+{
+"at": 0,
+"cx": 972,
+"cy": 1061,
+"z": 1.2
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+468.0,
+1069.0,
+1228.0,
+77.0
+],
+"a": 159.987,
+"b": 99,
+"dim": 0.5
+}
+],
+"arrive": false,
+"desk": "slate",
+"b": 162.739
+},
+{
+"a": 162.739,
+"kind": "doc",
+"ch": "ho",
+"src": "img/safire_memo_p2.jpg",
+"w": 2000,
+"h": 2606,
+"cam": [
+{
+"at": 0,
+"cx": 1000,
+"cy": 1436,
+"z": 1.05
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+246.0,
+1304.0,
+1509.0,
+265.0
+],
+"a": 163.659,
+"b": 99,
+"dim": 0.5
+}
+],
+"arrive": false,
+"desk": "slate",
+"b": 167.259
+},
+{
+"a": 167.259,
+"kind": "footnote",
+"ch": "ho",
+"sentence": "Apollo 11 landed on the Moon and came home.",
+"marks": [
+{
+"word": 1,
+"n": 1,
+"at": 167.879
+}
+],
+"desk": "manila",
+"b": 169.559
+},
+{
+"a": 169.559,
+"kind": "casefile",
+"ch": "ho",
+"fileLine": "FILE 11 / 1202",
+"mode": "tab",
+"desk": "slate",
+"b": 171.509
+},
+{
+"a": 171.509,
+"kind": "film",
+"ch": "ho",
+"film": {
+"url": "https://archive.org/download/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mxf/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mp4",
+"w": 640,
+"h": 480,
+"fs": 20.0,
+"rate": 1.0,
+"ch": 360,
+"c": [
+0.5,
+0.5
+],
+"cy": 0.5
+},
+"counter": "EAGLE, 102:33",
+"projStart": true,
+"b": 178.302
+},
+{
+"a": 178.302,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx312.jpg",
+"w": 1800,
+"h": 2241,
+"cam": [
+{
+"at": 0,
+"cx": 868,
+"cy": 2050,
+"z": 1.5
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+724.0,
+2017.0,
+289.0,
+67.0
+],
+"a": 178.302,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": false,
+"desk": "steel",
+"b": 182.252
+},
+{
+"a": 182.252,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx313.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 847,
+"cy": 325,
+"z": 1.6
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+726.0,
+291.0,
+242.0,
+68.0
+],
+"a": 0,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": true,
+"desk": "steel",
+"b": 184.832
+},
+{
+"a": 184.832,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx313.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 847,
+"cy": 325,
+"z": 1.6
+}
+],
+"marks": [
+{
+"kind": "ring",
+"pts": [
+847,
+325,
+144,
+39
+],
+"at": 185.512,
+"seed": 21,
+"w": 11
+}
+],
+"lit": [],
+"arrive": false,
+"desk": "steel",
+"b": 187.432
+},
+{
+"a": 187.432,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s08.jpg",
+"w": 1920,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 960.0,
+"cy": 1200.0,
+"z": 0.3825
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"b": 189.892
+},
+{
+"a": 189.892,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx313.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 1138,
+"cy": 535,
+"z": 1.35
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+726.0,
+496.0,
+825.0,
+78.0
+],
+"a": 189.892,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": false,
+"desk": "steel",
+"b": 193.922
+},
+{
+"a": 193.922,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx313.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 1138,
+"cy": 535,
+"z": 1.35
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+740,
+566,
+1075
+],
+"at": 194.517,
+"seed": 13,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": false,
+"desk": "steel",
+"b": 198.669
+},
+{
+"a": 198.669,
+"kind": "pair",
+"ch": "ho",
+"pair": {
+"a": {
+"src": "img/s06.jpg",
+"name": "STEVE BALES",
+"role": "guidance officer, 26",
+"date": "1969",
+"cx": 960,
+"cy": 470,
+"w": 760,
+"imgH": 555,
+"at": 0
+},
+"b": {
+"src": "img/s06.jpg",
+"name": "",
+"role": "",
+"cx": -2000,
+"cy": -2000,
+"w": 10,
+"imgH": 10,
+"at": 99
+}
+},
+"desk": "blotter",
+"b": 203.795
+},
+{
+"a": 203.795,
+"kind": "pair",
+"ch": "ho",
+"pair": {
+"a": {
+"src": "img/s07.jpg",
+"name": "JACK GARMAN",
+"role": "guidance software, 24",
+"date": "1968",
+"cx": 960,
+"cy": 450,
+"w": 680,
+"imgH": 545,
+"at": 0
+},
+"b": {
+"src": "img/s07.jpg",
+"name": "",
+"role": "",
+"cx": -2000,
+"cy": -2000,
+"w": 10,
+"imgH": 10,
+"at": 99
+}
+},
+"desk": "blotter",
+"b": 209.858
+},
+{
+"a": 209.858,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s03.jpg",
+"w": 2400,
+"h": 1582,
+"cam": [
+{
+"at": 0,
+"cx": 1200.0,
+"cy": 791.0,
+"z": 0.808
+}
+],
+"marks": [
+{
+"kind": "ring",
+"pts": [
+1320,
+1300,
+335,
+214
+],
+"at": 215.217,
+"seed": 31,
+"w": 14
+}
+],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"tilt": [
+0,
+0,
+0
+],
+"b": 216.247
+},
+{
+"a": 216.247,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx313.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 1101,
+"cy": 488,
+"z": 0.9
+}
+],
+"marks": [
+{
+"kind": "bracket",
+"pts": [
+716,
+299,
+676
+],
+"at": 217.276,
+"seed": 17,
+"w": 10
+}
+],
+"lit": [],
+"arrive": true,
+"desk": "steel",
+"b": 218.976
+},
+{
+"a": 218.976,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx313.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 1101,
+"cy": 644,
+"z": 1.3
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+726.0,
+604.0,
+750.0,
+80.0
+],
+"a": 218.976,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": false,
+"desk": "steel",
+"b": 223.006
+},
+{
+"a": 223.006,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx313.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 1101,
+"cy": 644,
+"z": 1.3
+},
+{
+"at": 223.815,
+"cx": 1159,
+"cy": 644,
+"z": 3.2
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+1087,
+676,
+1231
+],
+"at": 224.115,
+"seed": 19,
+"w": 12,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": false,
+"desk": "steel",
+"b": 225.206
+},
+{
+"a": 225.206,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx313.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 1156,
+"cy": 910,
+"z": 1.0
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"desk": "steel",
+"b": 229.066
+},
+{
+"a": 229.066,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s09.jpg",
+"w": 1920,
+"h": 1506,
+"cam": [
+{
+"at": 0,
+"cx": 960.0,
+"cy": 753.0,
+"z": 0.5737
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"b": 235.193
+},
+{
+"a": 235.193,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s10.jpg",
+"w": 2400,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 870,
+"cy": 2400,
+"z": 0.95
+}
+],
+"marks": [
+{
+"kind": "ring",
+"pts": [
+697,
+2161,
+83,
+87
+],
+"at": 235.703,
+"seed": 23,
+"w": 8
+}
+],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"b": 246.011
+},
+{
+"a": 246.011,
+"kind": "typecard",
+"ch": "ho",
+"t": "2,048 WORDS",
+"on": "card",
+"desk": "steel",
+"b": 254.38
+},
+{
+"a": 254.38,
+"kind": "film",
+"ch": "ho",
+"film": {
+"url": "https://archive.org/download/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mxf/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mp4",
+"w": 640,
+"h": 480,
+"fs": 58.0,
+"rate": 1.0,
+"ch": 360,
+"c": [
+0.5,
+0.5
+],
+"cy": 0.5
+},
+"counter": "EAGLE, 102:39",
+"b": 258.194
+},
+{
+"a": 258.194,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx313.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 856,
+"cy": 1182,
+"z": 1.7
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+737.0,
+1136.0,
+850.0,
+79.0
+],
+"a": 258.194,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": true,
+"desk": "steel",
+"b": 260.724
+},
+{
+"a": 260.724,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx313.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 856,
+"cy": 1182,
+"z": 1.7
+}
+],
+"marks": [
+{
+"kind": "ring",
+"pts": [
+856,
+1182,
+141,
+38
+],
+"at": 260.764,
+"seed": 25,
+"w": 11
+}
+],
+"lit": [],
+"arrive": false,
+"desk": "steel",
+"b": 263.254
+},
+{
+"a": 263.254,
+"kind": "film",
+"ch": "ho",
+"film": {
+"url": "https://archive.org/download/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mxf/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mp4",
+"w": 640,
+"h": 480,
+"fs": 86.0,
+"rate": 1.0,
+"ch": 360,
+"c": [
+0.5,
+0.5
+],
+"cy": 0.5
+},
+"counter": "EAGLE, 102:40",
+"b": 267.381
+},
+{
+"a": 267.381,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx315.jpg",
+"w": 1800,
+"h": 2247,
+"cam": [
+{
+"at": 0,
+"cx": 1168,
+"cy": 726,
+"z": 1.05
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+703.0,
+495.0,
+931.0,
+461.0
+],
+"a": 267.381,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": true,
+"desk": "steel",
+"b": 280.911
+},
+{
+"a": 280.911,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx315.jpg",
+"w": 1800,
+"h": 2247,
+"cam": [
+{
+"at": 0,
+"cx": 1168,
+"cy": 726,
+"z": 1.05
+}
+],
+"marks": [
+{
+"kind": "ring",
+"pts": [
+764,
+674,
+62,
+36
+],
+"at": 280.951,
+"seed": 27,
+"w": 11
+}
+],
+"lit": [],
+"arrive": false,
+"desk": "steel",
+"b": 282.541
+},
+{
+"a": 282.541,
+"kind": "typecard",
+"ch": "ho",
+"t": "1202 1202 1201 1202 1202",
+"on": "card",
+"desk": "steel",
+"b": 287.7
+},
+{
+"a": 287.7,
+"kind": "footnote",
+"ch": "ho",
+"sentence": "Apollo 11 landed on the Moon and came home.",
+"marks": [
+{
+"word": 1,
+"n": 1,
+"at": -5
+}
+],
+"desk": "manila",
+"b": 291.786
+},
+{
+"a": 291.786,
+"kind": "doc",
+"ch": "ho",
+"src": "img/c5390.jpg",
+"w": 1896,
+"h": 1892,
+"cam": [
+{
+"at": 0,
+"cx": 948.0,
+"cy": 946.0,
+"z": 0.4567
+}
+],
+"marks": [
+{
+"kind": "arrow",
+"pts": [
+1500,
+1400,
+1150,
+500
+],
+"at": 297.482,
+"seed": 29,
+"w": 12
+}
+],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"b": 299.909
+},
+{
+"a": 299.909,
+"kind": "film",
+"ch": "ho",
+"film": {
+"url": "https://archive.org/download/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mxf/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mp4",
+"w": 640,
+"h": 480,
+"fs": 98.0,
+"rate": 1.0,
+"ch": 360,
+"c": [
+0.5,
+0.5
+],
+"cy": 0.5
+},
+"counter": "EAGLE, 102:41",
+"freezeAt": 0.0,
+"b": 302.824
+},
+{
+"a": 302.824,
+"kind": "footnote",
+"ch": "ho",
+"sentence": "Apollo 11 landed on the Moon and came home.",
+"marks": [
+{
+"word": 1,
+"n": 1,
+"at": -5
+},
+{
+"word": 2,
+"n": 2,
+"at": 303.444
+}
+],
+"desk": "manila",
+"b": 305.124
+},
+{
+"a": 305.124,
+"kind": "casefile",
+"ch": "ho",
+"fileLine": "FILE 11 / FUEL",
+"mode": "tab",
+"desk": "slate",
+"b": 307.074
+},
+{
+"a": 307.074,
+"kind": "typecard",
+"ch": "ho",
+"t": "17 SECONDS? 25 SECONDS?",
+"on": "card",
+"desk": "blotter",
+"b": 321.759
+},
+{
+"a": 321.759,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s15.jpg",
+"w": 2400,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 1500,
+"cy": 1300,
+"z": 0.55
+},
+{
+"at": 325.789,
+"cx": 1500,
+"cy": 1300,
+"z": 0.55
+},
+{
+"at": 334.545,
+"cx": 1900,
+"cy": 1050,
+"z": 0.75
+}
+],
+"marks": [
+{
+"kind": "x",
+"pts": [
+1500,
+1250,
+40
+],
+"at": 327.505,
+"seed": 33,
+"w": 11
+},
+{
+"kind": "route",
+"pts": [
+1100,
+1450,
+1500,
+1250,
+1950,
+1030
+],
+"at": 333.456,
+"seed": 35,
+"w": 10,
+"draw": 16
+}
+],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"b": 335.075
+},
+{
+"a": 335.075,
+"kind": "film",
+"ch": "ho",
+"film": {
+"url": "https://archive.org/download/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mxf/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mp4",
+"w": 640,
+"h": 480,
+"fs": 166.0,
+"rate": 1.0,
+"ch": 360,
+"c": [
+0.5,
+0.5
+],
+"cy": 0.5
+},
+"counter": "EAGLE, 102:43",
+"freezeAt": 0.9,
+"b": 340.551
+},
+{
+"a": 340.551,
+"kind": "film",
+"ch": "ho",
+"film": {
+"url": "https://archive.org/download/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mxf/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mp4",
+"w": 640,
+"h": 480,
+"fs": 174.0,
+"rate": 1.0,
+"ch": 360,
+"c": [
+0.5,
+0.5
+],
+"cy": 0.5
+},
+"counter": "EAGLE, 102:43",
+"b": 343.014
+},
+{
+"a": 343.014,
+"kind": "film",
+"ch": "ho",
+"film": {
+"url": "https://archive.org/download/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mxf/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mp4",
+"w": 640,
+"h": 480,
+"fs": 180.0,
+"rate": 0.5,
+"ch": 360,
+"c": [
+0.5,
+0.5
+],
+"cy": 0.5
+},
+"counter": "EAGLE, 102:44",
+"b": 348.729
+},
+{
+"a": 348.729,
+"kind": "film",
+"ch": "ho",
+"film": {
+"url": "https://archive.org/download/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mxf/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mp4",
+"w": 640,
+"h": 480,
+"fs": 184.2,
+"rate": 0.5,
+"ch": 250,
+"c": [
+0.62,
+0.7
+],
+"cy": 0.7
+},
+"counter": "EAGLE, 102:44",
+"b": 356.159
+},
+{
+"a": 356.159,
+"kind": "film",
+"ch": "ho",
+"film": {
+"url": "https://archive.org/download/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mxf/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mp4",
+"w": 640,
+"h": 480,
+"fs": 146.0,
+"rate": 1.0,
+"ch": 360,
+"c": [
+0.5,
+0.5
+],
+"cy": 0.5
+},
+"counter": "EAGLE, 102:44",
+"countdown": {
+"label": "HOUSTON CALL",
+"from": 60,
+"to": 60,
+"unit": "SEC"
+},
+"b": 363.612
+},
+{
+"a": 363.612,
+"kind": "typecard",
+"ch": "ho",
+"t": "BINGO = LAND IN 20 S",
+"on": "card",
+"desk": "blotter",
+"b": 370.623
+},
+{
+"a": 370.623,
+"kind": "film",
+"ch": "ho",
+"film": {
+"url": "https://archive.org/download/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mxf/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mp4",
+"w": 640,
+"h": 480,
+"fs": 150.0,
+"rate": 1.0,
+"ch": 360,
+"c": [
+0.5,
+0.5
+],
+"cy": 0.5
+},
+"counter": "EAGLE, 102:45",
+"b": 372.913
+},
+{
+"a": 372.913,
+"kind": "film",
+"ch": "ho",
+"film": {
+"url": "https://archive.org/download/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mxf/Apollo-11-16mm-Onboards_Lunar-Landing_30-FPS_719466.mp4",
+"w": 640,
+"h": 480,
+"fs": 180.6,
+"rate": 1.0,
+"ch": 360,
+"c": [
+0.5,
+0.5
+],
+"cy": 0.5
+},
+"counter": "EAGLE, 102:45",
+"countdown": {
+"label": "HOUSTON CALL",
+"from": 30,
+"to": 30,
+"unit": "SEC"
+},
+"b": 395.363
+},
+{
+"a": 395.363,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx318.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 1016,
+"cy": 484,
+"z": 1.3
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+720.0,
+398.0,
+593.0,
+69.0
+],
+"a": 0,
+"b": 403.56300000000005,
+"dim": 0.42
+},
+{
+"box": [
+721.0,
+505.0,
+413.0,
+66.0
+],
+"a": 403.56300000000005,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": true,
+"desk": "steel",
+"b": 403.693
+},
+{
+"a": 403.693,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx317.jpg",
+"w": 1800,
+"h": 2247,
+"cam": [
+{
+"at": 0,
+"cx": 895,
+"cy": 1374,
+"z": 0.75
+}
+],
+"marks": [
+{
+"kind": "bracket",
+"pts": [
+736,
+1155,
+1593
+],
+"at": 404.653,
+"seed": 41,
+"w": 10
+}
+],
+"lit": [],
+"arrive": true,
+"desk": "steel",
+"b": 407.554
+},
+{
+"a": 407.554,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx318.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 1164,
+"cy": 682,
+"z": 1.1
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"desk": "steel",
+"b": 411.857
+},
+{
+"a": 411.857,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx318.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 1164,
+"cy": 682,
+"z": 1.1
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+722.0,
+611.0,
+883.0,
+142.0
+],
+"a": 411.857,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": false,
+"desk": "steel",
+"b": 422.487
+},
+{
+"a": 422.487,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx318.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 1164,
+"cy": 682,
+"z": 1.1
+},
+{
+"at": 424.548,
+"cx": 1345,
+"cy": 676,
+"z": 2.2
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+1170,
+700,
+1520
+],
+"at": 426.388,
+"seed": 43,
+"w": 12,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": false,
+"desk": "steel",
+"b": 427.787
+},
+{
+"a": 427.787,
+"kind": "doc",
+"ch": "ho",
+"src": "img/missionreport_idx180.jpg",
+"w": 1800,
+"h": 2256,
+"cam": [
+{
+"at": 0,
+"cx": 830,
+"cy": 460,
+"z": 1.2
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"desk": "blotter",
+"b": 436.622
+},
+{
+"a": 436.622,
+"kind": "doc",
+"ch": "ho",
+"src": "img/missionreport_idx180.jpg",
+"w": 1800,
+"h": 2256,
+"cam": [
+{
+"at": 0,
+"cx": 818,
+"cy": 770,
+"z": 1.1
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+456,
+868,
+1429
+],
+"at": 443.01,
+"seed": 45,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [
+{
+"box": [
+247.0,
+702.0,
+1232.0,
+63.0
+],
+"a": 438.33,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": false,
+"desk": "blotter",
+"b": 445.114
+},
+{
+"a": 445.114,
+"kind": "typecard",
+"ch": "ho",
+"t": "45 S, NOT 17 OR 25",
+"on": "card",
+"desk": "blotter",
+"b": 448.705
+},
+{
+"a": 448.705,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s16.jpg",
+"w": 1896,
+"h": 1945,
+"cam": [
+{
+"at": 0,
+"cx": 948.0,
+"cy": 972.5,
+"z": 0.4442
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"b": 453.572
+},
+{
+"a": 453.572,
+"kind": "footnote",
+"ch": "ho",
+"sentence": "Apollo 11 landed on the Moon and came home.",
+"marks": [
+{
+"word": 1,
+"n": 1,
+"at": -5
+},
+{
+"word": 2,
+"n": 2,
+"at": -5
+},
+{
+"word": 3,
+"n": 3,
+"at": 454.192
+}
+],
+"desk": "manila",
+"b": 455.872
+},
+{
+"a": 455.872,
+"kind": "casefile",
+"ch": "ho",
+"fileLine": "FILE 11 / THE LINE",
+"mode": "tab",
+"desk": "slate",
+"b": 457.822
+},
+{
+"a": 457.822,
+"kind": "missing",
+"ch": "ho",
+"t": "NO PHOTOGRAPH EXISTS",
+"counter": null,
+"b": 464.219
+},
+{
+"a": 464.219,
+"kind": "doc",
+"ch": "ho",
+"src": "img/missionreport_idx288.jpg",
+"w": 1800,
+"h": 2247,
+"cam": [
+{
+"at": 0,
+"cx": 844,
+"cy": 787,
+"z": 1.05
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+1041,
+846,
+1479
+],
+"at": 467.579,
+"seed": 47,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": true,
+"desk": "steel",
+"b": 471.356
+},
+{
+"a": 471.356,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s13.jpg",
+"w": 1902,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 951.0,
+"cy": 1200.0,
+"z": 0.3825
+}
+],
+"marks": [
+{
+"kind": "arrow",
+"pts": [
+840,
+1478,
+920,
+676
+],
+"at": 473.476,
+"seed": 49,
+"w": 12
+}
+],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"b": 475.503
+},
+{
+"a": 475.503,
+"kind": "doc",
+"ch": "ho",
+"src": "img/missionreport_idx288.jpg",
+"w": 1800,
+"h": 2247,
+"cam": [
+{
+"at": 0,
+"cx": 900.0,
+"cy": 1123.5,
+"z": 0.4326
+},
+{
+"at": 479.189,
+"cx": 818,
+"cy": 679,
+"z": 1.3
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+368,
+703,
+1267
+],
+"at": 481.469,
+"seed": 51,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": true,
+"desk": "steel",
+"b": 482.559
+},
+{
+"a": 482.559,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx326.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 1160,
+"cy": 722,
+"z": 1.05
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+720,
+782,
+1578
+],
+"at": 490.977,
+"seed": 53,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": true,
+"desk": "steel",
+"b": 497.715
+},
+{
+"a": 497.715,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx326.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 1152,
+"cy": 1806,
+"z": 1.0
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+708.0,
+1684.0,
+889.0,
+243.0
+],
+"a": 497.715,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": false,
+"desk": "steel",
+"b": 508.345
+},
+{
+"a": 508.345,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s04.jpg",
+"w": 2400,
+"h": 1614,
+"cam": [
+{
+"at": 0,
+"cx": 1500,
+"cy": 1000,
+"z": 0.66
+},
+{
+"at": 510.53,
+"cx": 1500,
+"cy": 1000,
+"z": 0.66
+},
+{
+"at": 517.378,
+"cx": 564.0,
+"cy": 196.0,
+"z": 1.35
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"tilt": [
+0,
+0,
+0
+],
+"b": 517.658
+},
+{
+"a": 517.658,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx338.jpg",
+"w": 1800,
+"h": 2241,
+"cam": [
+{
+"at": 0,
+"cx": 1174,
+"cy": 290,
+"z": 1.05
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+1268,
+331,
+1602
+],
+"at": 519.778,
+"seed": 55,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": true,
+"desk": "steel",
+"b": 524.404
+},
+{
+"a": 524.404,
+"kind": "typecard",
+"ch": "ho",
+"t": "PUBLIC AFFAIRS, 20 JULY 1969",
+"on": "card",
+"desk": "steel",
+"b": 530.507
+},
+{
+"a": 530.507,
+"kind": "typecard",
+"ch": "ho",
+"t": "ELEVEN SECONDS. 85 MINUTES.",
+"on": "card",
+"desk": "slate",
+"b": 536.839
+},
+{
+"a": 536.839,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s19.jpg",
+"w": 2400,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 1500,
+"cy": 1500,
+"z": 0.5
+},
+{
+"at": 540.855,
+"cx": 2000,
+"cy": 1300,
+"z": 0.62
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"b": 541.385
+},
+{
+"a": 541.385,
+"kind": "footnote",
+"ch": "ho",
+"sentence": "Apollo 11 landed on the Moon and came home.",
+"marks": [
+{
+"word": 1,
+"n": 1,
+"at": -5
+},
+{
+"word": 2,
+"n": 2,
+"at": -5
+},
+{
+"word": 3,
+"n": 3,
+"at": -5
+},
+{
+"word": 4,
+"n": 4,
+"at": 542.005
+}
+],
+"desk": "manila",
+"b": 543.685
+},
+{
+"a": 543.685,
+"kind": "casefile",
+"ch": "ho",
+"fileLine": "FILE 11 / THE BREAKER",
+"mode": "tab",
+"desk": "slate",
+"b": 545.635
+},
+{
+"a": 545.635,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s21.jpg",
+"w": 2400,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 1200.0,
+"cy": 1200.0,
+"z": 0.808
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"tilt": [
+0,
+0,
+0
+],
+"b": 551.878
+},
+{
+"a": 551.878,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s20.jpg",
+"w": 2400,
+"h": 1715,
+"cam": [
+{
+"at": 0,
+"cx": 1500,
+"cy": 1070,
+"z": 0.8
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"edge": "print",
+"tilt": [
+0,
+0,
+0
+],
+"b": 554.692
+},
+{
+"a": 554.692,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s17.jpg",
+"w": 2400,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 1200.0,
+"cy": 1200.0,
+"z": 0.36
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"b": 562.475
+},
+{
+"a": 562.475,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s18.jpg",
+"w": 1520,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 672.0,
+"cy": 852.0,
+"z": 1.35
+}
+],
+"marks": [
+{
+"kind": "ring",
+"pts": [
+664,
+823,
+45,
+33
+],
+"at": 565.275,
+"seed": 57,
+"w": 7
+}
+],
+"lit": [],
+"arrive": false,
+"edge": "print",
+"b": 567.762
+},
+{
+"a": 567.762,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx418.jpg",
+"w": 1800,
+"h": 2247,
+"cam": [
+{
+"at": 0,
+"cx": 1097,
+"cy": 1332,
+"z": 1.05
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+688.0,
+1301.0,
+852.0,
+97.0
+],
+"a": 567.762,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": true,
+"desk": "steel",
+"b": 577.042
+},
+{
+"a": 577.042,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s18.jpg",
+"w": 1520,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 664.0,
+"cy": 823.2,
+"z": 3.0
+}
+],
+"marks": [
+{
+"kind": "tick",
+"pts": [
+644,
+812,
+6
+],
+"at": 578.8249999999999,
+"seed": 60,
+"w": 3
+},
+{
+"kind": "tick",
+"pts": [
+653,
+815,
+6
+],
+"at": 578.915,
+"seed": 61,
+"w": 3
+},
+{
+"kind": "tick",
+"pts": [
+662,
+818,
+6
+],
+"at": 579.0049999999999,
+"seed": 62,
+"w": 3
+},
+{
+"kind": "tick",
+"pts": [
+671,
+821,
+6
+],
+"at": 579.0949999999999,
+"seed": 63,
+"w": 3
+},
+{
+"kind": "tick",
+"pts": [
+680,
+824,
+6
+],
+"at": 579.185,
+"seed": 64,
+"w": 3
+},
+{
+"kind": "tick",
+"pts": [
+689,
+827,
+6
+],
+"at": 579.275,
+"seed": 65,
+"w": 3
+},
+{
+"kind": "tick",
+"pts": [
+698,
+830,
+6
+],
+"at": 579.3649999999999,
+"seed": 66,
+"w": 3
+}
+],
+"lit": [],
+"arrive": false,
+"edge": "print",
+"b": 581.153
+},
+{
+"a": 581.153,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s18.jpg",
+"w": 1520,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 664.0,
+"cy": 823.2,
+"z": 3.0
+}
+],
+"marks": [
+{
+"kind": "ring",
+"pts": [
+699,
+833,
+21,
+25
+],
+"at": 584.043,
+"seed": 67,
+"w": 4
+}
+],
+"lit": [],
+"arrive": false,
+"edge": "print",
+"b": 586.021
+},
+{
+"a": 586.021,
+"kind": "footnote",
+"ch": "ho",
+"sentence": "Apollo 11 landed on the Moon and came home.",
+"marks": [
+{
+"word": 1,
+"n": 1,
+"at": -5
+},
+{
+"word": 2,
+"n": 2,
+"at": -5
+},
+{
+"word": 3,
+"n": 3,
+"at": -5
+},
+{
+"word": 4,
+"n": 4,
+"at": -5
+}
+],
+"desk": "manila",
+"b": 588.931
+},
+{
+"a": 588.931,
+"kind": "doc",
+"ch": "ho",
+"src": "img/debrief_v1_idx184.jpg",
+"w": 1800,
+"h": 2425,
+"cam": [
+{
+"at": 0,
+"cx": 968,
+"cy": 429,
+"z": 1.0
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+415.0,
+320.0,
+1106.0,
+218.0
+],
+"a": 591.765,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": true,
+"desk": "steel",
+"b": 597.197
+},
+{
+"a": 597.197,
+"kind": "doc",
+"ch": "ho",
+"src": "img/debrief_v1_idx184.jpg",
+"w": 1800,
+"h": 2425,
+"cam": [
+{
+"at": 0,
+"cx": 968,
+"cy": 429,
+"z": 1.0
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"desk": "steel",
+"b": 604.777
+},
+{
+"a": 604.777,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s18.jpg",
+"w": 1520,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 672.0,
+"cy": 852.0,
+"z": 1.6
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"edge": "print",
+"b": 610.703
+},
+{
+"a": 610.703,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s18.jpg",
+"w": 1520,
+"h": 2400,
+"edge": "print",
+"cam": [
+{
+"at": 0,
+"cx": 572.0,
+"cy": 852.0,
+"z": 1.0
+}
+],
+"arrive": false,
+"sig": {
+"x": 300,
+"y": 1300,
+"fillWith": null,
+"at": 0.4,
+"fs": 60,
+"rot": 1.6
+},
+"b": 614.796
+},
+{
+"a": 614.796,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx418.jpg",
+"w": 1800,
+"h": 2247,
+"cam": [
+{
+"at": 0,
+"cx": 1149,
+"cy": 1652,
+"z": 1.0
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+687.0,
+1548.0,
+924.0,
+208.0
+],
+"a": 614.8960000000001,
+"b": 618.744,
+"dim": 0.42
+}
+],
+"arrive": true,
+"desk": "steel",
+"b": 618.744
+},
+{
+"a": 618.744,
+"kind": "doc",
+"ch": "ho",
+"src": "img/flightplan_3-84.jpg",
+"w": 2000,
+"h": 1536,
+"cam": [
+{
+"at": 0,
+"cx": 1160,
+"cy": 984,
+"z": 1.1
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+1263,
+1026,
+1479
+],
+"at": 620.104,
+"seed": 69,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": true,
+"desk": "steel",
+"b": 621.703
+},
+{
+"a": 621.703,
+"kind": "doc",
+"ch": "ho",
+"src": "img/flightplan_3-84.jpg",
+"w": 2000,
+"h": 1536,
+"cam": [
+{
+"at": 0,
+"cx": 1160,
+"cy": 984,
+"z": 1.1
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"desk": "steel",
+"b": 625.698
+},
+{
+"a": 625.698,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s20.jpg",
+"w": 2400,
+"h": 1715,
+"cam": [
+{
+"at": 0,
+"cx": 1500,
+"cy": 1070,
+"z": 0.58
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"edge": "print",
+"b": 634.014
+},
+{
+"a": 634.014,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx452.jpg",
+"w": 1800,
+"h": 2247,
+"cam": [
+{
+"at": 0,
+"cx": 1162,
+"cy": 1968,
+"z": 1.05
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+710.0,
+1896.0,
+903.0,
+144.0
+],
+"a": 634.114,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": true,
+"desk": "steel",
+"b": 638.274
+},
+{
+"a": 638.274,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx453.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 1086,
+"cy": 296,
+"z": 1.25
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+671.0,
+243.0,
+830.0,
+105.0
+],
+"a": 638.274,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": true,
+"desk": "steel",
+"b": 641.554
+},
+{
+"a": 641.554,
+"kind": "doc",
+"ch": "ho",
+"src": "img/missionreport_idx296.jpg",
+"w": 1800,
+"h": 2256,
+"cam": [
+{
+"at": 0,
+"cx": 685,
+"cy": 755,
+"z": 1.0
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+1021,
+796,
+1500
+],
+"at": 643.697,
+"seed": 71,
+"w": 10,
+"draw": 9
+},
+{
+"kind": "underline",
+"pts": [
+208,
+831,
+926
+],
+"at": 646.017,
+"seed": 72,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": true,
+"desk": "blotter",
+"b": 651.743
+},
+{
+"a": 651.743,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s20.jpg",
+"w": 2400,
+"h": 1715,
+"cam": [
+{
+"at": 0,
+"cx": 1550,
+"cy": 1060,
+"z": 0.95
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"edge": "print",
+"tilt": [
+0,
+0,
+0
+],
+"b": 656.252
+},
+{
+"a": 656.252,
+"kind": "typecard",
+"ch": "ho",
+"t": "THE PEN: ONE MAN'S ACCOUNT",
+"on": "card",
+"desk": "blotter",
+"b": 664.277
+},
+{
+"a": 664.277,
+"kind": "typecard",
+"ch": "ho",
+"t": "ASCENT ENGINE: NOT YET",
+"on": "card",
+"desk": "blotter",
+"b": 668.629
+},
+{
+"a": 668.629,
+"kind": "footnote",
+"ch": "ho",
+"sentence": "Apollo 11 landed on the Moon and came home.",
+"marks": [
+{
+"word": 1,
+"n": 1,
+"at": -5
+},
+{
+"word": 2,
+"n": 2,
+"at": -5
+},
+{
+"word": 3,
+"n": 3,
+"at": -5
+},
+{
+"word": 4,
+"n": 4,
+"at": -5
+},
+{
+"word": 5,
+"n": 5,
+"at": 669.249
+}
+],
+"desk": "manila",
+"b": 670.929
+},
+{
+"a": 670.929,
+"kind": "casefile",
+"ch": "ho",
+"fileLine": "FILE 11 / COMPANY",
+"mode": "tab",
+"desk": "slate",
+"b": 672.879
+},
+{
+"a": 672.879,
+"kind": "map",
+"ch": "ho",
+"src": "img/s25.jpg",
+"w": 2400,
+"h": 2334,
+"desk": "steel",
+"cam": [
+{
+"at": 0,
+"cx": 1500,
+"cy": 1460,
+"z": 0.37
+},
+{
+"at": 675.678,
+"cx": 1500,
+"cy": 1460,
+"z": 0.37
+},
+{
+"at": 679.726,
+"cx": 1775.2,
+"cy": 990.8000000000001,
+"z": 1.2
+},
+{
+"at": 692.409,
+"cx": 1775.2,
+"cy": 990.8000000000001,
+"z": 1.2
+},
+{
+"at": 694.809,
+"cx": 1978.4,
+"cy": 858.4000000000001,
+"z": 2.2
+},
+{
+"at": 699.852,
+"cx": 1965.6000000000001,
+"cy": 848.8,
+"z": 3.2
+}
+],
+"marks": [
+{
+"kind": "ring",
+"pts": [
+1572,
+1123,
+27,
+31
+],
+"at": 673.238,
+"seed": 73,
+"w": 8
+}
+],
+"route": [
+1572,
+1123,
+1775,
+951,
+1978,
+858
+],
+"routeAt": 7.567,
+"routeDraw": 24,
+"x": [
+1978,
+858,
+22
+],
+"xAt": 21.93,
+"b": 703.645
+},
+{
+"a": 703.645,
+"kind": "casefile",
+"ch": "ho",
+"fileLine": "FILE 11 / THE BUTTON",
+"mode": "tab",
+"desk": "slate",
+"b": 705.595
+},
+{
+"a": 705.595,
+"kind": "typecard",
+"ch": "ho",
+"t": "WHAT HAS TO WORK NEXT",
+"on": "card",
+"desk": "blotter",
+"b": 709.573
+},
+{
+"a": 709.573,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx458.jpg",
+"w": 1800,
+"h": 2256,
+"cam": [
+{
+"at": 0,
+"cx": 1136,
+"cy": 1108,
+"z": 1.05
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"desk": "steel",
+"b": 716.236
+},
+{
+"a": 716.236,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx458.jpg",
+"w": 1800,
+"h": 2256,
+"cam": [
+{
+"at": 0,
+"cx": 1136,
+"cy": 1108,
+"z": 1.05
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+669.0,
+1018.0,
+935.0,
+180.0
+],
+"a": 716.236,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": false,
+"desk": "steel",
+"b": 722.866
+},
+{
+"a": 722.866,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx458.jpg",
+"w": 1800,
+"h": 2256,
+"cam": [
+{
+"at": 0,
+"cx": 1136,
+"cy": 1108,
+"z": 1.05
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+684,
+1190,
+1590
+],
+"at": 722.924,
+"seed": 77,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": false,
+"desk": "steel",
+"b": 725.014
+},
+{
+"a": 725.014,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s22.jpg",
+"w": 1899,
+"h": 1926,
+"cam": [
+{
+"at": 0,
+"cx": 949.5,
+"cy": 963.0,
+"z": 1.0212
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"edge": "print",
+"tilt": [
+0,
+0,
+0
+],
+"b": 729.363
+},
+{
+"a": 729.363,
+"kind": "typecard",
+"ch": "ho",
+"t": "CARRYING THE FIRE, 1974",
+"on": "card",
+"desk": "slate",
+"b": 734.676
+},
+{
+"a": 734.676,
+"kind": "typecard",
+"ch": "ho",
+"t": "ASCENT ENGINE",
+"on": "card",
+"desk": "slate",
+"b": 738.893
+},
+{
+"a": 738.893,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx460.jpg",
+"w": 1800,
+"h": 2247,
+"cam": [
+{
+"at": 0,
+"cx": 1160,
+"cy": 1778,
+"z": 1.15
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"desk": "steel",
+"b": 740.806
+},
+{
+"a": 740.806,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx460.jpg",
+"w": 1800,
+"h": 2247,
+"cam": [
+{
+"at": 0,
+"cx": 1160,
+"cy": 1778,
+"z": 1.15
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+729.0,
+1726.0,
+863.0,
+104.0
+],
+"a": 740.806,
+"b": 99,
+"dim": 0.5
+}
+],
+"arrive": false,
+"desk": "steel",
+"b": 747.856
+},
+{
+"a": 747.856,
+"kind": "typecard",
+"ch": "ho",
+"t": "ASCENT ENGINE",
+"on": "card",
+"desk": "slate",
+"b": 750.153
+},
+{
+"a": 750.153,
+"kind": "film",
+"ch": "ho",
+"film": {
+"url": "https://archive.org/download/Apollo-11_LM-landing_US-Flag-lunar-surface_LM-ascent-lunar-orbit-approach.mxf/Apollo-11_LM-landing_US-Flag-lunar-surface_LM-ascent-lunar-orbit-approach.mp4",
+"w": 640,
+"h": 360,
+"fs": 636.0,
+"rate": 1.0,
+"ch": 270,
+"c": [
+0.5,
+0.5
+],
+"cy": 0.5
+},
+"counter": "ASCENT, 124:22",
+"projStart": true,
+"faded": true,
+"b": 756.3
+},
+{
+"a": 756.3,
+"kind": "film",
+"ch": "ho",
+"film": {
+"url": "https://archive.org/download/Apollo-11_LM-landing_US-Flag-lunar-surface_LM-ascent-lunar-orbit-approach.mxf/Apollo-11_LM-landing_US-Flag-lunar-surface_LM-ascent-lunar-orbit-approach.mp4",
+"w": 640,
+"h": 360,
+"fs": 644.0,
+"rate": 1.0,
+"ch": 270,
+"c": [
+0.5,
+0.5
+],
+"cy": 0.5
+},
+"counter": "ASCENT, 124:23",
+"faded": true,
+"b": 759.46
+},
+{
+"a": 759.46,
+"kind": "film",
+"ch": "ho",
+"film": {
+"url": "https://archive.org/download/Apollo-11_LM-landing_US-Flag-lunar-surface_LM-ascent-lunar-orbit-approach.mxf/Apollo-11_LM-landing_US-Flag-lunar-surface_LM-ascent-lunar-orbit-approach.mp4",
+"w": 640,
+"h": 360,
+"fs": 576.0,
+"rate": 1.0,
+"ch": 270,
+"c": [
+0.5,
+0.5
+],
+"cy": 0.5
+},
+"counter": "SURFACE, 124:00",
+"freezeAt": 1.4,
+"faded": true,
+"b": 766.365
+},
+{
+"a": 766.365,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s23.jpg",
+"w": 2400,
+"h": 2317,
+"cam": [
+{
+"at": 0,
+"cx": 1200.0,
+"cy": 1158.5,
+"z": 0.808
+}
+],
+"marks": [],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"tilt": [
+0,
+0,
+0
+],
+"b": 772.083
+},
+{
+"a": 772.083,
+"kind": "footnote",
+"ch": "ho",
+"sentence": "Apollo 11 landed on the Moon and came home.",
+"marks": [
+{
+"word": 1,
+"n": 1,
+"at": -5
+},
+{
+"word": 2,
+"n": 2,
+"at": -5
+},
+{
+"word": 3,
+"n": 3,
+"at": -5
+},
+{
+"word": 4,
+"n": 4,
+"at": -5
+},
+{
+"word": 5,
+"n": 5,
+"at": -5
+},
+{
+"word": 7,
+"n": 6,
+"at": 772.703
+}
+],
+"desk": "manila",
+"b": 774.383
+},
+{
+"a": 774.383,
+"kind": "casefile",
+"ch": "ho",
+"fileLine": "FILE 11 / THE WAY HOME",
+"mode": "tab",
+"desk": "slate",
+"b": 776.333
+},
+{
+"a": 776.333,
+"kind": "footnote",
+"ch": "ho",
+"sentence": "Apollo 11 landed on the Moon and came home.",
+"marks": [
+{
+"word": 1,
+"n": 1,
+"at": -5
+},
+{
+"word": 2,
+"n": 2,
+"at": -5
+},
+{
+"word": 3,
+"n": 3,
+"at": -5
+},
+{
+"word": 4,
+"n": 4,
+"at": -5
+},
+{
+"word": 5,
+"n": 5,
+"at": -5
+},
+{
+"word": 7,
+"n": 6,
+"at": -5
+}
+],
+"desk": "manila",
+"b": 786.541
+},
+{
+"a": 786.541,
+"kind": "doc",
+"ch": "ho",
+"src": "img/missionreport_idx12.jpg",
+"w": 1800,
+"h": 2250,
+"cam": [
+{
+"at": 0,
+"cx": 848,
+"cy": 982,
+"z": 1.1
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+186,
+1005,
+1509
+],
+"at": 790.004,
+"seed": 81,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": true,
+"desk": "blotter",
+"b": 794.61
+},
+{
+"a": 794.61,
+"kind": "typecard",
+"ch": "ho",
+"t": "A WEATHER SATELLITE",
+"on": "card",
+"desk": "blotter",
+"b": 802.284
+},
+{
+"a": 802.284,
+"kind": "doc",
+"ch": "ho",
+"src": "img/s24.jpg",
+"w": 1878,
+"h": 2400,
+"cam": [
+{
+"at": 0,
+"cx": 939.0,
+"cy": 1200.0,
+"z": 0.3825
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+620,
+568,
+1260
+],
+"at": 805.204,
+"seed": 83,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": true,
+"edge": "print",
+"b": 809.572
+},
+{
+"a": 809.572,
+"kind": "missing",
+"ch": "ho",
+"t": "NO WINDOW FILM",
+"counter": null,
+"b": 816.502
+},
+{
+"a": 816.502,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx622.jpg",
+"w": 1800,
+"h": 2244,
+"cam": [
+{
+"at": 0,
+"cx": 1034,
+"cy": 1800,
+"z": 1.0
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+633,
+1774,
+1435
+],
+"at": 818.222,
+"seed": 85,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": true,
+"desk": "steel",
+"b": 821.974
+},
+{
+"a": 821.974,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx622.jpg",
+"w": 1800,
+"h": 2244,
+"cam": [
+{
+"at": 0,
+"cx": 1034,
+"cy": 1800,
+"z": 1.0
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+619.0,
+1816.0,
+361.0,
+69.0
+],
+"a": 821.974,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": false,
+"desk": "steel",
+"b": 824.454
+},
+{
+"a": 824.454,
+"kind": "typecard",
+"ch": "ho",
+"t": "SPACECRAFT AND ROCKETS, JUNE 1971",
+"on": "card",
+"desk": "steel",
+"b": 832.292
+},
+{
+"a": 832.292,
+"kind": "missing",
+"ch": "ho",
+"t": "DISTANCE: ________",
+"counter": null,
+"b": 838.804
+},
+{
+"a": 838.804,
+"kind": "doc",
+"ch": "ho",
+"src": "img/tec_idx622.jpg",
+"w": 1800,
+"h": 2244,
+"cam": [
+{
+"at": 0,
+"cx": 1034,
+"cy": 1764,
+"z": 1.25
+}
+],
+"marks": [
+{
+"kind": "underline",
+"pts": [
+633,
+1805,
+1434
+],
+"at": 841.724,
+"seed": 87,
+"w": 10,
+"draw": 9
+}
+],
+"lit": [],
+"arrive": false,
+"desk": "steel",
+"b": 844.687
+},
+{
+"a": 844.687,
+"kind": "film",
+"ch": "ho",
+"film": {
+"url": "https://images-assets.nasa.gov/video/KSC-19690716-MH-NAS01-0001-Apollo_11_Historical_Footage_and_Broll-DVC_1560/KSC-19690716-MH-NAS01-0001-Apollo_11_Historical_Footage_and_Broll-DVC_1560~medium.mp4",
+"w": 1280,
+"h": 594,
+"fs": 1878.0,
+"rate": 1.0,
+"ch": 540,
+"c": [
+0.5,
+0.5
+],
+"cy": 0.5
+},
+"counter": "PACIFIC, 24 JULY 1969",
+"b": 844.867
+},
+{
+"a": 844.867,
+"kind": "footnote",
+"ch": "ho",
+"sentence": "Apollo 11 landed on the Moon and came home.",
+"marks": [
+{
+"word": 1,
+"n": 1,
+"at": -5
+},
+{
+"word": 2,
+"n": 2,
+"at": -5
+},
+{
+"word": 3,
+"n": 3,
+"at": -5
+},
+{
+"word": 4,
+"n": 4,
+"at": -5
+},
+{
+"word": 5,
+"n": 5,
+"at": -5
+},
+{
+"word": 7,
+"n": 6,
+"at": -5
+},
+{
+"word": 8,
+"n": 7,
+"at": 845.487
+}
+],
+"desk": "manila",
+"b": 847.517
+},
+{
+"a": 847.517,
+"kind": "footnote",
+"ch": "ho",
+"sentence": "Apollo 11 landed on the Moon and came home.",
+"marks": [
+{
+"word": 1,
+"n": 1,
+"at": -5
+},
+{
+"word": 2,
+"n": 2,
+"at": -5
+},
+{
+"word": 3,
+"n": 3,
+"at": -5
+},
+{
+"word": 4,
+"n": 4,
+"at": -5
+},
+{
+"word": 5,
+"n": 5,
+"at": -5
+},
+{
+"word": 7,
+"n": 6,
+"at": -5
+},
+{
+"word": 8,
+"n": 7,
+"at": -5
+}
+],
+"desk": "manila",
+"b": 867.618
+},
+{
+"a": 867.618,
+"kind": "doc",
+"ch": "ho",
+"src": "img/safire_memo_p1.jpg",
+"w": 2000,
+"h": 2611,
+"cam": [
+{
+"at": 0,
+"cx": 904,
+"cy": 361,
+"z": 0.95
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"desk": "slate",
+"b": 871.56
+},
+{
+"a": 871.56,
+"kind": "typecard",
+"ch": "ho",
+"t": "MADE PUBLIC 1999",
+"on": "card",
+"desk": "slate",
+"b": 877.826
+},
+{
+"a": 877.826,
+"kind": "doc",
+"ch": "ho",
+"src": "img/missionreport_idx0.jpg",
+"w": 1800,
+"h": 2265,
+"cam": [
+{
+"at": 0,
+"cx": 900.0,
+"cy": 1132.5,
+"z": 0.4291
+}
+],
+"arrive": false,
+"desk": "manila",
+"sig": {
+"x": 560,
+"y": 1500,
+"fillWith": null,
+"at": 0.3,
+"fs": 70,
+"rot": -2.0
+},
+"b": 882.316
+},
+{
+"a": 882.316,
+"kind": "doc",
+"ch": "ho",
+"src": "img/safire_memo_p1.jpg",
+"w": 2000,
+"h": 2611,
+"cam": [
+{
+"at": 0,
+"cx": 539,
+"cy": 357,
+"z": 1.5
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+243.0,
+276.0,
+593.0,
+69.0
+],
+"a": 884.9,
+"b": 887.14,
+"dim": 0.5
+},
+{
+"box": [
+242.0,
+369.0,
+469.0,
+69.0
+],
+"a": 887.14,
+"b": 99,
+"dim": 0.5
+}
+],
+"arrive": false,
+"desk": "slate",
+"b": 889.6
+},
+{
+"a": 889.6,
+"kind": "footnote",
+"ch": "ho",
+"sentence": "Apollo 11 landed on the Moon and came home.",
+"marks": [
+{
+"word": 1,
+"n": 1,
+"at": -5
+},
+{
+"word": 2,
+"n": 2,
+"at": -5
+},
+{
+"word": 3,
+"n": 3,
+"at": -5
+},
+{
+"word": 4,
+"n": 4,
+"at": -5
+},
+{
+"word": 5,
+"n": 5,
+"at": -5
+},
+{
+"word": 7,
+"n": 6,
+"at": -5
+},
+{
+"word": 8,
+"n": 7,
+"at": -5
+}
+],
+"note": "A speech was typed in case they could not leave the Moon.",
+"noteN": 1,
+"source": "Safire to Haldeman, 18 July 1969. National Archives.",
+"revealAt": 0.4,
+"desk": "manila",
+"b": 893.195
+},
+{
+"a": 893.195,
+"kind": "casefile",
+"ch": "ho",
+"fileLine": "FILE 11 / 24 JULY 1969",
+"mode": "pull",
+"src": "img/customs_general_declaration.jpg",
+"w": 1700,
+"h": 2710,
+"pullAt": 0.6,
+"desk": "slate",
+"b": 899.409
+},
+{
+"a": 899.409,
+"kind": "doc",
+"ch": "ho",
+"src": "img/customs_general_declaration.jpg",
+"w": 1700,
+"h": 2710,
+"cam": [
+{
+"at": 0,
+"cx": 850.0,
+"cy": 1355.0,
+"z": 0.3587
+},
+{
+"at": 903.73,
+"cx": 828,
+"cy": 584,
+"z": 1.05
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+114.0,
+542.0,
+588.0,
+84.0
+],
+"a": 904.81,
+"b": 906.21,
+"dim": 0.42
+},
+{
+"box": [
+834.0,
+542.0,
+708.0,
+84.0
+],
+"a": 906.21,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": true,
+"desk": "manila",
+"b": 908.627
+},
+{
+"a": 908.627,
+"kind": "doc",
+"ch": "ho",
+"src": "img/customs_general_declaration.jpg",
+"w": 1700,
+"h": 2710,
+"cam": [
+{
+"at": 0,
+"cx": 1454,
+"cy": 1118,
+"z": 1.2
+}
+],
+"marks": [],
+"lit": [
+{
+"box": [
+1306.0,
+1048.0,
+296.0,
+140.0
+],
+"a": 908.627,
+"b": 99,
+"dim": 0.42
+}
+],
+"arrive": false,
+"desk": "manila",
+"b": 912.13
+},
+{
+"a": 912.13,
+"kind": "doc",
+"ch": "ho",
+"src": "img/customs_general_declaration.jpg",
+"w": 1700,
+"h": 2710,
+"cam": [
+{
+"at": 0,
+"cx": 850.0,
+"cy": 900,
+"z": 0.3587
+},
+{
+"at": 917.34,
+"cx": 630,
+"cy": 1136,
+"z": 0.9
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"desk": "manila",
+"b": 918.27
+},
+{
+"a": 918.27,
+"kind": "doc",
+"ch": "ho",
+"src": "img/customs_general_declaration.jpg",
+"w": 1700,
+"h": 2710,
+"cam": [
+{
+"at": 0,
+"cx": 630,
+"cy": 1136,
+"z": 0.9
+}
+],
+"marks": [],
+"lit": [],
+"arrive": false,
+"desk": "manila",
+"b": 920.43
+}
+],
+"marks": [
+{
+"a": 38.641,
+"b": 45.588,
+"kind": "tick",
+"pts": [
+1500,
+330,
+34
+],
+"seed": 3,
+"w": 9
+},
+{
+"a": 40.152,
+"b": 45.588,
+"kind": "underline",
+"pts": [
+1040,
+586,
+1430
+],
+"seed": 9,
+"w": 10
+},
+{
+"a": 339.431,
+"b": 340.551,
+"kind": "ring",
+"pts": [
+700,
+520,
+60,
+50
+],
+"seed": 37,
+"w": 10
+},
+{
+"a": 339.431,
+"b": 340.551,
+"kind": "ring",
+"pts": [
+1100,
+640,
+70,
+55
+],
+"seed": 38,
+"w": 10
+},
+{
+"a": 339.431,
+"b": 340.551,
+"kind": "ring",
+"pts": [
+1380,
+460,
+60,
+50
+],
+"seed": 39,
+"w": 10
+},
+{
+"a": 699.852,
+"b": 703.415,
+"kind": "underline",
+"pts": [
+700,
+600,
+1220
+],
+"seed": 75,
+"w": 10
+},
+{
+"a": 749.116,
+"b": 750.153,
+"kind": "tick",
+"pts": [
+1440,
+500,
+60
+],
+"seed": 79,
+"w": 14
+},
+{
+"a": 854.389,
+"b": 858.6500000000001,
+"kind": "ring",
+"pts": [
+1039,
+294,
+34,
+34
+],
+"seed": 89,
+"w": 10
+},
+{
+"a": 862.458,
+"b": 867.188,
+"kind": "ring",
+"pts": [
+719,
+294,
+34,
+34
+],
+"seed": 91,
+"w": 12
+}
+],
+"tags": [
+{
+"a": 0.0,
+"b": 3.97,
+"src": "tags/tape_one_engine.png",
+"w": 352,
+"h": 103,
+"pos": "tl",
+"kind": "tape"
+},
+{
+"a": 24.696,
+"b": 28.641,
+"src": "tags/tape_aldrin_s_account.png",
+"w": 487,
+"h": 109,
+"pos": "bl",
+"kind": "tape"
+},
+{
+"a": 90.946,
+"b": 94.197,
+"src": "tags/tape_valves_x2__engine_x1.png",
+"w": 558,
+"h": 111,
+"pos": "tr",
+"kind": "tape"
+},
+{
+"a": 115.873,
+"b": 118.581,
+"src": "tags/tape_no_name_on_record.png",
+"w": 533,
+"h": 111,
+"pos": "tr",
+"kind": "tape"
+},
+{
+"a": 171.809,
+"b": 177.952,
+"src": "tags/tape_eagle__20_july_1969.png",
+"w": 534,
+"h": 117,
+"pos": "tl",
+"kind": "tape"
+},
+{
+"a": 240.363,
+"b": 246.031,
+"src": "tags/tape_did_not_crash.png",
+"w": 419,
+"h": 105,
+"pos": "tl",
+"kind": "tape"
+},
+{
+"a": 313.034,
+"b": 321.479,
+"src": "tags/stamp_legend.png",
+"w": 364,
+"h": 147,
+"pos": "tr",
+"kind": "stamp"
+},
+{
+"a": 344.006,
+"b": 348.749,
+"src": "tags/tape_manual.png",
+"w": 295,
+"h": 101,
+"pos": "tl",
+"kind": "tape"
+},
+{
+"a": 427.987,
+"b": 431.107,
+"src": "tags/stamp_legend.png",
+"w": 364,
+"h": 147,
+"pos": "tr",
+"kind": "stamp"
+},
+{
+"a": 554.892,
+"b": 561.945,
+"src": "tags/tape_after_the_moonwalk.png",
+"w": 564,
+"h": 111,
+"pos": "tl",
+"kind": "tape"
+},
+{
+"a": 610.886,
+"b": 614.816,
+"src": "tags/tape_guards_added_after_apollo_11.png",
+"w": 743,
+"h": 119,
+"pos": "tl",
+"kind": "tape"
+},
+{
+"a": 628.136,
+"b": 634.034,
+"src": "tags/tape_aldrin_s_account__told_after_the_flight.png",
+"w": 944,
+"h": 133,
+"pos": "tl",
+"kind": "tape"
+},
+{
+"a": 763.535,
+"b": 766.485,
+"src": "tags/tape_aldrin_s_account.png",
+"w": 487,
+"h": 109,
+"pos": "tl",
+"kind": "tape"
+},
+{
+"a": 794.821,
+"b": 802.404,
+"src": "tags/stamp_reported.png",
+"w": 428,
+"h": 151,
+"pos": "tr",
+"kind": "stamp"
+}
+],
+"slugs": [
+{
+"a": 19.218,
+"b": 23.018,
+"t": "NOT THE FLIGHT PANEL",
+"pos": "tr"
+},
+{
+"a": 23.848,
+"b": 27.416,
+"t": "NOT THE FLIGHT PEN",
+"pos": "tr"
+},
+{
+"a": 70.252,
+"b": 74.825,
+"t": "NASA FIGURE, 1973",
+"pos": "tr"
+},
+{
+"a": 75.655,
+"b": 93.797,
+"t": "FACTORY PHOTO",
+"pos": "tr"
+},
+{
+"a": 80.128,
+"b": 82.767,
+"t": "MUSEUM PIECE",
+"pos": "tr"
+},
+{
+"a": 187.632,
+"b": 189.542,
+"t": "TRAINING",
+"pos": "tr"
+},
+{
+"a": 229.266,
+"b": 234.563,
+"t": "AN APOLLO DSKY",
+"pos": "tr"
+},
+{
+"a": 246.211,
+"b": 254.1,
+"t": "ERASABLE MEMORY",
+"pos": "tr"
+},
+{
+"a": 282.741,
+"b": 287.17,
+"t": "NASA SP-4029",
+"pos": "tr"
+},
+{
+"a": 363.812,
+"b": 369.893,
+"t": "OR ABORT",
+"pos": "tr"
+},
+{
+"a": 471.556,
+"b": 475.223,
+"t": "LM-5, BEFORE LAUNCH",
+"pos": "tr"
+},
+{
+"a": 508.545,
+"b": 517.378,
+"t": "20 JULY 1969",
+"pos": "tr"
+},
+{
+"a": 551.978,
+"b": 554.412,
+"t": "NOT THE FLIGHT PEN",
+"pos": "tr"
+},
+{
+"a": 562.575,
+"b": 580.623,
+"t": "NOT THE FLIGHT PANEL",
+"pos": "tr"
+},
+{
+"a": 673.179,
+"b": 686.259,
+"t": "USAF LUNAR MOSAIC, 1966",
+"pos": "tr"
+},
+{
+"a": 759.66,
+"b": 766.485,
+"t": "BEFORE LIFT-OFF",
+"pos": "tr"
+},
+{
+"a": 802.484,
+"b": 809.622,
+"t": "COLUMBIA, BEFORE LAUNCH",
+"pos": "tr"
+}
+],
+"chips": [
+{
+"a": 4.27,
+"b": 14.085,
+"t": "NATIONAL ARCHIVES, 18 JULY 1969"
+},
+{
+"a": 16.785,
+"b": 18.488,
+"t": "AIR-TO-GROUND TRANSCRIPT, NASA"
+},
+{
+"a": 82.967,
+"b": 93.897,
+"t": "NASA TN D-7082, 1973"
+},
+{
+"a": 124.547,
+"b": 136.672,
+"t": "NATIONAL ARCHIVES, 18 JULY 1969"
+},
+{
+"a": 178.502,
+"b": 193.292,
+"t": "AIR-TO-GROUND, 102:38:26"
+},
+{
+"a": 403.893,
+"b": 407.274,
+"t": "AIR-TO-GROUND, 102:45:31"
+},
+{
+"a": 436.822,
+"b": 444.584,
+"t": "MISSION REPORT MSC-00171, 1969"
+},
+{
+"a": 464.419,
+"b": 470.826,
+"t": "MISSION REPORT, PAGE 16-10"
+},
+{
+"a": 482.759,
+"b": 492.832,
+"t": "AIR-TO-GROUND, 103:16"
+},
+{
+"a": 517.858,
+"b": 523.774,
+"t": "AIR-TO-GROUND, 104:46:11"
+},
+{
+"a": 567.962,
+"b": 576.762,
+"t": "AIR-TO-GROUND, 112:56:28"
+},
+{
+"a": 589.131,
+"b": 604.147,
+"t": "CREW DEBRIEFING, 31 JULY 1969"
+},
+{
+"a": 618.944,
+"b": 621.073,
+"t": "FLIGHT PLAN, PAGE 3-84"
+},
+{
+"a": 638.474,
+"b": 641.274,
+"t": "AIR-TO-GROUND, 123:20:54"
+},
+{
+"a": 641.754,
+"b": 651.113,
+"t": "MISSION REPORT, PAGE 16-18"
+},
+{
+"a": 709.773,
+"b": 722.236,
+"t": "AIR-TO-GROUND, 124:04:51"
+},
+{
+"a": 786.741,
+"b": 793.98,
+"t": "MISSION REPORT, PAGE 1-2"
+},
+{
+"a": 809.972,
+"b": 815.972,
+"t": "AIR-TO-GROUND, 194:54:40"
+},
+{
+"a": 871.76,
+"b": 877.096,
+"t": "NATIONAL ARCHIVES, 18 JULY 1969"
+},
+{
+"a": 899.609,
+"b": 908.097,
+"t": "US CUSTOMS, 24 JULY 1969"
+}
+],
+"bars": [
+{
+"a": 123.617,
+"b": 167.129
+},
+{
+"a": 724.434,
+"b": 749.836
+},
+{
+"a": 866.988,
+"b": 896.915
+}
+],
+"spot": [],
+"words": [
+{
+"w": "Apollo",
+"s": 0.0,
+"e": 0.4,
+"br": true
+},
+{
+"w": "11",
+"s": 0.52,
+"e": 0.88
+},
+{
+"w": "had",
+"s": 0.96,
+"e": 1.2
+},
+{
+"w": "one",
+"s": 1.28,
+"e": 1.44,
+"br": true
+},
+{
+"w": "engine",
+"s": 1.52,
+"e": 1.92
+},
+{
+"w": "to",
+"s": 2.0,
+"e": 2.08
+},
+{
+"w": "lift",
+"s": 2.2,
+"e": 2.32,
+"br": true
+},
+{
+"w": "two",
+"s": 2.4,
+"e": 2.56
+},
+{
+"w": "men",
+"s": 2.64,
+"e": 2.8
+},
+{
+"w": "off",
+"s": 2.88,
+"e": 2.96,
+"br": true
+},
+{
+"w": "the",
+"s": 3.0,
+"e": 3.04
+},
+{
+"w": "Moon,",
+"s": 3.12,
+"e": 3.68
+},
+{
+"w": "and",
+"s": 3.76,
+"e": 3.84,
+"br": true
+},
+{
+"w": "a",
+"s": 3.88,
+"e": 3.92
+},
+{
+"w": "speech",
+"s": 4.0,
+"e": 4.4
+},
+{
+"w": "already",
+"s": 4.6,
+"e": 4.8,
+"br": true
+},
+{
+"w": "typed",
+"s": 4.88,
+"e": 5.12
+},
+{
+"w": "for",
+"s": 5.16,
+"e": 5.2
+},
+{
+"w": "the",
+"s": 5.28,
+"e": 5.36,
+"br": true
+},
+{
+"w": "President,",
+"s": 5.6,
+"e": 6.08
+},
+{
+"w": "in",
+"s": 6.16,
+"e": 6.24,
+"br": true
+},
+{
+"w": "case",
+"s": 6.36,
+"e": 6.48
+},
+{
+"w": "they",
+"s": 6.56,
+"e": 6.64
+},
+{
+"w": "couldn't",
+"s": 6.72,
+"e": 6.88,
+"br": true
+},
+{
+"w": "leave.",
+"s": 6.96,
+"e": 7.52
+},
+{
+"w": "That's",
+"s": 8.004,
+"e": 8.284,
+"br": true
+},
+{
+"w": "the",
+"s": 8.324,
+"e": 8.404
+},
+{
+"w": "speech.",
+"s": 8.644,
+"e": 8.964
+},
+{
+"w": "Read",
+"s": 9.364,
+"e": 9.524,
+"br": true
+},
+{
+"w": "the",
+"s": 9.564,
+"e": 9.604
+},
+{
+"w": "date.",
+"s": 9.684,
+"e": 10.324
+},
+{
+"w": "July",
+"s": 10.787,
+"e": 11.107,
+"br": true
+},
+{
+"w": "the",
+"s": 11.187,
+"e": 11.267
+},
+{
+"w": "eighteenth.",
+"s": 11.347,
+"e": 11.987
+},
+{
+"w": "Two",
+"s": 12.467,
+"e": 12.547,
+"br": true
+},
+{
+"w": "days",
+"s": 12.707,
+"e": 12.947
+},
+{
+"w": "before",
+"s": 13.027,
+"e": 13.267
+},
+{
+"w": "the",
+"s": 13.347,
+"e": 13.427,
+"br": true
+},
+{
+"w": "landing.",
+"s": 13.667,
+"e": 14.147
+},
+{
+"w": "On",
+"s": 14.415,
+"e": 14.575,
+"br": true
+},
+{
+"w": "the",
+"s": 14.615,
+"e": 14.655
+},
+{
+"w": "way",
+"s": 14.735,
+"e": 14.815
+},
+{
+"w": "down,",
+"s": 14.895,
+"e": 15.455,
+"br": true
+},
+{
+"w": "the",
+"s": 15.535,
+"e": 15.615,
+"br": true
+},
+{
+"w": "computer",
+"s": 15.815,
+"e": 16.015
+},
+{
+"w": "raised",
+"s": 16.175,
+"e": 16.335
+},
+{
+"w": "an",
+"s": 16.375,
+"e": 16.415,
+"br": true
+},
+{
+"w": "alarm",
+"s": 16.615,
+"e": 16.815
+},
+{
+"w": "the",
+"s": 16.895,
+"e": 16.975
+},
+{
+"w": "crew",
+"s": 17.095,
+"e": 17.215,
+"br": true
+},
+{
+"w": "had",
+"s": 17.295,
+"e": 17.455
+},
+{
+"w": "never",
+"s": 17.615,
+"e": 17.855
+},
+{
+"w": "seen.",
+"s": 17.935,
+"e": 18.575,
+"br": true
+},
+{
+"w": "And",
+"s": 19.05,
+"e": 19.21,
+"br": true
+},
+{
+"w": "the",
+"s": 19.25,
+"e": 19.29
+},
+{
+"w": "circuit",
+"s": 19.37,
+"e": 19.69
+},
+{
+"w": "breaker",
+"s": 19.77,
+"e": 20.01,
+"br": true
+},
+{
+"w": "that",
+"s": 20.09,
+"e": 20.25
+},
+{
+"w": "arms",
+"s": 20.41,
+"e": 20.57
+},
+{
+"w": "the",
+"s": 20.61,
+"e": 20.65,
+"br": true
+},
+{
+"w": "engine",
+"s": 20.73,
+"e": 21.13
+},
+{
+"w": "snapped",
+"s": 21.21,
+"e": 21.61
+},
+{
+"w": "off",
+"s": 21.69,
+"e": 21.85,
+"br": true
+},
+{
+"w": "inside",
+"s": 22.05,
+"e": 22.25
+},
+{
+"w": "the",
+"s": 22.29,
+"e": 22.33
+},
+{
+"w": "cabin.",
+"s": 22.41,
+"e": 23.13,
+"br": true
+},
+{
+"w": "The",
+"s": 23.686,
+"e": 23.846,
+"br": true
+},
+{
+"w": "fix,",
+"s": 23.926,
+"e": 24.486
+},
+{
+"w": "by",
+"s": 24.566,
+"e": 24.646,
+"br": true
+},
+{
+"w": "Aldrin's",
+"s": 24.726,
+"e": 25.126
+},
+{
+"w": "account,",
+"s": 25.326,
+"e": 25.686
+},
+{
+"w": "was",
+"s": 25.766,
+"e": 25.846,
+"br": true
+},
+{
+"w": "a",
+"s": 25.926,
+"e": 26.006
+},
+{
+"w": "felt-tip",
+"s": 26.126,
+"e": 26.486
+},
+{
+"w": "pen.",
+"s": 26.566,
+"e": 26.966,
+"br": true
+},
+{
+"w": "Not",
+"s": 27.446,
+"e": 27.526,
+"br": true
+},
+{
+"w": "a",
+"s": 27.606,
+"e": 27.646
+},
+{
+"w": "metaphor.",
+"s": 27.686,
+"e": 28.486
+},
+{
+"w": "The",
+"s": 28.711,
+"e": 28.871,
+"br": true
+},
+{
+"w": "famous",
+"s": 28.911,
+"e": 29.271
+},
+{
+"w": "version",
+"s": 29.431,
+"e": 29.591
+},
+{
+"w": "of",
+"s": 29.631,
+"e": 29.671,
+"br": true
+},
+{
+"w": "all",
+"s": 29.751,
+"e": 29.831
+},
+{
+"w": "this",
+"s": 29.911,
+"e": 30.231
+},
+{
+"w": "is",
+"s": 30.311,
+"e": 30.391,
+"br": true
+},
+{
+"w": "one",
+"s": 30.551,
+"e": 30.711
+},
+{
+"w": "sentence.",
+"s": 30.791,
+"e": 31.631
+},
+{
+"w": "Apollo",
+"s": 31.911,
+"e": 32.231,
+"br": true
+},
+{
+"w": "11",
+"s": 32.311,
+"e": 32.711
+},
+{
+"w": "landed",
+"s": 32.791,
+"e": 33.111
+},
+{
+"w": "on",
+"s": 33.151,
+"e": 33.191,
+"br": true
+},
+{
+"w": "the",
+"s": 33.271,
+"e": 33.311
+},
+{
+"w": "Moon",
+"s": 33.351,
+"e": 33.751
+},
+{
+"w": "and",
+"s": 33.831,
+"e": 33.991,
+"br": true
+},
+{
+"w": "came",
+"s": 34.111,
+"e": 34.231
+},
+{
+"w": "home.",
+"s": 34.311,
+"e": 34.951
+},
+{
+"w": "True.",
+"s": 35.471,
+"e": 36.271,
+"br": true
+},
+{
+"w": "I've",
+"s": 36.311,
+"e": 36.431,
+"br": true
+},
+{
+"w": "read",
+"s": 36.511,
+"e": 36.591
+},
+{
+"w": "the",
+"s": 36.671,
+"e": 36.751
+},
+{
+"w": "footnotes",
+"s": 36.871,
+"e": 37.231,
+"br": true
+},
+{
+"w": "under",
+"s": 37.311,
+"e": 37.391
+},
+{
+"w": "that",
+"s": 37.471,
+"e": 37.551
+},
+{
+"w": "sentence.",
+"s": 37.631,
+"e": 38.431,
+"br": true
+},
+{
+"w": "There",
+"s": 38.511,
+"e": 38.591,
+"br": true
+},
+{
+"w": "are",
+"s": 38.671,
+"e": 38.751
+},
+{
+"w": "seven.",
+"s": 38.951,
+"e": 39.471
+},
+{
+"w": "And",
+"s": 39.702,
+"e": 39.942,
+"br": true
+},
+{
+"w": "came",
+"s": 40.182,
+"e": 40.502
+},
+{
+"w": "home",
+"s": 40.582,
+"e": 40.982
+},
+{
+"w": "wasn't",
+"s": 41.062,
+"e": 41.302,
+"br": true
+},
+{
+"w": "the",
+"s": 41.382,
+"e": 41.462
+},
+{
+"w": "only",
+"s": 41.542,
+"e": 41.782
+},
+{
+"w": "ending",
+"s": 41.862,
+"e": 42.182,
+"br": true
+},
+{
+"w": "somebody",
+"s": 42.262,
+"e": 42.582
+},
+{
+"w": "had",
+"s": 42.662,
+"e": 42.742
+},
+{
+"w": "typed.",
+"s": 42.942,
+"e": 43.462,
+"br": true
+},
+{
+"w": "I'm",
+"s": 44.08,
+"e": 44.24,
+"br": true
+},
+{
+"w": "upset.",
+"s": 44.32,
+"e": 45.2
+},
+{
+"w": "The",
+"s": 45.538,
+"e": 45.698,
+"br": true
+},
+{
+"w": "alarm",
+"s": 45.898,
+"e": 46.098
+},
+{
+"w": "everybody",
+"s": 46.258,
+"e": 46.738
+},
+{
+"w": "remembers",
+"s": 46.818,
+"e": 47.378,
+"br": true
+},
+{
+"w": "is",
+"s": 47.458,
+"e": 47.538
+},
+{
+"w": "the",
+"s": 47.618,
+"e": 47.778
+},
+{
+"w": "safest",
+"s": 47.858,
+"e": 48.338,
+"br": true
+},
+{
+"w": "thing",
+"s": 48.418,
+"e": 48.498
+},
+{
+"w": "in",
+"s": 48.538,
+"e": 48.578
+},
+{
+"w": "this",
+"s": 48.658,
+"e": 48.818,
+"br": true
+},
+{
+"w": "file.",
+"s": 48.898,
+"e": 49.538
+},
+{
+"w": "The",
+"s": 49.989,
+"e": 50.149,
+"br": true
+},
+{
+"w": "two",
+"s": 50.229,
+"e": 50.309
+},
+{
+"w": "things",
+"s": 50.389,
+"e": 50.629
+},
+{
+"w": "nobody",
+"s": 50.789,
+"e": 51.189,
+"br": true
+},
+{
+"w": "saw",
+"s": 51.229,
+"e": 51.429
+},
+{
+"w": "coming",
+"s": 51.629,
+"e": 51.829
+},
+{
+"w": "were",
+"s": 51.989,
+"e": 52.149,
+"br": true
+},
+{
+"w": "a",
+"s": 52.229,
+"e": 52.309
+},
+{
+"w": "frozen",
+"s": 52.349,
+"e": 52.709
+},
+{
+"w": "fuel",
+"s": 52.789,
+"e": 52.949,
+"br": true
+},
+{
+"w": "pipe",
+"s": 53.029,
+"e": 53.349
+},
+{
+"w": "and",
+"s": 53.589,
+"e": 53.749
+},
+{
+"w": "that",
+"s": 53.869,
+"e": 53.989,
+"br": true
+},
+{
+"w": "breaker.",
+"s": 54.069,
+"e": 54.789
+},
+{
+"w": "One",
+"s": 55.059,
+"e": 55.299,
+"br": true
+},
+{
+"w": "engine,",
+"s": 55.379,
+"e": 56.099
+},
+{
+"w": "and",
+"s": 56.179,
+"e": 56.259,
+"br": true
+},
+{
+"w": "the",
+"s": 56.299,
+"e": 56.339
+},
+{
+"w": "backup",
+"s": 56.419,
+"e": 56.899
+},
+{
+"w": "was",
+"s": 56.979,
+"e": 57.139,
+"br": true
+},
+{
+"w": "a",
+"s": 57.179,
+"e": 57.219
+},
+{
+"w": "paragraph.",
+"s": 57.299,
+"e": 58.179
+},
+{
+"w": "Somebody",
+"s": 58.672,
+"e": 59.152,
+"br": true
+},
+{
+"w": "approved",
+"s": 59.432,
+"e": 59.712
+},
+{
+"w": "that.",
+"s": 59.872,
+"e": 60.272
+},
+{
+"w": "Genuinely.",
+"s": 60.512,
+"e": 61.272,
+"br": true
+},
+{
+"w": "I'd",
+"s": 61.472,
+"e": 61.632,
+"br": true
+},
+{
+"w": "like",
+"s": 61.712,
+"e": 61.792
+},
+{
+"w": "a",
+"s": 61.872,
+"e": 61.912
+},
+{
+"w": "name.",
+"s": 61.952,
+"e": 62.592,
+"br": true
+},
+{
+"w": "So",
+"s": 62.832,
+"e": 62.992,
+"br": true
+},
+{
+"w": "keep",
+"s": 63.072,
+"e": 63.232
+},
+{
+"w": "an",
+"s": 63.312,
+"e": 63.392
+},
+{
+"w": "eye",
+"s": 63.472,
+"e": 63.552,
+"br": true
+},
+{
+"w": "on",
+"s": 63.592,
+"e": 63.632
+},
+{
+"w": "the",
+"s": 63.712,
+"e": 63.792
+},
+{
+"w": "paperwork.",
+"s": 63.952,
+"e": 64.832,
+"br": true
+},
+{
+"w": "On",
+"s": 64.912,
+"e": 64.992,
+"br": true
+},
+{
+"w": "this",
+"s": 65.072,
+"e": 65.152
+},
+{
+"w": "flight,",
+"s": 65.232,
+"e": 65.712
+},
+{
+"w": "the",
+"s": 65.792,
+"e": 65.872,
+"br": true
+},
+{
+"w": "forms",
+"s": 66.032,
+"e": 66.192
+},
+{
+"w": "get",
+"s": 66.312,
+"e": 66.432
+},
+{
+"w": "filled",
+"s": 66.552,
+"e": 66.672,
+"br": true
+},
+{
+"w": "in.",
+"s": 66.752,
+"e": 67.152
+},
+{
+"w": "Footnote",
+"s": 70.122,
+"e": 70.522,
+"br": true
+},
+{
+"w": "one.",
+"s": 70.602,
+"e": 71.322
+},
+{
+"w": "The",
+"s": 71.362,
+"e": 71.402,
+"br": true
+},
+{
+"w": "programme",
+"s": 71.482,
+"e": 71.842
+},
+{
+"w": "cost",
+"s": 71.882,
+"e": 72.122
+},
+{
+"w": "about",
+"s": 72.202,
+"e": 72.442,
+"br": true
+},
+{
+"w": "twenty-five",
+"s": 72.522,
+"e": 73.082
+},
+{
+"w": "billion",
+"s": 73.322,
+"e": 73.642
+},
+{
+"w": "dollars",
+"s": 73.722,
+"e": 74.042,
+"br": true
+},
+{
+"w": "at",
+"s": 74.082,
+"e": 74.122
+},
+{
+"w": "the",
+"s": 74.202,
+"e": 74.282
+},
+{
+"w": "time.",
+"s": 74.482,
+"e": 74.922,
+"br": true
+},
+{
+"w": "Budget,",
+"s": 75.525,
+"e": 76.405,
+"br": true
+},
+{
+"w": "enormous.",
+"s": 76.565,
+"e": 77.765,
+"br": true
+},
+{
+"w": "Backup",
+"s": 77.925,
+"e": 78.085,
+"br": true
+},
+{
+"w": "engine,",
+"s": 78.165,
+"e": 79.045
+},
+{
+"w": "none.",
+"s": 79.125,
+"e": 79.765,
+"br": true
+},
+{
+"w": "The",
+"s": 79.997,
+"e": 80.077,
+"br": true
+},
+{
+"w": "design",
+"s": 80.277,
+"e": 80.477
+},
+{
+"w": "case",
+"s": 80.557,
+"e": 80.797
+},
+{
+"w": "for",
+"s": 80.837,
+"e": 80.877,
+"br": true
+},
+{
+"w": "a",
+"s": 80.957,
+"e": 81.037
+},
+{
+"w": "single",
+"s": 81.117,
+"e": 81.357
+},
+{
+"w": "engine",
+"s": 81.437,
+"e": 81.757,
+"br": true
+},
+{
+"w": "is",
+"s": 81.837,
+"e": 81.917
+},
+{
+"w": "a",
+"s": 81.957,
+"e": 81.997
+},
+{
+"w": "good",
+"s": 82.077,
+"e": 82.157,
+"br": true
+},
+{
+"w": "one.",
+"s": 82.237,
+"e": 82.557
+},
+{
+"w": "No",
+"s": 82.797,
+"e": 82.957,
+"br": true
+},
+{
+"w": "pumps.",
+"s": 83.037,
+"e": 83.637
+},
+{
+"w": "No",
+"s": 83.837,
+"e": 83.917,
+"br": true
+},
+{
+"w": "igniter,",
+"s": 83.997,
+"e": 84.557
+},
+{
+"w": "because",
+"s": 84.637,
+"e": 84.877,
+"br": true
+},
+{
+"w": "the",
+"s": 84.957,
+"e": 85.037
+},
+{
+"w": "two",
+"s": 85.117,
+"e": 85.197
+},
+{
+"w": "propellants",
+"s": 85.317,
+"e": 85.757,
+"br": true
+},
+{
+"w": "catch",
+"s": 85.877,
+"e": 85.997
+},
+{
+"w": "fire",
+"s": 86.077,
+"e": 86.397
+},
+{
+"w": "the",
+"s": 86.477,
+"e": 86.557,
+"br": true
+},
+{
+"w": "moment",
+"s": 86.637,
+"e": 86.877
+},
+{
+"w": "they",
+"s": 86.957,
+"e": 87.037
+},
+{
+"w": "touch.",
+"s": 87.117,
+"e": 87.517,
+"br": true
+},
+{
+"w": "Its",
+"s": 87.997,
+"e": 88.157,
+"br": true
+},
+{
+"w": "only",
+"s": 88.277,
+"e": 88.397
+},
+{
+"w": "moving",
+"s": 88.557,
+"e": 88.717
+},
+{
+"w": "parts",
+"s": 88.797,
+"e": 89.117,
+"br": true
+},
+{
+"w": "are",
+"s": 89.197,
+"e": 89.357
+},
+{
+"w": "eight",
+"s": 89.437,
+"e": 89.597
+},
+{
+"w": "valves.",
+"s": 89.677,
+"e": 90.397,
+"br": true
+},
+{
+"w": "The",
+"s": 90.976,
+"e": 91.136,
+"br": true
+},
+{
+"w": "valves",
+"s": 91.216,
+"e": 91.536
+},
+{
+"w": "were",
+"s": 91.656,
+"e": 91.776
+},
+{
+"w": "doubled.",
+"s": 91.816,
+"e": 92.656,
+"br": true
+},
+{
+"w": "The",
+"s": 92.736,
+"e": 92.816,
+"br": true
+},
+{
+"w": "engine",
+"s": 92.896,
+"e": 93.216
+},
+{
+"w": "wasn't.",
+"s": 93.296,
+"e": 94.016
+},
+{
+"w": "Weight",
+"s": 94.247,
+"e": 94.567,
+"br": true
+},
+{
+"w": "decided",
+"s": 94.687,
+"e": 95.047
+},
+{
+"w": "it.",
+"s": 95.167,
+"e": 95.367
+},
+{
+"w": "There",
+"s": 95.767,
+"e": 95.847,
+"br": true
+},
+{
+"w": "was",
+"s": 95.927,
+"e": 96.007
+},
+{
+"w": "no",
+"s": 96.087,
+"e": 96.247
+},
+{
+"w": "room",
+"s": 96.327,
+"e": 96.487,
+"br": true
+},
+{
+"w": "in",
+"s": 96.567,
+"e": 96.607
+},
+{
+"w": "the",
+"s": 96.647,
+"e": 96.687
+},
+{
+"w": "numbers",
+"s": 96.727,
+"e": 97.047,
+"br": true
+},
+{
+"w": "for",
+"s": 97.127,
+"e": 97.207
+},
+{
+"w": "a",
+"s": 97.247,
+"e": 97.287
+},
+{
+"w": "second",
+"s": 97.367,
+"e": 97.607,
+"br": true
+},
+{
+"w": "one.",
+"s": 97.687,
+"e": 98.167
+},
+{
+"w": "Which",
+"s": 98.619,
+"e": 98.859,
+"br": true
+},
+{
+"w": "is",
+"s": 98.939,
+"e": 99.019
+},
+{
+"w": "fine.",
+"s": 99.099,
+"e": 99.739
+},
+{
+"w": "Except",
+"s": 100.343,
+"e": 100.823,
+"br": true
+},
+{
+"w": "nobody",
+"s": 101.143,
+"e": 101.463
+},
+{
+"w": "had",
+"s": 101.583,
+"e": 101.703
+},
+{
+"w": "ever",
+"s": 101.783,
+"e": 101.943,
+"br": true
+},
+{
+"w": "lifted",
+"s": 102.023,
+"e": 102.263
+},
+{
+"w": "a",
+"s": 102.343,
+"e": 102.423
+},
+{
+"w": "crew",
+"s": 102.543,
+"e": 102.663,
+"br": true
+},
+{
+"w": "off",
+"s": 102.743,
+"e": 102.823
+},
+{
+"w": "the",
+"s": 102.863,
+"e": 102.903
+},
+{
+"w": "Moon,",
+"s": 102.983,
+"e": 103.623,
+"br": true
+},
+{
+"w": "and",
+"s": 103.663,
+"e": 103.703,
+"br": true
+},
+{
+"w": "the",
+"s": 103.783,
+"e": 103.863
+},
+{
+"w": "first",
+"s": 103.943,
+"e": 104.183
+},
+{
+"w": "try",
+"s": 104.383,
+"e": 104.583,
+"br": true
+},
+{
+"w": "was",
+"s": 104.663,
+"e": 104.823
+},
+{
+"w": "the",
+"s": 104.903,
+"e": 104.983
+},
+{
+"w": "one",
+"s": 105.063,
+"e": 105.143,
+"br": true
+},
+{
+"w": "that",
+"s": 105.223,
+"e": 105.303
+},
+{
+"w": "counted.",
+"s": 105.383,
+"e": 106.103
+},
+{
+"w": "So",
+"s": 106.373,
+"e": 106.613,
+"br": true
+},
+{
+"w": "who",
+"s": 106.853,
+"e": 107.013
+},
+{
+"w": "signed",
+"s": 107.093,
+"e": 107.333
+},
+{
+"w": "off",
+"s": 107.413,
+"e": 107.493,
+"br": true
+},
+{
+"w": "on",
+"s": 107.573,
+"e": 107.733
+},
+{
+"w": "one",
+"s": 107.893,
+"e": 108.053
+},
+{
+"w": "engine?",
+"s": 108.133,
+"e": 108.853,
+"br": true
+},
+{
+"w": "I",
+"s": 109.343,
+"e": 109.423,
+"br": true
+},
+{
+"w": "went",
+"s": 109.543,
+"e": 109.663
+},
+{
+"w": "looking.",
+"s": 109.903,
+"e": 110.343
+},
+{
+"w": "The",
+"s": 110.543,
+"e": 110.583,
+"br": true
+},
+{
+"w": "record",
+"s": 110.623,
+"e": 110.943
+},
+{
+"w": "gave",
+"s": 110.983,
+"e": 111.183
+},
+{
+"w": "me",
+"s": 111.223,
+"e": 111.263,
+"br": true
+},
+{
+"w": "a",
+"s": 111.343,
+"e": 111.423
+},
+{
+"w": "builder,",
+"s": 111.623,
+"e": 112.063
+},
+{
+"w": "Grumman,",
+"s": 112.143,
+"e": 112.863,
+"br": true
+},
+{
+"w": "a",
+"s": 112.903,
+"e": 112.943,
+"br": true
+},
+{
+"w": "customer,",
+"s": 113.023,
+"e": 113.743
+},
+{
+"w": "NASA,",
+"s": 113.823,
+"e": 114.543,
+"br": true
+},
+{
+"w": "and",
+"s": 114.663,
+"e": 114.783,
+"br": true
+},
+{
+"w": "a",
+"s": 114.823,
+"e": 114.863
+},
+{
+"w": "weight",
+"s": 114.983,
+"e": 115.103
+},
+{
+"w": "limit.",
+"s": 115.263,
+"e": 115.503,
+"br": true
+},
+{
+"w": "No",
+"s": 115.903,
+"e": 116.063,
+"br": true
+},
+{
+"w": "signature.",
+"s": 116.143,
+"e": 117.023
+},
+{
+"w": "The",
+"s": 117.063,
+"e": 117.103,
+"br": true
+},
+{
+"w": "line",
+"s": 117.183,
+"e": 117.423
+},
+{
+"w": "stays",
+"s": 117.503,
+"e": 117.743
+},
+{
+"w": "blank.",
+"s": 117.823,
+"e": 118.543,
+"br": true
+},
+{
+"w": "My",
+"s": 118.731,
+"e": 118.971,
+"br": true
+},
+{
+"w": "verdict.",
+"s": 119.051,
+"e": 119.771
+},
+{
+"w": "The",
+"s": 120.011,
+"e": 120.091,
+"br": true
+},
+{
+"w": "engineers",
+"s": 120.251,
+"e": 120.571
+},
+{
+"w": "were",
+"s": 120.651,
+"e": 120.731
+},
+{
+"w": "right.",
+"s": 120.811,
+"e": 121.411,
+"br": true
+},
+{
+"w": "There",
+"s": 121.611,
+"e": 121.691,
+"br": true
+},
+{
+"w": "was",
+"s": 121.771,
+"e": 121.851
+},
+{
+"w": "no",
+"s": 121.931,
+"e": 122.091
+},
+{
+"w": "room",
+"s": 122.171,
+"e": 122.411,
+"br": true
+},
+{
+"w": "for",
+"s": 122.451,
+"e": 122.491
+},
+{
+"w": "them",
+"s": 122.571,
+"e": 122.731
+},
+{
+"w": "to",
+"s": 122.771,
+"e": 122.811,
+"br": true
+},
+{
+"w": "be",
+"s": 122.851,
+"e": 122.891
+},
+{
+"w": "wrong.",
+"s": 122.971,
+"e": 123.611
+},
+{
+"w": "Two",
+"s": 124.317,
+"e": 124.477,
+"br": true
+},
+{
+"w": "days",
+"s": 124.557,
+"e": 124.717
+},
+{
+"w": "before",
+"s": 124.797,
+"e": 125.037
+},
+{
+"w": "the",
+"s": 125.077,
+"e": 125.117,
+"br": true
+},
+{
+"w": "landing,",
+"s": 125.197,
+"e": 125.917
+},
+{
+"w": "somebody",
+"s": 125.997,
+"e": 126.397,
+"br": true
+},
+{
+"w": "at",
+"s": 126.437,
+"e": 126.477
+},
+{
+"w": "the",
+"s": 126.557,
+"e": 126.597
+},
+{
+"w": "White",
+"s": 126.637,
+"e": 126.877,
+"br": true
+},
+{
+"w": "House",
+"s": 126.957,
+"e": 127.197
+},
+{
+"w": "planned",
+"s": 127.277,
+"e": 127.597
+},
+{
+"w": "for",
+"s": 127.677,
+"e": 127.757,
+"br": true
+},
+{
+"w": "the",
+"s": 127.797,
+"e": 127.837
+},
+{
+"w": "other",
+"s": 127.997,
+"e": 128.237
+},
+{
+"w": "ending.",
+"s": 128.317,
+"e": 128.957,
+"br": true
+},
+{
+"w": "A",
+"s": 129.674,
+"e": 129.754,
+"br": true
+},
+{
+"w": "speechwriter",
+"s": 129.954,
+"e": 130.394
+},
+{
+"w": "named",
+"s": 130.474,
+"e": 130.714
+},
+{
+"w": "Bill",
+"s": 130.794,
+"e": 131.034,
+"br": true
+},
+{
+"w": "Safire",
+"s": 131.114,
+"e": 131.754
+},
+{
+"w": "typed",
+"s": 131.834,
+"e": 132.074
+},
+{
+"w": "a",
+"s": 132.114,
+"e": 132.154,
+"br": true
+},
+{
+"w": "memo",
+"s": 132.234,
+"e": 132.474
+},
+{
+"w": "for",
+"s": 132.554,
+"e": 132.634
+},
+{
+"w": "the",
+"s": 132.674,
+"e": 132.714,
+"br": true
+},
+{
+"w": "President's",
+"s": 132.794,
+"e": 133.194
+},
+{
+"w": "chief",
+"s": 133.274,
+"e": 133.434
+},
+{
+"w": "of",
+"s": 133.514,
+"e": 133.674,
+"br": true
+},
+{
+"w": "staff.",
+"s": 133.914,
+"e": 134.434
+},
+{
+"w": "In",
+"s": 134.714,
+"e": 134.794,
+"br": true
+},
+{
+"w": "Event",
+"s": 134.874,
+"e": 135.194
+},
+{
+"w": "of",
+"s": 135.354,
+"e": 135.434
+},
+{
+"w": "Moon",
+"s": 135.514,
+"e": 135.754,
+"br": true
+},
+{
+"w": "Disaster.",
+"s": 135.834,
+"e": 136.794
+},
+{
+"w": "The",
+"s": 137.433,
+"e": 137.593,
+"br": true
+},
+{
+"w": "statement",
+"s": 137.793,
+"e": 137.993
+},
+{
+"w": "begins,",
+"s": 138.073,
+"e": 138.633
+},
+{
+"w": "Fate",
+"s": 139.193,
+"e": 139.513,
+"br": true
+},
+{
+"w": "has",
+"s": 139.593,
+"e": 139.673
+},
+{
+"w": "ordained",
+"s": 139.793,
+"e": 140.233
+},
+{
+"w": "that",
+"s": 140.313,
+"e": 140.393,
+"br": true
+},
+{
+"w": "the",
+"s": 140.473,
+"e": 140.553
+},
+{
+"w": "men",
+"s": 140.633,
+"e": 140.793
+},
+{
+"w": "who",
+"s": 140.873,
+"e": 141.033,
+"br": true
+},
+{
+"w": "went",
+"s": 141.113,
+"e": 141.193
+},
+{
+"w": "to",
+"s": 141.273,
+"e": 141.353
+},
+{
+"w": "the",
+"s": 141.393,
+"e": 141.433,
+"br": true
+},
+{
+"w": "moon",
+"s": 141.513,
+"e": 141.753
+},
+{
+"w": "to",
+"s": 141.833,
+"e": 141.913
+},
+{
+"w": "explore",
+"s": 141.993,
+"e": 142.393,
+"br": true
+},
+{
+"w": "in",
+"s": 142.433,
+"e": 142.473
+},
+{
+"w": "peace",
+"s": 142.633,
+"e": 142.953
+},
+{
+"w": "will",
+"s": 143.193,
+"e": 143.353,
+"br": true
+},
+{
+"w": "stay",
+"s": 143.433,
+"e": 143.673
+},
+{
+"w": "on",
+"s": 143.713,
+"e": 143.753
+},
+{
+"w": "the",
+"s": 143.833,
+"e": 143.873,
+"br": true
+},
+{
+"w": "moon",
+"s": 143.913,
+"e": 144.153
+},
+{
+"w": "to",
+"s": 144.313,
+"e": 144.473
+},
+{
+"w": "rest",
+"s": 144.553,
+"e": 144.793,
+"br": true
+},
+{
+"w": "in",
+"s": 144.873,
+"e": 144.953
+},
+{
+"w": "peace.",
+"s": 145.033,
+"e": 145.753
+},
+{
+"w": "It",
+"s": 146.417,
+"e": 146.577,
+"br": true
+},
+{
+"w": "names",
+"s": 146.737,
+"e": 146.897
+},
+{
+"w": "Neil",
+"s": 146.977,
+"e": 147.217
+},
+{
+"w": "Armstrong",
+"s": 147.297,
+"e": 147.937,
+"br": true
+},
+{
+"w": "and",
+"s": 148.057,
+"e": 148.177
+},
+{
+"w": "Edwin",
+"s": 148.257,
+"e": 148.577
+},
+{
+"w": "Aldrin.",
+"s": 148.657,
+"e": 149.377,
+"br": true
+},
+{
+"w": "Michael",
+"s": 149.897,
+"e": 150.217,
+"br": true
+},
+{
+"w": "Collins",
+"s": 150.297,
+"e": 150.697
+},
+{
+"w": "isn't",
+"s": 150.777,
+"e": 150.937
+},
+{
+"w": "in",
+"s": 151.017,
+"e": 151.097,
+"br": true
+},
+{
+"w": "it.",
+"s": 151.217,
+"e": 151.417
+},
+{
+"w": "He'd",
+"s": 151.737,
+"e": 151.897,
+"br": true
+},
+{
+"w": "be",
+"s": 151.977,
+"e": 152.057
+},
+{
+"w": "flying",
+"s": 152.137,
+"e": 152.297
+},
+{
+"w": "home",
+"s": 152.377,
+"e": 152.537,
+"br": true
+},
+{
+"w": "alone.",
+"s": 152.777,
+"e": 153.257
+},
+{
+"w": "Then",
+"s": 154.017,
+"e": 154.257,
+"br": true
+},
+{
+"w": "the",
+"s": 154.297,
+"e": 154.337
+},
+{
+"w": "instructions.",
+"s": 154.737,
+"e": 155.377
+},
+{
+"w": "Before",
+"s": 155.617,
+"e": 155.937,
+"br": true
+},
+{
+"w": "the",
+"s": 155.977,
+"e": 156.017
+},
+{
+"w": "statement,",
+"s": 156.097,
+"e": 156.737
+},
+{
+"w": "the",
+"s": 156.817,
+"e": 156.857,
+"br": true
+},
+{
+"w": "President",
+"s": 156.897,
+"e": 157.297
+},
+{
+"w": "should",
+"s": 157.417,
+"e": 157.537
+},
+{
+"w": "telephone,",
+"s": 157.857,
+"e": 158.337,
+"br": true
+},
+{
+"w": "in",
+"s": 158.377,
+"e": 158.417,
+"br": true
+},
+{
+"w": "the",
+"s": 158.497,
+"e": 158.537
+},
+{
+"w": "memo's",
+"s": 158.577,
+"e": 158.977
+},
+{
+"w": "own",
+"s": 159.057,
+"e": 159.137,
+"br": true
+},
+{
+"w": "phrase,",
+"s": 159.217,
+"e": 159.937
+},
+{
+"w": "each",
+"s": 160.017,
+"e": 160.257,
+"br": true
+},
+{
+"w": "of",
+"s": 160.337,
+"e": 160.497
+},
+{
+"w": "the",
+"s": 160.737,
+"e": 160.817
+},
+{
+"w": "widows-to-be.",
+"s": 160.897,
+"e": 162.097,
+"br": true
+},
+{
+"w": "After",
+"s": 162.809,
+"e": 163.129,
+"br": true
+},
+{
+"w": "it,",
+"s": 163.209,
+"e": 163.609
+},
+{
+"w": "a",
+"s": 163.689,
+"e": 163.769,
+"br": true
+},
+{
+"w": "clergyman",
+"s": 163.809,
+"e": 164.329
+},
+{
+"w": "follows",
+"s": 164.409,
+"e": 164.649
+},
+{
+"w": "the",
+"s": 164.689,
+"e": 164.729,
+"br": true
+},
+{
+"w": "procedure",
+"s": 164.809,
+"e": 165.289
+},
+{
+"w": "for",
+"s": 165.369,
+"e": 165.449
+},
+{
+"w": "a",
+"s": 165.529,
+"e": 165.569,
+"br": true
+},
+{
+"w": "burial",
+"s": 165.609,
+"e": 166.009
+},
+{
+"w": "at",
+"s": 166.089,
+"e": 166.169
+},
+{
+"w": "sea.",
+"s": 166.249,
+"e": 166.809,
+"br": true
+},
+{
+"w": "Two",
+"s": 171.579,
+"e": 171.739,
+"br": true
+},
+{
+"w": "days",
+"s": 171.819,
+"e": 172.059
+},
+{
+"w": "later.",
+"s": 172.139,
+"e": 172.539
+},
+{
+"w": "Sunday",
+"s": 173.099,
+"e": 173.419,
+"br": true
+},
+{
+"w": "afternoon",
+"s": 173.499,
+"e": 173.979
+},
+{
+"w": "in",
+"s": 174.019,
+"e": 174.059
+},
+{
+"w": "Houston,",
+"s": 174.219,
+"e": 174.939,
+"br": true
+},
+{
+"w": "and",
+"s": 175.019,
+"e": 175.099,
+"br": true
+},
+{
+"w": "Eagle",
+"s": 175.179,
+"e": 175.499
+},
+{
+"w": "is",
+"s": 175.619,
+"e": 175.739
+},
+{
+"w": "five",
+"s": 175.819,
+"e": 176.059,
+"br": true
+},
+{
+"w": "minutes",
+"s": 176.139,
+"e": 176.379
+},
+{
+"w": "into",
+"s": 176.459,
+"e": 176.619
+},
+{
+"w": "its",
+"s": 176.739,
+"e": 176.859,
+"br": true
+},
+{
+"w": "final",
+"s": 176.939,
+"e": 177.179
+},
+{
+"w": "descent.",
+"s": 177.259,
+"e": 178.059
+},
+{
+"w": "Nobody",
+"s": 184.902,
+"e": 185.382,
+"br": true
+},
+{
+"w": "in",
+"s": 185.422,
+"e": 185.462
+},
+{
+"w": "that",
+"s": 185.542,
+"e": 185.622
+},
+{
+"w": "cabin",
+"s": 185.702,
+"e": 186.022,
+"br": true
+},
+{
+"w": "knows",
+"s": 186.102,
+"e": 186.315
+},
+{
+"w": "what",
+"s": 186.369,
+"e": 186.422
+},
+{
+"w": "that",
+"s": 186.502,
+"e": 186.582,
+"br": true
+},
+{
+"w": "means.",
+"s": 186.662,
+"e": 187.302
+},
+{
+"w": "It",
+"s": 187.462,
+"e": 187.622,
+"br": true
+},
+{
+"w": "never",
+"s": 187.702,
+"e": 187.862
+},
+{
+"w": "came",
+"s": 187.942,
+"e": 188.102
+},
+{
+"w": "up",
+"s": 188.182,
+"e": 188.262,
+"br": true
+},
+{
+"w": "in",
+"s": 188.342,
+"e": 188.382
+},
+{
+"w": "their",
+"s": 188.422,
+"e": 188.502
+},
+{
+"w": "simulations.",
+"s": 188.582,
+"e": 189.622,
+"br": true
+},
+{
+"w": "That's",
+"s": 193.947,
+"e": 194.227,
+"br": true
+},
+{
+"w": "the",
+"s": 194.267,
+"e": 194.347
+},
+{
+"w": "commander",
+"s": 194.547,
+"e": 194.827
+},
+{
+"w": "of",
+"s": 194.867,
+"e": 194.907,
+"br": true
+},
+{
+"w": "the",
+"s": 194.987,
+"e": 195.067
+},
+{
+"w": "first",
+"s": 195.147,
+"e": 195.387
+},
+{
+"w": "Moon",
+"s": 195.547,
+"e": 195.707,
+"br": true
+},
+{
+"w": "landing,",
+"s": 195.787,
+"e": 196.427
+},
+{
+"w": "asking",
+"s": 196.507,
+"e": 196.827,
+"br": true
+},
+{
+"w": "what",
+"s": 196.907,
+"e": 196.987
+},
+{
+"w": "the",
+"s": 197.027,
+"e": 197.067
+},
+{
+"w": "error",
+"s": 197.147,
+"e": 197.307,
+"br": true
+},
+{
+"w": "message",
+"s": 197.387,
+"e": 197.707
+},
+{
+"w": "means.",
+"s": 197.787,
+"e": 198.507
+},
+{
+"w": "The",
+"s": 198.702,
+"e": 198.862,
+"br": true
+},
+{
+"w": "question",
+"s": 199.062,
+"e": 199.262
+},
+{
+"w": "lands",
+"s": 199.422,
+"e": 199.582
+},
+{
+"w": "on",
+"s": 199.622,
+"e": 199.662,
+"br": true
+},
+{
+"w": "the",
+"s": 199.742,
+"e": 199.822
+},
+{
+"w": "guidance",
+"s": 199.942,
+"e": 200.222
+},
+{
+"w": "officer,",
+"s": 200.302,
+"e": 200.862,
+"br": true
+},
+{
+"w": "Steve",
+"s": 200.942,
+"e": 201.262,
+"br": true
+},
+{
+"w": "Bales.",
+"s": 201.342,
+"e": 202.142
+},
+{
+"w": "He's",
+"s": 202.182,
+"e": 202.382,
+"br": true
+},
+{
+"w": "twenty-six.",
+"s": 202.542,
+"e": 203.422
+},
+{
+"w": "In",
+"s": 203.827,
+"e": 203.987,
+"br": true
+},
+{
+"w": "a",
+"s": 204.027,
+"e": 204.067
+},
+{
+"w": "back",
+"s": 204.147,
+"e": 204.307
+},
+{
+"w": "room",
+"s": 204.387,
+"e": 204.627,
+"br": true
+},
+{
+"w": "sits",
+"s": 204.707,
+"e": 204.947
+},
+{
+"w": "the",
+"s": 204.987,
+"e": 205.027
+},
+{
+"w": "engineer",
+"s": 205.107,
+"e": 205.587,
+"br": true
+},
+{
+"w": "who",
+"s": 205.667,
+"e": 205.747
+},
+{
+"w": "knows",
+"s": 205.827,
+"e": 205.987
+},
+{
+"w": "the",
+"s": 206.027,
+"e": 206.067,
+"br": true
+},
+{
+"w": "alarm",
+"s": 206.267,
+"e": 206.467
+},
+{
+"w": "codes,",
+"s": 206.547,
+"e": 207.267
+},
+{
+"w": "Jack",
+"s": 207.347,
+"e": 207.587,
+"br": true
+},
+{
+"w": "Garman.",
+"s": 207.667,
+"e": 208.147
+},
+{
+"w": "Even",
+"s": 208.547,
+"e": 208.787,
+"br": true
+},
+{
+"w": "younger.",
+"s": 208.947,
+"e": 209.667
+},
+{
+"w": "About",
+"s": 209.928,
+"e": 210.248,
+"br": true
+},
+{
+"w": "four",
+"s": 210.408,
+"e": 210.568
+},
+{
+"w": "hundred",
+"s": 210.648,
+"e": 210.888
+},
+{
+"w": "thousand",
+"s": 211.128,
+"e": 211.528,
+"br": true
+},
+{
+"w": "people",
+"s": 211.608,
+"e": 212.008
+},
+{
+"w": "worked",
+"s": 212.088,
+"e": 212.328
+},
+{
+"w": "on",
+"s": 212.368,
+"e": 212.408,
+"br": true
+},
+{
+"w": "Apollo.",
+"s": 212.488,
+"e": 213.208
+},
+{
+"w": "Right",
+"s": 213.807,
+"e": 214.047,
+"br": true
+},
+{
+"w": "now",
+"s": 214.127,
+"e": 214.367
+},
+{
+"w": "it's",
+"s": 214.607,
+"e": 214.767
+},
+{
+"w": "down",
+"s": 214.887,
+"e": 215.007,
+"br": true
+},
+{
+"w": "to",
+"s": 215.087,
+"e": 215.167
+},
+{
+"w": "two",
+"s": 215.247,
+"e": 215.327
+},
+{
+"w": "of",
+"s": 215.407,
+"e": 215.487,
+"br": true
+},
+{
+"w": "them.",
+"s": 215.567,
+"e": 216.047
+},
+{
+"w": "The",
+"s": 216.266,
+"e": 216.426,
+"br": true
+},
+{
+"w": "answer",
+"s": 216.506,
+"e": 216.746
+},
+{
+"w": "takes",
+"s": 216.826,
+"e": 217.226
+},
+{
+"w": "eleven",
+"s": 217.306,
+"e": 217.706,
+"br": true
+},
+{
+"w": "seconds.",
+"s": 217.866,
+"e": 218.746
+},
+{
+"w": "Read",
+"s": 223.025,
+"e": 223.265,
+"br": true
+},
+{
+"w": "it",
+"s": 223.305,
+"e": 223.345
+},
+{
+"w": "again.",
+"s": 223.425,
+"e": 223.945
+},
+{
+"w": "Go.",
+"s": 224.145,
+"e": 224.705,
+"br": true
+},
+{
+"w": "Notice",
+"s": 225.274,
+"e": 225.674,
+"br": true
+},
+{
+"w": "what",
+"s": 225.754,
+"e": 225.834
+},
+{
+"w": "Houston",
+"s": 225.914,
+"e": 226.394
+},
+{
+"w": "didn't",
+"s": 226.474,
+"e": 226.714,
+"br": true
+},
+{
+"w": "send",
+"s": 226.794,
+"e": 227.034
+},
+{
+"w": "up.",
+"s": 227.154,
+"e": 227.354
+},
+{
+"w": "An",
+"s": 227.754,
+"e": 227.834,
+"br": true
+},
+{
+"w": "explanation.",
+"s": 227.914,
+"e": 228.874
+},
+{
+"w": "The",
+"s": 229.083,
+"e": 229.243,
+"br": true
+},
+{
+"w": "computer",
+"s": 229.443,
+"e": 229.643
+},
+{
+"w": "had",
+"s": 229.763,
+"e": 229.883
+},
+{
+"w": "too",
+"s": 230.003,
+"e": 230.123,
+"br": true
+},
+{
+"w": "much",
+"s": 230.203,
+"e": 230.363
+},
+{
+"w": "to",
+"s": 230.443,
+"e": 230.523
+},
+{
+"w": "do.",
+"s": 230.683,
+"e": 231.043,
+"br": true
+},
+{
+"w": "A",
+"s": 231.243,
+"e": 231.323,
+"br": true
+},
+{
+"w": "radar",
+"s": 231.443,
+"e": 231.643
+},
+{
+"w": "the",
+"s": 231.723,
+"e": 231.803
+},
+{
+"w": "landing",
+"s": 232.003,
+"e": 232.203,
+"br": true
+},
+{
+"w": "didn't",
+"s": 232.283,
+"e": 232.523
+},
+{
+"w": "need",
+"s": 232.683,
+"e": 232.843
+},
+{
+"w": "was",
+"s": 232.963,
+"e": 233.083,
+"br": true
+},
+{
+"w": "flooding",
+"s": 233.163,
+"e": 233.483
+},
+{
+"w": "it",
+"s": 233.563,
+"e": 233.643
+},
+{
+"w": "with",
+"s": 233.723,
+"e": 233.803,
+"br": true
+},
+{
+"w": "numbers.",
+"s": 233.883,
+"e": 234.683
+},
+{
+"w": "It",
+"s": 235.253,
+"e": 235.413,
+"br": true
+},
+{
+"w": "was",
+"s": 235.493,
+"e": 235.573
+},
+{
+"w": "the",
+"s": 235.613,
+"e": 235.653
+},
+{
+"w": "radar",
+"s": 235.733,
+"e": 236.133,
+"br": true
+},
+{
+"w": "for",
+"s": 236.213,
+"e": 236.293
+},
+{
+"w": "finding",
+"s": 236.373,
+"e": 236.693
+},
+{
+"w": "the",
+"s": 236.733,
+"e": 236.773,
+"br": true
+},
+{
+"w": "ride",
+"s": 236.893,
+"e": 237.013
+},
+{
+"w": "home.",
+"s": 237.093,
+"e": 237.693
+},
+{
+"w": "It",
+"s": 237.893,
+"e": 238.053,
+"br": true
+},
+{
+"w": "picked",
+"s": 238.173,
+"e": 238.293
+},
+{
+"w": "the",
+"s": 238.333,
+"e": 238.373
+},
+{
+"w": "landing",
+"s": 238.453,
+"e": 238.853,
+"br": true
+},
+{
+"w": "to",
+"s": 238.893,
+"e": 238.933
+},
+{
+"w": "speak",
+"s": 239.013,
+"e": 239.253
+},
+{
+"w": "up.",
+"s": 239.333,
+"e": 239.813,
+"br": true
+},
+{
+"w": "It",
+"s": 240.333,
+"e": 240.493,
+"br": true
+},
+{
+"w": "didn't",
+"s": 240.573,
+"e": 240.733
+},
+{
+"w": "crash.",
+"s": 240.813,
+"e": 241.533
+},
+{
+"w": "It",
+"s": 241.693,
+"e": 241.853,
+"br": true
+},
+{
+"w": "dropped",
+"s": 241.933,
+"e": 242.093
+},
+{
+"w": "the",
+"s": 242.173,
+"e": 242.253
+},
+{
+"w": "dull",
+"s": 242.293,
+"e": 242.493,
+"br": true
+},
+{
+"w": "jobs",
+"s": 242.653,
+"e": 242.813
+},
+{
+"w": "and",
+"s": 242.893,
+"e": 242.973
+},
+{
+"w": "restarted,",
+"s": 243.053,
+"e": 243.933,
+"br": true
+},
+{
+"w": "then",
+"s": 244.053,
+"e": 244.173,
+"br": true
+},
+{
+"w": "carried",
+"s": 244.253,
+"e": 244.493
+},
+{
+"w": "on",
+"s": 244.573,
+"e": 244.653
+},
+{
+"w": "flying",
+"s": 244.733,
+"e": 244.973,
+"br": true
+},
+{
+"w": "the",
+"s": 245.053,
+"e": 245.093
+},
+{
+"w": "landing.",
+"s": 245.133,
+"e": 245.853
+},
+{
+"w": "It",
+"s": 246.053,
+"e": 246.213,
+"br": true
+},
+{
+"w": "did",
+"s": 246.333,
+"e": 246.453
+},
+{
+"w": "all",
+"s": 246.533,
+"e": 246.693
+},
+{
+"w": "of",
+"s": 246.773,
+"e": 246.853,
+"br": true
+},
+{
+"w": "that",
+"s": 246.933,
+"e": 247.173
+},
+{
+"w": "on",
+"s": 247.253,
+"e": 247.333
+},
+{
+"w": "about",
+"s": 247.413,
+"e": 247.653,
+"br": true
+},
+{
+"w": "four",
+"s": 247.813,
+"e": 247.973
+},
+{
+"w": "kilobytes",
+"s": 248.133,
+"e": 248.693
+},
+{
+"w": "of",
+"s": 248.733,
+"e": 248.773,
+"br": true
+},
+{
+"w": "working",
+"s": 248.853,
+"e": 249.093
+},
+{
+"w": "memory.",
+"s": 249.173,
+"e": 249.893
+},
+{
+"w": "Four",
+"s": 250.504,
+"e": 250.744,
+"br": true
+},
+{
+"w": "kilobytes,",
+"s": 250.824,
+"e": 251.784
+},
+{
+"w": "and",
+"s": 251.864,
+"e": 252.104,
+"br": true
+},
+{
+"w": "it",
+"s": 252.264,
+"e": 252.344
+},
+{
+"w": "was",
+"s": 252.424,
+"e": 252.504
+},
+{
+"w": "better",
+"s": 252.584,
+"e": 252.744,
+"br": true
+},
+{
+"w": "briefed",
+"s": 252.824,
+"e": 253.144
+},
+{
+"w": "than",
+"s": 253.224,
+"e": 253.304
+},
+{
+"w": "the",
+"s": 253.344,
+"e": 253.384,
+"br": true
+},
+{
+"w": "crew.",
+"s": 253.464,
+"e": 254.184
+},
+{
+"w": "Houston",
+"s": 254.44,
+"e": 254.92,
+"br": true
+},
+{
+"w": "says",
+"s": 255.0,
+"e": 255.16
+},
+{
+"w": "go.",
+"s": 255.32,
+"e": 255.64
+},
+{
+"w": "That",
+"s": 256.04,
+"e": 256.2,
+"br": true
+},
+{
+"w": "buys",
+"s": 256.28,
+"e": 256.52
+},
+{
+"w": "twenty-one",
+"s": 256.6,
+"e": 257.0
+},
+{
+"w": "seconds.",
+"s": 257.16,
+"e": 257.96,
+"br": true
+},
+{
+"w": "Twelve",
+"s": 260.794,
+"e": 261.114,
+"br": true
+},
+{
+"w": "oh",
+"s": 261.274,
+"e": 261.434
+},
+{
+"w": "two.",
+"s": 261.514,
+"e": 261.914
+},
+{
+"w": "Again.",
+"s": 262.394,
+"e": 263.114,
+"br": true
+},
+{
+"w": "Houston",
+"s": 263.31,
+"e": 263.63,
+"br": true
+},
+{
+"w": "copies,",
+"s": 263.71,
+"e": 264.43
+},
+{
+"w": "and",
+"s": 264.51,
+"e": 264.59,
+"br": true
+},
+{
+"w": "they",
+"s": 264.67,
+"e": 264.75
+},
+{
+"w": "keep",
+"s": 264.83,
+"e": 264.91
+},
+{
+"w": "going.",
+"s": 264.99,
+"e": 265.39,
+"br": true
+},
+{
+"w": "Three",
+"s": 265.87,
+"e": 266.03,
+"br": true
+},
+{
+"w": "minutes",
+"s": 266.11,
+"e": 266.35
+},
+{
+"w": "pass.",
+"s": 266.43,
+"e": 267.15
+},
+{
+"w": "Twelve",
+"s": 280.981,
+"e": 281.381,
+"br": true
+},
+{
+"w": "oh",
+"s": 281.541,
+"e": 281.701
+},
+{
+"w": "one.",
+"s": 281.781,
+"e": 282.341
+},
+{
+"w": "Five",
+"s": 282.611,
+"e": 282.931,
+"br": true
+},
+{
+"w": "alarms",
+"s": 283.091,
+"e": 283.411
+},
+{
+"w": "before",
+"s": 283.571,
+"e": 283.731
+},
+{
+"w": "they",
+"s": 283.811,
+"e": 283.891,
+"br": true
+},
+{
+"w": "reach",
+"s": 284.011,
+"e": 284.131
+},
+{
+"w": "the",
+"s": 284.171,
+"e": 284.211
+},
+{
+"w": "ground.",
+"s": 284.291,
+"e": 284.891,
+"br": true
+},
+{
+"w": "Houston",
+"s": 285.091,
+"e": 285.491,
+"br": true
+},
+{
+"w": "calls",
+"s": 285.571,
+"e": 285.891
+},
+{
+"w": "go",
+"s": 285.971,
+"e": 286.051
+},
+{
+"w": "on",
+"s": 286.171,
+"e": 286.291,
+"br": true
+},
+{
+"w": "every",
+"s": 286.371,
+"e": 286.691
+},
+{
+"w": "one.",
+"s": 286.771,
+"e": 287.251
+},
+{
+"w": "The",
+"s": 287.712,
+"e": 287.872,
+"br": true
+},
+{
+"w": "computer",
+"s": 288.112,
+"e": 288.352
+},
+{
+"w": "was",
+"s": 288.472,
+"e": 288.592
+},
+{
+"w": "doing",
+"s": 288.712,
+"e": 288.832,
+"br": true
+},
+{
+"w": "its",
+"s": 288.912,
+"e": 288.992
+},
+{
+"w": "job.",
+"s": 289.072,
+"e": 289.872
+},
+{
+"w": "So",
+"s": 289.952,
+"e": 290.112,
+"br": true
+},
+{
+"w": "was",
+"s": 290.192,
+"e": 290.272
+},
+{
+"w": "a",
+"s": 290.312,
+"e": 290.352
+},
+{
+"w": "twenty-six-year-old.",
+"s": 290.432,
+"e": 291.632,
+"br": true
+},
+{
+"w": "The",
+"s": 291.832,
+"e": 291.912,
+"br": true
+},
+{
+"w": "alarms",
+"s": 291.992,
+"e": 292.472
+},
+{
+"w": "did",
+"s": 292.592,
+"e": 292.712
+},
+{
+"w": "do",
+"s": 292.832,
+"e": 292.952,
+"br": true
+},
+{
+"w": "one",
+"s": 293.032,
+"e": 293.192
+},
+{
+"w": "thing.",
+"s": 293.272,
+"e": 293.832
+},
+{
+"w": "For",
+"s": 294.072,
+"e": 294.152,
+"br": true
+},
+{
+"w": "those",
+"s": 294.232,
+"e": 294.392
+},
+{
+"w": "minutes,",
+"s": 294.472,
+"e": 295.032
+},
+{
+"w": "by",
+"s": 295.112,
+"e": 295.192,
+"br": true
+},
+{
+"w": "Armstrong's",
+"s": 295.312,
+"e": 295.832
+},
+{
+"w": "own",
+"s": 295.912,
+"e": 295.992
+},
+{
+"w": "account,",
+"s": 296.232,
+"e": 296.792,
+"br": true
+},
+{
+"w": "most",
+"s": 296.872,
+"e": 297.112,
+"br": true
+},
+{
+"w": "of",
+"s": 297.152,
+"e": 297.192
+},
+{
+"w": "the",
+"s": 297.232,
+"e": 297.272
+},
+{
+"w": "attention",
+"s": 297.512,
+"e": 297.752,
+"br": true
+},
+{
+"w": "was",
+"s": 297.832,
+"e": 298.072
+},
+{
+"w": "inside",
+"s": 298.312,
+"e": 298.552
+},
+{
+"w": "the",
+"s": 298.592,
+"e": 298.632,
+"br": true
+},
+{
+"w": "cockpit.",
+"s": 298.712,
+"e": 299.512
+},
+{
+"w": "Which",
+"s": 299.979,
+"e": 300.219,
+"br": true
+},
+{
+"w": "left",
+"s": 300.339,
+"e": 300.459
+},
+{
+"w": "very",
+"s": 300.699,
+"e": 300.939
+},
+{
+"w": "little",
+"s": 301.019,
+"e": 301.259,
+"br": true
+},
+{
+"w": "for",
+"s": 301.339,
+"e": 301.499
+},
+{
+"w": "the",
+"s": 301.539,
+"e": 301.579
+},
+{
+"w": "window.",
+"s": 301.819,
+"e": 302.379,
+"br": true
+},
+{
+"w": "Footnote",
+"s": 307.144,
+"e": 307.544,
+"br": true
+},
+{
+"w": "three",
+"s": 307.704,
+"e": 308.024
+},
+{
+"w": "starts",
+"s": 308.184,
+"e": 308.504
+},
+{
+"w": "with",
+"s": 308.584,
+"e": 308.664,
+"br": true
+},
+{
+"w": "the",
+"s": 308.704,
+"e": 308.744
+},
+{
+"w": "number",
+"s": 308.904,
+"e": 309.064
+},
+{
+"w": "everybody",
+"s": 309.224,
+"e": 309.704,
+"br": true
+},
+{
+"w": "quotes,",
+"s": 309.784,
+"e": 310.504
+},
+{
+"w": "the",
+"s": 310.584,
+"e": 310.664,
+"br": true
+},
+{
+"w": "seconds",
+"s": 310.744,
+"e": 311.064
+},
+{
+"w": "of",
+"s": 311.144,
+"e": 311.224
+},
+{
+"w": "fuel",
+"s": 311.384,
+"e": 311.544,
+"br": true
+},
+{
+"w": "left",
+"s": 311.624,
+"e": 311.784
+},
+{
+"w": "at",
+"s": 311.864,
+"e": 311.944
+},
+{
+"w": "touchdown.",
+"s": 312.104,
+"e": 312.584,
+"br": true
+},
+{
+"w": "Seventeen",
+"s": 313.064,
+"e": 313.544,
+"br": true
+},
+{
+"w": "in",
+"s": 313.624,
+"e": 313.704
+},
+{
+"w": "some",
+"s": 313.784,
+"e": 313.944
+},
+{
+"w": "tellings,",
+"s": 314.064,
+"e": 314.744,
+"br": true
+},
+{
+"w": "twenty-five",
+"s": 314.864,
+"e": 315.384,
+"br": true
+},
+{
+"w": "in",
+"s": 315.464,
+"e": 315.544
+},
+{
+"w": "others.",
+"s": 315.624,
+"e": 316.344
+},
+{
+"w": "Hold",
+"s": 316.546,
+"e": 316.786,
+"br": true
+},
+{
+"w": "that",
+"s": 316.866,
+"e": 316.946
+},
+{
+"w": "number.",
+"s": 317.026,
+"e": 317.626
+},
+{
+"w": "Fuel",
+"s": 317.906,
+"e": 318.226,
+"br": true
+},
+{
+"w": "was",
+"s": 318.306,
+"e": 318.386
+},
+{
+"w": "the",
+"s": 318.466,
+"e": 318.546
+},
+{
+"w": "second",
+"s": 318.626,
+"e": 318.866,
+"br": true
+},
+{
+"w": "problem.",
+"s": 318.946,
+"e": 319.746
+},
+{
+"w": "The",
+"s": 319.826,
+"e": 319.906,
+"br": true
+},
+{
+"w": "first",
+"s": 320.106,
+"e": 320.306
+},
+{
+"w": "was",
+"s": 320.386,
+"e": 320.546
+},
+{
+"w": "where",
+"s": 320.626,
+"e": 320.706,
+"br": true
+},
+{
+"w": "they",
+"s": 320.786,
+"e": 320.946
+},
+{
+"w": "were.",
+"s": 321.106,
+"e": 321.586
+},
+{
+"w": "Eagle",
+"s": 321.829,
+"e": 322.149,
+"br": true
+},
+{
+"w": "had",
+"s": 322.229,
+"e": 322.309
+},
+{
+"w": "started",
+"s": 322.509,
+"e": 322.709
+},
+{
+"w": "down",
+"s": 322.829,
+"e": 322.949,
+"br": true
+},
+{
+"w": "a",
+"s": 322.989,
+"e": 323.029
+},
+{
+"w": "little",
+"s": 323.189,
+"e": 323.429
+},
+{
+"w": "fast,",
+"s": 323.509,
+"e": 324.229,
+"br": true
+},
+{
+"w": "and",
+"s": 324.269,
+"e": 324.309,
+"br": true
+},
+{
+"w": "it's",
+"s": 324.389,
+"e": 324.549
+},
+{
+"w": "running",
+"s": 324.709,
+"e": 324.869
+},
+{
+"w": "long.",
+"s": 324.949,
+"e": 325.589,
+"br": true
+},
+{
+"w": "A",
+"s": 325.855,
+"e": 325.935,
+"br": true
+},
+{
+"w": "NASA",
+"s": 325.975,
+"e": 326.255
+},
+{
+"w": "selection",
+"s": 326.335,
+"e": 326.735
+},
+{
+"w": "board",
+"s": 326.815,
+"e": 327.055,
+"br": true
+},
+{
+"w": "had",
+"s": 327.135,
+"e": 327.215
+},
+{
+"w": "picked",
+"s": 327.295,
+"e": 327.455
+},
+{
+"w": "this",
+"s": 327.535,
+"e": 327.695,
+"br": true
+},
+{
+"w": "site",
+"s": 327.855,
+"e": 328.015
+},
+{
+"w": "as",
+"s": 328.095,
+"e": 328.175
+},
+{
+"w": "one",
+"s": 328.215,
+"e": 328.255,
+"br": true
+},
+{
+"w": "of",
+"s": 328.335,
+"e": 328.415
+},
+{
+"w": "the",
+"s": 328.495,
+"e": 328.575
+},
+{
+"w": "smoothest,",
+"s": 328.775,
+"e": 329.455,
+"br": true
+},
+{
+"w": "least",
+"s": 329.575,
+"e": 329.695,
+"br": true
+},
+{
+"w": "hazardous",
+"s": 329.775,
+"e": 330.175
+},
+{
+"w": "places",
+"s": 330.255,
+"e": 330.655
+},
+{
+"w": "on",
+"s": 330.735,
+"e": 330.815,
+"br": true
+},
+{
+"w": "offer.",
+"s": 330.895,
+"e": 331.535
+},
+{
+"w": "And",
+"s": 332.126,
+"e": 332.286,
+"br": true
+},
+{
+"w": "it",
+"s": 332.366,
+"e": 332.446
+},
+{
+"w": "was.",
+"s": 332.526,
+"e": 333.246
+},
+{
+"w": "Miles",
+"s": 333.486,
+"e": 333.966,
+"br": true
+},
+{
+"w": "back.",
+"s": 334.046,
+"e": 334.686
+},
+{
+"w": "When",
+"s": 335.141,
+"e": 335.301,
+"br": true
+},
+{
+"w": "Armstrong",
+"s": 335.421,
+"e": 335.781
+},
+{
+"w": "looks",
+"s": 335.901,
+"e": 336.021
+},
+{
+"w": "up,",
+"s": 336.101,
+"e": 336.501,
+"br": true
+},
+{
+"w": "the",
+"s": 336.541,
+"e": 336.581,
+"br": true
+},
+{
+"w": "computer",
+"s": 336.661,
+"e": 337.061
+},
+{
+"w": "is",
+"s": 337.141,
+"e": 337.221
+},
+{
+"w": "steering",
+"s": 337.301,
+"e": 337.701,
+"br": true
+},
+{
+"w": "for",
+"s": 337.741,
+"e": 337.781
+},
+{
+"w": "the",
+"s": 337.861,
+"e": 337.941
+},
+{
+"w": "slope",
+"s": 338.021,
+"e": 338.261,
+"br": true
+},
+{
+"w": "of",
+"s": 338.301,
+"e": 338.341
+},
+{
+"w": "a",
+"s": 338.421,
+"e": 338.501
+},
+{
+"w": "crater",
+"s": 338.581,
+"e": 338.981,
+"br": true
+},
+{
+"w": "ringed",
+"s": 339.141,
+"e": 339.381
+},
+{
+"w": "with",
+"s": 339.461,
+"e": 339.541
+},
+{
+"w": "boulders,",
+"s": 339.621,
+"e": 340.501,
+"br": true
+},
+{
+"w": "some",
+"s": 340.581,
+"e": 340.661,
+"br": true
+},
+{
+"w": "of",
+"s": 340.741,
+"e": 340.821
+},
+{
+"w": "them",
+"s": 340.901,
+"e": 341.061
+},
+{
+"w": "as",
+"s": 341.141,
+"e": 341.221,
+"br": true
+},
+{
+"w": "big",
+"s": 341.301,
+"e": 341.461
+},
+{
+"w": "as",
+"s": 341.501,
+"e": 341.541
+},
+{
+"w": "a",
+"s": 341.621,
+"e": 341.701,
+"br": true
+},
+{
+"w": "car.",
+"s": 341.781,
+"e": 342.501
+},
+{
+"w": "Neil",
+"s": 343.076,
+"e": 343.316,
+"br": true
+},
+{
+"w": "Armstrong",
+"s": 343.396,
+"e": 343.876
+},
+{
+"w": "takes",
+"s": 344.036,
+"e": 344.196
+},
+{
+"w": "over",
+"s": 344.316,
+"e": 344.436,
+"br": true
+},
+{
+"w": "by",
+"s": 344.516,
+"e": 344.596
+},
+{
+"w": "hand,",
+"s": 344.676,
+"e": 345.236
+},
+{
+"w": "about",
+"s": 345.396,
+"e": 345.556,
+"br": true
+},
+{
+"w": "five",
+"s": 345.716,
+"e": 345.876
+},
+{
+"w": "hundred",
+"s": 345.916,
+"e": 346.116
+},
+{
+"w": "feet",
+"s": 346.196,
+"e": 346.356,
+"br": true
+},
+{
+"w": "up,",
+"s": 346.436,
+"e": 346.836
+},
+{
+"w": "and",
+"s": 346.916,
+"e": 346.996,
+"br": true
+},
+{
+"w": "goes",
+"s": 347.156,
+"e": 347.316
+},
+{
+"w": "looking",
+"s": 347.396,
+"e": 347.636
+},
+{
+"w": "for",
+"s": 347.716,
+"e": 347.796,
+"br": true
+},
+{
+"w": "parking.",
+"s": 347.956,
+"e": 348.596
+},
+{
+"w": "Every",
+"s": 348.799,
+"e": 349.119,
+"br": true
+},
+{
+"w": "second",
+"s": 349.199,
+"e": 349.519
+},
+{
+"w": "of",
+"s": 349.559,
+"e": 349.599
+},
+{
+"w": "that",
+"s": 349.679,
+"e": 349.839,
+"br": true
+},
+{
+"w": "costs",
+"s": 349.919,
+"e": 350.239
+},
+{
+"w": "fuel,",
+"s": 350.319,
+"e": 350.959
+},
+{
+"w": "and",
+"s": 351.039,
+"e": 351.119,
+"br": true
+},
+{
+"w": "a",
+"s": 351.159,
+"e": 351.199
+},
+{
+"w": "light",
+"s": 351.279,
+"e": 351.439
+},
+{
+"w": "in",
+"s": 351.519,
+"e": 351.559,
+"br": true
+},
+{
+"w": "the",
+"s": 351.599,
+"e": 351.679
+},
+{
+"w": "cabin",
+"s": 351.759,
+"e": 352.079
+},
+{
+"w": "comes",
+"s": 352.199,
+"e": 352.319,
+"br": true
+},
+{
+"w": "on",
+"s": 352.399,
+"e": 352.479
+},
+{
+"w": "to",
+"s": 352.559,
+"e": 352.639
+},
+{
+"w": "say",
+"s": 352.719,
+"e": 352.799,
+"br": true
+},
+{
+"w": "so.",
+"s": 352.879,
+"e": 353.359
+},
+{
+"w": "Sixty",
+"s": 356.229,
+"e": 356.629,
+"br": true
+},
+{
+"w": "seconds.",
+"s": 356.709,
+"e": 357.349
+},
+{
+"w": "Then",
+"s": 357.749,
+"e": 357.989,
+"br": true
+},
+{
+"w": "it'll",
+"s": 358.149,
+"e": 358.309
+},
+{
+"w": "be",
+"s": 358.349,
+"e": 358.389
+},
+{
+"w": "thirty.",
+"s": 358.549,
+"e": 359.149,
+"br": true
+},
+{
+"w": "And",
+"s": 359.349,
+"e": 359.509,
+"br": true
+},
+{
+"w": "nothing",
+"s": 359.589,
+"e": 359.909
+},
+{
+"w": "happens",
+"s": 359.949,
+"e": 360.229
+},
+{
+"w": "at",
+"s": 360.309,
+"e": 360.389,
+"br": true
+},
+{
+"w": "zero",
+"s": 360.469,
+"e": 360.789
+},
+{
+"w": "except",
+"s": 361.029,
+"e": 361.349
+},
+{
+"w": "a",
+"s": 361.389,
+"e": 361.429,
+"br": true
+},
+{
+"w": "decision",
+"s": 361.669,
+"e": 361.909
+},
+{
+"w": "nobody",
+"s": 362.069,
+"e": 362.469
+},
+{
+"w": "wants",
+"s": 362.509,
+"e": 362.709,
+"br": true
+},
+{
+"w": "to",
+"s": 362.749,
+"e": 362.789
+},
+{
+"w": "make.",
+"s": 362.869,
+"e": 363.429
+},
+{
+"w": "Zero",
+"s": 363.682,
+"e": 364.162,
+"br": true
+},
+{
+"w": "means",
+"s": 364.242,
+"e": 364.482
+},
+{
+"w": "land",
+"s": 364.562,
+"e": 364.802
+},
+{
+"w": "in",
+"s": 364.882,
+"e": 364.962,
+"br": true
+},
+{
+"w": "twenty",
+"s": 365.042,
+"e": 365.282
+},
+{
+"w": "seconds,",
+"s": 365.362,
+"e": 366.002
+},
+{
+"w": "or",
+"s": 366.082,
+"e": 366.242,
+"br": true
+},
+{
+"w": "abort.",
+"s": 366.402,
+"e": 367.122
+},
+{
+"w": "Abort",
+"s": 367.362,
+"e": 367.762,
+"br": true
+},
+{
+"w": "means",
+"s": 367.882,
+"e": 368.002
+},
+{
+"w": "lighting",
+"s": 368.082,
+"e": 368.402
+},
+{
+"w": "that",
+"s": 368.482,
+"e": 368.642,
+"br": true
+},
+{
+"w": "one",
+"s": 368.722,
+"e": 368.882
+},
+{
+"w": "engine",
+"s": 368.962,
+"e": 369.282
+},
+{
+"w": "early.",
+"s": 369.362,
+"e": 370.002,
+"br": true
+},
+{
+"w": "I",
+"s": 370.693,
+"e": 370.853,
+"br": true
+},
+{
+"w": "am",
+"s": 370.933,
+"e": 371.013
+},
+{
+"w": "going",
+"s": 371.093,
+"e": 371.253
+},
+{
+"w": "to",
+"s": 371.293,
+"e": 371.333,
+"br": true
+},
+{
+"w": "stop",
+"s": 371.413,
+"e": 371.653
+},
+{
+"w": "talking",
+"s": 371.733,
+"e": 372.053
+},
+{
+"w": "now.",
+"s": 372.133,
+"e": 372.693,
+"br": true
+},
+{
+"w": "Contact",
+"s": 403.723,
+"e": 404.203,
+"br": true
+},
+{
+"w": "came",
+"s": 404.283,
+"e": 404.523
+},
+{
+"w": "nine",
+"s": 404.683,
+"e": 404.923
+},
+{
+"w": "seconds",
+"s": 405.083,
+"e": 405.483,
+"br": true
+},
+{
+"w": "after",
+"s": 405.563,
+"e": 405.803
+},
+{
+"w": "the",
+"s": 405.883,
+"e": 405.963
+},
+{
+"w": "thirty-second",
+"s": 406.123,
+"e": 406.683,
+"br": true
+},
+{
+"w": "call.",
+"s": 406.763,
+"e": 407.403
+},
+{
+"w": "Houston's",
+"s": 407.624,
+"e": 408.104,
+"br": true
+},
+{
+"w": "official",
+"s": 408.184,
+"e": 408.584
+},
+{
+"w": "reply",
+"s": 408.784,
+"e": 408.984
+},
+{
+"w": "to",
+"s": 409.064,
+"e": 409.144,
+"br": true
+},
+{
+"w": "the",
+"s": 409.184,
+"e": 409.224
+},
+{
+"w": "first",
+"s": 409.384,
+"e": 409.624
+},
+{
+"w": "landing",
+"s": 409.704,
+"e": 409.944,
+"br": true
+},
+{
+"w": "on",
+"s": 409.984,
+"e": 410.024
+},
+{
+"w": "the",
+"s": 410.104,
+"e": 410.144
+},
+{
+"w": "Moon",
+"s": 410.184,
+"e": 410.504,
+"br": true
+},
+{
+"w": "was",
+"s": 410.664,
+"e": 410.824
+},
+{
+"w": "this.",
+"s": 410.904,
+"e": 411.624
+},
+{
+"w": "That's",
+"s": 422.498,
+"e": 422.778,
+"br": true
+},
+{
+"w": "on",
+"s": 422.818,
+"e": 422.898
+},
+{
+"w": "the",
+"s": 422.938,
+"e": 422.978
+},
+{
+"w": "typed",
+"s": 423.058,
+"e": 423.378,
+"br": true
+},
+{
+"w": "transcript.",
+"s": 423.458,
+"e": 424.178
+},
+{
+"w": "Somebody",
+"s": 424.578,
+"e": 424.898,
+"br": true
+},
+{
+"w": "at",
+"s": 424.978,
+"e": 425.058
+},
+{
+"w": "NASA",
+"s": 425.098,
+"e": 425.458
+},
+{
+"w": "had",
+"s": 425.538,
+"e": 425.698,
+"br": true
+},
+{
+"w": "to",
+"s": 425.778,
+"e": 425.858
+},
+{
+"w": "type",
+"s": 426.018,
+"e": 426.178
+},
+{
+"w": "turn",
+"s": 426.418,
+"e": 426.818,
+"br": true
+},
+{
+"w": "blue.",
+"s": 426.898,
+"e": 427.698
+},
+{
+"w": "Now",
+"s": 427.857,
+"e": 428.097,
+"br": true
+},
+{
+"w": "the",
+"s": 428.177,
+"e": 428.257
+},
+{
+"w": "famous",
+"s": 428.417,
+"e": 428.817
+},
+{
+"w": "number.",
+"s": 429.017,
+"e": 429.297,
+"br": true
+},
+{
+"w": "Those",
+"s": 429.857,
+"e": 430.017,
+"br": true
+},
+{
+"w": "were",
+"s": 430.137,
+"e": 430.257
+},
+{
+"w": "never",
+"s": 430.377,
+"e": 430.497
+},
+{
+"w": "seconds",
+"s": 430.577,
+"e": 430.977,
+"br": true
+},
+{
+"w": "to",
+"s": 431.017,
+"e": 431.057
+},
+{
+"w": "empty.",
+"s": 431.137,
+"e": 431.617
+},
+{
+"w": "They",
+"s": 432.017,
+"e": 432.097,
+"br": true
+},
+{
+"w": "were",
+"s": 432.177,
+"e": 432.257
+},
+{
+"w": "seconds",
+"s": 432.497,
+"e": 432.737
+},
+{
+"w": "to",
+"s": 432.817,
+"e": 432.897,
+"br": true
+},
+{
+"w": "a",
+"s": 432.937,
+"e": 432.977
+},
+{
+"w": "decision,",
+"s": 433.257,
+"e": 433.857
+},
+{
+"w": "with",
+"s": 433.937,
+"e": 434.017,
+"br": true
+},
+{
+"w": "twenty",
+"s": 434.097,
+"e": 434.337
+},
+{
+"w": "more",
+"s": 434.497,
+"e": 434.657
+},
+{
+"w": "held",
+"s": 434.737,
+"e": 434.977,
+"br": true
+},
+{
+"w": "back",
+"s": 435.097,
+"e": 435.217
+},
+{
+"w": "for",
+"s": 435.257,
+"e": 435.297
+},
+{
+"w": "an",
+"s": 435.377,
+"e": 435.457,
+"br": true
+},
+{
+"w": "abort.",
+"s": 435.697,
+"e": 436.257
+},
+{
+"w": "Later",
+"s": 436.68,
+"e": 437.0,
+"br": true
+},
+{
+"w": "analysis",
+"s": 437.08,
+"e": 437.64
+},
+{
+"w": "found",
+"s": 437.72,
+"e": 437.96
+},
+{
+"w": "about",
+"s": 438.12,
+"e": 438.28,
+"br": true
+},
+{
+"w": "forty-five",
+"s": 438.36,
+"e": 438.84
+},
+{
+"w": "seconds",
+"s": 439.0,
+"e": 439.32
+},
+{
+"w": "of",
+"s": 439.4,
+"e": 439.48,
+"br": true
+},
+{
+"w": "fuel",
+"s": 439.56,
+"e": 439.88
+},
+{
+"w": "still",
+"s": 439.96,
+"e": 440.2
+},
+{
+"w": "on",
+"s": 440.28,
+"e": 440.36,
+"br": true
+},
+{
+"w": "board.",
+"s": 440.44,
+"e": 441.16
+},
+{
+"w": "The",
+"s": 441.24,
+"e": 441.32,
+"br": true
+},
+{
+"w": "warning",
+"s": 441.44,
+"e": 441.56
+},
+{
+"w": "light",
+"s": 441.64,
+"e": 441.8
+},
+{
+"w": "had",
+"s": 441.88,
+"e": 441.96,
+"br": true
+},
+{
+"w": "come",
+"s": 442.04,
+"e": 442.12
+},
+{
+"w": "on",
+"s": 442.24,
+"e": 442.36
+},
+{
+"w": "early,",
+"s": 442.56,
+"e": 442.92,
+"br": true
+},
+{
+"w": "because",
+"s": 443.04,
+"e": 443.16,
+"br": true
+},
+{
+"w": "the",
+"s": 443.24,
+"e": 443.32
+},
+{
+"w": "fuel",
+"s": 443.4,
+"e": 443.64
+},
+{
+"w": "was",
+"s": 443.76,
+"e": 443.88,
+"br": true
+},
+{
+"w": "sloshing.",
+"s": 443.92,
+"e": 444.68
+},
+{
+"w": "The",
+"s": 445.145,
+"e": 445.305,
+"br": true
+},
+{
+"w": "famous",
+"s": 445.345,
+"e": 445.705
+},
+{
+"w": "number",
+"s": 445.785,
+"e": 446.105
+},
+{
+"w": "is",
+"s": 446.185,
+"e": 446.265,
+"br": true
+},
+{
+"w": "at",
+"s": 446.345,
+"e": 446.425
+},
+{
+"w": "least",
+"s": 446.585,
+"e": 446.745
+},
+{
+"w": "twenty",
+"s": 446.825,
+"e": 447.145,
+"br": true
+},
+{
+"w": "seconds",
+"s": 447.305,
+"e": 447.705
+},
+{
+"w": "short.",
+"s": 447.785,
+"e": 448.505
+},
+{
+"w": "Armstrong",
+"s": 448.733,
+"e": 449.293,
+"br": true
+},
+{
+"w": "had",
+"s": 449.413,
+"e": 449.533
+},
+{
+"w": "more",
+"s": 449.653,
+"e": 449.773
+},
+{
+"w": "fuel",
+"s": 449.853,
+"e": 450.093,
+"br": true
+},
+{
+"w": "than",
+"s": 450.173,
+"e": 450.253
+},
+{
+"w": "the",
+"s": 450.293,
+"e": 450.333
+},
+{
+"w": "story",
+"s": 450.413,
+"e": 450.733,
+"br": true
+},
+{
+"w": "gives",
+"s": 450.813,
+"e": 450.973
+},
+{
+"w": "him,",
+"s": 451.093,
+"e": 451.533
+},
+{
+"w": "and",
+"s": 451.653,
+"e": 451.773,
+"br": true
+},
+{
+"w": "no",
+"s": 451.853,
+"e": 451.933
+},
+{
+"w": "way",
+"s": 452.013,
+"e": 452.173
+},
+{
+"w": "of",
+"s": 452.213,
+"e": 452.253,
+"br": true
+},
+{
+"w": "knowing",
+"s": 452.333,
+"e": 452.653
+},
+{
+"w": "it.",
+"s": 452.773,
+"e": 453.133
+},
+{
+"w": "Footnote",
+"s": 457.892,
+"e": 458.292,
+"br": true
+},
+{
+"w": "four.",
+"s": 458.452,
+"e": 459.052
+},
+{
+"w": "After",
+"s": 459.332,
+"e": 459.572,
+"br": true
+},
+{
+"w": "touchdown,",
+"s": 459.652,
+"e": 460.452
+},
+{
+"w": "a",
+"s": 460.532,
+"e": 460.612,
+"br": true
+},
+{
+"w": "slug",
+"s": 460.732,
+"e": 460.852
+},
+{
+"w": "of",
+"s": 460.932,
+"e": 461.012
+},
+{
+"w": "fuel",
+"s": 461.092,
+"e": 461.412,
+"br": true
+},
+{
+"w": "freezes",
+"s": 461.572,
+"e": 461.972
+},
+{
+"w": "in",
+"s": 462.012,
+"e": 462.052
+},
+{
+"w": "a",
+"s": 462.132,
+"e": 462.212,
+"br": true
+},
+{
+"w": "pipe",
+"s": 462.412,
+"e": 462.612
+},
+{
+"w": "in",
+"s": 462.652,
+"e": 462.692
+},
+{
+"w": "the",
+"s": 462.772,
+"e": 462.812,
+"br": true
+},
+{
+"w": "descent",
+"s": 462.852,
+"e": 463.172
+},
+{
+"w": "stage.",
+"s": 463.252,
+"e": 464.052
+},
+{
+"w": "More",
+"s": 464.289,
+"e": 464.529,
+"br": true
+},
+{
+"w": "fuel",
+"s": 464.609,
+"e": 464.849
+},
+{
+"w": "is",
+"s": 464.929,
+"e": 465.009
+},
+{
+"w": "trapped",
+"s": 465.089,
+"e": 465.329,
+"br": true
+},
+{
+"w": "behind",
+"s": 465.409,
+"e": 465.729
+},
+{
+"w": "it,",
+"s": 465.809,
+"e": 466.209
+},
+{
+"w": "and",
+"s": 466.249,
+"e": 466.289,
+"br": true
+},
+{
+"w": "the",
+"s": 466.369,
+"e": 466.409
+},
+{
+"w": "engine",
+"s": 466.449,
+"e": 466.769
+},
+{
+"w": "next",
+"s": 466.849,
+"e": 467.009,
+"br": true
+},
+{
+"w": "to",
+"s": 467.089,
+"e": 467.169
+},
+{
+"w": "it",
+"s": 467.249,
+"e": 467.329
+},
+{
+"w": "is",
+"s": 467.409,
+"e": 467.489,
+"br": true
+},
+{
+"w": "still",
+"s": 467.609,
+"e": 467.729
+},
+{
+"w": "hot",
+"s": 467.889,
+"e": 468.049
+},
+{
+"w": "from",
+"s": 468.129,
+"e": 468.209,
+"br": true
+},
+{
+"w": "the",
+"s": 468.249,
+"e": 468.289
+},
+{
+"w": "landing.",
+"s": 468.369,
+"e": 468.849
+},
+{
+"w": "The",
+"s": 469.249,
+"e": 469.329,
+"br": true
+},
+{
+"w": "pressure",
+"s": 469.409,
+"e": 469.809
+},
+{
+"w": "is",
+"s": 469.889,
+"e": 469.969
+},
+{
+"w": "climbing.",
+"s": 470.049,
+"e": 470.929,
+"br": true
+},
+{
+"w": "If",
+"s": 471.426,
+"e": 471.586,
+"br": true
+},
+{
+"w": "that",
+"s": 471.666,
+"e": 471.746
+},
+{
+"w": "pipe",
+"s": 471.826,
+"e": 472.066
+},
+{
+"w": "lets",
+"s": 472.186,
+"e": 472.306,
+"br": true
+},
+{
+"w": "go,",
+"s": 472.386,
+"e": 472.866
+},
+{
+"w": "it",
+"s": 472.946,
+"e": 473.026,
+"br": true
+},
+{
+"w": "lets",
+"s": 473.146,
+"e": 473.266
+},
+{
+"w": "go",
+"s": 473.346,
+"e": 473.426
+},
+{
+"w": "under",
+"s": 473.506,
+"e": 473.666,
+"br": true
+},
+{
+"w": "the",
+"s": 473.706,
+"e": 473.746
+},
+{
+"w": "only",
+"s": 473.986,
+"e": 474.306
+},
+{
+"w": "ride",
+"s": 474.386,
+"e": 474.626,
+"br": true
+},
+{
+"w": "home.",
+"s": 474.706,
+"e": 475.346
+},
+{
+"w": "There's",
+"s": 475.539,
+"e": 475.739,
+"br": true
+},
+{
+"w": "no",
+"s": 475.779,
+"e": 475.859
+},
+{
+"w": "picture",
+"s": 476.019,
+"e": 476.339
+},
+{
+"w": "of",
+"s": 476.419,
+"e": 476.499,
+"br": true
+},
+{
+"w": "any",
+"s": 476.579,
+"e": 476.659
+},
+{
+"w": "of",
+"s": 476.699,
+"e": 476.739
+},
+{
+"w": "this.",
+"s": 476.819,
+"e": 477.299,
+"br": true
+},
+{
+"w": "It",
+"s": 477.459,
+"e": 477.539,
+"br": true
+},
+{
+"w": "happened",
+"s": 477.619,
+"e": 477.859
+},
+{
+"w": "inside",
+"s": 477.939,
+"e": 478.259
+},
+{
+"w": "a",
+"s": 478.339,
+"e": 478.419,
+"br": true
+},
+{
+"w": "pipe.",
+"s": 478.619,
+"e": 478.899
+},
+{
+"w": "The",
+"s": 479.219,
+"e": 479.299,
+"br": true
+},
+{
+"w": "forms",
+"s": 479.379,
+"e": 479.619
+},
+{
+"w": "get",
+"s": 479.699,
+"e": 479.779
+},
+{
+"w": "filled",
+"s": 479.859,
+"e": 480.099,
+"br": true
+},
+{
+"w": "in,",
+"s": 480.179,
+"e": 480.579
+},
+{
+"w": "so",
+"s": 480.699,
+"e": 480.819,
+"br": true
+},
+{
+"w": "here's",
+"s": 481.059,
+"e": 481.299
+},
+{
+"w": "the",
+"s": 481.339,
+"e": 481.379
+},
+{
+"w": "Mission",
+"s": 481.499,
+"e": 481.619,
+"br": true
+},
+{
+"w": "Report.",
+"s": 481.699,
+"e": 482.419
+},
+{
+"w": "Right",
+"s": 482.607,
+"e": 482.847,
+"br": true
+},
+{
+"w": "after",
+"s": 482.967,
+"e": 483.087
+},
+{
+"w": "landing",
+"s": 483.167,
+"e": 483.567
+},
+{
+"w": "they",
+"s": 483.647,
+"e": 483.727,
+"br": true
+},
+{
+"w": "vent",
+"s": 483.807,
+"e": 484.047
+},
+{
+"w": "the",
+"s": 484.087,
+"e": 484.127
+},
+{
+"w": "fuel",
+"s": 484.207,
+"e": 484.367,
+"br": true
+},
+{
+"w": "tanks.",
+"s": 484.447,
+"e": 484.927
+},
+{
+"w": "Half",
+"s": 485.327,
+"e": 485.487,
+"br": true
+},
+{
+"w": "an",
+"s": 485.527,
+"e": 485.567
+},
+{
+"w": "hour",
+"s": 485.647,
+"e": 485.807
+},
+{
+"w": "in,",
+"s": 485.887,
+"e": 486.367,
+"br": true
+},
+{
+"w": "Houston",
+"s": 486.567,
+"e": 486.767,
+"br": true
+},
+{
+"w": "asks",
+"s": 486.847,
+"e": 487.087
+},
+{
+"w": "them",
+"s": 487.167,
+"e": 487.247
+},
+{
+"w": "to",
+"s": 487.327,
+"e": 487.407,
+"br": true
+},
+{
+"w": "vent",
+"s": 487.527,
+"e": 487.647
+},
+{
+"w": "again.",
+"s": 487.887,
+"e": 488.407
+},
+{
+"w": "Then",
+"s": 488.687,
+"e": 488.927,
+"br": true
+},
+{
+"w": "again.",
+"s": 489.087,
+"e": 489.567
+},
+{
+"w": "Armstrong",
+"s": 489.967,
+"e": 490.447,
+"br": true
+},
+{
+"w": "ends",
+"s": 490.527,
+"e": 490.607
+},
+{
+"w": "up",
+"s": 490.687,
+"e": 490.847
+},
+{
+"w": "holding",
+"s": 491.007,
+"e": 491.167,
+"br": true
+},
+{
+"w": "the",
+"s": 491.207,
+"e": 491.247
+},
+{
+"w": "switch",
+"s": 491.327,
+"e": 491.567
+},
+{
+"w": "open",
+"s": 491.647,
+"e": 491.887,
+"br": true
+},
+{
+"w": "by",
+"s": 491.967,
+"e": 492.127
+},
+{
+"w": "hand.",
+"s": 492.207,
+"e": 492.927
+},
+{
+"w": "They've",
+"s": 493.525,
+"e": 493.765,
+"br": true
+},
+{
+"w": "just",
+"s": 493.845,
+"e": 494.005
+},
+{
+"w": "landed",
+"s": 494.085,
+"e": 494.325
+},
+{
+"w": "on",
+"s": 494.365,
+"e": 494.405,
+"br": true
+},
+{
+"w": "the",
+"s": 494.485,
+"e": 494.565
+},
+{
+"w": "Moon,",
+"s": 494.645,
+"e": 495.205
+},
+{
+"w": "and",
+"s": 495.245,
+"e": 495.285,
+"br": true
+},
+{
+"w": "the",
+"s": 495.365,
+"e": 495.405
+},
+{
+"w": "emergency",
+"s": 495.445,
+"e": 496.085
+},
+{
+"w": "is",
+"s": 496.245,
+"e": 496.325,
+"br": true
+},
+{
+"w": "now",
+"s": 496.405,
+"e": 496.565
+},
+{
+"w": "plumbing.",
+"s": 496.645,
+"e": 497.445
+},
+{
+"w": "The",
+"s": 508.4,
+"e": 508.56,
+"br": true
+},
+{
+"w": "venting",
+"s": 508.8,
+"e": 509.04
+},
+{
+"w": "doesn't",
+"s": 509.12,
+"e": 509.44
+},
+{
+"w": "fix",
+"s": 509.52,
+"e": 509.76,
+"br": true
+},
+{
+"w": "it.",
+"s": 509.88,
+"e": 510.08
+},
+{
+"w": "From",
+"s": 510.56,
+"e": 510.72,
+"br": true
+},
+{
+"w": "here,",
+"s": 510.8,
+"e": 511.28
+},
+{
+"w": "as",
+"s": 511.36,
+"e": 511.44,
+"br": true
+},
+{
+"w": "far",
+"s": 511.52,
+"e": 511.6
+},
+{
+"w": "as",
+"s": 511.68,
+"e": 511.76
+},
+{
+"w": "the",
+"s": 511.8,
+"e": 511.84,
+"br": true
+},
+{
+"w": "crew",
+"s": 511.92,
+"e": 512.08
+},
+{
+"w": "is",
+"s": 512.16,
+"e": 512.24
+},
+{
+"w": "told,",
+"s": 512.32,
+"e": 512.88,
+"br": true
+},
+{
+"w": "the",
+"s": 512.96,
+"e": 513.04,
+"br": true
+},
+{
+"w": "plan",
+"s": 513.2,
+"e": 513.36
+},
+{
+"w": "is",
+"s": 513.44,
+"e": 513.6
+},
+{
+"w": "to",
+"s": 513.64,
+"e": 513.68,
+"br": true
+},
+{
+"w": "wait.",
+"s": 513.76,
+"e": 514.16
+},
+{
+"w": "I've",
+"s": 514.56,
+"e": 514.72,
+"br": true
+},
+{
+"w": "read",
+"s": 514.8,
+"e": 514.88
+},
+{
+"w": "the",
+"s": 514.92,
+"e": 514.96
+},
+{
+"w": "transcript",
+"s": 515.12,
+"e": 515.52,
+"br": true
+},
+{
+"w": "twice",
+"s": 515.64,
+"e": 516.08
+},
+{
+"w": "looking",
+"s": 516.16,
+"e": 516.4
+},
+{
+"w": "for",
+"s": 516.48,
+"e": 516.52,
+"br": true
+},
+{
+"w": "the",
+"s": 516.56,
+"e": 516.6
+},
+{
+"w": "next",
+"s": 516.64,
+"e": 516.8
+},
+{
+"w": "step.",
+"s": 516.88,
+"e": 517.52,
+"br": true
+},
+{
+"w": "Then",
+"s": 517.728,
+"e": 517.968,
+"br": true
+},
+{
+"w": "the",
+"s": 518.048,
+"e": 518.128
+},
+{
+"w": "ice",
+"s": 518.208,
+"e": 518.368
+},
+{
+"w": "melts",
+"s": 518.448,
+"e": 518.688,
+"br": true
+},
+{
+"w": "on",
+"s": 518.768,
+"e": 518.808
+},
+{
+"w": "its",
+"s": 518.848,
+"e": 519.008
+},
+{
+"w": "own.",
+"s": 519.168,
+"e": 519.568,
+"br": true
+},
+{
+"w": "Houston's",
+"s": 519.808,
+"e": 520.288,
+"br": true
+},
+{
+"w": "all-clear",
+"s": 520.368,
+"e": 520.848
+},
+{
+"w": "comes",
+"s": 520.928,
+"e": 521.088
+},
+{
+"w": "an",
+"s": 521.168,
+"e": 521.248,
+"br": true
+},
+{
+"w": "hour",
+"s": 521.328,
+"e": 521.568
+},
+{
+"w": "and",
+"s": 521.648,
+"e": 521.728
+},
+{
+"w": "twenty-five",
+"s": 521.808,
+"e": 522.288,
+"br": true
+},
+{
+"w": "minutes",
+"s": 522.368,
+"e": 522.688
+},
+{
+"w": "after",
+"s": 522.768,
+"e": 523.008
+},
+{
+"w": "that",
+"s": 523.088,
+"e": 523.168,
+"br": true
+},
+{
+"w": "call.",
+"s": 523.248,
+"e": 523.888
+},
+{
+"w": "NASA's",
+"s": 524.464,
+"e": 524.864,
+"br": true
+},
+{
+"w": "press",
+"s": 524.944,
+"e": 525.184
+},
+{
+"w": "office",
+"s": 525.264,
+"e": 525.504
+},
+{
+"w": "called",
+"s": 525.584,
+"e": 525.824,
+"br": true
+},
+{
+"w": "the",
+"s": 525.864,
+"e": 525.904
+},
+{
+"w": "worst",
+"s": 525.984,
+"e": 526.224
+},
+{
+"w": "case",
+"s": 526.304,
+"e": 526.624,
+"br": true
+},
+{
+"w": "a",
+"s": 526.704,
+"e": 526.784
+},
+{
+"w": "small",
+"s": 526.944,
+"e": 527.264
+},
+{
+"w": "leak,",
+"s": 527.424,
+"e": 528.144,
+"br": true
+},
+{
+"w": "which",
+"s": 528.224,
+"e": 528.304,
+"br": true
+},
+{
+"w": "is",
+"s": 528.384,
+"e": 528.464
+},
+{
+"w": "what",
+"s": 528.544,
+"e": 528.624
+},
+{
+"w": "a",
+"s": 528.664,
+"e": 528.704,
+"br": true
+},
+{
+"w": "press",
+"s": 528.824,
+"e": 528.944
+},
+{
+"w": "office",
+"s": 529.024,
+"e": 529.264
+},
+{
+"w": "is",
+"s": 529.344,
+"e": 529.424,
+"br": true
+},
+{
+"w": "for.",
+"s": 529.504,
+"e": 530.064
+},
+{
+"w": "My",
+"s": 530.559,
+"e": 530.799,
+"br": true
+},
+{
+"w": "verdict.",
+"s": 530.919,
+"e": 531.599
+},
+{
+"w": "The",
+"s": 531.839,
+"e": 531.919,
+"br": true
+},
+{
+"w": "alarm",
+"s": 532.079,
+"e": 532.239
+},
+{
+"w": "had",
+"s": 532.319,
+"e": 532.399
+},
+{
+"w": "an",
+"s": 532.479,
+"e": 532.559,
+"br": true
+},
+{
+"w": "answer",
+"s": 532.759,
+"e": 532.959
+},
+{
+"w": "in",
+"s": 533.039,
+"e": 533.199
+},
+{
+"w": "eleven",
+"s": 533.359,
+"e": 533.679,
+"br": true
+},
+{
+"w": "seconds.",
+"s": 533.839,
+"e": 534.639
+},
+{
+"w": "This",
+"s": 534.879,
+"e": 535.039,
+"br": true
+},
+{
+"w": "one",
+"s": 535.119,
+"e": 535.279
+},
+{
+"w": "had",
+"s": 535.359,
+"e": 535.439
+},
+{
+"w": "a",
+"s": 535.519,
+"e": 535.559,
+"br": true
+},
+{
+"w": "clock",
+"s": 535.599,
+"e": 535.839
+},
+{
+"w": "on",
+"s": 535.879,
+"e": 535.919
+},
+{
+"w": "the",
+"s": 535.999,
+"e": 536.039,
+"br": true
+},
+{
+"w": "wall.",
+"s": 536.079,
+"e": 536.639
+},
+{
+"w": "The",
+"s": 536.862,
+"e": 537.022,
+"br": true
+},
+{
+"w": "next",
+"s": 537.142,
+"e": 537.262
+},
+{
+"w": "one,",
+"s": 537.342,
+"e": 537.742
+},
+{
+"w": "by",
+"s": 537.822,
+"e": 537.982,
+"br": true
+},
+{
+"w": "Aldrin's",
+"s": 538.022,
+"e": 538.462
+},
+{
+"w": "own",
+"s": 538.542,
+"e": 538.702
+},
+{
+"w": "guess,",
+"s": 538.782,
+"e": 539.262,
+"br": true
+},
+{
+"w": "was",
+"s": 539.382,
+"e": 539.502,
+"br": true
+},
+{
+"w": "broken",
+"s": 539.662,
+"e": 539.822
+},
+{
+"w": "by",
+"s": 539.902,
+"e": 539.982
+},
+{
+"w": "a",
+"s": 540.062,
+"e": 540.142,
+"br": true
+},
+{
+"w": "backpack.",
+"s": 540.262,
+"e": 540.942
+},
+{
+"w": "They",
+"s": 545.68,
+"e": 545.84,
+"br": true
+},
+{
+"w": "flew",
+"s": 545.92,
+"e": 546.08
+},
+{
+"w": "a",
+"s": 546.16,
+"e": 546.24
+},
+{
+"w": "quarter",
+"s": 546.32,
+"e": 546.64,
+"br": true
+},
+{
+"w": "of",
+"s": 546.68,
+"e": 546.72
+},
+{
+"w": "a",
+"s": 546.8,
+"e": 546.88
+},
+{
+"w": "million",
+"s": 546.96,
+"e": 547.28,
+"br": true
+},
+{
+"w": "miles",
+"s": 547.36,
+"e": 547.84
+},
+{
+"w": "and",
+"s": 547.92,
+"e": 548.08
+},
+{
+"w": "landed",
+"s": 548.16,
+"e": 548.48,
+"br": true
+},
+{
+"w": "by",
+"s": 548.56,
+"e": 548.8
+},
+{
+"w": "hand",
+"s": 548.88,
+"e": 549.28
+},
+{
+"w": "with",
+"s": 549.44,
+"e": 549.6,
+"br": true
+},
+{
+"w": "Houston",
+"s": 549.84,
+"e": 550.08
+},
+{
+"w": "calling",
+"s": 550.16,
+"e": 550.4
+},
+{
+"w": "out",
+"s": 550.48,
+"e": 550.56,
+"br": true
+},
+{
+"w": "the",
+"s": 550.64,
+"e": 550.72
+},
+{
+"w": "fuel.",
+"s": 550.92,
+"e": 551.36
+},
+{
+"w": "Fine.",
+"s": 551.948,
+"e": 552.748,
+"br": true
+},
+{
+"w": "Now,",
+"s": 552.828,
+"e": 553.308,
+"br": true
+},
+{
+"w": "about",
+"s": 553.388,
+"e": 553.628,
+"br": true
+},
+{
+"w": "the",
+"s": 553.668,
+"e": 553.708
+},
+{
+"w": "pen.",
+"s": 553.868,
+"e": 554.508
+},
+{
+"w": "The",
+"s": 554.71,
+"e": 554.87,
+"br": true
+},
+{
+"w": "moonwalk",
+"s": 554.95,
+"e": 555.43
+},
+{
+"w": "is",
+"s": 555.59,
+"e": 555.75
+},
+{
+"w": "over.",
+"s": 555.83,
+"e": 556.23,
+"br": true
+},
+{
+"w": "Two",
+"s": 556.79,
+"e": 556.95,
+"br": true
+},
+{
+"w": "men",
+"s": 557.03,
+"e": 557.19
+},
+{
+"w": "are",
+"s": 557.27,
+"e": 557.35
+},
+{
+"w": "back",
+"s": 557.43,
+"e": 557.59,
+"br": true
+},
+{
+"w": "inside",
+"s": 557.75,
+"e": 557.91
+},
+{
+"w": "a",
+"s": 557.95,
+"e": 557.99
+},
+{
+"w": "cabin",
+"s": 558.07,
+"e": 558.39,
+"br": true
+},
+{
+"w": "with",
+"s": 558.47,
+"e": 558.55
+},
+{
+"w": "no",
+"s": 558.63,
+"e": 558.79
+},
+{
+"w": "seats,",
+"s": 558.95,
+"e": 559.51,
+"br": true
+},
+{
+"w": "wearing",
+"s": 559.55,
+"e": 559.83,
+"br": true
+},
+{
+"w": "backpacks",
+"s": 559.91,
+"e": 560.39
+},
+{
+"w": "the",
+"s": 560.47,
+"e": 560.55
+},
+{
+"w": "size",
+"s": 560.63,
+"e": 560.79,
+"br": true
+},
+{
+"w": "of",
+"s": 560.87,
+"e": 560.95
+},
+{
+"w": "suitcases.",
+"s": 561.03,
+"e": 562.07
+},
+{
+"w": "Aldrin",
+"s": 562.545,
+"e": 562.945,
+"br": true
+},
+{
+"w": "looks",
+"s": 563.065,
+"e": 563.185
+},
+{
+"w": "along",
+"s": 563.305,
+"e": 563.425
+},
+{
+"w": "the",
+"s": 563.465,
+"e": 563.505,
+"br": true
+},
+{
+"w": "panel",
+"s": 563.585,
+"e": 563.825
+},
+{
+"w": "on",
+"s": 563.865,
+"e": 563.905
+},
+{
+"w": "his",
+"s": 563.985,
+"e": 564.145,
+"br": true
+},
+{
+"w": "side",
+"s": 564.345,
+"e": 564.545
+},
+{
+"w": "and",
+"s": 564.705,
+"e": 564.865
+},
+{
+"w": "finds",
+"s": 564.985,
+"e": 565.158,
+"br": true
+},
+{
+"w": "a",
+"s": 565.212,
+"e": 565.265
+},
+{
+"w": "circuit",
+"s": 565.305,
+"e": 565.585
+},
+{
+"w": "breaker",
+"s": 565.665,
+"e": 565.985,
+"br": true
+},
+{
+"w": "with",
+"s": 566.065,
+"e": 566.145
+},
+{
+"w": "the",
+"s": 566.185,
+"e": 566.225
+},
+{
+"w": "end",
+"s": 566.305,
+"e": 566.545,
+"br": true
+},
+{
+"w": "snapped",
+"s": 566.625,
+"e": 566.945
+},
+{
+"w": "off.",
+"s": 567.105,
+"e": 567.505
+},
+{
+"w": "Panel",
+"s": 577.055,
+"e": 577.375,
+"br": true
+},
+{
+"w": "sixteen,",
+"s": 577.455,
+"e": 578.415
+},
+{
+"w": "second",
+"s": 578.495,
+"e": 578.735,
+"br": true
+},
+{
+"w": "row,",
+"s": 578.815,
+"e": 579.375
+},
+{
+"w": "seventh",
+"s": 579.455,
+"e": 579.775,
+"br": true
+},
+{
+"w": "from",
+"s": 579.855,
+"e": 579.935
+},
+{
+"w": "the",
+"s": 580.015,
+"e": 580.055
+},
+{
+"w": "left.",
+"s": 580.095,
+"e": 580.735,
+"br": true
+},
+{
+"w": "Of",
+"s": 581.193,
+"e": 581.433,
+"br": true
+},
+{
+"w": "every",
+"s": 581.513,
+"e": 581.673
+},
+{
+"w": "breaker",
+"s": 581.753,
+"e": 582.073
+},
+{
+"w": "in",
+"s": 582.153,
+"e": 582.233,
+"br": true
+},
+{
+"w": "that",
+"s": 582.313,
+"e": 582.393
+},
+{
+"w": "cabin,",
+"s": 582.473,
+"e": 583.113
+},
+{
+"w": "it's",
+"s": 583.193,
+"e": 583.353,
+"br": true
+},
+{
+"w": "the",
+"s": 583.433,
+"e": 583.513
+},
+{
+"w": "one",
+"s": 583.593,
+"e": 583.673
+},
+{
+"w": "that",
+"s": 583.753,
+"e": 583.913,
+"br": true
+},
+{
+"w": "arms",
+"s": 584.073,
+"e": 584.233
+},
+{
+"w": "the",
+"s": 584.273,
+"e": 584.313
+},
+{
+"w": "ascent",
+"s": 584.433,
+"e": 584.713,
+"br": true
+},
+{
+"w": "engine.",
+"s": 584.793,
+"e": 585.513
+},
+{
+"w": "The",
+"s": 586.091,
+"e": 586.251,
+"br": true
+},
+{
+"w": "one",
+"s": 586.411,
+"e": 586.651
+},
+{
+"w": "engine.",
+"s": 586.731,
+"e": 587.371
+},
+{
+"w": "Of",
+"s": 587.531,
+"e": 587.691,
+"br": true
+},
+{
+"w": "course",
+"s": 587.771,
+"e": 588.011
+},
+{
+"w": "it",
+"s": 588.091,
+"e": 588.171
+},
+{
+"w": "is.",
+"s": 588.331,
+"e": 588.811,
+"br": true
+},
+{
+"w": "How",
+"s": 588.955,
+"e": 589.195,
+"br": true
+},
+{
+"w": "did",
+"s": 589.275,
+"e": 589.355
+},
+{
+"w": "it",
+"s": 589.435,
+"e": 589.515
+},
+{
+"w": "break?",
+"s": 589.715,
+"e": 589.995,
+"br": true
+},
+{
+"w": "Aldrin's",
+"s": 590.475,
+"e": 590.955,
+"br": true
+},
+{
+"w": "own",
+"s": 591.035,
+"e": 591.195
+},
+{
+"w": "guess,",
+"s": 591.275,
+"e": 591.755
+},
+{
+"w": "in",
+"s": 591.795,
+"e": 591.835,
+"br": true
+},
+{
+"w": "the",
+"s": 591.915,
+"e": 591.955
+},
+{
+"w": "debriefing,",
+"s": 591.995,
+"e": 592.875
+},
+{
+"w": "is",
+"s": 592.955,
+"e": 593.035,
+"br": true
+},
+{
+"w": "his",
+"s": 593.115,
+"e": 593.195
+},
+{
+"w": "backpack.",
+"s": 593.275,
+"e": 593.835
+},
+{
+"w": "I",
+"s": 594.235,
+"e": 594.315,
+"br": true
+},
+{
+"w": "must",
+"s": 594.435,
+"e": 594.555
+},
+{
+"w": "have",
+"s": 594.635,
+"e": 594.715
+},
+{
+"w": "pushed",
+"s": 594.795,
+"e": 595.035,
+"br": true
+},
+{
+"w": "one",
+"s": 595.115,
+"e": 595.195
+},
+{
+"w": "in",
+"s": 595.275,
+"e": 595.435
+},
+{
+"w": "and",
+"s": 595.515,
+"e": 595.595,
+"br": true
+},
+{
+"w": "broke",
+"s": 595.755,
+"e": 595.995
+},
+{
+"w": "one",
+"s": 596.075,
+"e": 596.155
+},
+{
+"w": "off.",
+"s": 596.315,
+"e": 596.795,
+"br": true
+},
+{
+"w": "Then",
+"s": 597.267,
+"e": 597.507,
+"br": true
+},
+{
+"w": "the",
+"s": 597.547,
+"e": 597.587
+},
+{
+"w": "sentence",
+"s": 597.667,
+"e": 598.147
+},
+{
+"w": "every",
+"s": 598.547,
+"e": 598.787,
+"br": true
+},
+{
+"w": "design",
+"s": 598.987,
+"e": 599.187
+},
+{
+"w": "office",
+"s": 599.267,
+"e": 599.507
+},
+{
+"w": "on",
+"s": 599.587,
+"e": 599.667,
+"br": true
+},
+{
+"w": "Earth",
+"s": 599.747,
+"e": 600.067
+},
+{
+"w": "should",
+"s": 600.187,
+"e": 600.307
+},
+{
+"w": "frame.",
+"s": 600.387,
+"e": 601.107,
+"br": true
+},
+{
+"w": "There",
+"s": 601.427,
+"e": 601.587,
+"br": true
+},
+{
+"w": "weren't",
+"s": 601.627,
+"e": 601.827
+},
+{
+"w": "guards",
+"s": 601.907,
+"e": 602.227
+},
+{
+"w": "over",
+"s": 602.387,
+"e": 602.547,
+"br": true
+},
+{
+"w": "any",
+"s": 602.627,
+"e": 602.787
+},
+{
+"w": "of",
+"s": 602.867,
+"e": 602.947
+},
+{
+"w": "the",
+"s": 602.987,
+"e": 603.027,
+"br": true
+},
+{
+"w": "circuit",
+"s": 603.107,
+"e": 603.347
+},
+{
+"w": "breakers.",
+"s": 603.427,
+"e": 604.227
+},
+{
+"w": "Twenty-five",
+"s": 604.823,
+"e": 605.543,
+"br": true
+},
+{
+"w": "billion",
+"s": 605.783,
+"e": 606.183
+},
+{
+"w": "dollars,",
+"s": 606.263,
+"e": 606.983
+},
+{
+"w": "and",
+"s": 607.063,
+"e": 607.143,
+"br": true
+},
+{
+"w": "nobody",
+"s": 607.303,
+"e": 607.623
+},
+{
+"w": "put",
+"s": 607.703,
+"e": 607.783
+},
+{
+"w": "a",
+"s": 607.823,
+"e": 607.863,
+"br": true
+},
+{
+"w": "cover",
+"s": 607.943,
+"e": 608.183
+},
+{
+"w": "over",
+"s": 608.263,
+"e": 608.423
+},
+{
+"w": "the",
+"s": 608.503,
+"e": 608.583,
+"br": true
+},
+{
+"w": "one",
+"s": 608.743,
+"e": 608.903
+},
+{
+"w": "breaker",
+"s": 608.983,
+"e": 609.383
+},
+{
+"w": "that",
+"s": 609.463,
+"e": 609.543,
+"br": true
+},
+{
+"w": "gets",
+"s": 609.663,
+"e": 609.783
+},
+{
+"w": "you",
+"s": 609.823,
+"e": 609.863
+},
+{
+"w": "home.",
+"s": 609.943,
+"e": 610.503,
+"br": true
+},
+{
+"w": "The",
+"s": 610.756,
+"e": 610.836,
+"br": true
+},
+{
+"w": "guards",
+"s": 610.916,
+"e": 611.236
+},
+{
+"w": "came",
+"s": 611.356,
+"e": 611.476
+},
+{
+"w": "on",
+"s": 611.556,
+"e": 611.636,
+"br": true
+},
+{
+"w": "later",
+"s": 611.796,
+"e": 611.956
+},
+{
+"w": "flights.",
+"s": 612.036,
+"e": 612.716
+},
+{
+"w": "I'd",
+"s": 612.916,
+"e": 613.076,
+"br": true
+},
+{
+"w": "like",
+"s": 613.156,
+"e": 613.236
+},
+{
+"w": "a",
+"s": 613.276,
+"e": 613.316
+},
+{
+"w": "name",
+"s": 613.396,
+"e": 613.476,
+"br": true
+},
+{
+"w": "for",
+"s": 613.556,
+"e": 613.636
+},
+{
+"w": "that",
+"s": 613.716,
+"e": 613.796
+},
+{
+"w": "one",
+"s": 613.876,
+"e": 613.956,
+"br": true
+},
+{
+"w": "too.",
+"s": 614.036,
+"e": 614.596
+},
+{
+"w": "Houston's",
+"s": 614.854,
+"e": 615.334,
+"br": true
+},
+{
+"w": "advice",
+"s": 615.414,
+"e": 615.814
+},
+{
+"w": "is",
+"s": 615.894,
+"e": 616.054
+},
+{
+"w": "to",
+"s": 616.094,
+"e": 616.134,
+"br": true
+},
+{
+"w": "leave",
+"s": 616.214,
+"e": 616.374
+},
+{
+"w": "the",
+"s": 616.414,
+"e": 616.454
+},
+{
+"w": "breaker",
+"s": 616.534,
+"e": 616.854,
+"br": true
+},
+{
+"w": "out",
+"s": 616.934,
+"e": 617.174
+},
+{
+"w": "until",
+"s": 617.334,
+"e": 617.494
+},
+{
+"w": "it's",
+"s": 617.534,
+"e": 617.654,
+"br": true
+},
+{
+"w": "needed.",
+"s": 617.734,
+"e": 618.454
+},
+{
+"w": "Next",
+"s": 618.774,
+"e": 618.934,
+"br": true
+},
+{
+"w": "on",
+"s": 619.014,
+"e": 619.094
+},
+{
+"w": "the",
+"s": 619.134,
+"e": 619.174
+},
+{
+"w": "flight",
+"s": 619.254,
+"e": 619.414,
+"br": true
+},
+{
+"w": "plan",
+"s": 619.494,
+"e": 619.814
+},
+{
+"w": "is",
+"s": 619.894,
+"e": 619.974
+},
+{
+"w": "a",
+"s": 620.014,
+"e": 620.054,
+"br": true
+},
+{
+"w": "rest",
+"s": 620.134,
+"e": 620.374
+},
+{
+"w": "period.",
+"s": 620.454,
+"e": 621.174
+},
+{
+"w": "Buzz",
+"s": 621.773,
+"e": 622.013,
+"br": true
+},
+{
+"w": "Aldrin",
+"s": 622.093,
+"e": 622.493
+},
+{
+"w": "goes",
+"s": 622.573,
+"e": 622.733
+},
+{
+"w": "to",
+"s": 622.813,
+"e": 622.893,
+"br": true
+},
+{
+"w": "sleep",
+"s": 622.973,
+"e": 623.213
+},
+{
+"w": "on",
+"s": 623.253,
+"e": 623.293
+},
+{
+"w": "the",
+"s": 623.333,
+"e": 623.373,
+"br": true
+},
+{
+"w": "floor,",
+"s": 623.533,
+"e": 624.253
+},
+{
+"w": "next",
+"s": 624.333,
+"e": 624.573,
+"br": true
+},
+{
+"w": "to",
+"s": 624.613,
+"e": 624.653
+},
+{
+"w": "the",
+"s": 624.733,
+"e": 624.773
+},
+{
+"w": "problem.",
+"s": 624.813,
+"e": 625.533,
+"br": true
+},
+{
+"w": "In",
+"s": 625.766,
+"e": 625.926,
+"br": true
+},
+{
+"w": "the",
+"s": 625.966,
+"e": 626.006
+},
+{
+"w": "morning",
+"s": 626.086,
+"e": 626.486
+},
+{
+"w": "it",
+"s": 626.566,
+"e": 626.726,
+"br": true
+},
+{
+"w": "has",
+"s": 626.806,
+"e": 627.046
+},
+{
+"w": "to",
+"s": 627.086,
+"e": 627.126
+},
+{
+"w": "go",
+"s": 627.206,
+"e": 627.366,
+"br": true
+},
+{
+"w": "in.",
+"s": 627.486,
+"e": 628.086
+},
+{
+"w": "By",
+"s": 628.166,
+"e": 628.246,
+"br": true
+},
+{
+"w": "Aldrin's",
+"s": 628.326,
+"e": 628.646
+},
+{
+"w": "account,",
+"s": 628.886,
+"e": 629.286
+},
+{
+"w": "he",
+"s": 629.366,
+"e": 629.446,
+"br": true
+},
+{
+"w": "looked",
+"s": 629.486,
+"e": 629.606
+},
+{
+"w": "around",
+"s": 629.686,
+"e": 629.926
+},
+{
+"w": "for",
+"s": 630.006,
+"e": 630.086,
+"br": true
+},
+{
+"w": "something",
+"s": 630.246,
+"e": 630.406
+},
+{
+"w": "to",
+"s": 630.486,
+"e": 630.566
+},
+{
+"w": "push",
+"s": 630.646,
+"e": 630.806,
+"br": true
+},
+{
+"w": "into",
+"s": 630.886,
+"e": 631.046
+},
+{
+"w": "the",
+"s": 631.086,
+"e": 631.126
+},
+{
+"w": "slot,",
+"s": 631.206,
+"e": 631.926,
+"br": true
+},
+{
+"w": "and",
+"s": 632.046,
+"e": 632.166,
+"br": true
+},
+{
+"w": "a",
+"s": 632.246,
+"e": 632.326
+},
+{
+"w": "felt-tip",
+"s": 632.406,
+"e": 632.886
+},
+{
+"w": "pen",
+"s": 633.046,
+"e": 633.206,
+"br": true
+},
+{
+"w": "fit.",
+"s": 633.286,
+"e": 633.846
+},
+{
+"w": "Houston",
+"s": 634.084,
+"e": 634.484,
+"br": true
+},
+{
+"w": "checks",
+"s": 634.564,
+"e": 634.804
+},
+{
+"w": "the",
+"s": 634.844,
+"e": 634.884
+},
+{
+"w": "circuit.",
+"s": 634.964,
+"e": 635.524,
+"br": true
+},
+{
+"w": "Aldrin's",
+"s": 635.844,
+"e": 636.244,
+"br": true
+},
+{
+"w": "reply",
+"s": 636.484,
+"e": 636.724
+},
+{
+"w": "is",
+"s": 636.804,
+"e": 636.884
+},
+{
+"w": "on",
+"s": 636.924,
+"e": 636.964,
+"br": true
+},
+{
+"w": "the",
+"s": 637.004,
+"e": 637.044
+},
+{
+"w": "transcript.",
+"s": 637.124,
+"e": 638.004
+},
+{
+"w": "The",
+"s": 641.567,
+"e": 641.727,
+"br": true
+},
+{
+"w": "Mission",
+"s": 641.887,
+"e": 642.047
+},
+{
+"w": "Report",
+"s": 642.247,
+"e": 642.447
+},
+{
+"w": "agrees",
+"s": 642.527,
+"e": 642.847,
+"br": true
+},
+{
+"w": "with",
+"s": 642.887,
+"e": 642.927
+},
+{
+"w": "him.",
+"s": 643.007,
+"e": 643.487
+},
+{
+"w": "Loss",
+"s": 643.727,
+"e": 643.967,
+"br": true
+},
+{
+"w": "of",
+"s": 644.007,
+"e": 644.047
+},
+{
+"w": "the",
+"s": 644.127,
+"e": 644.167
+},
+{
+"w": "knob,",
+"s": 644.207,
+"e": 644.687,
+"br": true
+},
+{
+"w": "it",
+"s": 644.767,
+"e": 644.847,
+"br": true
+},
+{
+"w": "says,",
+"s": 645.007,
+"e": 645.247
+},
+{
+"w": "would",
+"s": 645.487,
+"e": 645.647,
+"br": true
+},
+{
+"w": "not",
+"s": 645.727,
+"e": 645.887
+},
+{
+"w": "allow",
+"s": 646.047,
+"e": 646.207
+},
+{
+"w": "manual",
+"s": 646.287,
+"e": 646.687,
+"br": true
+},
+{
+"w": "opening",
+"s": 646.767,
+"e": 647.087
+},
+{
+"w": "of",
+"s": 647.127,
+"e": 647.167
+},
+{
+"w": "the",
+"s": 647.247,
+"e": 647.287,
+"br": true
+},
+{
+"w": "breaker.",
+"s": 647.327,
+"e": 648.127
+},
+{
+"w": "Translation:",
+"s": 648.68,
+"e": 649.48,
+"br": true
+},
+{
+"w": "it's",
+"s": 649.88,
+"e": 650.08,
+"br": true
+},
+{
+"w": "in",
+"s": 650.12,
+"e": 650.2
+},
+{
+"w": "there",
+"s": 650.28,
+"e": 650.36
+},
+{
+"w": "for",
+"s": 650.44,
+"e": 650.52,
+"br": true
+},
+{
+"w": "good.",
+"s": 650.6,
+"e": 651.24
+},
+{
+"w": "And",
+"s": 651.758,
+"e": 651.918,
+"br": true
+},
+{
+"w": "it",
+"s": 651.998,
+"e": 652.078
+},
+{
+"w": "worked.",
+"s": 652.158,
+"e": 652.718
+},
+{
+"w": "The",
+"s": 652.878,
+"e": 653.038,
+"br": true
+},
+{
+"w": "only",
+"s": 653.118,
+"e": 653.358
+},
+{
+"w": "engine",
+"s": 653.438,
+"e": 653.758
+},
+{
+"w": "home,",
+"s": 653.918,
+"e": 654.398,
+"br": true
+},
+{
+"w": "armed",
+"s": 654.558,
+"e": 654.718,
+"br": true
+},
+{
+"w": "with",
+"s": 654.798,
+"e": 654.878
+},
+{
+"w": "a",
+"s": 654.918,
+"e": 654.958
+},
+{
+"w": "felt-tip.",
+"s": 655.038,
+"e": 655.838,
+"br": true
+},
+{
+"w": "One",
+"s": 656.317,
+"e": 656.557,
+"br": true
+},
+{
+"w": "caution.",
+"s": 656.637,
+"e": 657.197
+},
+{
+"w": "The",
+"s": 657.677,
+"e": 657.757,
+"br": true
+},
+{
+"w": "transcript",
+"s": 657.917,
+"e": 658.317
+},
+{
+"w": "shows",
+"s": 658.477,
+"e": 658.637
+},
+{
+"w": "a",
+"s": 658.717,
+"e": 658.797,
+"br": true
+},
+{
+"w": "breaker",
+"s": 658.877,
+"e": 659.197
+},
+{
+"w": "broken,",
+"s": 659.277,
+"e": 660.077
+},
+{
+"w": "then",
+"s": 660.157,
+"e": 660.397,
+"br": true
+},
+{
+"w": "a",
+"s": 660.557,
+"e": 660.637
+},
+{
+"w": "breaker",
+"s": 660.797,
+"e": 660.957
+},
+{
+"w": "closed.",
+"s": 661.037,
+"e": 661.597,
+"br": true
+},
+{
+"w": "The",
+"s": 661.997,
+"e": 662.077,
+"br": true
+},
+{
+"w": "pen",
+"s": 662.157,
+"e": 662.477
+},
+{
+"w": "is",
+"s": 662.557,
+"e": 662.717
+},
+{
+"w": "one",
+"s": 662.797,
+"e": 662.957,
+"br": true
+},
+{
+"w": "man's",
+"s": 663.037,
+"e": 663.277
+},
+{
+"w": "account.",
+"s": 663.517,
+"e": 664.077
+},
+{
+"w": "The",
+"s": 664.302,
+"e": 664.462,
+"br": true
+},
+{
+"w": "breaker's",
+"s": 664.622,
+"e": 664.862
+},
+{
+"w": "in.",
+"s": 664.982,
+"e": 665.502
+},
+{
+"w": "That",
+"s": 665.622,
+"e": 665.742,
+"br": true
+},
+{
+"w": "arms",
+"s": 665.942,
+"e": 666.142
+},
+{
+"w": "the",
+"s": 666.182,
+"e": 666.222
+},
+{
+"w": "engine.",
+"s": 666.422,
+"e": 666.942,
+"br": true
+},
+{
+"w": "It",
+"s": 666.982,
+"e": 667.022,
+"br": true
+},
+{
+"w": "doesn't",
+"s": 667.102,
+"e": 667.342
+},
+{
+"w": "light",
+"s": 667.422,
+"e": 667.662
+},
+{
+"w": "it.",
+"s": 667.742,
+"e": 668.222,
+"br": true
+},
+{
+"w": "One",
+"s": 672.948,
+"e": 673.188,
+"br": true
+},
+{
+"w": "more",
+"s": 673.268,
+"e": 673.428
+},
+{
+"w": "thing",
+"s": 673.508,
+"e": 673.668
+},
+{
+"w": "was",
+"s": 673.748,
+"e": 673.828,
+"br": true
+},
+{
+"w": "over",
+"s": 673.908,
+"e": 674.068
+},
+{
+"w": "their",
+"s": 674.148,
+"e": 674.228
+},
+{
+"w": "heads",
+"s": 674.348,
+"e": 674.468,
+"br": true
+},
+{
+"w": "that",
+"s": 674.548,
+"e": 674.708
+},
+{
+"w": "night.",
+"s": 674.868,
+"e": 675.108
+},
+{
+"w": "A",
+"s": 675.508,
+"e": 675.668,
+"br": true
+},
+{
+"w": "Soviet",
+"s": 675.708,
+"e": 676.068
+},
+{
+"w": "probe",
+"s": 676.148,
+"e": 676.468
+},
+{
+"w": "called",
+"s": 676.548,
+"e": 676.708,
+"br": true
+},
+{
+"w": "Luna",
+"s": 676.868,
+"e": 677.108
+},
+{
+"w": "15,",
+"s": 677.188,
+"e": 678.068
+},
+{
+"w": "circling",
+"s": 678.188,
+"e": 678.548,
+"br": true
+},
+{
+"w": "the",
+"s": 678.588,
+"e": 678.628
+},
+{
+"w": "Moon.",
+"s": 678.708,
+"e": 679.268
+},
+{
+"w": "It",
+"s": 679.756,
+"e": 679.836,
+"br": true
+},
+{
+"w": "was",
+"s": 679.916,
+"e": 679.996
+},
+{
+"w": "there",
+"s": 680.076,
+"e": 680.236
+},
+{
+"w": "to",
+"s": 680.316,
+"e": 680.396,
+"br": true
+},
+{
+"w": "scoop",
+"s": 680.476,
+"e": 680.716
+},
+{
+"w": "up",
+"s": 680.796,
+"e": 680.876
+},
+{
+"w": "its",
+"s": 680.996,
+"e": 681.116,
+"br": true
+},
+{
+"w": "own",
+"s": 681.236,
+"e": 681.356
+},
+{
+"w": "Moon",
+"s": 681.436,
+"e": 681.596
+},
+{
+"w": "rock",
+"s": 681.676,
+"e": 681.836,
+"br": true
+},
+{
+"w": "and",
+"s": 681.876,
+"e": 681.916
+},
+{
+"w": "fly",
+"s": 682.076,
+"e": 682.236
+},
+{
+"w": "it",
+"s": 682.316,
+"e": 682.396,
+"br": true
+},
+{
+"w": "home,",
+"s": 682.476,
+"e": 683.036
+},
+{
+"w": "the",
+"s": 683.116,
+"e": 683.196,
+"br": true
+},
+{
+"w": "same",
+"s": 683.316,
+"e": 683.436
+},
+{
+"w": "week,",
+"s": 683.516,
+"e": 684.076
+},
+{
+"w": "without",
+"s": 684.276,
+"e": 684.476,
+"br": true
+},
+{
+"w": "the",
+"s": 684.516,
+"e": 684.556
+},
+{
+"w": "inconvenience",
+"s": 684.636,
+"e": 685.276
+},
+{
+"w": "of",
+"s": 685.316,
+"e": 685.356,
+"br": true
+},
+{
+"w": "astronauts.",
+"s": 685.516,
+"e": 686.396
+},
+{
+"w": "On",
+"s": 686.921,
+"e": 687.081,
+"br": true
+},
+{
+"w": "the",
+"s": 687.121,
+"e": 687.161
+},
+{
+"w": "day",
+"s": 687.241,
+"e": 687.321
+},
+{
+"w": "of",
+"s": 687.401,
+"e": 687.481,
+"br": true
+},
+{
+"w": "the",
+"s": 687.561,
+"e": 687.641
+},
+{
+"w": "first",
+"s": 687.721,
+"e": 687.961
+},
+{
+"w": "Moon",
+"s": 688.041,
+"e": 688.201,
+"br": true
+},
+{
+"w": "landing,",
+"s": 688.281,
+"e": 689.001
+},
+{
+"w": "the",
+"s": 689.041,
+"e": 689.081,
+"br": true
+},
+{
+"w": "Moon",
+"s": 689.241,
+"e": 689.481
+},
+{
+"w": "had",
+"s": 689.561,
+"e": 689.721
+},
+{
+"w": "traffic.",
+"s": 689.801,
+"e": 690.601,
+"br": true
+},
+{
+"w": "On",
+"s": 690.839,
+"e": 690.999,
+"br": true
+},
+{
+"w": "the",
+"s": 691.039,
+"e": 691.079
+},
+{
+"w": "twenty-first",
+"s": 691.159,
+"e": 691.639
+},
+{
+"w": "of",
+"s": 691.719,
+"e": 691.759,
+"br": true
+},
+{
+"w": "July",
+"s": 691.799,
+"e": 692.279
+},
+{
+"w": "it",
+"s": 692.439,
+"e": 692.599
+},
+{
+"w": "fired",
+"s": 692.679,
+"e": 692.919,
+"br": true
+},
+{
+"w": "its",
+"s": 692.999,
+"e": 693.079
+},
+{
+"w": "engine",
+"s": 693.159,
+"e": 693.479
+},
+{
+"w": "to",
+"s": 693.519,
+"e": 693.559,
+"br": true
+},
+{
+"w": "come",
+"s": 693.639,
+"e": 693.799
+},
+{
+"w": "down.",
+"s": 693.879,
+"e": 694.399
+},
+{
+"w": "It",
+"s": 694.599,
+"e": 694.759,
+"br": true
+},
+{
+"w": "crashed,",
+"s": 694.839,
+"e": 695.639
+},
+{
+"w": "two",
+"s": 695.719,
+"e": 695.879,
+"br": true
+},
+{
+"w": "hours",
+"s": 696.039,
+"e": 696.359
+},
+{
+"w": "before",
+"s": 696.439,
+"e": 696.679
+},
+{
+"w": "Eagle",
+"s": 696.759,
+"e": 696.999,
+"br": true
+},
+{
+"w": "left.",
+"s": 697.079,
+"e": 697.719
+},
+{
+"w": "The",
+"s": 698.122,
+"e": 698.282,
+"br": true
+},
+{
+"w": "plain",
+"s": 698.362,
+"e": 698.602
+},
+{
+"w": "it",
+"s": 698.682,
+"e": 698.762
+},
+{
+"w": "hit",
+"s": 698.922,
+"e": 699.082,
+"br": true
+},
+{
+"w": "is",
+"s": 699.162,
+"e": 699.322
+},
+{
+"w": "called",
+"s": 699.402,
+"e": 699.642
+},
+{
+"w": "the",
+"s": 699.682,
+"e": 699.722,
+"br": true
+},
+{
+"w": "Sea",
+"s": 699.882,
+"e": 700.042
+},
+{
+"w": "of",
+"s": 700.122,
+"e": 700.202
+},
+{
+"w": "Crises.",
+"s": 700.362,
+"e": 701.322,
+"br": true
+},
+{
+"w": "I",
+"s": 701.915,
+"e": 702.075,
+"br": true
+},
+{
+"w": "didn't",
+"s": 702.155,
+"e": 702.395
+},
+{
+"w": "name",
+"s": 702.515,
+"e": 702.635
+},
+{
+"w": "it.",
+"s": 702.755,
+"e": 703.195,
+"br": true
+},
+{
+"w": "Footnote",
+"s": 705.665,
+"e": 706.065,
+"br": true
+},
+{
+"w": "six",
+"s": 706.225,
+"e": 706.625
+},
+{
+"w": "is",
+"s": 706.705,
+"e": 706.785
+},
+{
+"w": "the",
+"s": 706.865,
+"e": 707.025,
+"br": true
+},
+{
+"w": "only",
+"s": 707.185,
+"e": 707.345
+},
+{
+"w": "one",
+"s": 707.425,
+"e": 707.585
+},
+{
+"w": "with",
+"s": 707.665,
+"e": 707.745,
+"br": true
+},
+{
+"w": "a",
+"s": 707.785,
+"e": 707.825
+},
+{
+"w": "yes",
+"s": 707.905,
+"e": 708.145
+},
+{
+"w": "or",
+"s": 708.225,
+"e": 708.305,
+"br": true
+},
+{
+"w": "no",
+"s": 708.385,
+"e": 708.625
+},
+{
+"w": "answer.",
+"s": 708.865,
+"e": 709.425
+},
+{
+"w": "They've",
+"s": 709.613,
+"e": 709.853,
+"br": true
+},
+{
+"w": "been",
+"s": 709.933,
+"e": 710.013
+},
+{
+"w": "on",
+"s": 710.053,
+"e": 710.093
+},
+{
+"w": "the",
+"s": 710.173,
+"e": 710.253,
+"br": true
+},
+{
+"w": "surface",
+"s": 710.453,
+"e": 710.653
+},
+{
+"w": "for",
+"s": 710.733,
+"e": 710.813
+},
+{
+"w": "twenty-one",
+"s": 710.893,
+"e": 711.373,
+"br": true
+},
+{
+"w": "and",
+"s": 711.453,
+"e": 711.533
+},
+{
+"w": "a",
+"s": 711.613,
+"e": 711.693
+},
+{
+"w": "half",
+"s": 711.853,
+"e": 712.013,
+"br": true
+},
+{
+"w": "hours.",
+"s": 712.093,
+"e": 712.813
+},
+{
+"w": "Houston",
+"s": 713.053,
+"e": 713.453,
+"br": true
+},
+{
+"w": "clears",
+"s": 713.533,
+"e": 713.773
+},
+{
+"w": "them",
+"s": 713.853,
+"e": 713.933
+},
+{
+"w": "to",
+"s": 714.013,
+"e": 714.093,
+"br": true
+},
+{
+"w": "leave,",
+"s": 714.253,
+"e": 714.573
+},
+{
+"w": "and",
+"s": 714.653,
+"e": 714.733,
+"br": true
+},
+{
+"w": "Aldrin",
+"s": 714.813,
+"e": 715.133
+},
+{
+"w": "answers.",
+"s": 715.413,
+"e": 716.013
+},
+{
+"w": "The",
+"s": 722.924,
+"e": 723.084,
+"br": true
+},
+{
+"w": "queue",
+"s": 723.204,
+"e": 723.324
+},
+{
+"w": "was",
+"s": 723.444,
+"e": 723.564
+},
+{
+"w": "short.",
+"s": 723.804,
+"e": 724.364,
+"br": true
+},
+{
+"w": "Overhead,",
+"s": 725.082,
+"e": 725.882,
+"br": true
+},
+{
+"w": "Michael",
+"s": 725.962,
+"e": 726.202,
+"br": true
+},
+{
+"w": "Collins",
+"s": 726.282,
+"e": 726.762
+},
+{
+"w": "is",
+"s": 726.842,
+"e": 726.922
+},
+{
+"w": "alone",
+"s": 727.162,
+"e": 727.402,
+"br": true
+},
+{
+"w": "in",
+"s": 727.442,
+"e": 727.482
+},
+{
+"w": "the",
+"s": 727.562,
+"e": 727.602
+},
+{
+"w": "command",
+"s": 727.642,
+"e": 727.962,
+"br": true
+},
+{
+"w": "module.",
+"s": 728.042,
+"e": 728.762
+},
+{
+"w": "Collins",
+"s": 729.401,
+"e": 729.801,
+"br": true
+},
+{
+"w": "later",
+"s": 729.881,
+"e": 730.121
+},
+{
+"w": "wrote",
+"s": 730.201,
+"e": 730.441
+},
+{
+"w": "that",
+"s": 730.521,
+"e": 730.601,
+"br": true
+},
+{
+"w": "his",
+"s": 730.721,
+"e": 730.841
+},
+{
+"w": "secret",
+"s": 730.921,
+"e": 731.241
+},
+{
+"w": "terror",
+"s": 731.321,
+"e": 731.721,
+"br": true
+},
+{
+"w": "was",
+"s": 731.801,
+"e": 731.961
+},
+{
+"w": "returning",
+"s": 732.161,
+"e": 732.521
+},
+{
+"w": "to",
+"s": 732.561,
+"e": 732.601,
+"br": true
+},
+{
+"w": "Earth",
+"s": 732.761,
+"e": 733.081
+},
+{
+"w": "alone.",
+"s": 733.241,
+"e": 734.041
+},
+{
+"w": "There's",
+"s": 734.729,
+"e": 734.969,
+"br": true
+},
+{
+"w": "no",
+"s": 735.049,
+"e": 735.129
+},
+{
+"w": "second",
+"s": 735.289,
+"e": 735.529
+},
+{
+"w": "engine.",
+"s": 735.609,
+"e": 736.249,
+"br": true
+},
+{
+"w": "There's",
+"s": 736.409,
+"e": 736.649,
+"br": true
+},
+{
+"w": "nobody",
+"s": 736.689,
+"e": 737.049
+},
+{
+"w": "who",
+"s": 737.129,
+"e": 737.209
+},
+{
+"w": "can",
+"s": 737.289,
+"e": 737.369,
+"br": true
+},
+{
+"w": "come",
+"s": 737.449,
+"e": 737.529
+},
+{
+"w": "and",
+"s": 737.609,
+"e": 737.689
+},
+{
+"w": "get",
+"s": 737.809,
+"e": 737.929,
+"br": true
+},
+{
+"w": "them.",
+"s": 738.049,
+"e": 738.489
+},
+{
+"w": "Aldrin",
+"s": 738.963,
+"e": 739.363,
+"br": true
+},
+{
+"w": "reads",
+"s": 739.443,
+"e": 739.683
+},
+{
+"w": "the",
+"s": 739.723,
+"e": 739.763
+},
+{
+"w": "count.",
+"s": 739.843,
+"e": 740.563,
+"br": true
+},
+{
+"w": "It",
+"s": 748.906,
+"e": 749.066,
+"br": true
+},
+{
+"w": "lights.",
+"s": 749.146,
+"e": 750.026
+},
+{
+"w": "First",
+"s": 750.253,
+"e": 750.573,
+"br": true
+},
+{
+"w": "time.",
+"s": 750.773,
+"e": 751.053
+},
+{
+"w": "Seven",
+"s": 751.453,
+"e": 751.693,
+"br": true
+},
+{
+"w": "minutes",
+"s": 751.773,
+"e": 752.013
+},
+{
+"w": "later",
+"s": 752.173,
+"e": 752.333
+},
+{
+"w": "they're",
+"s": 752.573,
+"e": 752.733,
+"br": true
+},
+{
+"w": "in",
+"s": 752.773,
+"e": 752.813
+},
+{
+"w": "orbit.",
+"s": 752.973,
+"e": 753.613
+},
+{
+"w": "The",
+"s": 753.89,
+"e": 754.05,
+"br": true
+},
+{
+"w": "film",
+"s": 754.17,
+"e": 754.29
+},
+{
+"w": "picks",
+"s": 754.37,
+"e": 754.53
+},
+{
+"w": "up",
+"s": 754.65,
+"e": 754.77,
+"br": true
+},
+{
+"w": "just",
+"s": 754.85,
+"e": 755.01
+},
+{
+"w": "after",
+"s": 755.09,
+"e": 755.33
+},
+{
+"w": "lift-off,",
+"s": 755.41,
+"e": 756.21,
+"br": true
+},
+{
+"w": "so",
+"s": 756.33,
+"e": 756.45,
+"br": true
+},
+{
+"w": "there's",
+"s": 756.53,
+"e": 756.69
+},
+{
+"w": "no",
+"s": 756.77,
+"e": 756.85
+},
+{
+"w": "picture",
+"s": 756.93,
+"e": 757.17,
+"br": true
+},
+{
+"w": "of",
+"s": 757.25,
+"e": 757.33
+},
+{
+"w": "what",
+"s": 757.41,
+"e": 757.49
+},
+{
+"w": "that",
+"s": 757.57,
+"e": 757.65,
+"br": true
+},
+{
+"w": "engine",
+"s": 757.81,
+"e": 757.97
+},
+{
+"w": "did",
+"s": 758.05,
+"e": 758.21
+},
+{
+"w": "first.",
+"s": 758.29,
+"e": 759.01,
+"br": true
+},
+{
+"w": "Aldrin",
+"s": 759.526,
+"e": 759.926,
+"br": true
+},
+{
+"w": "saw",
+"s": 760.086,
+"e": 760.246
+},
+{
+"w": "it.",
+"s": 760.326,
+"e": 760.686
+},
+{
+"w": "He",
+"s": 760.886,
+"e": 761.046,
+"br": true
+},
+{
+"w": "says",
+"s": 761.166,
+"e": 761.286
+},
+{
+"w": "he",
+"s": 761.366,
+"e": 761.446
+},
+{
+"w": "looked",
+"s": 761.526,
+"e": 761.686,
+"br": true
+},
+{
+"w": "up",
+"s": 761.766,
+"e": 761.926
+},
+{
+"w": "in",
+"s": 762.006,
+"e": 762.086
+},
+{
+"w": "time.",
+"s": 762.286,
+"e": 762.726,
+"br": true
+},
+{
+"w": "It",
+"s": 763.325,
+"e": 763.485,
+"br": true
+},
+{
+"w": "knocked",
+"s": 763.565,
+"e": 763.805
+},
+{
+"w": "over",
+"s": 763.925,
+"e": 764.045
+},
+{
+"w": "the",
+"s": 764.085,
+"e": 764.125,
+"br": true
+},
+{
+"w": "flag.",
+"s": 764.205,
+"e": 764.925
+},
+{
+"w": "Not",
+"s": 765.165,
+"e": 765.325,
+"br": true
+},
+{
+"w": "a",
+"s": 765.352,
+"e": 765.378
+},
+{
+"w": "metaphor.",
+"s": 765.405,
+"e": 766.205
+},
+{
+"w": "One",
+"s": 766.435,
+"e": 766.675,
+"br": true
+},
+{
+"w": "engine,",
+"s": 766.915,
+"e": 767.395
+},
+{
+"w": "and",
+"s": 767.475,
+"e": 767.555,
+"br": true
+},
+{
+"w": "it",
+"s": 767.635,
+"e": 767.715
+},
+{
+"w": "lit.",
+"s": 767.795,
+"e": 768.195
+},
+{
+"w": "The",
+"s": 768.595,
+"e": 768.675,
+"br": true
+},
+{
+"w": "engineers",
+"s": 768.835,
+"e": 769.155
+},
+{
+"w": "were",
+"s": 769.235,
+"e": 769.315
+},
+{
+"w": "right.",
+"s": 769.475,
+"e": 769.715,
+"br": true
+},
+{
+"w": "I'd",
+"s": 770.035,
+"e": 770.195,
+"br": true
+},
+{
+"w": "still",
+"s": 770.315,
+"e": 770.435
+},
+{
+"w": "have",
+"s": 770.475,
+"e": 770.515
+},
+{
+"w": "typed",
+"s": 770.595,
+"e": 770.835,
+"br": true
+},
+{
+"w": "the",
+"s": 770.875,
+"e": 770.915
+},
+{
+"w": "speech.",
+"s": 771.155,
+"e": 771.715
+},
+{
+"w": "The",
+"s": 776.351,
+"e": 776.511,
+"br": true
+},
+{
+"w": "famous",
+"s": 776.551,
+"e": 776.911
+},
+{
+"w": "version",
+"s": 777.151,
+"e": 777.391
+},
+{
+"w": "ends",
+"s": 777.471,
+"e": 777.711,
+"br": true
+},
+{
+"w": "at",
+"s": 777.751,
+"e": 777.791
+},
+{
+"w": "lift-off.",
+"s": 777.871,
+"e": 778.831
+},
+{
+"w": "The",
+"s": 778.911,
+"e": 778.991,
+"br": true
+},
+{
+"w": "file",
+"s": 779.151,
+"e": 779.311
+},
+{
+"w": "doesn't.",
+"s": 779.391,
+"e": 780.111
+},
+{
+"w": "Two",
+"s": 780.609,
+"e": 780.769,
+"br": true
+},
+{
+"w": "more",
+"s": 780.849,
+"e": 781.009
+},
+{
+"w": "things",
+"s": 781.089,
+"e": 781.329
+},
+{
+"w": "go",
+"s": 781.409,
+"e": 781.489,
+"br": true
+},
+{
+"w": "wrong",
+"s": 781.569,
+"e": 781.809
+},
+{
+"w": "on",
+"s": 781.849,
+"e": 781.889
+},
+{
+"w": "the",
+"s": 781.969,
+"e": 782.009,
+"br": true
+},
+{
+"w": "way",
+"s": 782.049,
+"e": 782.129
+},
+{
+"w": "home.",
+"s": 782.289,
+"e": 782.809
+},
+{
+"w": "And",
+"s": 783.009,
+"e": 783.169,
+"br": true
+},
+{
+"w": "then,",
+"s": 783.329,
+"e": 783.729
+},
+{
+"w": "finally,",
+"s": 783.889,
+"e": 784.569,
+"br": true
+},
+{
+"w": "somebody",
+"s": 784.769,
+"e": 785.089,
+"br": true
+},
+{
+"w": "signs",
+"s": 785.249,
+"e": 785.609
+},
+{
+"w": "something.",
+"s": 785.649,
+"e": 786.369
+},
+{
+"w": "The",
+"s": 786.594,
+"e": 786.754,
+"br": true
+},
+{
+"w": "evening",
+"s": 786.834,
+"e": 787.074
+},
+{
+"w": "before",
+"s": 787.154,
+"e": 787.394
+},
+{
+"w": "splashdown,",
+"s": 787.474,
+"e": 788.434,
+"br": true
+},
+{
+"w": "Houston",
+"s": 788.514,
+"e": 788.834,
+"br": true
+},
+{
+"w": "moves",
+"s": 788.914,
+"e": 789.154
+},
+{
+"w": "the",
+"s": 789.194,
+"e": 789.234
+},
+{
+"w": "landing",
+"s": 789.314,
+"e": 789.554,
+"br": true
+},
+{
+"w": "point",
+"s": 789.634,
+"e": 789.874
+},
+{
+"w": "two",
+"s": 790.034,
+"e": 790.114
+},
+{
+"w": "hundred",
+"s": 790.274,
+"e": 790.514,
+"br": true
+},
+{
+"w": "and",
+"s": 790.634,
+"e": 790.754
+},
+{
+"w": "fifteen",
+"s": 790.794,
+"e": 791.154
+},
+{
+"w": "nautical",
+"s": 791.314,
+"e": 791.714,
+"br": true
+},
+{
+"w": "miles.",
+"s": 791.794,
+"e": 792.594
+},
+{
+"w": "Thunderstorms.",
+"s": 792.914,
+"e": 794.114,
+"br": true
+},
+{
+"w": "Reportedly",
+"s": 794.651,
+"e": 795.371,
+"br": true
+},
+{
+"w": "the",
+"s": 795.611,
+"e": 795.691
+},
+{
+"w": "warning",
+"s": 795.771,
+"e": 796.011
+},
+{
+"w": "came",
+"s": 796.091,
+"e": 796.331,
+"br": true
+},
+{
+"w": "from",
+"s": 796.371,
+"e": 796.411
+},
+{
+"w": "a",
+"s": 796.491,
+"e": 796.571
+},
+{
+"w": "weather",
+"s": 796.691,
+"e": 796.811,
+"br": true
+},
+{
+"w": "satellite",
+"s": 796.891,
+"e": 797.371
+},
+{
+"w": "too",
+"s": 797.531,
+"e": 797.771
+},
+{
+"w": "secret",
+"s": 797.851,
+"e": 798.171,
+"br": true
+},
+{
+"w": "to",
+"s": 798.251,
+"e": 798.331
+},
+{
+"w": "mention,",
+"s": 798.411,
+"e": 799.131
+},
+{
+"w": "which",
+"s": 799.211,
+"e": 799.291,
+"br": true
+},
+{
+"w": "makes",
+"s": 799.371,
+"e": 799.531
+},
+{
+"w": "it",
+"s": 799.571,
+"e": 799.611
+},
+{
+"w": "a",
+"s": 799.651,
+"e": 799.691,
+"br": true
+},
+{
+"w": "forecast",
+"s": 799.771,
+"e": 800.251
+},
+{
+"w": "nobody",
+"s": 800.411,
+"e": 800.811
+},
+{
+"w": "was",
+"s": 800.891,
+"e": 800.971,
+"br": true
+},
+{
+"w": "cleared",
+"s": 801.051,
+"e": 801.291
+},
+{
+"w": "to",
+"s": 801.331,
+"e": 801.371
+},
+{
+"w": "give",
+"s": 801.451,
+"e": 801.611,
+"br": true
+},
+{
+"w": "them.",
+"s": 801.731,
+"e": 802.091
+},
+{
+"w": "Then,",
+"s": 802.354,
+"e": 802.914,
+"br": true
+},
+{
+"w": "before",
+"s": 802.994,
+"e": 803.314,
+"br": true
+},
+{
+"w": "reentry,",
+"s": 803.394,
+"e": 804.114
+},
+{
+"w": "the",
+"s": 804.194,
+"e": 804.274,
+"br": true
+},
+{
+"w": "crew",
+"s": 804.394,
+"e": 804.514
+},
+{
+"w": "lets",
+"s": 804.634,
+"e": 804.754
+},
+{
+"w": "go",
+"s": 804.834,
+"e": 804.914,
+"br": true
+},
+{
+"w": "of",
+"s": 804.994,
+"e": 805.074
+},
+{
+"w": "the",
+"s": 805.114,
+"e": 805.154
+},
+{
+"w": "service",
+"s": 805.234,
+"e": 805.554,
+"br": true
+},
+{
+"w": "module,",
+"s": 805.634,
+"e": 806.274
+},
+{
+"w": "the",
+"s": 806.354,
+"e": 806.434,
+"br": true
+},
+{
+"w": "big",
+"s": 806.514,
+"e": 806.594
+},
+{
+"w": "cylinder",
+"s": 806.674,
+"e": 807.074
+},
+{
+"w": "behind",
+"s": 807.154,
+"e": 807.394,
+"br": true
+},
+{
+"w": "the",
+"s": 807.434,
+"e": 807.474
+},
+{
+"w": "capsule.",
+"s": 807.554,
+"e": 808.354
+},
+{
+"w": "It's",
+"s": 808.394,
+"e": 808.514,
+"br": true
+},
+{
+"w": "supposed",
+"s": 808.594,
+"e": 808.914
+},
+{
+"w": "to",
+"s": 808.994,
+"e": 809.074
+},
+{
+"w": "leave.",
+"s": 809.154,
+"e": 809.714,
+"br": true
+},
+{
+"w": "The",
+"s": 816.572,
+"e": 816.652,
+"br": true
+},
+{
+"w": "thing",
+"s": 816.732,
+"e": 816.892
+},
+{
+"w": "they",
+"s": 816.972,
+"e": 817.052
+},
+{
+"w": "just",
+"s": 817.132,
+"e": 817.212,
+"br": true
+},
+{
+"w": "threw",
+"s": 817.292,
+"e": 817.452
+},
+{
+"w": "away",
+"s": 817.692,
+"e": 817.932
+},
+{
+"w": "is",
+"s": 818.012,
+"e": 818.172,
+"br": true
+},
+{
+"w": "passing",
+"s": 818.252,
+"e": 818.572
+},
+{
+"w": "the",
+"s": 818.612,
+"e": 818.652
+},
+{
+"w": "window.",
+"s": 818.732,
+"e": 819.372,
+"br": true
+},
+{
+"w": "Houston's",
+"s": 819.612,
+"e": 820.012,
+"br": true
+},
+{
+"w": "reply,",
+"s": 820.252,
+"e": 820.692
+},
+{
+"w": "in",
+"s": 820.892,
+"e": 821.052,
+"br": true
+},
+{
+"w": "full.",
+"s": 821.132,
+"e": 821.772
+},
+{
+"w": "Engineers",
+"s": 824.523,
+"e": 825.003,
+"br": true
+},
+{
+"w": "worked",
+"s": 825.083,
+"e": 825.323
+},
+{
+"w": "it",
+"s": 825.363,
+"e": 825.403
+},
+{
+"w": "out",
+"s": 825.483,
+"e": 825.563,
+"br": true
+},
+{
+"w": "later.",
+"s": 825.763,
+"e": 826.043
+},
+{
+"w": "The",
+"s": 826.443,
+"e": 826.523,
+"br": true
+},
+{
+"w": "module",
+"s": 826.683,
+"e": 826.843
+},
+{
+"w": "was",
+"s": 826.963,
+"e": 827.083
+},
+{
+"w": "tumbling",
+"s": 827.123,
+"e": 827.563,
+"br": true
+},
+{
+"w": "with",
+"s": 827.643,
+"e": 827.723
+},
+{
+"w": "its",
+"s": 827.803,
+"e": 827.883
+},
+{
+"w": "thrusters",
+"s": 827.963,
+"e": 828.443,
+"br": true
+},
+{
+"w": "still",
+"s": 828.603,
+"e": 828.763
+},
+{
+"w": "firing,",
+"s": 828.923,
+"e": 829.643
+},
+{
+"w": "and",
+"s": 829.723,
+"e": 829.803,
+"br": true
+},
+{
+"w": "that",
+"s": 829.883,
+"e": 829.963
+},
+{
+"w": "turned",
+"s": 830.043,
+"e": 830.203
+},
+{
+"w": "it",
+"s": 830.323,
+"e": 830.443,
+"br": true
+},
+{
+"w": "back",
+"s": 830.563,
+"e": 830.683
+},
+{
+"w": "toward",
+"s": 830.723,
+"e": 831.003
+},
+{
+"w": "the",
+"s": 831.043,
+"e": 831.083,
+"br": true
+},
+{
+"w": "capsule.",
+"s": 831.163,
+"e": 831.883
+},
+{
+"w": "Nobody",
+"s": 832.362,
+"e": 832.762,
+"br": true
+},
+{
+"w": "filmed",
+"s": 832.842,
+"e": 833.082
+},
+{
+"w": "it",
+"s": 833.122,
+"e": 833.162
+},
+{
+"w": "from",
+"s": 833.242,
+"e": 833.322,
+"br": true
+},
+{
+"w": "the",
+"s": 833.362,
+"e": 833.402
+},
+{
+"w": "window,",
+"s": 833.482,
+"e": 834.122
+},
+{
+"w": "and",
+"s": 834.242,
+"e": 834.362,
+"br": true
+},
+{
+"w": "no",
+"s": 834.442,
+"e": 834.602
+},
+{
+"w": "source",
+"s": 834.682,
+"e": 834.922
+},
+{
+"w": "gives",
+"s": 835.002,
+"e": 835.162,
+"br": true
+},
+{
+"w": "a",
+"s": 835.202,
+"e": 835.242
+},
+{
+"w": "distance.",
+"s": 835.522,
+"e": 836.202
+},
+{
+"w": "So",
+"s": 836.322,
+"e": 836.442,
+"br": true
+},
+{
+"w": "that",
+"s": 836.682,
+"e": 836.842
+},
+{
+"w": "line",
+"s": 836.962,
+"e": 837.082
+},
+{
+"w": "stays",
+"s": 837.122,
+"e": 837.322,
+"br": true
+},
+{
+"w": "blank",
+"s": 837.402,
+"e": 837.642
+},
+{
+"w": "too.",
+"s": 837.722,
+"e": 838.362
+},
+{
+"w": "So",
+"s": 838.874,
+"e": 839.034,
+"br": true
+},
+{
+"w": "the",
+"s": 839.074,
+"e": 839.114
+},
+{
+"w": "best",
+"s": 839.194,
+"e": 839.434
+},
+{
+"w": "measurement",
+"s": 839.514,
+"e": 839.914,
+"br": true
+},
+{
+"w": "on",
+"s": 839.954,
+"e": 839.994
+},
+{
+"w": "record",
+"s": 840.074,
+"e": 840.474
+},
+{
+"w": "is",
+"s": 840.554,
+"e": 840.634,
+"br": true
+},
+{
+"w": "Aldrin's.",
+"s": 840.714,
+"e": 841.554
+},
+{
+"w": "A",
+"s": 841.754,
+"e": 841.794,
+"br": true
+},
+{
+"w": "little",
+"s": 841.834,
+"e": 841.994
+},
+{
+"w": "high,",
+"s": 842.074,
+"e": 842.594
+},
+{
+"w": "and",
+"s": 842.714,
+"e": 843.034,
+"br": true
+},
+{
+"w": "a",
+"s": 843.074,
+"e": 843.114
+},
+{
+"w": "little",
+"s": 843.274,
+"e": 843.434
+},
+{
+"w": "bit",
+"s": 843.514,
+"e": 843.594,
+"br": true
+},
+{
+"w": "to",
+"s": 843.634,
+"e": 843.674
+},
+{
+"w": "the",
+"s": 843.754,
+"e": 843.794
+},
+{
+"w": "right.",
+"s": 843.834,
+"e": 844.474,
+"br": true
+},
+{
+"w": "Seven",
+"s": 847.581,
+"e": 847.981,
+"br": true
+},
+{
+"w": "footnotes.",
+"s": 848.141,
+"e": 849.021
+},
+{
+"w": "Rank",
+"s": 849.261,
+"e": 849.501,
+"br": true
+},
+{
+"w": "them",
+"s": 849.581,
+"e": 849.661
+},
+{
+"w": "by",
+"s": 849.741,
+"e": 849.821
+},
+{
+"w": "how",
+"s": 849.901,
+"e": 849.981,
+"br": true
+},
+{
+"w": "much",
+"s": 850.061,
+"e": 850.221
+},
+{
+"w": "room",
+"s": 850.301,
+"e": 850.461
+},
+{
+"w": "was",
+"s": 850.541,
+"e": 850.621,
+"br": true
+},
+{
+"w": "left,",
+"s": 850.701,
+"e": 851.181
+},
+{
+"w": "and",
+"s": 851.221,
+"e": 851.261,
+"br": true
+},
+{
+"w": "the",
+"s": 851.341,
+"e": 851.381
+},
+{
+"w": "list",
+"s": 851.421,
+"e": 851.661
+},
+{
+"w": "comes",
+"s": 851.781,
+"e": 851.901,
+"br": true
+},
+{
+"w": "out",
+"s": 851.981,
+"e": 852.141
+},
+{
+"w": "upside",
+"s": 852.221,
+"e": 852.461
+},
+{
+"w": "down.",
+"s": 852.541,
+"e": 853.261,
+"br": true
+},
+{
+"w": "At",
+"s": 853.459,
+"e": 853.619,
+"br": true
+},
+{
+"w": "the",
+"s": 853.659,
+"e": 853.699
+},
+{
+"w": "bottom,",
+"s": 853.779,
+"e": 854.339
+},
+{
+"w": "the",
+"s": 854.419,
+"e": 854.499,
+"br": true
+},
+{
+"w": "famous",
+"s": 854.579,
+"e": 854.899
+},
+{
+"w": "one.",
+"s": 854.979,
+"e": 855.459
+},
+{
+"w": "The",
+"s": 855.699,
+"e": 855.739,
+"br": true
+},
+{
+"w": "alarm",
+"s": 855.779,
+"e": 856.099
+},
+{
+"w": "had",
+"s": 856.179,
+"e": 856.259
+},
+{
+"w": "a",
+"s": 856.299,
+"e": 856.339,
+"br": true
+},
+{
+"w": "twenty-six-year-old",
+"s": 856.419,
+"e": 857.379
+},
+{
+"w": "and",
+"s": 857.539,
+"e": 857.619
+},
+{
+"w": "an",
+"s": 857.699,
+"e": 857.779,
+"br": true
+},
+{
+"w": "answer.",
+"s": 857.859,
+"e": 858.579
+},
+{
+"w": "At",
+"s": 859.048,
+"e": 859.208,
+"br": true
+},
+{
+"w": "the",
+"s": 859.248,
+"e": 859.288
+},
+{
+"w": "top,",
+"s": 859.368,
+"e": 860.008
+},
+{
+"w": "the",
+"s": 860.048,
+"e": 860.088,
+"br": true
+},
+{
+"w": "one",
+"s": 860.168,
+"e": 860.328
+},
+{
+"w": "nobody",
+"s": 860.488,
+"e": 860.888
+},
+{
+"w": "calls",
+"s": 860.968,
+"e": 861.208,
+"br": true
+},
+{
+"w": "a",
+"s": 861.235,
+"e": 861.261
+},
+{
+"w": "close",
+"s": 861.288,
+"e": 861.528
+},
+{
+"w": "call.",
+"s": 861.608,
+"e": 862.208,
+"br": true
+},
+{
+"w": "One",
+"s": 862.488,
+"e": 862.648,
+"br": true
+},
+{
+"w": "engine.",
+"s": 862.728,
+"e": 863.208
+},
+{
+"w": "It's",
+"s": 863.528,
+"e": 863.728,
+"br": true
+},
+{
+"w": "why",
+"s": 863.768,
+"e": 863.928
+},
+{
+"w": "the",
+"s": 863.968,
+"e": 864.008
+},
+{
+"w": "breaker",
+"s": 864.088,
+"e": 864.408,
+"br": true
+},
+{
+"w": "mattered,",
+"s": 864.488,
+"e": 865.128
+},
+{
+"w": "and",
+"s": 865.208,
+"e": 865.288,
+"br": true
+},
+{
+"w": "why",
+"s": 865.368,
+"e": 865.448
+},
+{
+"w": "the",
+"s": 865.528,
+"e": 865.568
+},
+{
+"w": "speech",
+"s": 865.608,
+"e": 865.928,
+"br": true
+},
+{
+"w": "got",
+"s": 866.008,
+"e": 866.168
+},
+{
+"w": "typed.",
+"s": 866.248,
+"e": 866.888
+},
+{
+"w": "The",
+"s": 867.665,
+"e": 867.745,
+"br": true
+},
+{
+"w": "speech",
+"s": 867.825,
+"e": 868.145
+},
+{
+"w": "stayed",
+"s": 868.225,
+"e": 868.545
+},
+{
+"w": "in",
+"s": 868.585,
+"e": 868.625,
+"br": true
+},
+{
+"w": "its",
+"s": 868.705,
+"e": 868.785
+},
+{
+"w": "file.",
+"s": 868.865,
+"e": 869.465
+},
+{
+"w": "Nobody",
+"s": 869.665,
+"e": 870.065,
+"br": true
+},
+{
+"w": "needed",
+"s": 870.145,
+"e": 870.385
+},
+{
+"w": "it.",
+"s": 870.505,
+"e": 870.945
+},
+{
+"w": "It",
+"s": 871.623,
+"e": 871.783,
+"br": true
+},
+{
+"w": "sat",
+"s": 871.903,
+"e": 872.023
+},
+{
+"w": "there",
+"s": 872.143,
+"e": 872.263
+},
+{
+"w": "for",
+"s": 872.303,
+"e": 872.343,
+"br": true
+},
+{
+"w": "about",
+"s": 872.423,
+"e": 872.663
+},
+{
+"w": "thirty",
+"s": 872.903,
+"e": 873.143
+},
+{
+"w": "years,",
+"s": 873.303,
+"e": 874.023,
+"br": true
+},
+{
+"w": "until",
+"s": 874.143,
+"e": 874.263,
+"br": true
+},
+{
+"w": "a",
+"s": 874.303,
+"e": 874.343
+},
+{
+"w": "reporter",
+"s": 874.543,
+"e": 874.903
+},
+{
+"w": "came",
+"s": 874.983,
+"e": 875.063,
+"br": true
+},
+{
+"w": "across",
+"s": 875.143,
+"e": 875.463
+},
+{
+"w": "it",
+"s": 875.543,
+"e": 875.623
+},
+{
+"w": "in",
+"s": 875.663,
+"e": 875.703,
+"br": true
+},
+{
+"w": "the",
+"s": 875.743,
+"e": 875.783
+},
+{
+"w": "National",
+"s": 875.863,
+"e": 876.183
+},
+{
+"w": "Archives.",
+"s": 876.263,
+"e": 877.223,
+"br": true
+},
+{
+"w": "Every",
+"s": 877.896,
+"e": 878.136,
+"br": true
+},
+{
+"w": "time",
+"s": 878.256,
+"e": 878.376
+},
+{
+"w": "I",
+"s": 878.456,
+"e": 878.536
+},
+{
+"w": "asked",
+"s": 878.656,
+"e": 878.816,
+"br": true
+},
+{
+"w": "this",
+"s": 878.856,
+"e": 879.016
+},
+{
+"w": "file",
+"s": 879.096,
+"e": 879.336
+},
+{
+"w": "who",
+"s": 879.416,
+"e": 879.496,
+"br": true
+},
+{
+"w": "approved",
+"s": 879.576,
+"e": 879.976
+},
+{
+"w": "something,",
+"s": 880.056,
+"e": 880.776
+},
+{
+"w": "I",
+"s": 880.856,
+"e": 880.896,
+"br": true
+},
+{
+"w": "got",
+"s": 880.936,
+"e": 881.016
+},
+{
+"w": "a",
+"s": 881.096,
+"e": 881.136
+},
+{
+"w": "blank.",
+"s": 881.176,
+"e": 881.896,
+"br": true
+},
+{
+"w": "This",
+"s": 882.37,
+"e": 882.61,
+"br": true
+},
+{
+"w": "page",
+"s": 882.69,
+"e": 882.93
+},
+{
+"w": "has",
+"s": 883.01,
+"e": 883.25
+},
+{
+"w": "two",
+"s": 883.33,
+"e": 883.41,
+"br": true
+},
+{
+"w": "names",
+"s": 883.49,
+"e": 883.81
+},
+{
+"w": "at",
+"s": 883.85,
+"e": 883.89
+},
+{
+"w": "the",
+"s": 883.93,
+"e": 883.97,
+"br": true
+},
+{
+"w": "top.",
+"s": 884.05,
+"e": 884.65
+},
+{
+"w": "To,",
+"s": 884.93,
+"e": 885.45,
+"br": true
+},
+{
+"w": "H.",
+"s": 885.65,
+"e": 885.89,
+"br": true
+},
+{
+"w": "R.",
+"s": 885.97,
+"e": 886.09,
+"br": true
+},
+{
+"w": "Haldeman.",
+"s": 886.13,
+"e": 886.93,
+"br": true
+},
+{
+"w": "From,",
+"s": 887.17,
+"e": 887.57,
+"br": true
+},
+{
+"w": "Bill",
+"s": 887.89,
+"e": 888.05,
+"br": true
+},
+{
+"w": "Safire.",
+"s": 888.13,
+"e": 889.01
+},
+{
+"w": "It's",
+"s": 889.662,
+"e": 889.862,
+"br": true
+},
+{
+"w": "the",
+"s": 889.902,
+"e": 890.062
+},
+{
+"w": "only",
+"s": 890.142,
+"e": 890.382
+},
+{
+"w": "page",
+"s": 890.462,
+"e": 890.702,
+"br": true
+},
+{
+"w": "in",
+"s": 890.742,
+"e": 890.782
+},
+{
+"w": "the",
+"s": 890.862,
+"e": 890.942
+},
+{
+"w": "file",
+"s": 891.022,
+"e": 891.342,
+"br": true
+},
+{
+"w": "they",
+"s": 891.462,
+"e": 891.582
+},
+{
+"w": "never",
+"s": 891.662,
+"e": 891.902
+},
+{
+"w": "had",
+"s": 891.982,
+"e": 892.142,
+"br": true
+},
+{
+"w": "to",
+"s": 892.182,
+"e": 892.222
+},
+{
+"w": "use.",
+"s": 892.382,
+"e": 893.022
+},
+{
+"w": "There's",
+"s": 893.236,
+"e": 893.476,
+"br": true
+},
+{
+"w": "one",
+"s": 893.556,
+"e": 893.636
+},
+{
+"w": "more",
+"s": 893.716,
+"e": 893.876
+},
+{
+"w": "page,",
+"s": 893.956,
+"e": 894.596,
+"br": true
+},
+{
+"w": "dated",
+"s": 894.676,
+"e": 894.916,
+"br": true
+},
+{
+"w": "the",
+"s": 894.996,
+"e": 895.076
+},
+{
+"w": "twenty-fourth",
+"s": 895.196,
+"e": 895.636
+},
+{
+"w": "of",
+"s": 895.676,
+"e": 895.716,
+"br": true
+},
+{
+"w": "July,",
+"s": 895.796,
+"e": 896.356
+},
+{
+"w": "nineteen",
+"s": 896.436,
+"e": 896.756,
+"br": true
+},
+{
+"w": "sixty-nine.",
+"s": 896.916,
+"e": 897.956
+},
+{
+"w": "Splashdown",
+"s": 898.036,
+"e": 898.676,
+"br": true
+},
+{
+"w": "day.",
+"s": 898.836,
+"e": 899.236
+},
+{
+"w": "A",
+"s": 899.44,
+"e": 899.6,
+"br": true
+},
+{
+"w": "customs",
+"s": 899.8,
+"e": 900.08
+},
+{
+"w": "declaration.",
+"s": 900.44,
+"e": 901.2
+},
+{
+"w": "The",
+"s": 901.28,
+"e": 901.36,
+"br": true
+},
+{
+"w": "ordinary",
+"s": 901.6,
+"e": 901.84
+},
+{
+"w": "kind,",
+"s": 902.04,
+"e": 902.4
+},
+{
+"w": "for",
+"s": 902.48,
+"e": 902.56,
+"br": true
+},
+{
+"w": "any",
+"s": 902.64,
+"e": 902.72
+},
+{
+"w": "flight",
+"s": 902.8,
+"e": 903.12
+},
+{
+"w": "arriving",
+"s": 903.2,
+"e": 903.52,
+"br": true
+},
+{
+"w": "from",
+"s": 903.6,
+"e": 903.68
+},
+{
+"w": "abroad.",
+"s": 903.76,
+"e": 904.64
+},
+{
+"w": "From,",
+"s": 904.84,
+"e": 905.2,
+"br": true
+},
+{
+"w": "Moon.",
+"s": 905.36,
+"e": 906.08,
+"br": true
+},
+{
+"w": "To,",
+"s": 906.24,
+"e": 906.56,
+"br": true
+},
+{
+"w": "Honolulu,",
+"s": 906.72,
+"e": 907.36,
+"br": true
+},
+{
+"w": "Hawaii.",
+"s": 907.44,
+"e": 908.24,
+"br": true
+},
+{
+"w": "Cargo:",
+"s": 908.69,
+"e": 909.57,
+"br": true
+},
+{
+"w": "Moon",
+"s": 909.65,
+"e": 909.89,
+"br": true
+},
+{
+"w": "rock",
+"s": 910.05,
+"e": 910.21
+},
+{
+"w": "and",
+"s": 910.29,
+"e": 910.45
+},
+{
+"w": "Moon",
+"s": 910.53,
+"e": 910.69,
+"br": true
+},
+{
+"w": "dust",
+"s": 910.77,
+"e": 911.01
+},
+{
+"w": "samples.",
+"s": 911.09,
+"e": 911.97
+},
+{
+"w": "NASA",
+"s": 912.2,
+"e": 912.52,
+"br": true
+},
+{
+"w": "says",
+"s": 912.6,
+"e": 912.84
+},
+{
+"w": "it",
+"s": 912.92,
+"e": 913.0
+},
+{
+"w": "was",
+"s": 913.08,
+"e": 913.16,
+"br": true
+},
+{
+"w": "a",
+"s": 913.187,
+"e": 913.213
+},
+{
+"w": "little",
+"s": 913.24,
+"e": 913.4
+},
+{
+"w": "joke.",
+"s": 913.56,
+"e": 914.08,
+"br": true
+},
+{
+"w": "I",
+"s": 914.28,
+"e": 914.36,
+"br": true
+},
+{
+"w": "believe",
+"s": 914.44,
+"e": 914.68
+},
+{
+"w": "them.",
+"s": 914.8,
+"e": 915.32
+},
+{
+"w": "I",
+"s": 915.4,
+"e": 915.48,
+"br": true
+},
+{
+"w": "also",
+"s": 915.64,
+"e": 915.8
+},
+{
+"w": "notice",
+"s": 916.0,
+"e": 916.2
+},
+{
+"w": "the",
+"s": 916.28,
+"e": 916.36,
+"br": true
+},
+{
+"w": "form",
+"s": 916.44,
+"e": 916.68
+},
+{
+"w": "got",
+"s": 916.76,
+"e": 916.92
+},
+{
+"w": "filled",
+"s": 917.04,
+"e": 917.16,
+"br": true
+},
+{
+"w": "in.",
+"s": 917.24,
+"e": 917.72
+},
+{
+"w": "All",
+"s": 918.34,
+"e": 918.58,
+"br": true
+},
+{
+"w": "three",
+"s": 918.66,
+"e": 918.82
+},
+{
+"w": "signatures",
+"s": 918.98,
+"e": 919.46
+},
+{
+"w": "are",
+"s": 919.54,
+"e": 919.62,
+"br": true
+},
+{
+"w": "on",
+"s": 919.66,
+"e": 919.7
+},
+{
+"w": "it.",
+"s": 919.78,
+"e": 920.26
+}
+],
+"hide": [
+[
+28.641,
+45.588
+],
+[
+28.741,
+45.468
+],
+[
+45.468,
+49.949
+],
+[
+49.949,
+54.989
+],
+[
+58.602,
+62.762
+],
+[
+58.602,
+62.782
+],
+[
+62.762,
+67.502
+],
+[
+67.502,
+69.172
+],
+[
+67.502,
+70.052
+],
+[
+70.052,
+75.455
+],
+[
+118.661,
+123.717
+],
+[
+118.661,
+124.247
+],
+[
+123.617,
+167.129
+],
+[
+167.259,
+169.559
+],
+[
+167.259,
+169.629
+],
+[
+169.559,
+171.229
+],
+[
+169.559,
+171.509
+],
+[
+178.302,
+184.402
+],
+[
+189.892,
+193.392
+],
+[
+198.669,
+209.778
+],
+[
+218.976,
+222.576
+],
+[
+246.011,
+254.38
+],
+[
+258.194,
+260.294
+],
+[
+267.381,
+280.481
+],
+[
+282.541,
+287.7
+],
+[
+287.7,
+291.706
+],
+[
+287.7,
+291.786
+],
+[
+302.824,
+305.124
+],
+[
+302.824,
+305.194
+],
+[
+305.124,
+306.794
+],
+[
+305.124,
+307.074
+],
+[
+307.074,
+321.759
+],
+[
+363.612,
+370.623
+],
+[
+372.523,
+403.063
+],
+[
+411.857,
+421.957
+],
+[
+445.114,
+448.705
+],
+[
+453.572,
+455.872
+],
+[
+453.572,
+455.942
+],
+[
+455.872,
+457.542
+],
+[
+455.872,
+457.822
+],
+[
+457.822,
+464.219
+],
+[
+497.715,
+507.815
+],
+[
+524.404,
+530.507
+],
+[
+530.507,
+536.839
+],
+[
+541.385,
+543.685
+],
+[
+541.385,
+543.755
+],
+[
+543.685,
+545.355
+],
+[
+543.685,
+545.635
+],
+[
+567.762,
+576.862
+],
+[
+586.021,
+588.931
+],
+[
+586.021,
+588.951
+],
+[
+638.274,
+641.374
+],
+[
+656.252,
+664.277
+],
+[
+664.277,
+668.629
+],
+[
+668.629,
+670.929
+],
+[
+668.629,
+670.999
+],
+[
+670.929,
+672.599
+],
+[
+670.929,
+672.879
+],
+[
+703.645,
+705.315
+],
+[
+703.645,
+705.595
+],
+[
+705.595,
+709.573
+],
+[
+716.236,
+722.336
+],
+[
+724.434,
+749.836
+],
+[
+725.014,
+749.436
+],
+[
+729.363,
+734.676
+],
+[
+734.676,
+738.893
+],
+[
+747.856,
+750.153
+],
+[
+772.083,
+774.383
+],
+[
+772.083,
+774.453
+],
+[
+774.383,
+776.053
+],
+[
+774.383,
+776.333
+],
+[
+776.333,
+786.461
+],
+[
+776.333,
+786.541
+],
+[
+794.61,
+802.284
+],
+[
+809.572,
+816.502
+],
+[
+809.572,
+824.174
+],
+[
+824.454,
+832.292
+],
+[
+832.292,
+838.804
+],
+[
+844.867,
+847.237
+],
+[
+844.867,
+847.517
+],
+[
+847.517,
+867.188
+],
+[
+847.517,
+867.618
+],
+[
+866.988,
+896.915
+],
+[
+867.618,
+896.915
+],
+[
+871.56,
+877.826
+],
+[
+889.6,
+893.195
+],
+[
+893.195,
+899.409
+],
+[
+893.195,
+921.43
+]
+],
+"text": [],
+"extra": []
+}
