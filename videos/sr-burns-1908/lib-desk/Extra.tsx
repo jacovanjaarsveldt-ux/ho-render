@@ -72,14 +72,14 @@ export const RoundCardDesk: React.FC<{ ch: Ch; rows?: number; title: string; sub
   };
 
 // ---------- NoteCard ----------
-export const NoteCard: React.FC<{ ch: Ch; head: string; quote: string; foot?: string; w?: number; fs?: number; typeFrames?: number; marks?: PaperMark[]; cam?: Cam[]; tilt?: number }> =
-  ({ ch, head, quote, foot, w = 1500, fs = 58, typeFrames = 0, marks = [], cam, tilt = -1.0 }) => {
+export const NoteCard: React.FC<{ ch: Ch; head: string; quote: string; foot?: string; w?: number; fs?: number; typeFrames?: number; marks?: PaperMark[]; cam?: Cam[]; tilt?: number; arrive?: boolean }> =
+  ({ ch, head, quote, foot, w = 1500, fs = 58, typeFrames = 0, marks = [], cam, tilt = -1.0, arrive = true }) => {
     const th = theme(ch); const t = useCurrentFrame() / FPS;
     const lines = Math.ceil((quote.length * fs * 0.56) / (w - 200)) + 1;
     const h = 210 + lines * fs * 1.42 + (foot ? 90 : 40);
     const keys = cam ?? [{ at: 0, cx: w / 2, cy: h / 2, z: Math.min(1, 1500 / w, 820 / h) }];
     const z = useZ(keys);
-    return <CamBox w={w} h={h} cam={keys} tilt={tilt}>
+    return <CamBox w={w} h={h} cam={keys} tilt={tilt} arrive={arrive}>
       <div style={{ position: "absolute", inset: 0, background: "#F2EBDA", borderRadius: 4, boxShadow: `0 ${18 / z}px ${40 / z}px rgba(0,0,0,.55)`,
         backgroundImage: `repeating-linear-gradient(180deg, transparent 0 ${fs * 1.42 - 2}px, rgba(90,80,70,.16) ${fs * 1.42 - 2}px ${fs * 1.42}px), linear-gradient(180deg, rgba(255,255,255,.2), rgba(0,0,0,.07))`,
         backgroundPosition: `0 ${150 + fs * 0.2}px, 0 0` }} />

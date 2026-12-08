@@ -1137,34 +1137,20 @@
   },
   {
    "a": 231.383,
-   "kind": "doc",
+   "kind": "note",
    "desk": "wood",
-   "src": "img/cheques.jpg",
-   "w": 1914,
-   "h": 243,
-   "edge": "sheet",
-   "cam": [
-    {
-     "at": 0,
-     "cx": 957.0,
-     "cy": 181.5,
-     "z": 1.0
-    },
-    {
-     "at": 4.16,
-     "cx": 957.0,
-     "cy": 181.5,
-     "z": 1.0
-    }
-   ],
+   "head": "WHAT THE 1909 FILM SHOWED",
+   "quote": "Views of the two prize cheques: £6,000 for Burns and £1,500 for Johnson.",
+   "foot": "Film History Index, from the 1909 reviews",
+   "typeFrames": 0,
    "marks": [
     {
      "kind": "ring",
      "pts": [
-      785,
-      120,
-      80,
-      38
+      1237,
+      196,
+      119,
+      36
      ],
      "at": 0.32,
      "seed": 13,
@@ -1174,10 +1160,10 @@
     {
      "kind": "ring",
      "pts": [
-      1318,
-      120,
-      80,
-      38
+      652,
+      278,
+      119,
+      36
      ],
      "at": 2.08,
      "seed": 14,
@@ -1187,8 +1173,8 @@
     {
      "kind": "digit",
      "pts": [
-      740,
-      168,
+      160,
+      361,
       62
      ],
      "at": 4.16,
@@ -1794,40 +1780,20 @@
   },
   {
    "a": 369.131,
-   "kind": "doc",
+   "kind": "note",
    "desk": "wood",
-   "src": "img/pathe.jpg",
-   "w": 3008,
-   "h": 419,
-   "edge": "sheet",
-   "cam": [
-    {
-     "at": 0,
-     "cx": 1500,
-     "cy": 210,
-     "z": 0.66
-    },
-    {
-     "at": 3.41,
-     "cx": 1500,
-     "cy": 210,
-     "z": 0.66
-    },
-    {
-     "at": 7.31,
-     "cx": 2170,
-     "cy": 175,
-     "z": 1.0
-    }
-   ],
+   "head": "TELEGRAPH, BRISBANE, 21 DEC 1908",
+   "quote": "Four experts from the Pathe Freres, of Paris, will be employed in taking the films.",
+   "foot": "As quoted in the Film History Index",
+   "typeFrames": 0,
    "marks": [
     {
      "kind": "ring",
      "pts": [
-      2285,
-      175,
-      150,
-      40
+      1026,
+      196,
+      233,
+      36
      ],
      "at": 3.71,
      "seed": 23,
@@ -1858,34 +1824,21 @@
   },
   {
    "a": 380.115,
-   "kind": "doc",
+   "kind": "note",
    "desk": "wood",
-   "src": "img/pathe.jpg",
-   "w": 3008,
-   "h": 419,
-   "edge": "sheet",
-   "cam": [
-    {
-     "at": 0,
-     "cx": 2270,
-     "cy": 175,
-     "z": 1.25
-    },
-    {
-     "at": 2.0,
-     "cx": 2320,
-     "cy": 175,
-     "z": 1.35
-    }
-   ],
+   "head": "TELEGRAPH, BRISBANE, 21 DEC 1908",
+   "quote": "Four experts from the Pathe Freres, of Paris, will be employed in taking the films.",
+   "foot": "As quoted in the Film History Index",
+   "typeFrames": 0,
+   "arrive": false,
    "marks": [
     {
      "kind": "ring",
      "pts": [
-      2285,
-      175,
-      150,
-      40
+      1026,
+      196,
+      233,
+      36
      ],
      "at": 0,
      "seed": 23,
@@ -1893,7 +1846,6 @@
      "draw": 0
     }
    ],
-   "arrive": false,
    "b": 382.285
   },
   {
@@ -2042,40 +1994,19 @@
   },
   {
    "a": 389.253,
-   "kind": "doc",
+   "kind": "note",
    "desk": "wood",
-   "src": "img/nfsa.jpg",
-   "w": 3008,
-   "h": 506,
-   "edge": "sheet",
-   "cam": [
-    {
-     "at": 0,
-     "cx": 1500,
-     "cy": 250,
-     "z": 0.62
-    },
-    {
-     "at": 5.84,
-     "cx": 1500,
-     "cy": 250,
-     "z": 0.62
-    },
-    {
-     "at": 7.44,
-     "cx": 1400,
-     "cy": 300,
-     "z": 0.8
-    }
-   ],
+   "head": "NFSA NOTES",
+   "quote": "NFSA title 16603, BOXING 1908 : JOHNSON VS BURNS. Total duration: 13 minutes and 23 seconds.",
+   "foot": "Film History Index, on the National Film and Sound Archive copy",
+   "typeFrames": 0,
    "marks": [
     {
-     "kind": "ring",
+     "kind": "underline",
      "pts": [
-      2584,
-      332,
-      345,
-      40
+      938,
+      306,
+      1405
      ],
      "at": 7.44,
      "seed": 24,
@@ -2083,14 +2014,13 @@
      "draw": 10
     },
     {
-     "kind": "ring",
+     "kind": "underline",
      "pts": [
-      235,
-      394,
-      155,
-      40
+      94,
+      389,
+      463
      ],
-     "at": 8.12,
+     "at": 7.44,
      "seed": 25,
      "w": 11,
      "draw": 10
@@ -2621,45 +2551,19 @@
   },
   {
    "a": 452.523,
-   "kind": "doc",
+   "kind": "note",
    "desk": "wood",
-   "src": "img/frozen.jpg",
-   "w": 1841,
-   "h": 572,
-   "edge": "sheet",
-   "cam": [
-    {
-     "at": 0,
-     "cx": 920,
-     "cy": 300,
-     "z": 1.0
-    },
-    {
-     "at": 6.86,
-     "cx": 920,
-     "cy": 300,
-     "z": 1.0
-    },
-    {
-     "at": 8.7,
-     "cx": 700,
-     "cy": 400,
-     "z": 1.3
-    },
-    {
-     "at": 19.14,
-     "cx": 700,
-     "cy": 420,
-     "z": 1.3
-    }
-   ],
+   "head": "FILM HISTORY INDEX",
+   "quote": "Famous copy: presented as freeze-frame. Archive copy: the shot continues for another 26 seconds.",
+   "foot": "Tony Martin-Jones, on the two copies",
+   "typeFrames": 0,
    "marks": [
     {
      "kind": "underline",
      "pts": [
-      85,
-      372,
-      1770
+      516,
+      224,
+      1373
      ],
      "at": 3.68,
      "seed": 29,
@@ -2669,12 +2573,24 @@
     {
      "kind": "underline",
      "pts": [
-      85,
-      429,
-      811
+      841,
+      306,
+      1275
      ],
      "at": 8.7,
      "seed": 30,
+     "w": 11,
+     "draw": 10
+    },
+    {
+     "kind": "underline",
+     "pts": [
+      94,
+      389,
+      723
+     ],
+     "at": 8.7,
+     "seed": 31,
      "w": 11,
      "draw": 10
     }
@@ -2814,34 +2730,59 @@
   },
   {
    "a": 494.941,
-   "kind": "doc",
+   "kind": "note",
    "desk": "wood",
-   "src": "img/cheques.jpg",
-   "w": 1914,
-   "h": 243,
-   "edge": "sheet",
-   "cam": [
-    {
-     "at": 0,
-     "cx": 957.0,
-     "cy": 181.5,
-     "z": 1.0
-    },
-    {
-     "at": 4.62,
-     "cx": 1285,
-     "cy": 130,
-     "z": 1.6
-    }
-   ],
+   "head": "WHAT THE 1909 FILM SHOWED",
+   "quote": "Views of the two prize cheques: £6,000 for Burns and £1,500 for Johnson.",
+   "foot": "Film History Index, from the 1909 reviews",
+   "typeFrames": 0,
+   "arrive": false,
    "marks": [
     {
      "kind": "ring",
      "pts": [
-      1285,
-      120,
-      80,
-      38
+      1237,
+      196,
+      119,
+      36
+     ],
+     "at": 0,
+     "seed": 13,
+     "w": 11,
+     "draw": 0
+    },
+    {
+     "kind": "ring",
+     "pts": [
+      652,
+      278,
+      119,
+      36
+     ],
+     "at": 0,
+     "seed": 14,
+     "w": 11,
+     "draw": 0
+    },
+    {
+     "kind": "digit",
+     "pts": [
+      160,
+      361,
+      62
+     ],
+     "at": 0,
+     "seed": 15,
+     "w": 11,
+     "draw": 0,
+     "text": "4 TO 1"
+    },
+    {
+     "kind": "underline",
+     "pts": [
+      549,
+      306,
+      1178
      ],
      "at": 0.6,
      "seed": 33,
@@ -2849,7 +2790,6 @@
      "draw": 10
     }
    ],
-   "arrive": false,
    "b": 499.56
   },
   {
@@ -3011,6 +2951,25 @@
   },
   {
    "a": 511.263,
+   "kind": "film",
+   "film": {
+    "url": "film/burns.mp4",
+    "w": 704,
+    "h": 528,
+    "fs": 249.6,
+    "rate": 1.0,
+    "ch": 396,
+    "c": [
+     0.5,
+     0.5
+    ],
+    "cy": 0.5
+   },
+   "freezeAt": 0,
+   "b": 515.248
+  },
+  {
+   "a": 515.248,
    "kind": "missing",
    "t": "",
    "slugAt": 0,
@@ -3280,27 +3239,38 @@
   },
   {
    "a": 593.606,
-   "kind": "doc",
+   "kind": "note",
    "desk": "wood",
-   "src": "img/wh_para.jpg",
-   "w": 1360,
-   "h": 430,
-   "edge": "sheet",
-   "cam": [
+   "head": "WHITE HOUSE STATEMENT, 24 MAY 2018",
+   "quote": "Johnson served 10 months in Federal prison for what many view as a racially motivated injustice.",
+   "foot": "Statement from the Press Secretary on the pardon",
+   "typeFrames": 0,
+   "marks": [
     {
-     "at": 0,
-     "cx": 680.0,
-     "cy": 215.0,
-     "z": 1.2
+     "kind": "underline",
+     "pts": [
+      451,
+      306,
+      1373
+     ],
+     "at": 6.8,
+     "seed": 36,
+     "w": 11,
+     "draw": 10
     },
     {
+     "kind": "underline",
+     "pts": [
+      94,
+      389,
+      756
+     ],
      "at": 6.8,
-     "cx": 760,
-     "cy": 290,
-     "z": 1.45
+     "seed": 37,
+     "w": 11,
+     "draw": 10
     }
    ],
-   "marks": [],
    "b": 604.051
   },
   {
@@ -3456,75 +3426,70 @@
   },
   {
    "a": 611.059,
-   "kind": "missing",
-   "t": "",
-   "slugAt": 0,
-   "b": 616.99
-  },
-  {
-   "a": 616.99,
-   "kind": "doc",
+   "kind": "note",
    "desk": "wood",
-   "src": "img/age.jpg",
-   "w": 2768,
-   "h": 356,
-   "edge": "sheet",
-   "cam": [
-    {
-     "at": 0,
-     "cx": 1400,
-     "cy": 180,
-     "z": 0.66
-    },
-    {
-     "at": 6.85,
-     "cx": 1400,
-     "cy": 180,
-     "z": 0.66
-    },
-    {
-     "at": 7.85,
-     "cx": 700,
-     "cy": 180,
-     "z": 1.0
-    },
-    {
-     "at": 13.54,
-     "cx": 1800,
-     "cy": 220,
-     "z": 0.95
-    },
-    {
-     "at": 22.98,
-     "cx": 1800,
-     "cy": 230,
-     "z": 1.05
-    }
-   ],
+   "head": "THE AGE, MELBOURNE, 4 JAN 1909",
+   "quote": "Until the white helmeted officer of police stepped up to the ropes.",
+   "foot": "As quoted in the Film History Index",
+   "typeFrames": 0,
    "marks": [
     {
-     "kind": "ring",
+     "kind": "underline",
      "pts": [
-      352,
-      172,
-      270,
-      42
+      419,
+      224,
+      1243
      ],
-     "at": 7.85,
+     "at": 13.78,
      "seed": 38,
      "w": 11,
      "draw": 10
     },
     {
-     "kind": "ring",
+     "kind": "underline",
      "pts": [
-      1790,
-      240,
-      670,
-      44
+      94,
+      306,
+      301
      ],
-     "at": 13.74,
+     "at": 13.78,
      "seed": 39,
+     "w": 11,
+     "draw": 10
+    }
+   ],
+   "b": 628.411
+  },
+  {
+   "a": 628.411,
+   "kind": "note",
+   "desk": "wood",
+   "head": "THE AGE, MELBOURNE, 4 JAN 1909",
+   "quote": "The audience hooted the picture of the policeman who interposed to stop the fight.",
+   "foot": "As quoted in the Film History Index",
+   "typeFrames": 0,
+   "marks": [
+    {
+     "kind": "underline",
+     "pts": [
+      516,
+      224,
+      1340
+     ],
+     "at": 2.32,
+     "seed": 39,
+     "w": 11,
+     "draw": 10
+    },
+    {
+     "kind": "underline",
+     "pts": [
+      94,
+      306,
+      398
+     ],
+     "at": 2.32,
+     "seed": 40,
      "w": 11,
      "draw": 10
     }
@@ -3533,34 +3498,19 @@
   },
   {
    "a": 639.965,
-   "kind": "doc",
+   "kind": "note",
    "desk": "wood",
-   "src": "img/qt.jpg",
-   "w": 2768,
-   "h": 290,
-   "edge": "sheet",
-   "cam": [
-    {
-     "at": 0,
-     "cx": 1400,
-     "cy": 140,
-     "z": 0.66
-    },
-    {
-     "at": 2.82,
-     "cx": 1000,
-     "cy": 160,
-     "z": 0.95
-    }
-   ],
+   "head": "QUEENSLAND TIMES, IPSWICH, 19 JAN 1909",
+   "quote": "The stoppage of the fight by the police ... mingled cheers and groans emanated from the audience.",
+   "foot": "As quoted in the Film History Index",
+   "typeFrames": 0,
    "marks": [
     {
-     "kind": "ring",
+     "kind": "underline",
      "pts": [
-      610,
-      190,
-      560,
-      40
+      224,
+      306,
+      1048
      ],
      "at": 2.82,
      "seed": 40,
@@ -3608,27 +3558,19 @@
   },
   {
    "a": 655.191,
-   "kind": "doc",
+   "kind": "note",
    "desk": "wood",
-   "src": "img/cheques_stakes.jpg",
-   "w": 1854,
-   "h": 290,
-   "edge": "sheet",
-   "cam": [
-    {
-     "at": 0,
-     "cx": 927.0,
-     "cy": 145.0,
-     "z": 0.95
-    }
-   ],
+   "head": "WHAT THE 1909 FILM SHOWED",
+   "quote": "First, views of the two prize cheques. Last, paying over of stakes.",
+   "foot": "Film History Index, from the 1909 reviews",
+   "typeFrames": 0,
    "marks": [
     {
-     "kind": "tick",
+     "kind": "underline",
      "pts": [
-      30,
-      90,
-      34
+      744,
+      224,
+      1340
      ],
      "at": 0.96,
      "seed": 42,
@@ -3636,11 +3578,11 @@
      "draw": 10
     },
     {
-     "kind": "tick",
+     "kind": "underline",
      "pts": [
-      30,
-      200,
-      34
+      289,
+      306,
+      1015
      ],
      "at": 2.32,
      "seed": 43,
@@ -3738,34 +3680,19 @@
   },
   {
    "a": 702.654,
-   "kind": "doc",
+   "kind": "note",
    "desk": "wood",
-   "src": "img/age.jpg",
-   "w": 2768,
-   "h": 356,
-   "edge": "sheet",
-   "cam": [
-    {
-     "at": 0,
-     "cx": 1800,
-     "cy": 230,
-     "z": 1.0
-    },
-    {
-     "at": 4.91,
-     "cx": 2000,
-     "cy": 240,
-     "z": 1.15
-    }
-   ],
+   "head": "THE AGE, MELBOURNE, 4 JAN 1909",
+   "quote": "Until the white helmeted officer of police stepped up to the ropes.",
+   "foot": "As quoted in the Film History Index",
+   "typeFrames": 0,
    "marks": [
     {
-     "kind": "ring",
+     "kind": "underline",
      "pts": [
-      352,
-      172,
-      270,
-      42
+      419,
+      224,
+      1243
      ],
      "at": 0,
      "seed": 38,
@@ -3773,20 +3700,31 @@
      "draw": 0
     },
     {
-     "kind": "ring",
+     "kind": "underline",
      "pts": [
-      1790,
-      240,
-      670,
-      44
+      94,
+      306,
+      301
      ],
      "at": 0,
      "seed": 39,
      "w": 11,
      "draw": 0
+    },
+    {
+     "kind": "ring",
+     "pts": [
+      1026,
+      196,
+      136,
+      36
+     ],
+     "at": 0.5,
+     "seed": 46,
+     "w": 11,
+     "draw": 10
     }
    ],
-   "arrive": false,
    "b": 707.564
   },
   {
@@ -3853,26 +3791,12 @@
   },
   {
    "a": 716.314,
-   "kind": "doc",
+   "kind": "note",
    "desk": "wood",
-   "src": "img/mj_title.jpg",
-   "w": 2920,
-   "h": 660,
-   "edge": "sheet",
-   "cam": [
-    {
-     "at": 0,
-     "cx": 1460,
-     "cy": 240,
-     "z": 0.6
-    },
-    {
-     "at": 4.91,
-     "cx": 1460,
-     "cy": 300,
-     "z": 0.68
-    }
-   ],
+   "head": "FILM HISTORY INDEX",
+   "quote": "The motion picture of the Burns-Johnson boxing match, 1908.",
+   "foot": "Tony Martin-Jones, 2024",
+   "typeFrames": 24,
    "b": 721.22
   },
   {
@@ -4213,7 +4137,7 @@
    "pos": "tl"
   },
   {
-   "a": 617.29,
+   "a": 611.36,
    "b": 622.04,
    "src": "tags/t_melb.png",
    "w": 682,
@@ -4341,11 +4265,6 @@
    "t": "VARIETY, NEW YORK, 10 APR 1909"
   },
   {
-   "a": 231.68,
-   "b": 234.38,
-   "t": "FILM HISTORY INDEX, FROM 1909 REVIEWS"
-  },
-  {
    "a": 266.11,
    "b": 268.81,
    "t": "VARIETY, 26 DEC 1908"
@@ -4361,19 +4280,9 @@
    "t": "REPORTS, 26 DEC 1908"
   },
   {
-   "a": 369.43,
-   "b": 372.13,
-   "t": "BRISBANE TELEGRAPH, 21 DEC 1908, VIA FILM HISTORY INDEX"
-  },
-  {
    "a": 433.84,
    "b": 436.54,
    "t": "MORNING OREGONIAN, 26 DEC 1908"
-  },
-  {
-   "a": 452.82,
-   "b": 455.52,
-   "t": "TONY MARTIN-JONES, FILM HISTORY INDEX"
   },
   {
    "a": 519.47,
@@ -4389,21 +4298,6 @@
    "a": 582.87,
    "b": 585.57,
    "t": "NATIONAL ARCHIVES, VERDICT, 13 MAY 1913"
-  },
-  {
-   "a": 593.91,
-   "b": 596.61,
-   "t": "WHITE HOUSE STATEMENT, 24 MAY 2018"
-  },
-  {
-   "a": 620.54,
-   "b": 623.54,
-   "t": "THE AGE, 4 JAN 1909, VIA FILM HISTORY INDEX"
-  },
-  {
-   "a": 716.61,
-   "b": 719.71,
-   "t": "TONY MARTIN-JONES, FILM HISTORY INDEX, 2024"
   }
  ],
  "bars": [
@@ -15766,11 +15660,6 @@
   },
   {
    "k": "pencil",
-   "t": 231.7,
-   "db": -22
-  },
-  {
-   "k": "pencil",
    "t": 266.68,
    "db": -22
   },
@@ -15791,21 +15680,6 @@
   },
   {
    "k": "pencil",
-   "t": 372.84,
-   "db": -22
-  },
-  {
-   "k": "pencil",
-   "t": 380.12,
-   "db": -22
-  },
-  {
-   "k": "pencil",
-   "t": 396.69,
-   "db": -22
-  },
-  {
-   "k": "pencil",
    "t": 436.83,
    "db": -22
   },
@@ -15817,26 +15691,6 @@
   {
    "k": "pencil",
    "t": 492.07,
-   "db": -22
-  },
-  {
-   "k": "pencil",
-   "t": 495.54,
-   "db": -22
-  },
-  {
-   "k": "pencil",
-   "t": 624.84,
-   "db": -22
-  },
-  {
-   "k": "pencil",
-   "t": 642.79,
-   "db": -22
-  },
-  {
-   "k": "pencil",
-   "t": 702.65,
    "db": -22
   }
  ],
