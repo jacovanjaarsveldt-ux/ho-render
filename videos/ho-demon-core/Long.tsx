@@ -2,7 +2,7 @@
 // Real archive only: LANL recreation stills, portraits, documents (spotlight on the real line), DOE / US Army / Universal film.
 // No typed cards, no burned captions. The only typed text is the channel name and the subscribe button. Reads timeline.json (build_tl.py).
 import React from "react";
-import { AbsoluteFill, Audio, Composition, Easing, Img, interpolate, OffthreadVideo, registerRoot, Sequence, staticFile, useCurrentFrame, random } from "remotion";
+import { AbsoluteFill, Composition, Easing, Img, interpolate, OffthreadVideo, registerRoot, Sequence, staticFile, useCurrentFrame, random } from "remotion";
 import TL from "./timeline.json";
 
 const FPS = 30;
@@ -137,7 +137,6 @@ const Long: React.FC = () => {
     <AbsoluteFill style={{ background: "#cfe4ff", opacity: fl, pointerEvents: "none" }} />
     <Grain />
     <Sequence from={subF} durationInFrames={Math.round(tl.sub.dur * FPS)}><SubPop dur={tl.sub.dur} /></Sequence>
-    <Audio src={staticFile("mix.wav")} />
   </AbsoluteFill>;
 };
 
