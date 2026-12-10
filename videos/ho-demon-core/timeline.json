@@ -1,0 +1,2434 @@
+{
+"end": 631.3,
+"shots": [
+{
+"a": 0.0,
+"b": 8.619,
+"kind": "photo",
+"src": "img/tick.jpg",
+"bg": "img/tick_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.1285,
+600.0,
+478.5
+],
+[
+8.619,
+1.4107,
+600.0,
+526.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 8.619,
+"b": 12.699,
+"kind": "photo",
+"src": "img/mock11.jpg",
+"bg": "img/mock11_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.185,
+600.0,
+501.3
+],
+[
+4.08,
+1.2978,
+600.0,
+526.4
+]
+],
+"flash": true,
+"shake": false,
+"dark": false
+},
+{
+"a": 12.699,
+"b": 18.82,
+"kind": "photo",
+"src": "img/tick.jpg",
+"bg": "img/tick_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.5235,
+600.0,
+526.4
+],
+[
+6.121,
+1.6364,
+586.7,
+526.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 18.82,
+"b": 26.272,
+"kind": "photo",
+"src": "img/gate.jpg",
+"bg": "img/gate_bg.jpg",
+"w": 1215,
+"h": 955,
+"cam": [
+[
+0,
+1.1309,
+607.5,
+477.5
+],
+[
+7.452,
+1.2214,
+607.5,
+477.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 26.272,
+"b": 33.684,
+"kind": "photo",
+"src": "img/bricks.jpg",
+"bg": "img/bricks_bg.jpg",
+"w": 2000,
+"h": 1600,
+"cam": [
+[
+0,
+0.675,
+1000.0,
+800.0
+],
+[
+7.412,
+0.7762,
+1000.0,
+720.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 33.684,
+"b": 37.406,
+"kind": "photo",
+"src": "img/core.jpg",
+"bg": "img/core_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.1285,
+600.0,
+478.5
+],
+[
+3.722,
+1.2639,
+600.0,
+430.7
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 37.406,
+"b": 40.383,
+"kind": "film",
+"src": "film/tower.mp4",
+"at": 108.0,
+"ar": 1.7778
+},
+{
+"a": 40.383,
+"b": 48.775,
+"kind": "photo",
+"src": "img/colloq.jpg",
+"bg": "img/colloq_bg.jpg",
+"w": 1920,
+"h": 1492,
+"cam": [
+[
+0,
+0.8324,
+960.0,
+746.0
+],
+[
+8.392,
+0.8324,
+960.0,
+746.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 48.775,
+"b": 55.75,
+"kind": "photo",
+"src": "img/fatman.jpg",
+"bg": "img/fatman_bg.jpg",
+"w": 1920,
+"h": 1247,
+"cam": [
+[
+0,
+0.8661,
+960.0,
+623.5
+],
+[
+6.975,
+0.9527,
+960.0,
+623.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 55.75,
+"b": 60.759,
+"kind": "film",
+"src": "film/trinity.mp4",
+"at": 488.0,
+"ar": 1.3333
+},
+{
+"a": 60.759,
+"b": 64.933,
+"kind": "photo",
+"src": "img/hoist.jpg",
+"bg": "img/hoist_bg.jpg",
+"w": 1920,
+"h": 2911,
+"cam": [
+[
+0,
+0.371,
+960.0,
+1455.5
+],
+[
+4.174,
+0.371,
+960.0,
+1455.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 64.933,
+"b": 68.198,
+"kind": "photo",
+"src": "img/slotin_gadget.jpg",
+"bg": "img/slotin_gadget_bg.jpg",
+"w": 3840,
+"h": 3170,
+"cam": [
+[
+0,
+0.3407,
+1920.0,
+1585.0
+],
+[
+3.264,
+0.5451,
+2078.9,
+990.6
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 68.198,
+"b": 71.462,
+"kind": "photo",
+"src": "img/dagh_loading.jpg",
+"bg": "img/dagh_loading_bg.jpg",
+"w": 3028,
+"h": 2456,
+"cam": [
+[
+0,
+0.4397,
+1514.0,
+1228.0
+],
+[
+3.264,
+0.6156,
+1514.0,
+1105.2
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 71.462,
+"b": 74.888,
+"kind": "film",
+"src": "film/tale.mp4",
+"at": 69.0,
+"ar": 1.3333
+},
+{
+"a": 74.888,
+"b": 81.252,
+"kind": "film",
+"src": "film/tale.mp4",
+"at": 562.0,
+"ar": 1.3333
+},
+{
+"a": 81.252,
+"b": 89.57,
+"kind": "spot",
+"plain": "img/memo_type_plain.jpg",
+"lit": "img/memo_type_lit.jpg",
+"litAt": 4.99,
+"z": [
+1.0,
+1.05
+]
+},
+{
+"a": 89.57,
+"b": 96.967,
+"kind": "spot",
+"plain": "img/memo_hand_plain.jpg",
+"lit": "img/memo_hand_lit.jpg",
+"litAt": 1.48,
+"z": [
+1.0,
+1.05
+]
+},
+{
+"a": 96.967,
+"b": 101.927,
+"kind": "film",
+"src": "film/newsreel.mp4",
+"at": 166.5,
+"ar": 1.3333
+},
+{
+"a": 101.927,
+"b": 105.869,
+"kind": "film",
+"src": "film/trinity.mp4",
+"at": 32.0,
+"ar": 1.3333
+},
+{
+"a": 105.869,
+"b": 109.811,
+"kind": "photo",
+"src": "img/aerial.jpg",
+"bg": "img/aerial_bg.jpg",
+"w": 1435,
+"h": 1153,
+"cam": [
+[
+0,
+1.0304,
+717.5,
+576.5
+],
+[
+3.942,
+1.0304,
+717.5,
+576.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 109.811,
+"b": 113.805,
+"kind": "photo",
+"src": "img/core.jpg",
+"bg": "img/core_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.2414,
+600.0,
+435.0
+],
+[
+3.994,
+1.5235,
+600.0,
+382.8
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 113.805,
+"b": 117.8,
+"kind": "photo",
+"src": "img/lehr_core.jpg",
+"bg": "img/lehr_core_bg.jpg",
+"w": 3840,
+"h": 3065,
+"cam": [
+[
+0,
+0.3524,
+1920.0,
+1532.5
+],
+[
+3.994,
+0.4228,
+1920.0,
+1277.1
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 117.8,
+"b": 123.314,
+"kind": "photo",
+"src": "img/bricks.jpg",
+"bg": "img/bricks_bg.jpg",
+"w": 2000,
+"h": 1600,
+"cam": [
+[
+0,
+0.7425,
+1000.0,
+727.3
+],
+[
+5.514,
+0.8775,
+1000.0,
+672.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 123.314,
+"b": 128.828,
+"kind": "film",
+"src": "film/trinity.mp4",
+"at": 335.0,
+"ar": 1.3333
+},
+{
+"a": 128.828,
+"b": 139.748,
+"kind": "photo",
+"src": "img/dagh_loading.jpg",
+"bg": "img/dagh_loading_bg.jpg",
+"w": 3028,
+"h": 2456,
+"cam": [
+[
+0,
+0.6156,
+1514.0,
+1031.5
+],
+[
+10.92,
+0.7915,
+1665.4,
+1031.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 139.748,
+"b": 142.817,
+"kind": "photo",
+"src": "img/techgate.jpg",
+"bg": "img/techgate_bg.jpg",
+"w": 1280,
+"h": 862,
+"cam": [
+[
+0,
+1.2529,
+640.0,
+431.0
+],
+[
+3.07,
+1.3531,
+640.0,
+431.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": true
+},
+{
+"a": 142.817,
+"b": 145.887,
+"kind": "photo",
+"src": "img/slotin_dagh.jpg",
+"bg": "img/slotin_dagh_bg.jpg",
+"w": 857,
+"h": 643,
+"cam": [
+[
+0,
+1.6796,
+428.5,
+321.5
+],
+[
+3.07,
+1.8476,
+428.5,
+292.3
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 145.887,
+"b": 150.177,
+"kind": "photo",
+"src": "img/techmap.jpg",
+"bg": "img/techmap_bg.jpg",
+"w": 1280,
+"h": 2133,
+"cam": [
+[
+0,
+0.7089,
+640.0,
+761.8
+],
+[
+4.29,
+0.7089,
+640.0,
+853.2
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 150.177,
+"b": 154.467,
+"kind": "film",
+"src": "film/adc7176.mp4",
+"at": 117.0,
+"ar": 1.7778
+},
+{
+"a": 154.467,
+"b": 162.228,
+"kind": "photo",
+"src": "img/badge.jpg",
+"bg": "img/badge_bg.jpg",
+"w": 1844,
+"h": 1220,
+"cam": [
+[
+0,
+0.8852,
+922.0,
+610.0
+],
+[
+7.761,
+1.018,
+922.0,
+530.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 162.228,
+"b": 170.803,
+"kind": "photo",
+"src": "img/bricks.jpg",
+"bg": "img/bricks_bg.jpg",
+"w": 2000,
+"h": 1600,
+"cam": [
+[
+0,
+0.7762,
+1000.0,
+904.3
+],
+[
+8.575,
+0.7762,
+1000.0,
+800.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 170.803,
+"b": 179.666,
+"kind": "photo",
+"src": "img/dhand.jpg",
+"bg": "img/dhand_bg.jpg",
+"w": 2709,
+"h": 2127,
+"cam": [
+[
+0,
+0.5078,
+1354.5,
+1063.5
+],
+[
+8.863,
+0.5687,
+1354.5,
+949.6
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 179.666,
+"b": 181.846,
+"kind": "photo",
+"src": "img/dhand.jpg",
+"bg": "img/dhand_bg.jpg",
+"w": 2709,
+"h": 2127,
+"cam": [
+[
+0,
+0.5839,
+1354.5,
+924.8
+],
+[
+2.18,
+0.6601,
+1354.5,
+818.1
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 181.846,
+"b": 185.15,
+"kind": "photo",
+"src": "img/bricks.jpg",
+"bg": "img/bricks_bg.jpg",
+"w": 2000,
+"h": 1600,
+"cam": [
+[
+0,
+0.9788,
+1000.0,
+672.0
+],
+[
+3.304,
+1.0463,
+1000.0,
+672.0
+]
+],
+"flash": false,
+"shake": true,
+"dark": false
+},
+{
+"a": 185.15,
+"b": 189.137,
+"kind": "photo",
+"src": "img/dafter.jpg",
+"bg": "img/dafter_bg.jpg",
+"w": 2714,
+"h": 2128,
+"cam": [
+[
+0,
+0.5075,
+1357.0,
+1064.0
+],
+[
+3.986,
+0.5583,
+1357.0,
+967.3
+]
+],
+"flash": true,
+"shake": false,
+"dark": false
+},
+{
+"a": 189.137,
+"b": 193.123,
+"kind": "film",
+"src": "film/adc7176.mp4",
+"at": 48.0,
+"ar": 1.7778
+},
+{
+"a": 193.123,
+"b": 202.356,
+"kind": "photo",
+"src": "img/bricks.jpg",
+"bg": "img/bricks_bg.jpg",
+"w": 2000,
+"h": 1600,
+"cam": [
+[
+0,
+0.7425,
+1000.0,
+800.0
+],
+[
+9.233,
+0.675,
+1000.0,
+800.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 202.356,
+"b": 207.08,
+"kind": "photo",
+"src": "img/aerial.jpg",
+"bg": "img/aerial_bg.jpg",
+"w": 1435,
+"h": 1153,
+"cam": [
+[
+0,
+1.0772,
+717.5,
+576.5
+],
+[
+4.724,
+1.0772,
+717.5,
+576.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": true
+},
+{
+"a": 207.08,
+"b": 212.825,
+"kind": "photo",
+"src": "img/dagh_loading.jpg",
+"bg": "img/dagh_loading_bg.jpg",
+"w": 3028,
+"h": 2456,
+"cam": [
+[
+0,
+0.7915,
+1665.4,
+1031.5
+],
+[
+5.745,
+0.8795,
+1665.4,
+1031.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 212.825,
+"b": 223.351,
+"kind": "photo",
+"src": "img/eaward.jpg",
+"bg": "img/eaward_bg.jpg",
+"w": 1280,
+"h": 986,
+"cam": [
+[
+0,
+1.2596,
+640.0,
+493.0
+],
+[
+10.526,
+1.2596,
+640.0,
+493.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 223.351,
+"b": 229.514,
+"kind": "photo",
+"src": "img/colloq.jpg",
+"bg": "img/colloq_bg.jpg",
+"w": 1920,
+"h": 1492,
+"cam": [
+[
+0,
+0.7239,
+960.0,
+746.0
+],
+[
+6.163,
+0.7962,
+960.0,
+746.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 229.514,
+"b": 234.445,
+"kind": "film",
+"src": "film/adc7176.mp4",
+"at": 230.0,
+"ar": 1.7778
+},
+{
+"a": 234.445,
+"b": 240.557,
+"kind": "photo",
+"src": "img/slotin_dagh.jpg",
+"bg": "img/slotin_dagh_bg.jpg",
+"w": 857,
+"h": 643,
+"cam": [
+[
+0,
+1.8476,
+428.5,
+292.3
+],
+[
+6.112,
+2.0995,
+428.5,
+257.2
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 240.557,
+"b": 243.524,
+"kind": "photo",
+"src": "img/mock2.jpg",
+"bg": "img/mock2_bg.jpg",
+"w": 1240,
+"h": 955,
+"cam": [
+[
+0,
+1.1309,
+620.0,
+477.5
+],
+[
+2.967,
+1.3005,
+620.0,
+415.2
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 243.524,
+"b": 246.491,
+"kind": "film",
+"src": "film/trinity.mp4",
+"at": 337.0,
+"ar": 1.3333
+},
+{
+"a": 246.491,
+"b": 253.329,
+"kind": "photo",
+"src": "img/mock1.jpg",
+"bg": "img/mock1_bg.jpg",
+"w": 1226,
+"h": 948,
+"cam": [
+[
+0,
+1.1392,
+613.0,
+474.0
+],
+[
+6.838,
+1.2304,
+613.0,
+474.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 253.329,
+"b": 262.39,
+"kind": "spot",
+"plain": "img/report_plain.jpg",
+"lit": "img/report_lit.jpg",
+"litAt": 3.17,
+"z": [
+1.0,
+1.05
+]
+},
+{
+"a": 262.39,
+"b": 267.346,
+"kind": "film",
+"src": "film/trinity.mp4",
+"at": 544.0,
+"ar": 1.3333
+},
+{
+"a": 267.346,
+"b": 270.32,
+"kind": "film",
+"src": "film/tower.mp4",
+"at": 288.0,
+"ar": 1.7778
+},
+{
+"a": 270.32,
+"b": 277.93,
+"kind": "photo",
+"src": "img/mock12.jpg",
+"bg": "img/mock12_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.1285,
+600.0,
+478.5
+],
+[
+7.61,
+1.2978,
+600.0,
+430.7
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 277.93,
+"b": 281.155,
+"kind": "photo",
+"src": "img/colloq.jpg",
+"bg": "img/colloq_bg.jpg",
+"w": 1920,
+"h": 1492,
+"cam": [
+[
+0,
+0.8686,
+960.0,
+746.0
+],
+[
+3.225,
+0.8686,
+960.0,
+746.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 281.155,
+"b": 284.38,
+"kind": "film",
+"src": "film/adc7176.mp4",
+"at": 248.0,
+"ar": 1.7778
+},
+{
+"a": 284.38,
+"b": 289.556,
+"kind": "photo",
+"src": "img/fuller.jpg",
+"bg": "img/fuller_bg.jpg",
+"w": 1280,
+"h": 1034,
+"cam": [
+[
+0,
+1.0445,
+640.0,
+517.0
+],
+[
+5.176,
+1.1698,
+640.0,
+461.6
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 289.556,
+"b": 295.332,
+"kind": "film",
+"src": "film/trinity.mp4",
+"at": 368.0,
+"ar": 1.3333
+},
+{
+"a": 295.332,
+"b": 301.108,
+"kind": "film",
+"src": "film/crossroads.mp4",
+"at": 141.0,
+"ar": 1.3333
+},
+{
+"a": 301.108,
+"b": 312.268,
+"kind": "photo",
+"src": "img/slotin_badge.jpg",
+"bg": "img/slotin_badge_bg.jpg",
+"w": 746,
+"h": 878,
+"cam": [
+[
+0,
+1.2301,
+373.0,
+439.0
+],
+[
+11.16,
+1.3777,
+373.0,
+392.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 312.268,
+"b": 319.219,
+"kind": "photo",
+"src": "img/slotin_gadget.jpg",
+"bg": "img/slotin_gadget_bg.jpg",
+"w": 3840,
+"h": 3170,
+"cam": [
+[
+0,
+0.4429,
+1920.0,
+1219.2
+],
+[
+6.951,
+0.6132,
+2274.6,
+880.6
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 319.219,
+"b": 322.683,
+"kind": "photo",
+"src": "img/slotin_dagh.jpg",
+"bg": "img/slotin_dagh_bg.jpg",
+"w": 857,
+"h": 643,
+"cam": [
+[
+0,
+1.6796,
+428.5,
+321.5
+],
+[
+3.464,
+1.814,
+428.5,
+321.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 322.683,
+"b": 325.454,
+"kind": "film",
+"src": "film/trinity.mp4",
+"at": 344.0,
+"ar": 1.3333
+},
+{
+"a": 325.454,
+"b": 330.539,
+"kind": "film",
+"src": "film/newsreel.mp4",
+"at": 32.0,
+"ar": 1.3333
+},
+{
+"a": 330.539,
+"b": 334.099,
+"kind": "film",
+"src": "film/crossroads.mp4",
+"at": 166.0,
+"ar": 1.3333
+},
+{
+"a": 334.099,
+"b": 338.683,
+"kind": "photo",
+"src": "img/graves.jpg",
+"bg": "img/graves_bg.jpg",
+"w": 1280,
+"h": 1813,
+"cam": [
+[
+0,
+0.5957,
+640.0,
+906.5
+],
+[
+4.584,
+0.6553,
+640.0,
+824.1
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 338.683,
+"b": 342.069,
+"kind": "photo",
+"src": "img/mock.jpg",
+"bg": "img/mock_bg.jpg",
+"w": 1240,
+"h": 955,
+"cam": [
+[
+0,
+1.1309,
+620.0,
+477.5
+],
+[
+3.386,
+1.2666,
+620.0,
+477.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 342.069,
+"b": 345.455,
+"kind": "photo",
+"src": "img/mock4.jpg",
+"bg": "img/mock4_bg.jpg",
+"w": 1206,
+"h": 956,
+"cam": [
+[
+0,
+1.1297,
+603.0,
+478.0
+],
+[
+3.386,
+1.2201,
+603.0,
+478.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 345.455,
+"b": 350.945,
+"kind": "photo",
+"src": "img/mock10.jpg",
+"bg": "img/mock10_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.1285,
+600.0,
+478.5
+],
+[
+5.49,
+1.2188,
+600.0,
+478.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 350.945,
+"b": 358.875,
+"kind": "photo",
+"src": "img/tick.jpg",
+"bg": "img/tick_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.1285,
+600.0,
+478.5
+],
+[
+7.93,
+1.185,
+600.0,
+478.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 358.875,
+"b": 365.135,
+"kind": "photo",
+"src": "img/core.jpg",
+"bg": "img/core_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.1285,
+600.0,
+478.5
+],
+[
+6.26,
+1.2639,
+600.0,
+478.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 365.135,
+"b": 371.861,
+"kind": "photo",
+"src": "img/mock11.jpg",
+"bg": "img/mock11_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.2414,
+600.0,
+435.0
+],
+[
+6.726,
+1.5235,
+600.0,
+354.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 371.861,
+"b": 378.403,
+"kind": "photo",
+"src": "img/mock2.jpg",
+"bg": "img/mock2_bg.jpg",
+"w": 1240,
+"h": 955,
+"cam": [
+[
+0,
+1.244,
+620.0,
+434.1
+],
+[
+6.542,
+1.4702,
+620.0,
+429.8
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 378.403,
+"b": 383.327,
+"kind": "photo",
+"src": "img/mock15.jpg",
+"bg": "img/mock15_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.1285,
+600.0,
+478.5
+],
+[
+4.924,
+1.3542,
+600.0,
+430.7
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 383.327,
+"b": 388.251,
+"kind": "photo",
+"src": "img/tick.jpg",
+"bg": "img/tick_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.3542,
+600.0,
+459.4
+],
+[
+4.924,
+1.5799,
+600.0,
+459.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 388.251,
+"b": 392.104,
+"kind": "photo",
+"src": "img/tick.jpg",
+"bg": "img/tick_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.6928,
+567.1,
+574.2
+],
+[
+3.853,
+1.8056,
+531.7,
+574.2
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 392.104,
+"b": 398.818,
+"kind": "photo",
+"src": "img/mock12.jpg",
+"bg": "img/mock12_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.2978,
+600.0,
+478.5
+],
+[
+6.714,
+1.4107,
+600.0,
+478.5
+]
+],
+"flash": true,
+"shake": true,
+"dark": false
+},
+{
+"a": 398.818,
+"b": 402.75,
+"kind": "photo",
+"src": "img/mock.jpg",
+"bg": "img/mock_bg.jpg",
+"w": 1240,
+"h": 955,
+"cam": [
+[
+0,
+1.244,
+620.0,
+477.5
+],
+[
+3.932,
+1.1309,
+620.0,
+477.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 402.75,
+"b": 407.212,
+"kind": "photo",
+"src": "img/mock8.jpg",
+"bg": "img/mock8_bg.jpg",
+"w": 1216,
+"h": 924,
+"cam": [
+[
+0,
+1.1688,
+608.0,
+462.0
+],
+[
+4.463,
+1.2623,
+608.0,
+462.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 407.212,
+"b": 411.675,
+"kind": "photo",
+"src": "img/roommap.jpg",
+"bg": "img/roommap_bg.jpg",
+"w": 1774,
+"h": 2169,
+"cam": [
+[
+0,
+0.4979,
+887.0,
+1084.5
+],
+[
+4.463,
+0.5726,
+887.0,
+1226.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 411.675,
+"b": 418.628,
+"kind": "photo",
+"src": "img/roommap.jpg",
+"bg": "img/roommap_bg.jpg",
+"w": 1774,
+"h": 2169,
+"cam": [
+[
+0,
+0.7967,
+887.0,
+1193.0
+],
+[
+6.953,
+0.7967,
+887.0,
+1301.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 418.628,
+"b": 424.477,
+"kind": "photo",
+"src": "img/badge.jpg",
+"bg": "img/badge_bg.jpg",
+"w": 1844,
+"h": 1220,
+"cam": [
+[
+0,
+0.9738,
+922.0,
+554.5
+],
+[
+5.85,
+1.1508,
+1009.8,
+549.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 424.477,
+"b": 430.327,
+"kind": "photo",
+"src": "img/roommap.jpg",
+"bg": "img/roommap_bg.jpg",
+"w": 1774,
+"h": 2169,
+"cam": [
+[
+0,
+0.8465,
+887.0,
+1531.1
+],
+[
+5.85,
+0.9959,
+887.0,
+1561.7
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 430.327,
+"b": 435.631,
+"kind": "photo",
+"src": "img/mock4.jpg",
+"bg": "img/mock4_bg.jpg",
+"w": 1206,
+"h": 956,
+"cam": [
+[
+0,
+1.1297,
+603.0,
+478.0
+],
+[
+5.304,
+1.2992,
+603.0,
+415.7
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 435.631,
+"b": 440.935,
+"kind": "photo",
+"src": "img/roommap.jpg",
+"bg": "img/roommap_bg.jpg",
+"w": 1774,
+"h": 2169,
+"cam": [
+[
+0,
+0.4979,
+887.0,
+1084.5
+],
+[
+5.304,
+0.5378,
+887.0,
+1084.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 440.935,
+"b": 451.926,
+"kind": "photo",
+"src": "img/slotin_gadget.jpg",
+"bg": "img/slotin_gadget_bg.jpg",
+"w": 3840,
+"h": 3170,
+"cam": [
+[
+0,
+0.7495,
+1280.8,
+792.5
+],
+[
+10.991,
+0.8177,
+1174.1,
+792.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 451.926,
+"b": 457.493,
+"kind": "photo",
+"src": "img/aerial.jpg",
+"bg": "img/aerial_bg.jpg",
+"w": 1435,
+"h": 1153,
+"cam": [
+[
+0,
+1.0772,
+717.5,
+576.5
+],
+[
+5.567,
+1.0772,
+717.5,
+576.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": true
+},
+{
+"a": 457.493,
+"b": 461.946,
+"kind": "film",
+"src": "film/trinity.mp4",
+"at": 34.0,
+"ar": 1.3333
+},
+{
+"a": 461.946,
+"b": 466.437,
+"kind": "film",
+"src": "film/tale.mp4",
+"at": 75.0,
+"ar": 1.3333
+},
+{
+"a": 466.437,
+"b": 475.504,
+"kind": "photo",
+"src": "img/slotin_dagh.jpg",
+"bg": "img/slotin_dagh_bg.jpg",
+"w": 857,
+"h": 643,
+"cam": [
+[
+0,
+1.6796,
+428.5,
+321.5
+],
+[
+9.067,
+2.0156,
+428.5,
+267.9
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 475.504,
+"b": 482.361,
+"kind": "photo",
+"src": "img/slotin_badge.jpg",
+"bg": "img/slotin_badge_bg.jpg",
+"w": 746,
+"h": 878,
+"cam": [
+[
+0,
+1.3531,
+373.0,
+439.0
+],
+[
+6.857,
+1.2301,
+373.0,
+439.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": true
+},
+{
+"a": 482.361,
+"b": 486.832,
+"kind": "photo",
+"src": "img/mock15.jpg",
+"bg": "img/mock15_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.1285,
+600.0,
+478.5
+],
+[
+4.471,
+1.2978,
+600.0,
+416.1
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 486.832,
+"b": 494.609,
+"kind": "photo",
+"src": "img/roommap.jpg",
+"bg": "img/roommap_bg.jpg",
+"w": 1774,
+"h": 2169,
+"cam": [
+[
+0,
+0.6473,
+887.0,
+1334.8
+],
+[
+7.777,
+0.7967,
+887.0,
+1344.8
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 494.609,
+"b": 500.681,
+"kind": "photo",
+"src": "img/mock2.jpg",
+"bg": "img/mock2_bg.jpg",
+"w": 1240,
+"h": 955,
+"cam": [
+[
+0,
+1.3571,
+620.0,
+429.8
+],
+[
+6.072,
+1.5267,
+620.0,
+429.8
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 500.681,
+"b": 505.655,
+"kind": "photo",
+"src": "img/eaward.jpg",
+"bg": "img/eaward_bg.jpg",
+"w": 1280,
+"h": 986,
+"cam": [
+[
+0,
+1.3144,
+640.0,
+493.0
+],
+[
+4.974,
+1.3144,
+640.0,
+493.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 505.655,
+"b": 509.136,
+"kind": "film",
+"src": "film/adc7176.mp4",
+"at": 155.0,
+"ar": 1.7778
+},
+{
+"a": 509.136,
+"b": 514.819,
+"kind": "photo",
+"src": "img/slotin_badge.jpg",
+"bg": "img/slotin_badge_bg.jpg",
+"w": 746,
+"h": 878,
+"cam": [
+[
+0,
+1.2301,
+373.0,
+439.0
+],
+[
+5.683,
+1.3531,
+373.0,
+399.1
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 514.819,
+"b": 525.248,
+"kind": "photo",
+"src": "img/core.jpg",
+"bg": "img/core_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.1285,
+600.0,
+478.5
+],
+[
+10.429,
+1.2978,
+600.0,
+478.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 525.248,
+"b": 532.051,
+"kind": "photo",
+"src": "img/bradbury.jpg",
+"bg": "img/bradbury_bg.jpg",
+"w": 3840,
+"h": 3024,
+"cam": [
+[
+0,
+0.3571,
+1920.0,
+1512.0
+],
+[
+6.803,
+0.5714,
+2160.0,
+1663.2
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 532.051,
+"b": 536.31,
+"kind": "film",
+"src": "film/newsreel.mp4",
+"at": 62.0,
+"ar": 1.3333
+},
+{
+"a": 536.31,
+"b": 540.569,
+"kind": "film",
+"src": "film/crossroads.mp4",
+"at": 143.0,
+"ar": 1.3333
+},
+{
+"a": 540.569,
+"b": 545.652,
+"kind": "film",
+"src": "film/crossroads.mp4",
+"at": 609.0,
+"ar": 1.3333
+},
+{
+"a": 545.652,
+"b": 552.261,
+"kind": "film",
+"src": "film/crossroads.mp4",
+"at": 682.0,
+"ar": 1.3333
+},
+{
+"a": 552.261,
+"b": 557.834,
+"kind": "film",
+"src": "film/crossroads.mp4",
+"at": 354.0,
+"ar": 1.3333
+},
+{
+"a": 557.834,
+"b": 564.296,
+"kind": "photo",
+"src": "img/godiva.jpg",
+"bg": "img/godiva_bg.jpg",
+"w": 1920,
+"h": 1114,
+"cam": [
+[
+0,
+0.9695,
+960.0,
+557.0
+],
+[
+6.463,
+1.0858,
+960.0,
+557.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 564.296,
+"b": 568.174,
+"kind": "film",
+"src": "film/tower.mp4",
+"at": 108.0,
+"ar": 1.7778
+},
+{
+"a": 568.174,
+"b": 574.905,
+"kind": "photo",
+"src": "img/godiva2.jpg",
+"bg": "img/godiva2_bg.jpg",
+"w": 1280,
+"h": 1623,
+"cam": [
+[
+0,
+0.732,
+640.0,
+885.3
+],
+[
+6.731,
+0.732,
+640.0,
+737.7
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 574.905,
+"b": 579.963,
+"kind": "photo",
+"src": "img/bricks.jpg",
+"bg": "img/bricks_bg.jpg",
+"w": 2000,
+"h": 1600,
+"cam": [
+[
+0,
+0.675,
+1000.0,
+800.0
+],
+[
+5.058,
+0.7425,
+1000.0,
+727.3
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 579.963,
+"b": 585.021,
+"kind": "photo",
+"src": "img/tick.jpg",
+"bg": "img/tick_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.1285,
+600.0,
+478.5
+],
+[
+5.058,
+1.2639,
+600.0,
+430.7
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 585.021,
+"b": 591.016,
+"kind": "photo",
+"src": "img/mock12.jpg",
+"bg": "img/mock12_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.2414,
+600.0,
+478.5
+],
+[
+5.995,
+1.4671,
+600.0,
+478.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 591.016,
+"b": 595.887,
+"kind": "photo",
+"src": "img/graves_s.jpg",
+"bg": "img/graves_s_bg.jpg",
+"w": 522,
+"h": 682,
+"cam": [
+[
+0,
+1.5836,
+261.0,
+341.0
+],
+[
+4.871,
+1.7103,
+261.0,
+341.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 595.887,
+"b": 600.758,
+"kind": "photo",
+"src": "img/graves.jpg",
+"bg": "img/graves_bg.jpg",
+"w": 1280,
+"h": 1813,
+"cam": [
+[
+0,
+0.6553,
+640.0,
+906.5
+],
+[
+4.871,
+0.5957,
+640.0,
+906.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 600.758,
+"b": 607.305,
+"kind": "photo",
+"src": "img/badge.jpg",
+"bg": "img/badge_bg.jpg",
+"w": 1844,
+"h": 1220,
+"cam": [
+[
+0,
+0.8852,
+922.0,
+610.0
+],
+[
+6.547,
+1.018,
+922.0,
+549.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 607.305,
+"b": 615.129,
+"kind": "photo",
+"src": "img/core.jpg",
+"bg": "img/core_bg.jpg",
+"w": 1200,
+"h": 957,
+"cam": [
+[
+0,
+1.2978,
+600.0,
+478.5
+],
+[
+7.824,
+1.1285,
+600.0,
+478.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 615.129,
+"b": 621.734,
+"kind": "film",
+"src": "film/crossroads.mp4",
+"at": 148.0,
+"ar": 1.3333
+},
+{
+"a": 621.734,
+"b": 623.715,
+"kind": "black"
+},
+{
+"a": 623.715,
+"b": 631.3,
+"kind": "end",
+"subAt": 3.39
+}
+],
+"flashes": [
+9.223,
+188.03,
+392.856
+],
+"sub": {
+"t": 411.98,
+"dur": 3.6
+},
+"sfx": [
+{
+"k": "hit",
+"t": 9.203,
+"db": -14
+},
+{
+"k": "hit",
+"t": 188.01,
+"db": -14
+},
+{
+"k": "hit",
+"t": 392.836,
+"db": -14
+},
+{
+"k": "shutter",
+"t": 81.302,
+"db": -18
+},
+{
+"k": "shutter",
+"t": 253.379,
+"db": -18
+},
+{
+"k": "shutter",
+"t": 345.505,
+"db": -18
+},
+{
+"k": "hit",
+"t": 182.646,
+"db": -16
+}
+],
+"music": [
+{
+"src": "/Users/JACOYT/Projects/archive-channels/longform/ho-demon-core/music/Lightless_Dawn.wav",
+"a": 18.82,
+"b": 54.449999999999996,
+"at": 0,
+"db": -25,
+"out": "fade"
+},
+{
+"src": "/Users/JACOYT/Projects/archive-channels/longform/ho-demon-core/music/Lightless_Dawn.wav",
+"a": 55.75,
+"b": 138.448,
+"at": 60,
+"db": -26,
+"out": "fade"
+},
+{
+"src": "/Users/JACOYT/Projects/archive-channels/longform/ho-demon-core/music/Unanswered_Questions.wav",
+"a": 223.351,
+"b": 310.968,
+"at": 0,
+"db": -27,
+"out": "fade"
+},
+{
+"src": "/Users/JACOYT/Projects/archive-channels/longform/ho-demon-core/music/Unanswered_Questions.wav",
+"a": 312.268,
+"b": 345.955,
+"at": 40,
+"db": -27,
+"out": "fade"
+},
+{
+"src": "/Users/JACOYT/Projects/archive-channels/longform/ho-demon-core/music/Lightless_Dawn.wav",
+"a": 451.926,
+"b": 523.948,
+"at": 150,
+"db": -27,
+"out": "fade"
+},
+{
+"src": "/Users/JACOYT/Projects/archive-channels/longform/ho-demon-core/music/Lightless_Dawn.wav",
+"a": 557.834,
+"b": 631.0,
+"at": 240,
+"db": -25,
+"out": "fade"
+}
+]
+}

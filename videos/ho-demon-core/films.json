@@ -1,0 +1,26 @@
+[
+ {
+  "url": "https://archive.org/download/gov.doe.0800001/gov.doe.0800001.mpeg",
+  "out": "film/trinity.mp4"
+ },
+ {
+  "url": "https://archive.org/download/ProjectTower1945/Project%20Tower%201945.mp4",
+  "out": "film/tower.mp4"
+ },
+ {
+  "url": "https://archive.org/download/Operatio1946/Operatio1946.mp4",
+  "out": "film/crossroads.mp4"
+ },
+ {
+  "url": "https://archive.org/download/1946-07-01_Operations_Crossroads_Underway/1946-07-01_Operations_Crossroads_Underway.mp4",
+  "out": "film/newsreel.mp4"
+ },
+ {
+  "url": "https://archive.org/download/TaleofTw1946/TaleofTw1946.mp4",
+  "out": "film/tale.mp4"
+ },
+ {
+  "url": "https://archive.org/download/111-ADC-7176/111-ADC-7176.mp4",
+  "out": "film/adc7176.mp4"
+ }
+]
