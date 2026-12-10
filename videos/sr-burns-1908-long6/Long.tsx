@@ -244,7 +244,7 @@ const Long: React.FC = () => <AbsoluteFill style={{ background: "#000" }}>
   ))}
   {tl.subs.map((t: number, i: number) => <Sequence key={`sub${i}`} from={Math.round(t * FPS)} durationInFrames={Math.round(2.6 * FPS)}><SubPop /></Sequence>)}
   <Grain />
-  <Audio src={staticFile("mix.wav")} />
+  {/* no <Audio>: the render-long-sync join muxes videos/<video>/mix.wav onto the joined picture */}
 </AbsoluteFill>;
 
 const Root: React.FC = () => <Composition id="Long" component={Long} durationInFrames={Math.round(tl.end * FPS)} fps={FPS} width={W} height={H} />;
