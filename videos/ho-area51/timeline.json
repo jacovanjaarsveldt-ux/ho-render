@@ -229,9 +229,10 @@
 "kind": "film",
 "line": "1.02",
 "src": "film/samford.mp4",
-"at": 12.4,
+"at": 14.7,
 "ar": 1.3333,
-"color": false
+"color": false,
+"rate": 0.75
 },
 {
 "a": 53.386,
@@ -1518,12 +1519,29 @@
 {
 "a": 448.0,
 "b": 453.089,
-"kind": "film",
+"kind": "photo",
 "line": "4.06",
-"src": "film/angels.mp4",
-"at": 37.5,
-"ar": 1.3333,
-"color": true
+"src": "img/aerial.jpg",
+"bg": "img/aerial_bg.jpg",
+"w": 918,
+"h": 947,
+"cam": [
+[
+0,
+2.3007,
+417.3,
+568.2
+],
+[
+5.089,
+2.6144,
+367.2,
+568.2
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
 },
 {
 "a": 453.089,
