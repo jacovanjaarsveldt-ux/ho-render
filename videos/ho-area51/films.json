@@ -1,0 +1,37 @@
+[
+ {
+  "url": "https://archive.org/download/youtube-nQnBJrj_-l8/nQnBJrj_-l8.mp4",
+  "out": "film/angels.mp4"
+ },
+ {
+  "url": "https://archive.org/download/yt_4-MbGYAv7Cg/4-MbGYAv7Cg.mp4",
+  "out": "film/samford.mp4"
+ },
+ {
+  "url": "https://archive.org/download/330-dvic-653/330-dvic-653.mp4",
+  "out": "film/ufo62.mp4"
+ },
+ {
+  "url": "https://archive.org/download/342-usaf-42990/342-usaf-42990.mp4",
+  "out": "film/ufoint.mp4"
+ },
+ {
+  "url": "https://archive.org/download/gov.ntis.ava20323-vnb1/ava20323-vnb1.mpeg",
+  "out": "film/sr71.mp4",
+  "fallback": "https://archive.org/download/gov.ntis.ava20323-vnb1/ava20323-vnb1_512kb.mp4"
+ },
+ {
+  "url": "https://archive.org/download/gov.archives.341-roswell-1/gov.archives.341-roswell-1.mpeg",
+  "out": "film/roswell.mp4",
+  "fallback": "https://archive.org/download/gov.archives.341-roswell-1/gov.archives.341-roswell-1_512kb.mp4"
+ },
+ {
+  "url": "https://archive.org/download/DragonLadyTheU-2Tr-1/dragonlady.mp4",
+  "out": "film/dragon.mp4",
+  "fallback": "https://archive.org/download/DragonLadyTheU-2Tr-1/dragonlady_512kb.mp4"
+ },
+ {
+  "url": "https://archive.org/download/111-lc-30042/111-lc-30042.mp4",
+  "out": "film/newsmen.mp4"
+ }
+]

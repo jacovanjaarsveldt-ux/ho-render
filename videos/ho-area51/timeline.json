@@ -1,0 +1,2427 @@
+{
+"end": 659.57,
+"shots": [
+{
+"a": 0.0,
+"b": 3.9,
+"kind": "spot",
+"line": "0.01",
+"plain": "img/fr95_title_plain.jpg",
+"lit": "img/fr95_title_lit.jpg",
+"litAt": 0.97,
+"z": [
+1.0,
+1.05
+]
+},
+{
+"a": 3.9,
+"b": 7.195,
+"kind": "photo",
+"line": "0.01",
+"src": "img/aerial.jpg",
+"bg": "img/aerial_bg.jpg",
+"w": 918,
+"h": 947,
+"cam": [
+[
+0,
+2.0915,
+459.0,
+473.5
+],
+[
+3.295,
+2.2588,
+459.0,
+473.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 7.195,
+"b": 13.121,
+"kind": "photo",
+"line": "0.02",
+"src": "img/nellis.jpg",
+"bg": "img/nellis_bg.jpg",
+"w": 960,
+"h": 711,
+"cam": [
+[
+0,
+2.0,
+480.0,
+319.9
+],
+[
+5.926,
+2.5,
+432.0,
+319.9
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 13.121,
+"b": 20.171,
+"kind": "photo",
+"line": "0.03",
+"src": "img/road.jpg",
+"bg": "img/road_bg.jpg",
+"w": 1920,
+"h": 1155,
+"cam": [
+[
+0,
+1.0,
+960.0,
+540.0
+],
+[
+7.05,
+1.12,
+960.0,
+519.8
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 20.171,
+"b": 25.839,
+"kind": "photo",
+"line": "0.04",
+"src": "img/sign.jpg",
+"bg": "img/sign_bg.jpg",
+"w": 1590,
+"h": 611,
+"cam": [
+[
+0,
+1.856,
+556.5,
+305.5
+],
+[
+5.668,
+2.1211,
+556.5,
+305.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 25.839,
+"b": 30.838,
+"kind": "photo",
+"line": "0.05",
+"src": "img/aerial.jpg",
+"bg": "img/aerial_bg.jpg",
+"w": 918,
+"h": 947,
+"cam": [
+[
+0,
+2.4052,
+459.0,
+236.8
+],
+[
+4.999,
+2.4052,
+459.0,
+662.9
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 30.838,
+"b": 35.837,
+"kind": "film",
+"line": "0.05",
+"src": "film/angels.mp4",
+"at": 810.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 35.837,
+"b": 40.536,
+"kind": "photo",
+"line": "0.06",
+"src": "img/tikaboo.jpg",
+"bg": "img/tikaboo_bg.jpg",
+"w": 3840,
+"h": 2188,
+"cam": [
+[
+0,
+0.5,
+1920.0,
+1108.0
+],
+[
+4.699,
+0.575,
+1920.0,
+1203.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 40.536,
+"b": 44.388,
+"kind": "film",
+"line": "1.01",
+"src": "film/angels.mp4",
+"at": 890.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 44.388,
+"b": 48.24,
+"kind": "photo",
+"line": "1.01",
+"src": "img/landsat.jpg",
+"bg": "img/landsat_bg.jpg",
+"w": 752,
+"h": 948,
+"cam": [
+[
+0,
+2.5532,
+376.0,
+568.8
+],
+[
+3.852,
+2.9362,
+376.0,
+568.8
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 48.24,
+"b": 53.386,
+"kind": "film",
+"line": "1.02",
+"src": "film/samford.mp4",
+"at": 12.4,
+"ar": 1.3333,
+"color": false
+},
+{
+"a": 53.386,
+"b": 62.087,
+"kind": "photo",
+"line": "1.03",
+"src": "img/landsat.jpg",
+"bg": "img/landsat_bg.jpg",
+"w": 752,
+"h": 948,
+"cam": [
+[
+0,
+3.0638,
+376.0,
+331.8
+],
+[
+8.701,
+3.0638,
+376.0,
+711.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 62.087,
+"b": 69.503,
+"kind": "photo",
+"line": "1.04",
+"src": "img/gate.jpg",
+"bg": "img/gate_bg.jpg",
+"w": 1920,
+"h": 1440,
+"cam": [
+[
+0,
+1.0,
+960.0,
+720.0
+],
+[
+7.416,
+1.12,
+857.1,
+720.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 69.503,
+"b": 73.96,
+"kind": "photo",
+"line": "1.05",
+"src": "img/nellis.jpg",
+"bg": "img/nellis_bg.jpg",
+"w": 960,
+"h": 711,
+"cam": [
+[
+0,
+2.0,
+480.0,
+284.4
+],
+[
+4.458,
+2.3,
+542.6,
+284.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 73.96,
+"b": 78.418,
+"kind": "photo",
+"line": "1.05",
+"src": "img/aerial.jpg",
+"bg": "img/aerial_bg.jpg",
+"w": 918,
+"h": 947,
+"cam": [
+[
+0,
+2.3007,
+459.0,
+426.2
+],
+[
+4.458,
+2.5098,
+459.0,
+426.2
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 78.418,
+"b": 81.575,
+"kind": "photo",
+"line": "1.06",
+"src": "img/sign.jpg",
+"bg": "img/sign_bg.jpg",
+"w": 1590,
+"h": 611,
+"cam": [
+[
+0,
+2.2095,
+1113.0,
+274.9
+],
+[
+3.157,
+2.3863,
+1113.0,
+274.9
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 81.575,
+"b": 89.207,
+"kind": "film",
+"line": "1.07",
+"src": "film/roswell.mp4",
+"at": 169.0,
+"ar": 1.3333,
+"color": false
+},
+{
+"a": 89.207,
+"b": 94.139,
+"kind": "film",
+"line": "1.08",
+"src": "film/roswell.mp4",
+"at": 577.0,
+"ar": 1.3333,
+"color": false
+},
+{
+"a": 94.139,
+"b": 99.071,
+"kind": "film",
+"line": "1.08",
+"src": "film/roswell.mp4",
+"at": 705.0,
+"ar": 1.3333,
+"color": false
+},
+{
+"a": 99.071,
+"b": 102.932,
+"kind": "film",
+"line": "1.09",
+"src": "film/angels.mp4",
+"at": 810.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 102.932,
+"b": 106.793,
+"kind": "photo",
+"line": "1.09",
+"src": "img/landsat.jpg",
+"bg": "img/landsat_bg.jpg",
+"w": 752,
+"h": 948,
+"cam": [
+[
+0,
+3.0638,
+376.0,
+711.0
+],
+[
+3.861,
+3.4468,
+376.0,
+711.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 106.793,
+"b": 112.207,
+"kind": "photo",
+"line": "1.10",
+"src": "img/tikaboo.jpg",
+"bg": "img/tikaboo_bg.jpg",
+"w": 3840,
+"h": 2188,
+"cam": [
+[
+0,
+0.6,
+1600.0,
+1203.4
+],
+[
+5.414,
+0.6,
+2240.0,
+1203.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 112.207,
+"b": 116.837,
+"kind": "film",
+"line": "1.11",
+"src": "film/ufo62.mp4",
+"at": 64.0,
+"ar": 1.3646,
+"color": false
+},
+{
+"a": 116.837,
+"b": 121.466,
+"kind": "film",
+"line": "1.11",
+"src": "film/samford.mp4",
+"at": 177.5,
+"ar": 1.3333,
+"color": false
+},
+{
+"a": 121.466,
+"b": 125.023,
+"kind": "film",
+"line": "2.01",
+"src": "film/angels.mp4",
+"at": 0.3,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 125.023,
+"b": 128.579,
+"kind": "film",
+"line": "2.01",
+"src": "film/angels.mp4",
+"at": 662.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 128.579,
+"b": 139.125,
+"kind": "photo",
+"line": "2.02",
+"src": "img/kjpowers.jpg",
+"bg": "img/kjpowers_bg.jpg",
+"w": 1800,
+"h": 1271,
+"cam": [
+[
+0,
+1.0667,
+900.0,
+572.0
+],
+[
+10.546,
+1.3333,
+720.0,
+572.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 139.125,
+"b": 144.124,
+"kind": "film",
+"line": "2.03",
+"src": "film/angels.mp4",
+"at": 650.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 144.124,
+"b": 150.799,
+"kind": "film",
+"line": "2.04",
+"src": "film/angels.mp4",
+"at": 666.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 150.799,
+"b": 161.789,
+"kind": "photo",
+"line": "2.05",
+"src": "img/ciamap.jpg",
+"bg": "img/ciamap_bg.jpg",
+"w": 2100,
+"h": 2550,
+"cam": [
+[
+0,
+0.4235,
+1050.0,
+1275.0
+],
+[
+10.99,
+1.1859,
+1290.5,
+455.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 161.789,
+"b": 168.987,
+"kind": "film",
+"line": "2.06",
+"src": "film/angels.mp4",
+"at": 861.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 168.987,
+"b": 172.415,
+"kind": "film",
+"line": "2.07",
+"src": "film/angels.mp4",
+"at": 75.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 172.415,
+"b": 176.699,
+"kind": "photo",
+"line": "2.07",
+"src": "img/ciamap.jpg",
+"bg": "img/ciamap_bg.jpg",
+"w": 2100,
+"h": 2550,
+"cam": [
+[
+0,
+0.7624,
+1050.0,
+708.3
+],
+[
+4.284,
+0.9318,
+1069.7,
+579.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 176.699,
+"b": 180.28,
+"kind": "photo",
+"line": "2.08",
+"src": "img/ciamap.jpg",
+"bg": "img/ciamap_bg.jpg",
+"w": 2100,
+"h": 2550,
+"cam": [
+[
+0,
+1.3553,
+1391.7,
+398.4
+],
+[
+3.581,
+1.4824,
+1452.4,
+364.3
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 180.28,
+"b": 184.805,
+"kind": "photo",
+"line": "2.09",
+"src": "img/watertown.jpg",
+"bg": "img/watertown_bg.jpg",
+"w": 640,
+"h": 432,
+"cam": [
+[
+0,
+3.3,
+290.9,
+216.0
+],
+[
+4.525,
+3.3,
+349.1,
+216.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 184.805,
+"b": 189.33,
+"kind": "film",
+"line": "2.09",
+"src": "film/angels.mp4",
+"at": 1120.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 189.33,
+"b": 193.267,
+"kind": "film",
+"line": "2.10",
+"src": "film/angels.mp4",
+"at": 1150.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 193.267,
+"b": 197.204,
+"kind": "film",
+"line": "2.10",
+"src": "film/angels.mp4",
+"at": 1161.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 197.204,
+"b": 201.151,
+"kind": "film",
+"line": "2.11",
+"src": "film/angels.mp4",
+"at": 1065.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 201.151,
+"b": 205.098,
+"kind": "film",
+"line": "2.11",
+"src": "film/angels.mp4",
+"at": 735.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 205.098,
+"b": 210.472,
+"kind": "film",
+"line": "2.12",
+"src": "film/angels.mp4",
+"at": 831.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 210.472,
+"b": 215.012,
+"kind": "film",
+"line": "2.13",
+"src": "film/angels.mp4",
+"at": 956.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 215.012,
+"b": 219.553,
+"kind": "film",
+"line": "2.13",
+"src": "film/angels.mp4",
+"at": 150.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 219.553,
+"b": 226.617,
+"kind": "photo",
+"line": "2.14",
+"src": "img/a12pole.jpg",
+"bg": "img/a12pole_bg.jpg",
+"w": 800,
+"h": 567,
+"cam": [
+[
+0,
+2.4,
+400.0,
+255.2
+],
+[
+7.064,
+2.64,
+400.0,
+255.2
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 226.617,
+"b": 234.321,
+"kind": "photo",
+"line": "2.15",
+"src": "img/a12fly.jpg",
+"bg": "img/a12fly_bg.jpg",
+"w": 1920,
+"h": 1425,
+"cam": [
+[
+0,
+1.0,
+960.0,
+712.5
+],
+[
+7.704,
+1.12,
+960.0,
+712.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 234.321,
+"b": 239.743,
+"kind": "film",
+"line": "2.16",
+"src": "film/angels.mp4",
+"at": 180.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 239.743,
+"b": 245.165,
+"kind": "photo",
+"line": "2.16",
+"src": "img/a12cia.jpg",
+"bg": "img/a12cia_bg.jpg",
+"w": 3840,
+"h": 2560,
+"cam": [
+[
+0,
+0.55,
+1745.5,
+1280.0
+],
+[
+5.422,
+0.55,
+2094.5,
+1280.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 245.165,
+"b": 250.524,
+"kind": "photo",
+"line": "2.17",
+"src": "img/schalk.jpg",
+"bg": "img/schalk_bg.jpg",
+"w": 3427,
+"h": 3840,
+"cam": [
+[
+0,
+0.5603,
+1713.5,
+1152.0
+],
+[
+5.359,
+0.6163,
+1869.3,
+1152.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 250.524,
+"b": 255.884,
+"kind": "film",
+"line": "2.17",
+"src": "film/sr71.mp4",
+"at": 22.0,
+"ar": 1.3333,
+"color": false,
+"z": [
+1.34,
+1.38
+]
+},
+{
+"a": 255.884,
+"b": 260.627,
+"kind": "film",
+"line": "2.18",
+"src": "film/angels.mp4",
+"at": 1136.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 260.627,
+"b": 265.37,
+"kind": "film",
+"line": "2.18",
+"src": "film/angels.mp4",
+"at": 1210.2,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 265.37,
+"b": 270.113,
+"kind": "film",
+"line": "2.18",
+"src": "film/angels.mp4",
+"at": 156.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 270.113,
+"b": 274.013,
+"kind": "spot",
+"line": "3.01",
+"plain": "img/cia_ufo_plain.jpg",
+"lit": "img/cia_ufo_lit.jpg",
+"litAt": 0.97,
+"z": [
+1.0,
+1.05
+]
+},
+{
+"a": 274.013,
+"b": 278.415,
+"kind": "film",
+"line": "3.01",
+"src": "film/angels.mp4",
+"at": 1040.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 278.415,
+"b": 284.872,
+"kind": "film",
+"line": "3.02",
+"src": "film/samford.mp4",
+"at": 20.0,
+"ar": 1.3333,
+"color": false
+},
+{
+"a": 284.872,
+"b": 291.329,
+"kind": "film",
+"line": "3.02",
+"src": "film/ufoint.mp4",
+"at": 64.5,
+"ar": 1.7778,
+"color": false
+},
+{
+"a": 291.329,
+"b": 295.989,
+"kind": "film",
+"line": "3.03",
+"src": "film/ufoint.mp4",
+"at": 180.5,
+"ar": 1.7778,
+"color": false
+},
+{
+"a": 295.989,
+"b": 300.649,
+"kind": "film",
+"line": "3.03",
+"src": "film/angels.mp4",
+"at": 61.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 300.649,
+"b": 304.172,
+"kind": "film",
+"line": "3.04",
+"src": "film/angels.mp4",
+"at": 1031.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 304.172,
+"b": 310.309,
+"kind": "film",
+"line": "3.05",
+"src": "film/ufo62.mp4",
+"at": 90.0,
+"ar": 1.3646,
+"color": false
+},
+{
+"a": 310.309,
+"b": 315.989,
+"kind": "film",
+"line": "3.06",
+"src": "film/dragon.mp4",
+"at": 37.0,
+"ar": 1.3333,
+"color": false
+},
+{
+"a": 315.989,
+"b": 321.668,
+"kind": "film",
+"line": "3.06",
+"src": "film/angels.mp4",
+"at": 1086.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 321.668,
+"b": 325.421,
+"kind": "film",
+"line": "3.07",
+"src": "film/samford.mp4",
+"at": 176.5,
+"ar": 1.3333,
+"color": false
+},
+{
+"a": 325.421,
+"b": 330.783,
+"kind": "film",
+"line": "3.07",
+"src": "film/samford.mp4",
+"at": 182.0,
+"ar": 1.3333,
+"color": false
+},
+{
+"a": 330.783,
+"b": 336.145,
+"kind": "photo",
+"line": "3.07",
+"src": "img/aerial.jpg",
+"bg": "img/aerial_bg.jpg",
+"w": 918,
+"h": 947,
+"cam": [
+[
+0,
+2.0915,
+459.0,
+378.8
+],
+[
+5.362,
+2.4052,
+459.0,
+378.8
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 336.145,
+"b": 341.507,
+"kind": "photo",
+"line": "3.07",
+"src": "img/tikaboo.jpg",
+"bg": "img/tikaboo_bg.jpg",
+"w": 3840,
+"h": 2188,
+"cam": [
+[
+0,
+0.55,
+2094.5,
+1203.4
+],
+[
+5.362,
+0.625,
+2304.0,
+1203.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 341.507,
+"b": 349.804,
+"kind": "photo",
+"line": "3.08",
+"src": "img/tikaboo.jpg",
+"bg": "img/tikaboo_bg.jpg",
+"w": 3840,
+"h": 2188,
+"cam": [
+[
+0,
+0.575,
+1920.0,
+1203.4
+],
+[
+8.297,
+0.675,
+1920.0,
+1203.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 349.804,
+"b": 353.939,
+"kind": "photo",
+"line": "3.09",
+"src": "img/road.jpg",
+"bg": "img/road_bg.jpg",
+"w": 1920,
+"h": 1155,
+"cam": [
+[
+0,
+1.15,
+834.8,
+577.5
+],
+[
+4.136,
+1.15,
+1085.2,
+577.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 353.939,
+"b": 358.075,
+"kind": "film",
+"line": "3.09",
+"src": "film/ufo62.mp4",
+"at": 125.0,
+"ar": 1.3646,
+"color": false
+},
+{
+"a": 358.075,
+"b": 363.228,
+"kind": "photo",
+"line": "3.10",
+"src": "img/a12fly.jpg",
+"bg": "img/a12fly_bg.jpg",
+"w": 1920,
+"h": 1425,
+"cam": [
+[
+0,
+1.2,
+960.0,
+712.5
+],
+[
+5.154,
+1.0,
+960.0,
+712.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 363.228,
+"b": 368.382,
+"kind": "photo",
+"line": "3.10",
+"src": "img/a12cia.jpg",
+"bg": "img/a12cia_bg.jpg",
+"w": 3840,
+"h": 2560,
+"cam": [
+[
+0,
+0.5,
+1920.0,
+1280.0
+],
+[
+5.154,
+0.56,
+2125.7,
+1280.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 368.382,
+"b": 372.317,
+"kind": "film",
+"line": "3.11",
+"src": "film/sr71.mp4",
+"at": 30.5,
+"ar": 1.3333,
+"color": false,
+"z": [
+1.34,
+1.38
+]
+},
+{
+"a": 372.317,
+"b": 376.253,
+"kind": "film",
+"line": "3.11",
+"src": "film/sr71.mp4",
+"at": 38.0,
+"ar": 1.3333,
+"color": false,
+"z": [
+1.34,
+1.38
+]
+},
+{
+"a": 376.253,
+"b": 384.093,
+"kind": "photo",
+"line": "3.12",
+"src": "img/aerial.jpg",
+"bg": "img/aerial_bg.jpg",
+"w": 918,
+"h": 947,
+"cam": [
+[
+0,
+2.0915,
+459.0,
+473.5
+],
+[
+7.84,
+2.6144,
+459.0,
+473.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 384.093,
+"b": 393.766,
+"kind": "photo",
+"line": "3.13",
+"src": "img/haveblue.jpg",
+"bg": "img/haveblue_bg.jpg",
+"w": 2000,
+"h": 1295,
+"cam": [
+[
+0,
+0.96,
+1000.0,
+647.5
+],
+[
+9.673,
+1.0752,
+892.9,
+647.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 393.766,
+"b": 398.051,
+"kind": "photo",
+"line": "4.01",
+"src": "img/road.jpg",
+"bg": "img/road_bg.jpg",
+"w": 1920,
+"h": 1155,
+"cam": [
+[
+0,
+1.0,
+960.0,
+577.5
+],
+[
+4.285,
+1.1,
+872.7,
+577.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 398.051,
+"b": 402.336,
+"kind": "film",
+"line": "4.01",
+"src": "film/angels.mp4",
+"at": 985.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 402.336,
+"b": 406.621,
+"kind": "photo",
+"line": "4.01",
+"src": "img/gate.jpg",
+"bg": "img/gate_bg.jpg",
+"w": 1920,
+"h": 1440,
+"cam": [
+[
+0,
+1.05,
+1005.7,
+648.0
+],
+[
+4.285,
+1.15,
+1056.0,
+648.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 406.621,
+"b": 413.143,
+"kind": "photo",
+"line": "4.02",
+"src": "img/landsat.jpg",
+"bg": "img/landsat_bg.jpg",
+"w": 752,
+"h": 948,
+"cam": [
+[
+0,
+2.5532,
+376.0,
+736.5
+],
+[
+6.522,
+3.0638,
+376.0,
+758.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 413.143,
+"b": 418.774,
+"kind": "photo",
+"line": "4.03",
+"src": "img/aerial.jpg",
+"bg": "img/aerial_bg.jpg",
+"w": 918,
+"h": 947,
+"cam": [
+[
+0,
+2.5098,
+459.0,
+331.4
+],
+[
+5.631,
+2.5098,
+459.0,
+731.8
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 418.774,
+"b": 424.404,
+"kind": "film",
+"line": "4.03",
+"src": "film/angels.mp4",
+"at": 795.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 424.404,
+"b": 433.292,
+"kind": "photo",
+"line": "4.04",
+"src": "img/tikaboo.jpg",
+"bg": "img/tikaboo_bg.jpg",
+"w": 3840,
+"h": 2188,
+"cam": [
+[
+0,
+0.625,
+2304.0,
+1203.4
+],
+[
+8.888,
+0.625,
+1536.0,
+1203.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 433.292,
+"b": 438.101,
+"kind": "photo",
+"line": "4.05",
+"src": "img/gate.jpg",
+"bg": "img/gate_bg.jpg",
+"w": 1920,
+"h": 1440,
+"cam": [
+[
+0,
+1.1,
+872.7,
+576.0
+],
+[
+4.809,
+1.3,
+738.5,
+576.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 438.101,
+"b": 442.91,
+"kind": "film",
+"line": "4.05",
+"src": "film/angels.mp4",
+"at": 1121.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 442.91,
+"b": 448.0,
+"kind": "photo",
+"line": "4.06",
+"src": "img/nellis.jpg",
+"bg": "img/nellis_bg.jpg",
+"w": 960,
+"h": 711,
+"cam": [
+[
+0,
+2.6,
+432.0,
+319.9
+],
+[
+5.089,
+2.0,
+480.0,
+319.9
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 448.0,
+"b": 453.089,
+"kind": "film",
+"line": "4.06",
+"src": "film/angels.mp4",
+"at": 37.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 453.089,
+"b": 458.249,
+"kind": "photo",
+"line": "4.07",
+"src": "img/road.jpg",
+"bg": "img/road_bg.jpg",
+"w": 1920,
+"h": 1155,
+"cam": [
+[
+0,
+1.2,
+960.0,
+577.5
+],
+[
+5.16,
+1.3,
+960.0,
+577.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 458.249,
+"b": 465.892,
+"kind": "photo",
+"line": "4.08",
+"src": "img/sign.jpg",
+"bg": "img/sign_bg.jpg",
+"w": 1590,
+"h": 611,
+"cam": [
+[
+0,
+1.7676,
+715.5,
+305.5
+],
+[
+7.643,
+1.909,
+715.5,
+305.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 465.892,
+"b": 470.534,
+"kind": "photo",
+"line": "4.09",
+"src": "img/landsat.jpg",
+"bg": "img/landsat_bg.jpg",
+"w": 752,
+"h": 948,
+"cam": [
+[
+0,
+2.9362,
+376.0,
+663.6
+],
+[
+4.642,
+2.9362,
+376.0,
+284.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 470.534,
+"b": 475.176,
+"kind": "film",
+"line": "4.09",
+"src": "film/angels.mp4",
+"at": 811.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 475.176,
+"b": 479.764,
+"kind": "film",
+"line": "4.10",
+"src": "film/angels.mp4",
+"at": 415.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 479.764,
+"b": 484.352,
+"kind": "photo",
+"line": "4.10",
+"src": "img/diagram.jpg",
+"bg": "img/diagram_bg.jpg",
+"w": 1174,
+"h": 950,
+"cam": [
+[
+0,
+1.6354,
+587.0,
+475.0
+],
+[
+4.588,
+1.799,
+587.0,
+475.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 484.352,
+"b": 489.172,
+"kind": "photo",
+"line": "4.11",
+"src": "img/aerial.jpg",
+"bg": "img/aerial_bg.jpg",
+"w": 918,
+"h": 947,
+"cam": [
+[
+0,
+2.9281,
+459.0,
+568.2
+],
+[
+4.82,
+3.2418,
+459.0,
+568.2
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 489.172,
+"b": 493.125,
+"kind": "photo",
+"line": "4.12",
+"src": "img/nellis.jpg",
+"bg": "img/nellis_bg.jpg",
+"w": 960,
+"h": 711,
+"cam": [
+[
+0,
+2.4,
+528.0,
+319.9
+],
+[
+3.953,
+2.9,
+528.0,
+319.9
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 493.125,
+"b": 497.079,
+"kind": "photo",
+"line": "4.12",
+"src": "img/diagram.jpg",
+"bg": "img/diagram_bg.jpg",
+"w": 1174,
+"h": 950,
+"cam": [
+[
+0,
+2.1261,
+469.6,
+475.0
+],
+[
+3.953,
+2.4532,
+469.6,
+475.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 497.079,
+"b": 503.279,
+"kind": "photo",
+"line": "4.13",
+"src": "img/craters.jpg",
+"bg": "img/craters_bg.jpg",
+"w": 1452,
+"h": 1168,
+"cam": [
+[
+0,
+1.3223,
+726.0,
+467.2
+],
+[
+6.2,
+1.481,
+726.0,
+467.2
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 503.279,
+"b": 507.179,
+"kind": "spot",
+"line": "4.13",
+"plain": "img/kasza_list_plain.jpg",
+"lit": "img/kasza_list_lit.jpg",
+"litAt": 1.17,
+"z": [
+1.0,
+1.05
+]
+},
+{
+"a": 507.179,
+"b": 512.106,
+"kind": "photo",
+"line": "4.14",
+"src": "img/tikaboo.jpg",
+"bg": "img/tikaboo_bg.jpg",
+"w": 3840,
+"h": 2188,
+"cam": [
+[
+0,
+0.5,
+1920.0,
+1108.0
+],
+[
+4.927,
+0.575,
+1728.0,
+1203.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 512.106,
+"b": 517.032,
+"kind": "film",
+"line": "4.14",
+"src": "film/angels.mp4",
+"at": 866.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 517.032,
+"b": 522.27,
+"kind": "film",
+"line": "4.15",
+"src": "film/angels.mp4",
+"at": 91.5,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 522.27,
+"b": 527.508,
+"kind": "photo",
+"line": "4.15",
+"src": "img/aerial.jpg",
+"bg": "img/aerial_bg.jpg",
+"w": 918,
+"h": 947,
+"cam": [
+[
+0,
+2.4052,
+413.1,
+378.8
+],
+[
+5.238,
+2.719,
+413.1,
+378.8
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 527.508,
+"b": 532.735,
+"kind": "photo",
+"line": "4.16",
+"src": "img/road.jpg",
+"bg": "img/road_bg.jpg",
+"w": 1920,
+"h": 1155,
+"cam": [
+[
+0,
+1.0,
+960.0,
+540.0
+],
+[
+5.227,
+1.15,
+1056.0,
+485.1
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 532.735,
+"b": 537.962,
+"kind": "film",
+"line": "4.16",
+"src": "film/angels.mp4",
+"at": 652.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 537.962,
+"b": 540.095,
+"kind": "photo",
+"line": "4.17",
+"src": "img/gate.jpg",
+"bg": "img/gate_bg.jpg",
+"w": 1920,
+"h": 1440,
+"cam": [
+[
+0,
+1.15,
+960.0,
+720.0
+],
+[
+2.133,
+1.25,
+960.0,
+720.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 540.095,
+"b": 543.695,
+"kind": "spot",
+"line": "4.17",
+"plain": "img/fr95_sign_plain.jpg",
+"lit": "img/fr95_sign_lit.jpg",
+"litAt": 0.72,
+"z": [
+1.0,
+1.05
+]
+},
+{
+"a": 543.695,
+"b": 549.583,
+"kind": "photo",
+"line": "4.18",
+"src": "img/aerial.jpg",
+"bg": "img/aerial_bg.jpg",
+"w": 918,
+"h": 947,
+"cam": [
+[
+0,
+3.3464,
+459.0,
+473.5
+],
+[
+5.888,
+2.0915,
+459.0,
+473.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 549.583,
+"b": 555.472,
+"kind": "film",
+"line": "4.18",
+"src": "film/angels.mp4",
+"at": 1127.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 555.472,
+"b": 563.608,
+"kind": "photo",
+"line": "4.19",
+"src": "img/sign.jpg",
+"bg": "img/sign_bg.jpg",
+"w": 1590,
+"h": 611,
+"cam": [
+[
+0,
+2.1211,
+477.0,
+305.5
+],
+[
+8.136,
+2.4746,
+477.0,
+305.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 563.608,
+"b": 570.504,
+"kind": "photo",
+"line": "4.20",
+"src": "img/landsat.jpg",
+"bg": "img/landsat_bg.jpg",
+"w": 752,
+"h": 948,
+"cam": [
+[
+0,
+2.5532,
+376.0,
+474.0
+],
+[
+6.896,
+2.9362,
+376.0,
+474.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 570.504,
+"b": 574.404,
+"kind": "spot",
+"line": "4.20",
+"plain": "img/kasza_abs_plain.jpg",
+"lit": "img/kasza_abs_lit.jpg",
+"litAt": 2.15,
+"z": [
+1.0,
+1.05
+]
+},
+{
+"a": 574.404,
+"b": 579.337,
+"kind": "photo",
+"line": "4.21",
+"src": "img/tikaboo.jpg",
+"bg": "img/tikaboo_bg.jpg",
+"w": 3840,
+"h": 2188,
+"cam": [
+[
+0,
+0.625,
+1920.0,
+1094.0
+],
+[
+4.933,
+0.5,
+1920.0,
+1094.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 579.337,
+"b": 584.269,
+"kind": "film",
+"line": "4.21",
+"src": "film/angels.mp4",
+"at": 1137.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 584.269,
+"b": 589.733,
+"kind": "photo",
+"line": "5.01",
+"src": "img/diagram.jpg",
+"bg": "img/diagram_bg.jpg",
+"w": 1174,
+"h": 950,
+"cam": [
+[
+0,
+1.9625,
+489.2,
+380.0
+],
+[
+5.464,
+1.9625,
+684.8,
+570.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 589.733,
+"b": 595.196,
+"kind": "film",
+"line": "5.01",
+"src": "film/angels.mp4",
+"at": 986.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 595.196,
+"b": 600.995,
+"kind": "photo",
+"line": "5.02",
+"src": "img/ciamap.jpg",
+"bg": "img/ciamap_bg.jpg",
+"w": 2100,
+"h": 2550,
+"cam": [
+[
+0,
+0.4235,
+1050.0,
+1275.0
+],
+[
+5.799,
+0.4871,
+1050.0,
+1275.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 600.995,
+"b": 606.794,
+"kind": "photo",
+"line": "5.02",
+"src": "img/ciamap.jpg",
+"bg": "img/ciamap_bg.jpg",
+"w": 2100,
+"h": 2550,
+"cam": [
+[
+0,
+1.0165,
+1155.6,
+531.2
+],
+[
+5.799,
+1.1859,
+1290.5,
+455.4
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 606.794,
+"b": 612.478,
+"kind": "photo",
+"line": "5.03",
+"src": "img/watertown.jpg",
+"bg": "img/watertown_bg.jpg",
+"w": 640,
+"h": 432,
+"cam": [
+[
+0,
+3.0,
+320.0,
+216.0
+],
+[
+5.684,
+3.36,
+320.0,
+216.0
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 612.478,
+"b": 618.162,
+"kind": "film",
+"line": "5.03",
+"src": "film/angels.mp4",
+"at": 372.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 618.162,
+"b": 621.584,
+"kind": "film",
+"line": "5.04",
+"src": "film/angels.mp4",
+"at": 1066.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 621.584,
+"b": 625.007,
+"kind": "film",
+"line": "5.04",
+"src": "film/angels.mp4",
+"at": 1053.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 625.007,
+"b": 630.127,
+"kind": "film",
+"line": "5.05",
+"src": "film/dragon.mp4",
+"at": 481.0,
+"ar": 1.3333,
+"color": false
+},
+{
+"a": 630.127,
+"b": 638.782,
+"kind": "photo",
+"line": "5.06",
+"src": "img/aerial.jpg",
+"bg": "img/aerial_bg.jpg",
+"w": 918,
+"h": 947,
+"cam": [
+[
+0,
+2.6144,
+459.0,
+378.8
+],
+[
+8.655,
+2.6144,
+459.0,
+710.2
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 638.782,
+"b": 644.084,
+"kind": "photo",
+"line": "5.07",
+"src": "img/sign.jpg",
+"bg": "img/sign_bg.jpg",
+"w": 1590,
+"h": 611,
+"cam": [
+[
+0,
+1.7676,
+874.5,
+305.5
+],
+[
+5.302,
+1.9444,
+874.5,
+305.5
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 644.084,
+"b": 649.386,
+"kind": "film",
+"line": "5.07",
+"src": "film/angels.mp4",
+"at": 796.0,
+"ar": 1.3333,
+"color": true
+},
+{
+"a": 649.386,
+"b": 653.286,
+"kind": "spot",
+"line": "5.08",
+"plain": "img/fr03_title_plain.jpg",
+"lit": "img/fr03_title_lit.jpg",
+"litAt": 0.97,
+"z": [
+1.0,
+1.05
+]
+},
+{
+"a": 653.286,
+"b": 654.968,
+"kind": "photo",
+"line": "5.08",
+"src": "img/tikaboo.jpg",
+"bg": "img/tikaboo_bg.jpg",
+"w": 3840,
+"h": 2188,
+"cam": [
+[
+0,
+0.5,
+1920.0,
+1108.0
+],
+[
+1.682,
+0.53,
+1920.0,
+1169.1
+]
+],
+"flash": false,
+"shake": false,
+"dark": false
+},
+{
+"a": 654.968,
+"b": 659.57,
+"kind": "end",
+"subAt": 1.2,
+"line": "end"
+}
+],
+"text": [],
+"sub": {
+"t": 385.09,
+"dur": 3.6
+},
+"projector": [],
+"sfx": [
+{
+"k": "shutter",
+"t": 0.02,
+"db": -18
+},
+{
+"k": "shutter",
+"t": 270.133,
+"db": -18
+},
+{
+"k": "shutter",
+"t": 503.299,
+"db": -18
+},
+{
+"k": "shutter",
+"t": 540.115,
+"db": -18
+},
+{
+"k": "shutter",
+"t": 570.524,
+"db": -18
+},
+{
+"k": "shutter",
+"t": 649.406,
+"db": -18
+}
+],
+"music": [
+{
+"src": "/Users/JACOYT/Projects/archive-channels/longform/ho-area51/music/Lightless_Dawn.wav",
+"a": 7.195,
+"b": 40.436,
+"at": 0,
+"db": -25,
+"out": "fade"
+},
+{
+"src": "/Users/JACOYT/Projects/archive-channels/longform/ho-area51/music/Lightless_Dawn.wav",
+"a": 40.536,
+"b": 121.466,
+"at": 60,
+"db": -26,
+"out": "fade"
+},
+{
+"src": "/Users/JACOYT/Projects/archive-channels/longform/ho-area51/music/Unanswered_Questions.wav",
+"a": 210.472,
+"b": 270.113,
+"at": 0,
+"db": -27,
+"out": "fade"
+},
+{
+"src": "/Users/JACOYT/Projects/archive-channels/longform/ho-area51/music/Unanswered_Questions.wav",
+"a": 310.309,
+"b": 393.766,
+"at": 40,
+"db": -27,
+"out": "fade"
+},
+{
+"src": "/Users/JACOYT/Projects/archive-channels/longform/ho-area51/music/Lightless_Dawn.wav",
+"a": 465.892,
+"b": 584.269,
+"at": 150,
+"db": -27,
+"out": "fade"
+},
+{
+"src": "/Users/JACOYT/Projects/archive-channels/longform/ho-area51/music/Lightless_Dawn.wav",
+"a": 630.127,
+"b": 659.2700000000001,
+"at": 240,
+"db": -25,
+"out": "fade"
+}
+]
+}
