@@ -599,8 +599,8 @@
    "kind": "img",
    "src": "img/shutter.jpg",
    "mv": "push",
-   "k": 0.07,
-   "o": "45% 22%"
+   "k": 0.05,
+   "o": "40% 2%"
   },
   {
    "a": 4.7,
@@ -722,7 +722,7 @@
    "top": "On the way to Korea",
    "bottom": "US Air Force photo, Feb 1954",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 10.95,
@@ -730,7 +730,7 @@
    "top": "Imperial Hotel, Tokyo",
    "bottom": "US Army photo, 1 Feb 1954",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 20.95,
@@ -738,7 +738,7 @@
    "top": "1st Marine Division, Korea",
    "bottom": "US Marine Corps photo, 16 Feb 1954",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 39.65,
@@ -746,7 +746,7 @@
    "top": "Joe DiMaggio, New York Yankees",
    "bottom": "The Sporting News, 1941",
    "now": true,
-   "y": 1330
+   "y": 1150
   }
  ],
  "marks": [
