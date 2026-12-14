@@ -900,7 +900,12 @@
  ],
  "capFrom": 3.45,
  "capoff": [],
- "capband": [],
+ "capband": [
+  {
+   "a": 37.9,
+   "b": 42.3
+  }
+ ],
  "music": {
   "file": "../r4-wed16-common/music/goldberg-aria-cc0.wav",
   "segs": [
