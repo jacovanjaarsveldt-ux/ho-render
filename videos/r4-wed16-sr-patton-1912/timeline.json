@@ -577,65 +577,65 @@
    "a": 11.2,
    "b": 15.6,
    "kind": "img",
+   "src": "img/colt647.jpg",
+   "mv": "hold"
+  },
+  {
+   "a": 15.6,
+   "b": 20.2,
+   "kind": "img",
+   "src": "img/judges648.jpg",
+   "mv": "push",
+   "k": 0.04,
+   "o": "70% 50%"
+  },
+  {
+   "a": 20.2,
+   "b": 24.2,
+   "kind": "img",
    "src": "img/kaknas.jpg",
    "mv": "push",
    "k": 0.07,
    "o": "45% 25%"
   },
   {
-   "a": 15.6,
-   "b": 20.2,
-   "kind": "img",
-   "src": "img/doc647.jpg",
-   "mv": "zoomk",
-   "k": 0.08,
-   "o": "55% 47%"
-  },
-  {
-   "a": 20.2,
-   "b": 24.2,
-   "kind": "img",
-   "src": "img/p1944.jpg",
-   "mv": "hold"
-  },
-  {
    "a": 24.2,
    "b": 26.6,
    "kind": "img",
-   "src": "img/doc656.jpg",
+   "src": "img/rank656.jpg",
    "mv": "hold"
   },
   {
    "a": 26.6,
-   "b": 28.1,
-   "kind": "img",
-   "src": "img/swim.jpg",
-   "mv": "hold"
-  },
-  {
-   "a": 28.1,
-   "b": 29.9,
+   "b": 30.2,
    "kind": "img",
    "src": "img/fence.jpg",
    "mv": "left"
   },
   {
-   "a": 29.9,
+   "a": 30.2,
    "b": 33.4,
    "kind": "img",
-   "src": "img/run.jpg",
-   "mv": "push",
-   "k": 0.07,
-   "o": "45% 40%"
+   "src": "img/stagger655.jpg",
+   "mv": "hold"
   },
   {
    "a": 33.4,
-   "b": 36.8,
+   "b": 35.1,
    "kind": "img",
-   "src": "img/reunion.jpg",
+   "src": "img/asbrink.jpg",
    "mv": "push",
    "k": 0.05,
-   "o": "50% 45%"
+   "o": "50% 30%"
+  },
+  {
+   "a": 35.1,
+   "b": 36.8,
+   "kind": "img",
+   "src": "img/delaval.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "50% 35%"
   },
   {
    "a": 36.8,
@@ -651,8 +651,8 @@
    "a": 40.0,
    "b": 43.33,
    "kind": "img",
-   "src": "img/paper.jpg",
-   "mv": "pull"
+   "src": "img/paper647.jpg",
+   "mv": "hold"
   }
  ],
  "text": [
@@ -667,57 +667,97 @@
  ],
  "tags": [
   {
-   "a": 7.8,
-   "b": 11.0,
-   "top": "Stockholm Olympics",
-   "bottom": "July 1912",
+   "a": 11.4,
+   "b": 14.6,
+   "top": "Official report, 1913",
+   "bottom": "The pistol event",
    "now": false,
    "y": 1330
   },
   {
-   "a": 11.4,
-   "b": 14.6,
+   "a": 20.4,
+   "b": 23.6,
    "top": "Olympic pistol range",
    "bottom": "Stockholm, 1912",
    "now": false,
    "y": 1330
   },
   {
-   "a": 15.8,
-   "b": 19.0,
-   "top": "Official report, 1913",
-   "bottom": "Patton's pistol scores",
+   "a": 33.6,
+   "b": 35.0,
+   "top": "G\u00f6sta \u00c5sbrink, Sweden",
+   "bottom": "2nd overall, 1912",
    "now": false,
    "y": 1330
   },
   {
-   "a": 33.6,
+   "a": 35.3,
    "b": 36.7,
-   "top": "Patton with his Swedish rivals",
-   "bottom": "Stockholm, 1945",
+   "top": "Georg de Laval, Sweden",
+   "bottom": "3rd overall, 1912",
    "now": false,
    "y": 1330
   }
  ],
  "marks": [
   {
-   "a": 17.0,
-   "b": 20.1,
+   "a": 13.4,
+   "b": 15.5,
    "ring": [
-    933,
-    912,
-    78,
+    134,
+    975,
+    135,
     62
    ]
   },
   {
-   "a": 25.0,
+   "a": 24.6,
    "b": 26.5,
    "ring": [
-    582,
-    944,
-    56,
-    30
+    986,
+    960,
+    52,
+    34
+   ]
+  },
+  {
+   "a": 30.3,
+   "b": 31.75,
+   "ring": [
+    506,
+    917,
+    205,
+    28
+   ]
+  },
+  {
+   "a": 31.8,
+   "b": 33.3,
+   "ring": [
+    841,
+    991,
+    225,
+    28
+   ]
+  },
+  {
+   "a": 40.2,
+   "b": 43.33,
+   "ring": [
+    140,
+    898,
+    105,
+    34
+   ]
+  },
+  {
+   "a": 40.9,
+   "b": 43.33,
+   "ring": [
+    897,
+    991,
+    62,
+    58
    ]
   }
  ],
