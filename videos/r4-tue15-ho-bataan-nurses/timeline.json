@@ -872,10 +872,10 @@
    "b": 10.98,
    "kind": "img",
    "src": "img/malinta.jpg",
-   "z": 1.15,
+   "z": 1.35,
    "mv": "push",
-   "k": 0.05,
-   "o": "40% 55%"
+   "k": 0.04,
+   "o": "40% 45%"
   },
   {
    "a": 10.98,
@@ -908,19 +908,18 @@
   {
    "a": 21.38,
    "b": 24.68,
-   "kind": "img",
-   "src": "img/davison.jpg",
-   "pos": "30% 45%",
-   "mv": "push",
-   "k": 0.07,
-   "o": "30% 35%"
+   "kind": "clip",
+   "src": "clips/leyte.mp4",
+   "from": 70.0,
+   "pos": "50% 50%",
+   "push": 0.04
   },
   {
    "a": 24.68,
    "b": 28.02,
    "kind": "clip",
    "src": "clips/leyte.mp4",
-   "from": 70.0,
+   "from": 25.0,
    "pos": "50% 50%",
    "push": 0.04
   },
@@ -1019,12 +1018,13 @@
    "now": true,
    "y": 110,
    "fs": 130,
-   "cardFont": "archivo"
+   "cardFont": "archivo",
+   "keepcap": true
   }
  ],
  "tags": [
   {
-   "a": 0.2,
+   "a": 0.0,
    "b": 2.52,
    "top": "Freed nurses on Leyte",
    "bottom": "Army film, February 1945",
@@ -1066,8 +1066,8 @@
   {
    "a": 21.58,
    "b": 24.58,
-   "top": "Maj. Maude Davison, chief nurse",
-   "bottom": "US Army photo, 1945",
+   "top": "Freed nurse on Leyte",
+   "bottom": "Army film, February 1945",
    "now": true,
    "y": 1330
   },
@@ -1146,7 +1146,7 @@
   {
    "a": 55.1,
    "b": 58.3,
-   "top": "Maj. Davison, officer",
+   "top": "Maj. Maude Davison, chief nurse",
    "bottom": "US Army photo, 1945",
    "now": true,
    "y": 1330
@@ -1198,5 +1198,5 @@
  "cap": "anton",
  "hi": "karaoke",
  "cardFont": "archivo",
- "capFrom": 2.6199999999999997
+ "capFrom": 0.0
 }
