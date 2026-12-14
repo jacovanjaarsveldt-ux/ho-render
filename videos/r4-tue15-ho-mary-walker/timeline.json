@@ -911,13 +911,23 @@
   },
   {
    "a": 2.95,
+   "b": 5.8,
+   "kind": "img",
+   "src": "img/bain.jpg",
+   "pos": "45% 40%",
+   "mv": "push",
+   "k": 0.08,
+   "o": "45% 35%"
+  },
+  {
+   "a": 5.8,
    "b": 8.09,
    "kind": "img",
-   "src": "img/daybook.jpg",
-   "fit": "contain",
+   "src": "img/medcard.jpg",
+   "pos": "57% 50%",
    "mv": "push",
-   "k": 0.06,
-   "o": "50% 45%"
+   "k": 0.1,
+   "o": "57% 45%"
   },
   {
    "a": 8.09,
@@ -1047,11 +1057,12 @@
    "a": 48.54,
    "b": 53.25,
    "kind": "img",
-   "src": "img/bain.jpg",
-   "pos": "45% 40%",
+   "src": "img/daybook.jpg",
+   "pos": "50% 20%",
+   "z": 1.15,
    "mv": "push",
-   "k": 0.08,
-   "o": "45% 35%"
+   "k": 0.1,
+   "o": "50% 15%"
   },
   {
    "a": 53.25,
@@ -1067,11 +1078,11 @@
    "a": 56.5,
    "b": 60.04,
    "kind": "img",
-   "src": "img/b2078.jpg",
-   "pos": "50% 40%",
-   "mv": "push",
-   "k": 0.07,
-   "o": "50% 30%"
+   "src": "img/swn.jpg",
+   "pos": "15% 50%",
+   "z": 1.15,
+   "mv": "left",
+   "o": "20% 50%"
   },
   {
    "a": 60.04,
@@ -1088,7 +1099,7 @@
   {
    "a": 0.0,
    "b": 1.64,
-   "t": "The only woman\n|with this medal",
+   "t": "The Army took\n|her medal back",
    "now": true,
    "y": 1060,
    "fs": 104
@@ -1099,8 +1110,7 @@
    "t": "911\n|NAMES",
    "now": true,
    "y": 360,
-   "fs": 200,
-   "keepcap": true
+   "fs": 200
   },
   {
    "a": 53.35,
@@ -1108,8 +1118,7 @@
    "t": "JUNE\n|1977",
    "now": true,
    "y": 380,
-   "fs": 170,
-   "keepcap": true
+   "fs": 170
   },
   {
    "a": 63.36,
@@ -1117,8 +1126,7 @@
    "t": "\"may have\n|erred\"",
    "now": true,
    "y": 300,
-   "fs": 130,
-   "keepcap": true
+   "fs": 130
   }
  ],
  "tags": [
@@ -1132,9 +1140,17 @@
   },
   {
    "a": 3.15,
-   "b": 6.35,
-   "top": "Walker, medal on her coat",
-   "bottom": "newspaper, January 1912",
+   "b": 5.7,
+   "top": "Walker in her top hat",
+   "bottom": "Bain News, 1911",
+   "now": true,
+   "y": 1330
+  },
+  {
+   "a": 6.0,
+   "b": 7.99,
+   "top": "Army Medal of Honor",
+   "bottom": "US Army record photo",
    "now": true,
    "y": 1330
   },
@@ -1237,8 +1253,24 @@
   {
    "a": 48.74,
    "b": 51.94,
-   "top": "Walker in her top hat",
-   "bottom": "Bain News, 1911",
+   "top": "Walker, medal on her coat",
+   "bottom": "newspaper, January 1912",
+   "now": true,
+   "y": 1330
+  },
+  {
+   "a": 56.7,
+   "b": 59.9,
+   "top": "War Department building",
+   "bottom": "photo, 1898",
+   "now": true,
+   "y": 1330
+  },
+  {
+   "a": 60.24,
+   "b": 63.44,
+   "top": "Dr Mary Walker",
+   "bottom": "C. M. Bell photo, c.1900",
    "now": true,
    "y": 1330
   }
