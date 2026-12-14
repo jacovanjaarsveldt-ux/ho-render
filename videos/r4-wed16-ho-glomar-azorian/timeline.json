@@ -1100,7 +1100,7 @@
   },
   {
    "a": 42.45,
-   "b": 44.9,
+   "b": 45.9,
    "kind": "img",
    "src": "img/model.jpg",
    "mv": "push",
@@ -1108,27 +1108,27 @@
    "o": "45% 50%"
   },
   {
-   "a": 44.9,
-   "b": 47.9,
+   "a": 45.9,
+   "b": 50.45,
    "kind": "img",
-   "src": "img/ensign.jpg",
-   "mv": "panx",
-   "ar": 1.499,
-   "p0": 0.0,
-   "p1": 1.0,
-   "pz": 0.02
+   "src": "img/flag.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "50% 45%"
   },
   {
-   "a": 47.9,
-   "b": 52.9,
+   "a": 50.45,
+   "b": 52.45,
    "kind": "clip",
    "src": "clips/casket.webm",
-   "from": 37.5,
+   "from": 7.0,
    "pos": "50% 50%",
-   "push": 0.04
+   "fit": "contain",
+   "bg": true,
+   "push": 0.02
   },
   {
-   "a": 52.9,
+   "a": 52.45,
    "b": 57.45,
    "kind": "img",
    "src": "img/ford.jpg",
@@ -1215,8 +1215,8 @@
    "y": 1190
   },
   {
-   "a": 48.1,
-   "b": 50.9,
+   "a": 50.65,
+   "b": 52.35,
    "top": "CIA film",
    "bottom": "burial at sea, 4 Sept 1974",
    "now": true,
