@@ -843,9 +843,9 @@
    "kind": "img",
    "src": "img/seabiscuit.jpg",
    "mv": "panx",
-   "ar": 1.3333,
-   "p0": 0.15,
-   "p1": 0.6
+   "ar": 1.6667,
+   "p0": 0.62,
+   "p1": 0.3
   },
   {
    "a": 6.9,
@@ -863,8 +863,8 @@
    "src": "img/podium.jpg",
    "mv": "panx",
    "ar": 1.412,
-   "p0": 0.1,
-   "p1": 0.7
+   "p0": 0.12,
+   "p1": 0.3
   },
   {
    "a": 14.9,
@@ -887,7 +887,7 @@
   },
   {
    "a": 21.85,
-   "b": 24.6,
+   "b": 25.9,
    "kind": "img",
    "src": "img/o1968.jpg",
    "mv": "zoomk",
@@ -895,15 +895,8 @@
    "o": "50% 25%"
   },
   {
-   "a": 24.6,
-   "b": 27.64,
-   "kind": "img",
-   "src": "img/dempsey.jpg",
-   "mv": "right"
-  },
-  {
-   "a": 27.64,
-   "b": 32.25,
+   "a": 25.9,
+   "b": 29.9,
    "kind": "img",
    "src": "img/havana.jpg",
    "mv": "zoomk",
@@ -911,13 +904,22 @@
    "o": "50% 45%"
   },
   {
-   "a": 32.25,
-   "b": 36.35,
+   "a": 29.9,
+   "b": 34.0,
    "kind": "img",
    "src": "img/start200.jpg",
    "mv": "push",
    "k": 0.06,
    "o": "40% 40%"
+  },
+  {
+   "a": 34.0,
+   "b": 36.35,
+   "kind": "img",
+   "src": "img/usc.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "55% 55%"
   },
   {
    "a": 36.35,
@@ -1010,10 +1012,12 @@
   {
    "a": 3.9,
    "b": 6.8,
-   "top": "A racehorse: Seabiscuit",
-   "bottom": "1940",
+   "top": "Stand-in: Seabiscuit",
+   "bottom": "1940 race",
    "now": false,
-   "y": 1180
+   "y": 1150,
+   "plate": 0.85,
+   "sc": 1.4
   },
   {
    "a": 19.3,
@@ -1021,7 +1025,9 @@
    "top": "Owens, left, with Bill Robinson",
    "bottom": "New York, August 1936",
    "now": false,
-   "y": 1180
+   "y": 1150,
+   "plate": 0.85,
+   "sc": 1.0
   },
   {
    "a": 40.3,
@@ -1029,7 +1035,9 @@
    "top": "A starter's gun",
    "bottom": "St. Louis, 1904",
    "now": false,
-   "y": 1180
+   "y": 1150,
+   "plate": 0.85,
+   "sc": 1.0
   },
   {
    "a": 45.8,
@@ -1037,7 +1045,9 @@
    "top": "Owens in 1972",
    "bottom": "with Willy Brandt (cropped)",
    "now": false,
-   "y": 1180
+   "y": 1150,
+   "plate": 0.85,
+   "sc": 1.0
   }
  ],
  "marks": [],
