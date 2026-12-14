@@ -869,7 +869,7 @@
    "a": 21.65,
    "b": 25.55,
    "kind": "img",
-   "src": "img/kj1971.jpg",
+   "src": "img/kj1962.jpg",
    "mv": "push",
    "k": 0.08,
    "o": "50% 30%"
@@ -896,10 +896,10 @@
    "a": 35.2,
    "b": 39.21,
    "kind": "img",
-   "src": "img/kj1962.jpg",
+   "src": "img/kj1971.jpg",
    "mv": "push",
-   "k": 0.1,
-   "o": "55% 50%"
+   "k": 0.08,
+   "o": "50% 30%"
   },
   {
    "a": 39.21,
@@ -1034,7 +1034,7 @@
    "a": 21.85,
    "b": 24.85,
    "top": "Katherine Johnson",
-   "bottom": "NASA portrait, 1971",
+   "bottom": "NASA Langley, 1962",
    "now": true,
    "y": 1150
   },
@@ -1057,8 +1057,8 @@
   {
    "a": 35.4,
    "b": 38.4,
-   "top": "Johnson at work",
-   "bottom": "NASA Langley, 1962",
+   "top": "Katherine Johnson",
+   "bottom": "NASA portrait, 1971",
    "now": true,
    "y": 1150
   },
@@ -1114,7 +1114,16 @@
  "marks": [],
  "capFrom": 2.81,
  "capoff": [],
- "capband": [],
+ "capband": [
+  {
+   "a": 10.3,
+   "b": 18.7
+  },
+  {
+   "a": 39.21,
+   "b": 41.68
+  }
+ ],
  "music": {
   "file": "../r4-mon14-common/music/usaf-breaking-barriers.wav",
   "segs": [
