@@ -633,7 +633,9 @@
    "b": 10.7,
    "kind": "img",
    "src": "img/cobbw.jpg",
-   "mv": "left"
+   "mv": "zoomk",
+   "k": 0.05,
+   "o": "50% 5%"
   },
   {
    "a": 10.7,
