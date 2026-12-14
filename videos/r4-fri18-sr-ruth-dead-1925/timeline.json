@@ -532,20 +532,18 @@
    "b": 24.68,
    "kind": "img",
    "src": "img/fullswing.jpg",
-   "mv": "panx",
-   "ar": 1.3854,
-   "p0": 0.55,
-   "p1": 0.25
+   "mv": "push",
+   "k": 0.07,
+   "o": "55% 40%"
   },
   {
    "a": 24.68,
    "b": 28.09,
    "kind": "img",
    "src": "img/nphead.jpg",
-   "mv": "panx",
-   "ar": 1.7927,
-   "p0": 0.0,
-   "p1": 0.45
+   "mv": "push",
+   "k": 0.1,
+   "o": "50% 52%"
   },
   {
    "a": 28.09,
@@ -581,7 +579,7 @@
    "a": 4.98,
    "b": 8.18,
    "top": "Pennsylvania Station",
-   "bottom": "New York, about 1911",
+   "bottom": "New York, 1910s",
    "now": true,
    "y": 1170
   },
@@ -616,9 +614,9 @@
    "b": 12.4,
    "ring": [
     540,
-    900,
-    435,
-    93
+    870,
+    450,
+    120
    ]
   },
   {
