@@ -757,28 +757,21 @@
    "a": 3.66,
    "b": 6.12,
    "kind": "img",
-   "src": "img/jan.jpg",
-   "pos": "25% 40%",
+   "src": "img/four.jpg",
+   "pos": "92% 50%",
+   "z": 1.25,
    "mv": "push",
    "k": 0.06,
-   "o": "25% 30%"
+   "o": "90% 35%"
   },
   {
    "a": 6.12,
-   "b": 7.1,
-   "kind": "img",
-   "src": "img/kids.jpg",
-   "pos": "50% 50%",
-   "mv": "left"
-  },
-  {
-   "a": 7.1,
    "b": 9.76,
-   "kind": "img",
-   "src": "img/bus.jpg",
-   "pos": "45% 50%",
-   "mv": "push",
-   "k": 0.06
+   "kind": "clip",
+   "src": "clips/F1.mp4",
+   "from": 175.5,
+   "pos": "35% 50%",
+   "push": 0.04
   },
   {
    "a": 9.76,
@@ -795,7 +788,7 @@
    "b": 17.28,
    "kind": "clip",
    "src": "clips/F2.mp4",
-   "from": 4.0,
+   "from": 13.4,
    "pos": "50% 50%",
    "push": 0.04
   },
@@ -804,20 +797,17 @@
    "b": 22.16,
    "kind": "img",
    "src": "img/four.jpg",
-   "pos": "92% 50%",
-   "z": 1.1,
-   "mv": "push",
-   "k": 0.08,
-   "o": "88% 50%"
+   "pos": "50% 50%",
+   "mv": "left"
   },
   {
    "a": 22.16,
    "b": 24.52,
-   "kind": "img",
-   "src": "img/final100.jpg",
-   "pos": "30% 50%",
-   "mv": "right",
-   "z": 1.05
+   "kind": "clip",
+   "src": "clips/F2.mp4",
+   "from": 38.3,
+   "pos": "45% 50%",
+   "push": 0.04
   },
   {
    "a": 24.52,
@@ -834,11 +824,10 @@
    "b": 31.35,
    "kind": "img",
    "src": "img/jan.jpg",
-   "pos": "30% 35%",
-   "z": 1.6,
+   "pos": "30% 45%",
    "mv": "push",
    "k": 0.05,
-   "o": "28% 30%"
+   "o": "35% 40%"
   },
   {
    "a": 31.35,
@@ -873,7 +862,7 @@
    "b": 45.17,
    "kind": "clip",
    "src": "clips/F1.mp4",
-   "from": 44.0,
+   "from": 45.4,
    "pos": "50% 50%",
    "push": 0.04
   },
@@ -891,17 +880,26 @@
    "b": 50.6,
    "kind": "clip",
    "src": "clips/F1.mp4",
-   "from": 112.0,
+   "from": 112.5,
    "pos": "50% 50%",
    "push": 0.04
   },
   {
    "a": 50.6,
+   "b": 53.08,
+   "kind": "clip",
+   "src": "clips/F1.mp4",
+   "from": 274.6,
+   "pos": "45% 50%",
+   "push": 0.04
+  },
+  {
+   "a": 53.08,
    "b": 55.08,
    "kind": "clip",
    "src": "clips/F1.mp4",
-   "from": 226.0,
-   "pos": "50% 50%",
+   "from": 251.3,
+   "pos": "40% 50%",
    "push": 0.05
   }
  ],
@@ -922,15 +920,15 @@
    "top": "Fanny Blankers-Koen",
    "bottom": "Rijswijk, July 1948",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
-   "a": 7.3,
-   "b": 9.66,
-   "top": "Dutch team leaves for London",
-   "bottom": "28 July 1948",
+   "a": 6.32,
+   "b": 9.52,
+   "top": "With her daughter",
+   "bottom": "Polygoon newsreel, August 1948",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 9.96,
@@ -938,23 +936,39 @@
    "top": "Fanny and Jan read the post",
    "bottom": "August 1948",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 13.68,
    "b": 16.88,
    "top": "Amsterdam meet",
-   "bottom": "newsreel, 1948",
+   "bottom": "Polygoon newsreel, 1948",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 22.36,
    "b": 24.42,
-   "top": "Women's 100 m final",
-   "bottom": "London, 2 August 1948",
+   "top": "Stand-in: women's 100 m",
+   "bottom": "Amsterdam, August 1948",
    "now": true,
-   "y": 1330
+   "y": 1150
+  },
+  {
+   "a": 24.72,
+   "b": 26.48,
+   "top": "Stand-in: 80 m hurdles",
+   "bottom": "Amsterdam, May 1948",
+   "now": true,
+   "y": 1150
+  },
+  {
+   "a": 26.78,
+   "b": 29.98,
+   "top": "Fanny and her husband Jan",
+   "bottom": "August 1948",
+   "now": true,
+   "y": 1150
   },
   {
    "a": 37.01,
@@ -962,7 +976,7 @@
    "top": "The four gold medals",
    "bottom": "home in Amsterdam, 10 August 1948",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 41.01,
@@ -970,7 +984,15 @@
    "top": "Hoek van Holland",
    "bottom": "Polygoon newsreel, 9 August 1948",
    "now": true,
-   "y": 1330
+   "y": 1150
+  },
+  {
+   "a": 53.28,
+   "b": 54.98,
+   "top": "The neighbours' gift",
+   "bottom": "Amsterdam, 10 August 1948",
+   "now": true,
+   "y": 1150
   }
  ],
  "marks": [],
