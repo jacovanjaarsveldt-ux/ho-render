@@ -903,10 +903,10 @@
    "b": 29.41,
    "kind": "img",
    "src": "img/rolltop.jpg",
-   "fit": "contain",
+   "pos": "50% 0%",
    "mv": "push",
-   "k": 0.06,
-   "o": "30% 50%"
+   "k": 0.07,
+   "o": "40% 20%"
   },
   {
    "a": 29.41,
@@ -944,37 +944,36 @@
    "b": 37.15,
    "kind": "img",
    "src": "img/mtitle.jpg",
-   "fit": "contain",
    "mv": "push",
-   "k": 0.05
+   "k": 0.06,
+   "o": "50% 35%"
   },
   {
    "a": 37.15,
    "b": 39.92,
    "kind": "img",
    "src": "img/mcamp.jpg",
-   "fit": "contain",
    "mv": "push",
-   "k": 0.07
+   "k": 0.08,
+   "o": "55% 42%"
   },
   {
    "a": 39.92,
    "b": 43.7,
    "kind": "img",
    "src": "img/mthompson.jpg",
-   "fit": "contain",
    "mv": "push",
-   "k": 0.07,
-   "o": "55% 50%"
+   "k": 0.08,
+   "o": "60% 63%"
   },
   {
    "a": 43.7,
    "b": 45.95,
    "kind": "img",
    "src": "img/mfair.jpg",
-   "fit": "contain",
    "mv": "push",
-   "k": 0.06
+   "k": 0.07,
+   "o": "45% 73%"
   },
   {
    "a": 45.95,
@@ -1011,9 +1010,9 @@
    "b": 57.72,
    "kind": "img",
    "src": "img/squote.jpg",
-   "fit": "contain",
    "mv": "push",
-   "k": 0.08
+   "k": 0.08,
+   "o": "50% 42%"
   },
   {
    "a": 57.72,
@@ -1033,19 +1032,11 @@
    "b": 3.22,
    "t": "300 MATCHES.\n|ONE LOSS?",
    "now": true,
-   "y": 250,
-   "fs": 124
+   "y": 1300,
+   "fs": 104
   }
  ],
  "tags": [
-  {
-   "a": 0.2,
-   "b": 3.4,
-   "top": "Lincoln's bout with Armstrong",
-   "bottom": "drawing, 1904",
-   "now": true,
-   "y": 1330
-  },
   {
    "a": 6.04,
    "b": 8.64,
@@ -1146,7 +1137,12 @@
  "marks": [],
  "capoff": [],
  "capband": [],
- "capup": [],
+ "capup": [
+  {
+   "a": 39.92,
+   "b": 45.95
+  }
+ ],
  "extra": [
   0.0,
   0.5,
