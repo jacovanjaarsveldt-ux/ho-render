@@ -732,10 +732,10 @@
    "a": 0.0,
    "b": 3.28,
    "kind": "img",
-   "src": "img/stand.jpg",
+   "src": "img/ring_open.jpg",
    "mv": "push",
    "k": 0.07,
-   "o": "62% 30%"
+   "o": "45% 40%"
   },
   {
    "a": 3.28,
@@ -768,10 +768,10 @@
    "a": 12.86,
    "b": 15.94,
    "kind": "img",
-   "src": "img/ram_brady.jpg",
+   "src": "img/cams.jpg",
    "mv": "push",
-   "k": 0.05,
-   "o": "40% 50%"
+   "k": 0.07,
+   "o": "45% 45%"
   },
   {
    "a": 15.94,
@@ -795,10 +795,8 @@
    "a": 21.98,
    "b": 25.74,
    "kind": "img",
-   "src": "img/ring.jpg",
-   "mv": "push",
-   "k": 0.08,
-   "o": "55% 60%"
+   "src": "img/vs.jpg",
+   "mv": "right"
   },
   {
    "a": 25.74,
@@ -813,14 +811,16 @@
    "a": 30.63,
    "b": 34.66,
    "kind": "img",
-   "src": "img/vs.jpg",
-   "mv": "right"
+   "src": "img/poster_heads.jpg",
+   "mv": "push",
+   "k": 0.06,
+   "o": "50% 40%"
   },
   {
    "a": 34.66,
    "b": 37.85,
    "kind": "img",
-   "src": "img/vs2.jpg",
+   "src": "img/ring2.jpg",
    "mv": "left"
   },
   {
@@ -845,19 +845,19 @@
    "a": 42.75,
    "b": 46.85,
    "kind": "img",
-   "src": "img/ram_coats.jpg",
+   "src": "img/poster_b.jpg",
    "mv": "push",
-   "k": 0.04,
-   "o": "68% 74%"
+   "k": 0.07,
+   "o": "50% 40%"
   },
   {
    "a": 46.85,
    "b": 49.28,
    "kind": "img",
-   "src": "img/poster_b.jpg",
+   "src": "img/seats.jpg",
    "mv": "push",
-   "k": 0.07,
-   "o": "50% 40%"
+   "k": 0.08,
+   "o": "50% 55%"
   },
   {
    "a": 49.28,
@@ -882,7 +882,7 @@
   {
    "a": 0.0,
    "b": 3.28,
-   "t": "BIOGRAPH'S\n|CAMERA",
+   "t": "BIOGRAPH'S\n|LIGHT RIG",
    "now": true,
    "y": 330,
    "fs": 118
@@ -897,6 +897,14 @@
  ],
  "tags": [
   {
+   "a": 5.8,
+   "b": 8.55,
+   "top": "Jim Jeffries",
+   "bottom": "in 1902",
+   "now": false,
+   "y": 1180
+  },
+  {
    "a": 8.85,
    "b": 12.05,
    "top": "Tom Sharkey",
@@ -905,10 +913,10 @@
    "y": 1180
   },
   {
-   "a": 30.83,
-   "b": 34.03,
+   "a": 22.18,
+   "b": 25.38,
    "top": "Jeffries v Sharkey",
-   "bottom": "1899",
+   "bottom": "Coney Island, 1899",
    "now": false,
    "y": 1180
   },
@@ -943,16 +951,6 @@
    ]
   },
   {
-   "a": 45.15,
-   "b": 46.75,
-   "ring": [
-    737,
-    1422,
-    210,
-    44
-   ]
-  },
-  {
    "a": 49.64,
    "b": 51.699999999999996,
    "ring": [
@@ -965,12 +963,7 @@
  ],
  "capoff": [],
  "capband": [],
- "capup": [
-  {
-   "a": 42.75,
-   "b": 46.85
-  }
- ],
+ "capup": [],
  "extra": [
   0.0,
   0.5,
