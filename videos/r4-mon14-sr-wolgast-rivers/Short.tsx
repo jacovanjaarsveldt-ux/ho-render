@@ -138,8 +138,8 @@ const Captions: React.FC = () => {
   const on = (w: Wd, i: number) => tl.hi === "key" ? keys.has(i) : (t >= w.s - 0.03 && t < w.e + 0.05);
   const word = (w: Wd, i: number, k: number) => {
     const txt = mode === "anton" ? w.w : w.w;
-    if (mode === "type") return <span key={k} style={{ color: on(w, i) ? ACC : "#1b1610", marginRight: 12 }}>{txt}</span>;
-    return <span key={k} style={{ color: on(w, i) ? ACC : "#fff", WebkitTextStroke: mode === "box" ? "0" : "6px #000", paintOrder: "stroke fill", textShadow: mode === "box" ? "none" : "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)", marginRight: mode === "anton" ? 14 : 12 }}>{txt}</span>;
+    if (mode === "type") return <span key={k} style={{ display: "inline-block", color: on(w, i) ? ACC : "#1b1610", marginRight: 12 }}>{txt}</span>;
+    return <span key={k} style={{ display: "inline-block", color: on(w, i) ? ACC : "#fff", WebkitTextStroke: mode === "box" ? "0" : "6px #000", paintOrder: "stroke fill", textShadow: mode === "box" ? "none" : "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)", marginRight: mode === "anton" ? 14 : 12 }}>{txt}</span>;
   };
   const pb = up ? 1340 : (tl.capY ?? (mode === "lower" ? 470 : 440));
   if (mode === "type") return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: pb }}>
