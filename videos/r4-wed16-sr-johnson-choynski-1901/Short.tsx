@@ -109,7 +109,7 @@ type Tag = { a: number; b: number; top: string; bottom: string; x?: number; y?: 
 const TagC: React.FC<{ g: Tag }> = ({ g }) => {
   const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = g.now ? 9999 : Math.floor(fr * 2.8);
   const p = g.top.slice(0, a); const w = g.bottom.slice(0, Math.max(0, a - (g.top === "" ? 0 : g.top.length + 2)));
-  const op = interpolate(fr, [0, g.now ? 0 : 3, dur - 8, dur], [g.now ? 1 : 0, 1, 1, 0], clamp);
+  const op = g.now ? interpolate(fr, [dur - 8, dur], [1, 0], clamp) : interpolate(fr, [0, 3, dur - 8, dur], [0, 1, 1, 0], clamp);
   const sh = "0 1px 1px rgba(0,0,0,.95), 0 0 8px rgba(0,0,0,.8)";
   return <div style={{ position: "absolute", left: (g.x ?? 120) - 18, top: (g.y ?? 1310) - 12, padding: "10px 16px", borderRadius: 6, background: "rgba(12,9,5,.62)", opacity: op, fontFamily: TYPE, color: "rgba(246,239,222,.98)", textShadow: sh, maxWidth: 860, whiteSpace: "nowrap" }}>
     {g.top !== "" && <div style={{ fontSize: 26, letterSpacing: "0.18em", textTransform: "uppercase" }}>{p}</div>}
@@ -138,8 +138,8 @@ const Captions: React.FC = () => {
   const on = (w: Wd, i: number) => tl.hi === "key" ? keys.has(i) : (t >= w.s - 0.03 && t < w.e + 0.05);
   const word = (w: Wd, i: number, k: number) => {
     const txt = mode === "anton" ? w.w : w.w;
-    if (mode === "type") return <span key={k} style={{ color: on(w, i) ? ACC : "#1b1610", marginRight: 12 }}>{txt}</span>;
-    return <span key={k} style={{ color: on(w, i) ? ACC : "#fff", WebkitTextStroke: mode === "box" ? "0" : "6px #000", paintOrder: "stroke fill", textShadow: mode === "box" ? "none" : "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)", marginRight: mode === "anton" ? 14 : 12 }}>{txt}</span>;
+    if (mode === "type") return <span key={k} style={{ display: "inline-block", color: on(w, i) ? ACC : "#1b1610", marginRight: 12 }}>{txt}</span>;
+    return <span key={k} style={{ display: "inline-block", color: on(w, i) ? ACC : "#fff", WebkitTextStroke: mode === "box" ? "0" : "6px #000", paintOrder: "stroke fill", textShadow: mode === "box" ? "none" : "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)", marginRight: mode === "anton" ? 14 : 12 }}>{txt}</span>;
   };
   const pb = up ? 1340 : (tl.capY ?? (mode === "lower" ? 470 : 440));
   if (mode === "type") return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: pb }}>
