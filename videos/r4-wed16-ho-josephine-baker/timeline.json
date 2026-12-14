@@ -965,9 +965,9 @@
    "b": 59.83,
    "kind": "img",
    "src": "img/last.jpg",
-   "mv": "zoomk",
-   "k": 0.1,
-   "o": "50% 38%"
+   "mv": "push",
+   "k": 0.07,
+   "o": "47% 30%"
   }
  ],
  "text": [
@@ -986,34 +986,40 @@
    "b": 23.8,
    "top": "German bomber, 1940",
    "bottom": "Bundesarchiv photo",
-   "y": 1290
+   "y": 1140
   },
   {
    "a": 29.55,
    "b": 32.75,
    "top": "Rotterdam, 1950",
    "bottom": "arriving by train",
-   "y": 1290
+   "y": 1140
   },
   {
    "a": 39.5,
    "b": 42.7,
    "top": "Oran, Algeria, May 1943",
    "bottom": "US Army photo",
-   "y": 1290
+   "y": 1140
   },
   {
    "a": 46.5,
    "b": 48.65,
    "top": "Her Free French medal",
    "bottom": "certificate, 1946",
-   "y": 1290
+   "y": 1140
   }
  ],
  "marks": [],
  "capFrom": 3.05,
  "capoff": [],
  "capband": [],
+ "capup": [
+  {
+   "a": 48.75,
+   "b": 52.6
+  }
+ ],
  "music": {
   "file": "../r4-wed16-common/music/chills-and-fever-1912.wav",
   "segs": [
