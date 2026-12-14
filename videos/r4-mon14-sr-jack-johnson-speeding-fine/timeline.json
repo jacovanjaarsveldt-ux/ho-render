@@ -519,20 +519,19 @@
   },
   {
    "a": 9.33,
-   "b": 11.98,
+   "b": 13.9,
    "kind": "img",
    "src": "img/pariscar.jpg",
    "mv": "right",
    "o": "45% 35%"
   },
   {
-   "a": 11.98,
+   "a": 13.9,
    "b": 17.47,
    "kind": "img",
    "src": "img/sf1911.jpg",
-   "mv": "push",
-   "k": 0.1,
-   "o": "50% 45%"
+   "mv": "right",
+   "o": "50% 50%"
   },
   {
    "a": 17.47,
@@ -575,7 +574,7 @@
   {
    "a": 0.0,
    "b": 2.75,
-   "t": "$50\n|SPEEDING TICKET",
+   "t": "$50 TICKET.\n|HE PAID $100",
    "now": true,
    "y": 1120,
    "fs": 128
@@ -608,17 +607,17 @@
   },
   {
    "a": 9.53,
-   "b": 11.88,
+   "b": 12.73,
    "top": "Johnson at the wheel",
    "bottom": "Paris, 1913",
    "now": true,
    "y": 1150
   },
   {
-   "a": 12.18,
-   "b": 15.38,
+   "a": 14.1,
+   "b": 17.3,
    "top": "San Francisco",
-   "bottom": "panorama, 1911",
+   "bottom": "1911",
    "now": true,
    "y": 1150
   },
@@ -670,6 +669,10 @@
  "capFrom": 2.75,
  "capoff": [],
  "capband": [
+  {
+   "a": 3.47,
+   "b": 6.87
+  },
   {
    "a": 17.47,
    "b": 22.9
