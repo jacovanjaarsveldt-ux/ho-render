@@ -748,7 +748,7 @@
    "src": "img/nic.jpg",
    "mv": "panx",
    "ar": 1.501,
-   "p0": 0.05,
+   "p0": 0.4,
    "p1": 0.8,
    "pz": 0.03
   },
@@ -789,9 +789,10 @@
    "src": "img/bb.jpg",
    "mv": "panx",
    "ar": 1.6755,
-   "p0": 0.1,
-   "p1": 0.45,
-   "pz": 0.03
+   "p0": 0.22,
+   "p1": 0.95,
+   "pz": 0.0,
+   "pe": "linear"
   },
   {
    "a": 40.07,
@@ -806,10 +807,10 @@
    "a": 44.57,
    "b": 50.25,
    "kind": "img",
-   "src": "img/b9731.jpg",
+   "src": "img/plant.jpg",
    "mv": "push",
    "k": 0.06,
-   "o": "45% 50%"
+   "o": "55% 60%"
   },
   {
    "a": 50.25,
@@ -847,7 +848,7 @@
    "a": 6.08,
    "b": 9.18,
    "top": "Calutron racetrack",
-   "bottom": "Y-12, Oak Ridge, 1944",
+   "bottom": "Y-12, about 1944",
    "now": true,
    "y": 1170
   },
@@ -910,8 +911,8 @@
   {
    "a": 44.77,
    "b": 47.87,
-   "top": "Building 9731, Y-12",
-   "bottom": "the first calutron building",
+   "top": "The Y-12 plant",
+   "bottom": "Ed Westcott, 1945",
    "now": true,
    "y": 1170
   },
