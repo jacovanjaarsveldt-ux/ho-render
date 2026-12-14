@@ -945,8 +945,8 @@
    "src": "img/cover12.jpg",
    "mv": "panx",
    "ar": 1.725,
-   "p0": 0.0,
-   "p1": 0.45
+   "p0": 0.45,
+   "p1": 0.85
   },
   {
    "a": 22.8,
@@ -1057,7 +1057,7 @@
    "top": "A crew-signed cover",
    "bottom": "Apollo 12 crew, Nov 1969",
    "now": false,
-   "y": 1330
+   "y": 300
   },
   {
    "a": 27.35,
@@ -1065,7 +1065,7 @@
    "top": "Launch day",
    "bottom": "16 July 1969",
    "now": false,
-   "y": 1330
+   "y": 300
   },
   {
    "a": 30.35,
@@ -1073,7 +1073,7 @@
    "top": "Landing day",
    "bottom": "20 July 1969",
    "now": false,
-   "y": 1330
+   "y": 300
   },
   {
    "a": 34.9,
@@ -1081,7 +1081,7 @@
    "top": "White House memo",
    "bottom": "18 July 1969",
    "now": false,
-   "y": 1330
+   "y": 300
   }
  ],
  "marks": [
@@ -1108,7 +1108,16 @@
  ],
  "capFrom": 3.7,
  "capoff": [],
- "capband": [],
+ "capband": [
+  {
+   "a": 19.2,
+   "b": 22.8
+  },
+  {
+   "a": 34.7,
+   "b": 37.9
+  }
+ ],
  "music": {
   "file": "../r4-thu17-common/music/gymnopedie3-cc0.wav",
   "segs": [
