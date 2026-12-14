@@ -1007,12 +1007,10 @@
    "a": 2.75,
    "b": 5.4,
    "kind": "img",
-   "src": "img/ship.jpg",
-   "mv": "panx",
-   "ar": 1.5365,
-   "p0": 0.2,
-   "p1": 0.55,
-   "pz": 0.03
+   "src": "img/hughes2.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "40% 30%"
   },
   {
    "a": 5.4,
@@ -1030,10 +1028,10 @@
    "a": 8.4,
    "b": 11.6,
    "kind": "img",
-   "src": "img/k129.jpg",
-   "mv": "zoomk",
-   "k": 0.12,
-   "o": "50% 42%"
+   "src": "img/golf2.jpg",
+   "mv": "push",
+   "k": 0.06,
+   "o": "45% 45%"
   },
   {
    "a": 11.6,
@@ -1042,18 +1040,18 @@
    "src": "img/map.jpg",
    "mv": "push",
    "k": 0.08,
-   "o": "42% 40%"
+   "o": "45% 50%"
   },
   {
    "a": 15.25,
    "b": 20.25,
    "kind": "img",
-   "src": "img/page21.jpg",
+   "src": "img/ship.jpg",
    "mv": "panx",
-   "ar": 1.2875,
-   "p0": 0.15,
-   "p1": 0.75,
-   "pz": 0.02
+   "ar": 1.5365,
+   "p0": 0.2,
+   "p1": 0.55,
+   "pz": 0.03
   },
   {
    "a": 20.25,
@@ -1069,7 +1067,9 @@
    "b": 28.5,
    "kind": "img",
    "src": "img/nodule.jpg",
-   "mv": "hold"
+   "mv": "zoomk",
+   "k": 0.1,
+   "o": "48% 50%"
   },
   {
    "a": 28.5,
@@ -1083,79 +1083,76 @@
   {
    "a": 33.3,
    "b": 38.3,
-   "kind": "clip",
-   "src": "clips/claw1.webm",
-   "from": 8.3,
-   "pos": "50% 50%",
-   "push": 0.05
+   "kind": "img",
+   "src": "img/painting.jpg",
+   "mv": "zoomk",
+   "k": 0.1,
+   "o": "24.8% 52.1%"
   },
   {
    "a": 38.3,
    "b": 42.45,
-   "kind": "img",
-   "src": "img/model.jpg",
-   "mv": "zoomk",
-   "k": 0.1,
-   "o": "45% 50%"
+   "kind": "clip",
+   "src": "clips/claw1.webm",
+   "from": 8.3,
+   "pos": "60% 50%",
+   "push": 0.05
   },
   {
    "a": 42.45,
-   "b": 45.0,
-   "kind": "clip",
-   "src": "clips/ensign.webm",
-   "from": 12.5,
-   "pos": "38% 50%",
-   "push": 0.04
+   "b": 44.9,
+   "kind": "img",
+   "src": "img/model.jpg",
+   "mv": "push",
+   "k": 0.06,
+   "o": "45% 50%"
   },
   {
-   "a": 45.0,
-   "b": 48.0,
+   "a": 44.9,
+   "b": 47.9,
+   "kind": "img",
+   "src": "img/ensign.jpg",
+   "mv": "panx",
+   "ar": 1.499,
+   "p0": 0.0,
+   "p1": 1.0,
+   "pz": 0.02
+  },
+  {
+   "a": 47.9,
+   "b": 52.9,
    "kind": "clip",
    "src": "clips/casket.webm",
-   "from": 6.0,
+   "from": 37.5,
    "pos": "50% 50%",
    "push": 0.04
   },
   {
-   "a": 48.0,
-   "b": 50.9,
-   "kind": "clip",
-   "src": "clips/casket.webm",
-   "from": 38.0,
-   "pos": "50% 50%",
-   "push": 0.03
-  },
-  {
-   "a": 50.9,
-   "b": 53.2,
-   "kind": "clip",
-   "src": "clips/casket.webm",
-   "from": 46.0,
-   "pos": "45% 50%",
-   "push": 0.03
-  },
-  {
-   "a": 53.2,
+   "a": 52.9,
    "b": 57.45,
    "kind": "img",
    "src": "img/ford.jpg",
    "mv": "push",
-   "k": 0.06,
-   "o": "50% 40%"
+   "k": 0.05,
+   "o": "30% 20%"
   },
   {
    "a": 57.45,
    "b": 61.2,
    "kind": "img",
    "src": "img/nro.jpg",
-   "mv": "hold"
+   "mv": "push",
+   "k": 0.05,
+   "o": "20% 45%"
   },
   {
    "a": 61.2,
    "b": 65.1,
    "kind": "img",
    "src": "img/launch.jpg",
-   "mv": "hold"
+   "mv": "push",
+   "k": 0.04,
+   "o": "50% 40%"
   },
   {
    "a": 65.1,
@@ -1180,7 +1177,7 @@
    "src": "img/patch.jpg",
    "mv": "zoomk",
    "k": 0.12,
-   "o": "50% 50%"
+   "o": "50% 45%"
   }
  ],
  "text": [
@@ -1190,6 +1187,13 @@
    "t": "HUGHES GLOMAR EXPLORER\n|LONG BEACH, 1976",
    "now": true,
    "y": 1150,
+   "fs": 92
+  },
+  {
+   "a": 53.1,
+   "b": 57.3,
+   "t": "MARCH 1975\n|THE STORY LEAKS",
+   "y": 950,
    "fs": 92
   }
  ],
@@ -1211,8 +1215,8 @@
    "y": 1190
   },
   {
-   "a": 45.2,
-   "b": 47.9,
+   "a": 48.1,
+   "b": 50.9,
    "top": "CIA film",
    "bottom": "burial at sea, 4 Sept 1974",
    "now": true,
@@ -1229,13 +1233,13 @@
  ],
  "marks": [
   {
-   "a": 59.0,
-   "b": 61.1,
+   "a": 35.75,
+   "b": 38.2,
    "ring": [
-    522,
-    900,
-    410,
-    36
+    268,
+    1000,
+    165,
+    210
    ]
   }
  ],
