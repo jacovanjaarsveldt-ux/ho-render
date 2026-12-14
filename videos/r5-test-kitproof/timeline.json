@@ -1,0 +1,109 @@
+{
+ "end": 9.0,
+ "words": [
+  {
+   "w": "Kit",
+   "s": 0.3,
+   "e": 0.6
+  },
+  {
+   "w": "proof",
+   "s": 0.6,
+   "e": 1.0
+  },
+  {
+   "w": "for",
+   "s": 3.2,
+   "e": 3.4
+  },
+  {
+   "w": "r5.",
+   "s": 3.4,
+   "e": 3.9
+  }
+ ],
+ "shots": [
+  {
+   "a": 0,
+   "b": 3,
+   "kind": "film",
+   "src": "clips/kang.webm",
+   "at": 13.6,
+   "srcW": 640,
+   "srcH": 480,
+   "z": [
+    1,
+    1.04
+   ]
+  },
+  {
+   "a": 3,
+   "b": 6,
+   "kind": "freeze",
+   "src": "clips/kang.webm",
+   "at": 12.6,
+   "srcW": 640,
+   "srcH": 480,
+   "crop": [
+    0.2,
+    0,
+    0.6,
+    1
+   ],
+   "fadeOut": 0.4
+  },
+  {
+   "a": 6,
+   "b": 9,
+   "kind": "clip",
+   "src": "clips/kang.webm",
+   "from": 9.0,
+   "zoom": 1.0,
+   "push": 0.04,
+   "fit": "contain",
+   "bg": true
+  }
+ ],
+ "text": [],
+ "tags": [
+  {
+   "a": 0.3,
+   "b": 2.8,
+   "top": "Film test",
+   "bottom": "640 x 480 source",
+   "now": true,
+   "x": 140,
+   "y": 1170
+  }
+ ],
+ "marks": [
+  {
+   "a": 3.5,
+   "b": 5.8,
+   "ring": [
+    540,
+    900,
+    260,
+    200
+   ]
+  }
+ ],
+ "capoff": [],
+ "capband": [],
+ "capup": [],
+ "capFrom": 0,
+ "accent": "#E5322D",
+ "cap": "type",
+ "hi": "karaoke",
+ "cardFont": "type",
+ "extra": [
+  0.5,
+  1.5,
+  2.5,
+  4.0,
+  5.0,
+  7.0,
+  8.5
+ ],
+ "stillScale": 0.5
+}
