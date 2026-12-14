@@ -715,7 +715,7 @@
    "a": 15.99,
    "b": 17.53,
    "kind": "img",
-   "src": "img/thorpeC.jpg",
+   "src": "img/thorpeB.jpg",
    "pos": "50% 40%",
    "mv": "push",
    "k": 0.08,
@@ -726,9 +726,10 @@
    "b": 19.86,
    "kind": "img",
    "src": "img/partB.jpg",
-   "pos": "30% 50%",
+   "pos": "30% 40%",
    "mv": "right",
-   "z": 1.1
+   "z": 1.4,
+   "o": "30% 40%"
   },
   {
    "a": 19.86,
@@ -841,10 +842,10 @@
   {
    "a": 0.0,
    "b": 1.43,
-   "t": "IKE\n|VS JIM THORPE",
+   "t": "IKE VS\n|JIM THORPE",
    "now": true,
-   "y": 1040,
-   "fs": 120
+   "y": 1020,
+   "fs": 112
   }
  ],
  "tags": [
@@ -854,7 +855,7 @@
    "top": "Cadet Dwight Eisenhower",
    "bottom": "West Point, 1912",
    "now": true,
-   "y": 1330
+   "y": 1700
   },
   {
    "a": 2.95,
@@ -966,10 +967,10 @@
    "a": 22.119999999999997,
    "b": 23.91,
    "ring": [
-    374,
-    939,
-    275,
-    50
+    385,
+    966,
+    220,
+    44
    ]
   }
  ],
