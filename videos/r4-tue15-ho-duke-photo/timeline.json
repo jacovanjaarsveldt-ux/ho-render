@@ -714,6 +714,7 @@
    "kind": "img",
    "src": "img/photo.jpg",
    "pos": "45% 50%",
+   "z": 1.04,
    "mv": "push",
    "k": 0.1,
    "o": "48% 60%"
@@ -750,10 +751,12 @@
    "a": 12.3,
    "b": 15.2,
    "kind": "img",
-   "src": "img/boulder.jpg",
-   "pos": "40% 50%",
+   "src": "img/photo.jpg",
+   "pos": "48% 60%",
+   "z": 3.0,
    "mv": "push",
-   "k": 0.06
+   "k": 0.05,
+   "o": "48% 60%"
   },
   {
    "a": 15.2,
@@ -771,10 +774,10 @@
    "kind": "img",
    "src": "img/photo.jpg",
    "pos": "48% 60%",
-   "z": 2.6,
+   "z": 1.7,
    "mv": "push",
    "k": 0.06,
-   "o": "48% 60%"
+   "o": "48% 58%"
   },
   {
    "a": 21.46,
@@ -826,10 +829,11 @@
    "a": 42.34,
    "b": 45.58,
    "kind": "img",
-   "src": "img/lander.jpg",
-   "pos": "30% 50%",
-   "mv": "push",
-   "k": 0.05
+   "src": "img/photo.jpg",
+   "pos": "45% 50%",
+   "z": 1.0,
+   "mv": "pull",
+   "o": "45% 75%"
   },
   {
    "a": 45.58,
@@ -839,17 +843,18 @@
    "pos": "45% 50%",
    "mv": "zoomk",
    "k": 0.12,
-   "o": "48% 60%"
+   "o": "48% 60%",
+   "filter": "brightness(1.45) saturate(0.1) contrast(0.85)"
   }
  ],
  "text": [
   {
    "a": 0.0,
    "b": 2.97,
-   "t": "APOLLO 16\n|STILL THERE",
+   "t": "HIS FAMILY\n|IS ON THE MOON",
    "now": true,
    "y": 300,
-   "fs": 118
+   "fs": 96
   }
  ],
  "tags": [
@@ -859,15 +864,15 @@
    "top": "Charlie Duke",
    "bottom": "NASA portrait, 1971",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 12.5,
    "b": 15.1,
-   "top": "Duke on the Moon",
-   "bottom": "NASA, April 1972",
+   "top": "The photo he left",
+   "bottom": "NASA, 23 April 1972",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 21.66,
@@ -875,7 +880,7 @@
    "top": "Earth from Apollo 16",
    "bottom": "NASA, 1972",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 26.82,
@@ -883,15 +888,15 @@
    "top": "NASA TV, by the lander",
    "bottom": "the minutes he placed it",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 32.93,
    "b": 36.13,
-   "top": "Apollo 16 lifts off",
-   "bottom": "NASA TV, 23 April 1972",
+   "top": "Apollo 16 lifts off, 23 April 1972",
+   "bottom": "No one has been back to this spot",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 42.54,
@@ -899,7 +904,7 @@
    "top": "Where it lies",
    "bottom": "NASA, Apollo 16",
    "now": true,
-   "y": 1330
+   "y": 1150
   }
  ],
  "marks": [
@@ -907,10 +912,10 @@
    "a": 0.3,
    "b": 2.97,
    "ring": [
-    544,
-    1152,
-    135,
-    115
+    550,
+    1150,
+    148,
+    124
    ]
   }
  ],
