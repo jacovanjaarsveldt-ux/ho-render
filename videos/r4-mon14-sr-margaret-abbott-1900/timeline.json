@@ -748,7 +748,7 @@
   },
   {
    "a": 20.11,
-   "b": 24.64,
+   "b": 26.08,
    "kind": "img",
    "src": "img/course.jpg",
    "mv": "zoomk",
@@ -756,7 +756,7 @@
    "o": "45% 58%"
   },
   {
-   "a": 24.64,
+   "a": 26.08,
    "b": 30.04,
    "kind": "img",
    "src": "img/bowl2.jpg",
@@ -816,10 +816,10 @@
   {
    "a": 0.0,
    "b": 3.4,
-   "t": "She never knew",
+   "t": "Won the Olympics.\n|Never knew.",
    "now": true,
-   "y": 1080,
-   "fs": 118
+   "y": 1040,
+   "fs": 112
   },
   {
    "a": 52.27,
@@ -873,8 +873,8 @@
    "y": 1170
   },
   {
-   "a": 24.84,
-   "b": 27.94,
+   "a": 26.28,
+   "b": 29.38,
    "top": "Not her bowl",
    "bottom": "Saxon porcelain, Met Museum",
    "now": true,
@@ -916,7 +916,7 @@
    "a": 50.51,
    "b": 52.22,
    "top": "Margaret Abbott",
-   "bottom": "by Charles Dana Gibson, 1903",
+   "bottom": "drawing, about 1903",
    "now": true,
    "y": 1170
   }
