@@ -628,9 +628,9 @@
    "kind": "clip",
    "src": "clips/catch.mp4",
    "from": 18.2,
-   "zoom": 1.35,
+   "zoom": 1.15,
    "push": 0.05,
-   "o": "45% 50%",
+   "o": "50% 50%",
    "fit": "contain",
    "bg": true
   },
@@ -678,7 +678,7 @@
    "kind": "clip",
    "src": "clips/catch.mp4",
    "from": 4.6,
-   "zoom": 1.35,
+   "zoom": 1.25,
    "push": 0.04,
    "o": "55% 50%",
    "fit": "contain",
@@ -725,9 +725,9 @@
    "b": 34.9,
    "kind": "clip",
    "src": "clips/catch.mp4",
-   "from": 37.0,
-   "pos": "32.7% 50%",
-   "zoom": 1.1,
+   "from": 41.6,
+   "pos": "41.4% 50%",
+   "zoom": 1.05,
    "push": 0.05
   },
   {
@@ -763,10 +763,10 @@
   {
    "a": 0.0,
    "b": 3.75,
-   "t": "SPY FILM\n|FROM SPACE",
+   "t": "SPY FILM |FROM SPACE",
    "now": true,
-   "y": 262,
-   "fs": 104
+   "y": 258,
+   "fs": 92
   },
   {
    "a": 45.3,
