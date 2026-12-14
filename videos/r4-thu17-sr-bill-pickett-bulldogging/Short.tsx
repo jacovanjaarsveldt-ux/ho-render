@@ -105,13 +105,13 @@ const Mark: React.FC<{ m: any; dur: number }> = ({ m, dur }) => {
 };
 
 // typewriter tag (date, place, source): one or two lines, fixed bottom-left zone, holds full text from frame 0 when now=true
-type Tag = { a: number; b: number; top: string; bottom: string; x?: number; y?: number; now?: boolean };
+type Tag = { a: number; b: number; top: string; bottom: string; x?: number; y?: number; now?: boolean; s?: number };
 const TagC: React.FC<{ g: Tag }> = ({ g }) => {
   const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = g.now ? 9999 : Math.floor(fr * 2.8);
   const p = g.top.slice(0, a); const w = g.bottom.slice(0, Math.max(0, a - (g.top === "" ? 0 : g.top.length + 2)));
   const op = g.now ? interpolate(fr, [dur - 8, dur], [1, 0], clamp) : interpolate(fr, [0, 3, dur - 8, dur], [0, 1, 1, 0], clamp);
   const sh = "0 1px 1px rgba(0,0,0,.95), 0 0 8px rgba(0,0,0,.8)";
-  return <div style={{ position: "absolute", left: (g.x ?? 120) - 18, top: (g.y ?? 1310) - 12, padding: "10px 16px", borderRadius: 6, background: "rgba(12,9,5,.62)", opacity: op, fontFamily: TYPE, color: "rgba(246,239,222,.98)", textShadow: sh, maxWidth: 860, whiteSpace: "nowrap" }}>
+  return <div style={{ position: "absolute", left: (g.x ?? 120) - 18, top: (g.y ?? 1310) - 12, padding: "10px 16px", borderRadius: 6, background: "rgba(12,9,5,.62)", opacity: op, fontFamily: TYPE, color: "rgba(246,239,222,.98)", textShadow: sh, maxWidth: 860, whiteSpace: "nowrap", transform: `scale(${g.s ?? 1})`, transformOrigin: "top left" }}>
     {g.top !== "" && <div style={{ fontSize: 26, letterSpacing: "0.18em", textTransform: "uppercase" }}>{p}</div>}
     {g.top !== "" && <div style={{ width: Math.min(1, a / Math.max(1, g.top.length)) * 46, height: 2, background: ACC, margin: "7px 0 6px" }} />}
     <div style={{ fontSize: 34 }}>{w}</div>

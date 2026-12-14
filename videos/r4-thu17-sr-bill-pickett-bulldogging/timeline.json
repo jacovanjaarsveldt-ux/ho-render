@@ -676,7 +676,7 @@
  "shots": [
   {
    "a": 0.0,
-   "b": 3.7,
+   "b": 1.6,
    "kind": "img",
    "src": "img/poster.jpg",
    "mv": "push",
@@ -684,13 +684,23 @@
    "o": "45% 30%"
   },
   {
+   "a": 1.6,
+   "b": 3.7,
+   "kind": "img",
+   "src": "img/bullfight.jpg",
+   "mv": "panx",
+   "ar": 1.6234,
+   "p0": 0.35,
+   "p1": 0.55
+  },
+  {
    "a": 3.7,
    "b": 6.6,
    "kind": "img",
-   "src": "img/fw1902.jpg",
+   "src": "img/invented.jpg",
    "mv": "push",
-   "k": 0.07,
-   "o": "50% 25%"
+   "k": 0.1,
+   "o": "50% 42%"
   },
   {
    "a": 6.6,
@@ -713,7 +723,9 @@
    "b": 18.4,
    "kind": "img",
    "src": "img/postcard.jpg",
-   "mv": "hold"
+   "mv": "push",
+   "k": 0.05,
+   "o": "55% 55%"
   },
   {
    "a": 18.4,
@@ -728,11 +740,10 @@
    "a": 23.3,
    "b": 26.3,
    "kind": "img",
-   "src": "img/bullfight.jpg",
-   "mv": "panx",
-   "ar": 1.6234,
-   "p0": 0.15,
-   "p1": 0.75
+   "src": "img/oval.jpg",
+   "mv": "push",
+   "k": 0.07,
+   "o": "50% 33%"
   },
   {
    "a": 26.3,
@@ -740,29 +751,22 @@
    "kind": "img",
    "src": "img/bullring.jpg",
    "mv": "panx",
-   "ar": 2.8312,
+   "ar": 1.901,
    "p0": 0.55,
    "p1": 0.25
   },
   {
    "a": 29.3,
-   "b": 32.0,
+   "b": 34.3,
    "kind": "img",
-   "src": "img/ruins.jpg",
-   "mv": "right"
-  },
-  {
-   "a": 32.0,
-   "b": 34.9,
-   "kind": "img",
-   "src": "img/habs.jpg",
+   "src": "img/r101.jpg",
    "mv": "panx",
-   "ar": 0.9339,
-   "p0": 0.1,
-   "p1": 0.9
+   "ar": 1.4849,
+   "p0": 0.15,
+   "p1": 0.6
   },
   {
-   "a": 34.9,
+   "a": 34.3,
    "b": 38.5,
    "kind": "img",
    "src": "img/brothers.jpg",
@@ -774,8 +778,10 @@
    "a": 38.5,
    "b": 41.1,
    "kind": "img",
-   "src": "img/calpoly.jpg",
-   "mv": "hold"
+   "src": "img/champion.jpg",
+   "mv": "push",
+   "k": 0.06,
+   "o": "50% 60%"
   },
   {
    "a": 41.1,
@@ -790,7 +796,7 @@
  "text": [
   {
    "a": 0.0,
-   "b": 3.7,
+   "b": 1.6,
    "t": "BILL |PICKETT",
    "now": true,
    "y": 1400,
@@ -811,7 +817,9 @@
    "top": "Bulldogging, Cheyenne, 1910",
    "bottom": "cowboy Buffalo Vernon",
    "now": false,
-   "y": 1240
+   "s": 1.3,
+   "x": 90,
+   "y": 1180
   },
   {
    "a": 10.7,
@@ -819,27 +827,32 @@
    "top": "Pendleton, Oregon, 1910",
    "bottom": "Buffalo Vernon again",
    "now": false,
-   "y": 1240
+   "s": 1.3,
+   "x": 90,
+   "y": 1180
   },
   {
    "a": 29.5,
-   "b": 31.9,
+   "b": 32.7,
    "top": "The 101 Ranch, Oklahoma",
    "bottom": "what was left by the 1980s",
    "now": false,
    "y": 1240
   },
   {
-   "a": 35.1,
-   "b": 38.3,
-   "top": "Bill Pickett and two brothers",
-   "bottom": "Texas, 1890s",
+   "a": 34.5,
+   "b": 37.7,
+   "top": "The Pickett brothers, Texas, 1890s",
+   "bottom": "Bill is one of these three",
    "now": false,
    "y": 1240
   }
  ],
  "marks": [],
- "capFrom": 3.7,
+ "capFrom": 1.6,
+ "capbreak": [
+  6
+ ],
  "capoff": [],
  "capband": [],
  "music": {
