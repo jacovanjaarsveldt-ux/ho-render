@@ -43,7 +43,7 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
   if (mv === "panx" || mv === "pany") {  // wide (or tall) image at full frame height (width); window slides from p0 to p1 of the overflow
     const wide = mv === "panx"; const iw = wide ? 1920 * x.ar : 1080; const ih = wide ? 1920 : 1080 / x.ar;
     const ov = wide ? iw - 1080 : ih - 1920;
-    const k = interpolate(fr, [0, f(x.pd ?? (s.b - s.a))], [0, 1], { ...clamp, easing: x.pe === "linear" ? Easing.linear : Easing.inOut(Easing.sin) });
+    const k = interpolate(fr, [f(x.pdel ?? 0), f((x.pdel ?? 0) + (x.pd ?? (s.b - s.a)))], [0, 1], { ...clamp, easing: x.pe === "linear" ? Easing.linear : Easing.inOut(Easing.sin) });
     const off = ov * (x.p0 + (x.p1 - x.p0) * k); const z = 1 + (x.pz ?? 0.04) * tl0;
     const tr = wide ? `translateX(${-off}px) scale(${z})` : `translateY(${-off}px) scale(${z})`;
     const org = wide ? `${off + 540}px ${x.poy ?? "50%"}` : `50% ${off + 960}px`;
