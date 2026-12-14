@@ -858,19 +858,12 @@
   },
   {
    "a": 15.05,
-   "b": 16.55,
-   "kind": "img",
-   "src": "img/ba1932.jpg",
-   "mv": "hold"
-  },
-  {
-   "a": 16.55,
    "b": 18.06,
    "kind": "img",
-   "src": "img/medal1936.jpg",
+   "src": "img/ba1932.jpg",
    "mv": "push",
-   "k": 0.06,
-   "o": "40% 50%"
+   "k": 0.05,
+   "o": "50% 40%"
   },
   {
    "a": 18.06,
@@ -953,10 +946,10 @@
    "a": 50.93,
    "b": 54.85,
    "kind": "img",
-   "src": "img/seated53.jpg",
+   "src": "img/medal1936.jpg",
    "mv": "push",
-   "k": 0.05,
-   "o": "55% 40%"
+   "k": 0.08,
+   "o": "36% 45%"
   },
   {
    "a": 54.85,
@@ -989,10 +982,18 @@
  ],
  "tags": [
   {
-   "a": 22.84,
-   "b": 26.04,
-   "top": "Hitler at the Winter Games",
-   "bottom": "Garmisch, 6 February 1936",
+   "a": 35.76,
+   "b": 38.96,
+   "top": "Sonja Henie at home",
+   "bottom": "1953",
+   "now": true,
+   "y": 1170
+  },
+  {
+   "a": 51.13,
+   "b": 54.33,
+   "top": "Olympic champion again",
+   "bottom": "Garmisch, 1936",
    "now": true,
    "y": 1170
   },
@@ -1005,20 +1006,12 @@
    "y": 1170
   },
   {
-   "a": 55.05,
-   "b": 58.25,
-   "top": "Back in Norway",
-   "bottom": "Sonja Henie, 1953",
-   "now": true,
-   "y": 1170
-  },
-  {
    "a": 60.01,
    "b": 63.21,
    "top": "Henie's ice show, Oslo",
    "bottom": "Jordal Amfi, 1953",
    "now": true,
-   "y": 1170
+   "y": 400
   }
  ],
  "marks": [],
