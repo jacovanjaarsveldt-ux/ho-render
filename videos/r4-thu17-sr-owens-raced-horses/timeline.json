@@ -844,12 +844,12 @@
    "src": "img/seabiscuit.jpg",
    "mv": "panx",
    "ar": 1.6667,
-   "p0": 0.62,
-   "p1": 0.3
+   "p0": 0.5,
+   "p1": 0.4
   },
   {
    "a": 6.9,
-   "b": 9.9,
+   "b": 10.9,
    "kind": "img",
    "src": "img/miroir.jpg",
    "mv": "push",
@@ -857,24 +857,23 @@
    "o": "45% 40%"
   },
   {
-   "a": 9.9,
-   "b": 14.9,
-   "kind": "img",
-   "src": "img/podium.jpg",
-   "mv": "panx",
-   "ar": 1.412,
-   "p0": 0.12,
-   "p1": 0.3
-  },
-  {
-   "a": 14.9,
-   "b": 19.1,
+   "a": 10.9,
+   "b": 15.9,
    "kind": "img",
    "src": "img/nara36.jpg",
    "mv": "panx",
    "ar": 1.3865,
    "p0": 0.75,
    "p1": 0.25
+  },
+  {
+   "a": 15.9,
+   "b": 19.1,
+   "kind": "img",
+   "src": "img/laufer.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "50% 35%"
   },
   {
    "a": 19.1,
@@ -943,8 +942,10 @@
    "a": 42.6,
    "b": 45.6,
    "kind": "img",
-   "src": "img/jet51.jpg",
-   "mv": "hold"
+   "src": "img/jet51s.jpg",
+   "mv": "push",
+   "k": 0.04,
+   "o": "50% 30%"
   },
   {
    "a": 45.6,
@@ -1015,7 +1016,7 @@
    "top": "Stand-in: Seabiscuit",
    "bottom": "1940 race",
    "now": false,
-   "y": 1150,
+   "y": 1250,
    "plate": 0.85,
    "sc": 1.4
   },
@@ -1042,8 +1043,8 @@
   {
    "a": 45.8,
    "b": 49.0,
-   "top": "Owens in 1972",
-   "bottom": "with Willy Brandt (cropped)",
+   "top": "",
+   "bottom": "Owens in 1972",
    "now": false,
    "y": 1150,
    "plate": 0.85,
