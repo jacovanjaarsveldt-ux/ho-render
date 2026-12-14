@@ -952,7 +952,7 @@
    "src": "img/medal1.jpg",
    "mv": "push",
    "k": 0.06,
-   "o": "45% 50%"
+   "o": "30% 60%"
   },
   {
    "a": 57.95,
@@ -1108,7 +1108,7 @@
    "top": "Medal of Freedom",
    "bottom": "NASA photo, 24 Nov 2015",
    "now": true,
-   "y": 300
+   "y": 1150
   }
  ],
  "marks": [],
