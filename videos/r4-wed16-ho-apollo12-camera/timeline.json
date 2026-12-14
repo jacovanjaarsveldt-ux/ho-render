@@ -506,8 +506,10 @@
    "a": 3.2,
    "b": 5.6,
    "kind": "img",
-   "src": "img/cam2.jpg",
-   "mv": "left"
+   "src": "img/cam6780.jpg",
+   "mv": "push",
+   "k": 0.06,
+   "o": "45% 50%"
   },
   {
    "a": 5.6,
@@ -532,10 +534,10 @@
    "a": 11.75,
    "b": 15.4,
    "kind": "img",
-   "src": "img/glare.jpg",
+   "src": "img/sun7001.jpg",
    "mv": "zoomk",
-   "k": 0.14,
-   "o": "30% 35%"
+   "k": 0.12,
+   "o": "50% 30%"
   },
   {
    "a": 15.4,
@@ -557,10 +559,8 @@
    "a": 24.1,
    "b": 26.4,
    "kind": "img",
-   "src": "img/eva2.jpg",
-   "mv": "push",
-   "k": 0.07,
-   "o": "58% 45%"
+   "src": "img/cam2.jpg",
+   "mv": "left"
   },
   {
    "a": 26.4,
@@ -580,10 +580,10 @@
    "a": 32.45,
    "b": 34.77,
    "kind": "img",
-   "src": "img/sun.jpg",
+   "src": "img/glare_end.jpg",
    "mv": "zoomk",
    "k": 0.1,
-   "o": "60% 25%"
+   "o": "10% 40%"
   }
  ],
  "text": [
@@ -594,6 +594,13 @@
    "now": true,
    "y": 1180,
    "fs": 118
+  },
+  {
+   "a": 29.4,
+   "b": 31.2,
+   "t": "250,000\n|MILES",
+   "y": 1120,
+   "fs": 150
   }
  ],
  "tags": [
@@ -622,8 +629,8 @@
    "y": 1330
   },
   {
-   "a": 11.95,
-   "b": 15.15,
+   "a": 32.65,
+   "b": 34.67,
    "top": "Apollo 12, into the Sun",
    "bottom": "NASA photo AS12-47-6949",
    "now": false,
