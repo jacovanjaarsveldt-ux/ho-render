@@ -701,19 +701,19 @@
    "a": 23.75,
    "b": 28.75,
    "kind": "img",
-   "src": "img/gazrangers.jpg",
+   "src": "img/gazrangers_c.jpg",
    "mv": "push",
-   "k": 0.07,
-   "o": "50% 42%"
+   "k": 0.06,
+   "o": "50% 40%"
   },
   {
    "a": 28.75,
    "b": 32.7,
    "kind": "img",
-   "src": "img/ctcliffs.jpg",
+   "src": "img/ctcliffs_c.jpg",
    "mv": "push",
-   "k": 0.07,
-   "o": "50% 42%"
+   "k": 0.06,
+   "o": "50% 40%"
   },
   {
    "a": 32.7,
@@ -744,20 +744,20 @@
    "a": 41.05,
    "b": 46.15,
    "kind": "img",
-   "src": "img/fitz.jpg",
+   "src": "img/rangers.jpg",
    "mv": "push",
-   "k": 0.07,
-   "o": "50% 25%"
+   "k": 0.14,
+   "o": "50% 45%"
   }
  ],
  "text": [
   {
    "a": 0.0,
    "b": 4.1,
-   "t": "Illegal on\n|both banks",
+   "t": "A title fight\n|illegal on both banks",
    "now": true,
    "y": 290,
-   "fs": 104
+   "fs": 78
   },
   {
    "a": 44.8,
@@ -847,14 +847,6 @@
    "bottom": "22 Feb 1896",
    "now": true,
    "y": 270
-  },
-  {
-   "a": 41.25,
-   "b": 44.45,
-   "top": "Bob Fitzsimmons",
-   "bottom": "Napoleon Sarony photo, 1894",
-   "now": true,
-   "y": 1150
   }
  ],
  "marks": [
