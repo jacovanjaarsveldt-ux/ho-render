@@ -793,31 +793,31 @@
    "b": 3.7,
    "t": "BILL |PICKETT",
    "now": true,
-   "y": 1180,
+   "y": 1400,
    "fs": 124
   },
   {
    "a": 35.1,
    "b": 38.4,
    "t": "INDUCTED |1972",
-   "y": 270,
+   "y": 880,
    "fs": 104
   }
  ],
  "tags": [
   {
-   "a": 10.7,
-   "b": 13.9,
-   "top": "Bulldogging, 1910",
+   "a": 6.8,
+   "b": 10.0,
+   "top": "Bulldogging, Cheyenne, 1910",
    "bottom": "cowboy Buffalo Vernon",
    "now": false,
    "y": 1240
   },
   {
-   "a": 26.5,
-   "b": 29.2,
-   "top": "A Mexican bull ring",
-   "bottom": "postcard, about 1903",
+   "a": 10.7,
+   "b": 13.9,
+   "top": "Pendleton, Oregon, 1910",
+   "bottom": "Buffalo Vernon again",
    "now": false,
    "y": 1240
   },
