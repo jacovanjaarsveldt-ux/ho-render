@@ -30,7 +30,8 @@ import TL from "./timeline.json";
 //   film  src, at (source s), srcW, srcH (native px, REQUIRED for the cap), crop [x,y,w,h] fractions, z [z0,z1], o [ox,oy], rate, fit 'fill'|'frame', cap (1.6), fy (frame centre y, px)
 //   freeze same keys as film; holds the frame at 'at' with a push (z default [1, 1.06]); fadeOut s
 //   page  src (a real page scan, NOT upscaled), w, h (its px), line [x0,y0,x1,y1] (px of the printed line), litAt (s into the shot, default 0.5),
-//         sc (screen px per page px; default fits the line to 920 px, max 2.0), z [z0,z1], dy (line centre offset from screen centre, default -80), blur, dim
+//         sc (screen px per page px; default fits the line to 920 px, max 2.0), z [z0,z1], dy (line centre offset from screen centre, default -80),
+//         blur0 (before lit, 5), blur (after, 12), dim (0.28), pad (8 px around the line)
 //   spot  longs-style pair made in Python: src (= plain), plain, lit, litAt, z
 //   cam   src, w, h, cam [[t, scale, cx, cy], ...] (t in s into the shot, cx/cy in image px)
 //   map   cam keys + pin [x, y] (image px), pinAt (s). No grain, no flicker.
@@ -186,13 +187,13 @@ const Page: React.FC<{ s: any; dur: number }> = ({ s, dur }) => {
   const fade = interpolate(t, [0, 0.2], [0, 1], clamp);
   const fl = useFlicker(STILLFL);
   const box = { position: "absolute" as const, left: W / 2 - cx * sc, top: ay - cy * sc, width: s.w * sc, height: s.h * sc };
-  const pad = s.pad ?? 16;
+  const pad = s.pad ?? 8;
   const Y0 = ay + (y0 - cy) * sc - pad, Y1 = ay + (y1 - cy) * sc + pad;
   const X0 = W / 2 + (x0 - cx) * sc - pad * 1.5, X1 = W / 2 + (x1 - cx) * sc + pad * 1.5;
-  const soft = 14;
+  const soft = 10;
   const vmask = `linear-gradient(to bottom, transparent ${Y0 - soft}px, #000 ${Y0 + soft * 0.4}px, #000 ${Y1 - soft * 0.4}px, transparent ${Y1 + soft}px)`;
-  const blur = interpolate(lit, [0, 1], [2.5, s.blur ?? 9]);
-  const bright = interpolate(lit, [0, 1], [0.72, s.dim ?? 0.3]);
+  const blur = interpolate(lit, [0, 1], [s.blur0 ?? 5, s.blur ?? 12]);
+  const bright = interpolate(lit, [0, 1], [0.62, s.dim ?? 0.28]);
   const tone = `${PAGETONE} ${XGRADE} brightness(${fl.toFixed(4)})`;
   return <AbsoluteFill style={{ background: INK, overflow: "hidden", opacity: fade }}>
     <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: `${W / 2}px ${ay}px` }}>
@@ -246,7 +247,7 @@ const MapShot: React.FC<{ s: any }> = ({ s }) => {
   const pinT = t - (s.pinAt ?? 1.2);
   const drop = interpolate(pinT, [0, 0.25], [-60, 0], { ...clamp, easing: Easing.out(Easing.back(2)) });
   const ring = pinT > 0.2 ? ((pinT - 0.2) % 1.2) / 1.2 : 0;
-  const r = 12 / sc;
+  const r = (s.pinR ?? 16) / sc;
   return <Cam s={s} vig={s.vig ?? 0.5} filter={s.filter ?? "sepia(0.15) contrast(1.05) brightness(0.95)"}>
     {s.pin && pinT > 0 && <svg width={s.w} height={s.h} style={{ position: "absolute", left: 0, top: 0, overflow: "visible", transform: `scale(${sc})`, transformOrigin: "0 0" }}>
       <circle cx={s.pin[0]} cy={s.pin[1]} r={r * (1 + 4 * ring)} fill="none" stroke={ACC} strokeWidth={3 / sc} opacity={1 - ring} />
