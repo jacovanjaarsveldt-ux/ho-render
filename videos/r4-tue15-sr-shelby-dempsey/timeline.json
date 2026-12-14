@@ -796,22 +796,22 @@
   {
    "a": 0.0,
    "b": 3.8,
-   "kind": "clip",
-   "src": "clips/B.mp4",
-   "from": 14.0,
-   "pos": "50% 50%",
-   "push": 0.05
+   "kind": "img",
+   "src": "img/arena.jpg",
+   "pos": "50% 78%",
+   "z": 1.35,
+   "mv": "push",
+   "k": 0.06,
+   "o": "50% 72%"
   },
   {
    "a": 3.8,
    "b": 6.82,
-   "kind": "img",
-   "src": "img/arena.jpg",
-   "pos": "50% 88%",
-   "z": 1.45,
-   "mv": "push",
-   "k": 0.06,
-   "o": "50% 80%"
+   "kind": "clip",
+   "src": "clips/A.mp4",
+   "from": 13.0,
+   "pos": "60% 50%",
+   "push": 0.04
   },
   {
    "a": 6.82,
@@ -982,6 +982,14 @@
   {
    "a": 4.0,
    "b": 6.72,
+   "top": "Shelby, 4 July 1923",
+   "bottom": "from the fight film",
+   "now": true,
+   "y": 1280
+  },
+  {
+   "a": 55.0,
+   "b": 58.2,
    "top": "The Shelby arena",
    "bottom": "LOC photo, 4 July 1923",
    "now": true,
