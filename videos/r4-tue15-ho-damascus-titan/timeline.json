@@ -1031,13 +1031,24 @@
   },
   {
    "a": 55.19,
-   "b": 60.25,
+   "b": 58.24,
    "kind": "img",
    "src": "img/warhead.jpg",
    "pos": "60% 30%",
    "z": 1.5,
    "mv": "push",
    "k": 0.08,
+   "o": "58% 28%"
+  },
+  {
+   "a": 58.24,
+   "b": 60.25,
+   "kind": "img",
+   "src": "img/warhead.jpg",
+   "pos": "58% 28%",
+   "z": 1.62,
+   "mv": "push",
+   "k": 0.03,
    "o": "58% 28%"
   }
  ],
@@ -1066,15 +1077,15 @@
    "top": "Titan II warhead",
    "bottom": "USAF photo, 1984 (not Damascus)",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 3.1,
    "b": 4.48,
-   "top": "Titan II launch",
-   "bottom": "USAF photo, 1975",
+   "top": "Titan II test launch",
+   "bottom": "USAF photo, 1975 (not Damascus)",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 4.78,
@@ -1082,7 +1093,7 @@
    "top": "Titan II silo door, Kansas",
    "bottom": "USAF photo, 1984",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 8.62,
@@ -1090,7 +1101,7 @@
    "top": "Inside a Titan II silo",
    "bottom": "museum photo, CC0",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 11.83,
@@ -1098,7 +1109,7 @@
    "top": "Sockets",
    "bottom": "not his, his was much bigger",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 17.86,
@@ -1106,15 +1117,15 @@
    "top": "Titan II fuel crew",
    "bottom": "USAF photo, 1982",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 26.68,
    "b": 29.88,
-   "top": "Another Titan II silo blown up",
-   "bottom": "USAF demolition, 1983",
+   "top": "Titan II silo demolition, Arizona",
+   "bottom": "USAF photo, 1983 (not Damascus)",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 31.04,
@@ -1122,7 +1133,7 @@
    "top": "Same demolition, Arizona",
    "bottom": "1983 (not Damascus)",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 35.88,
@@ -1130,7 +1141,7 @@
    "top": "Same demolition, Arizona",
    "bottom": "1983 (not Damascus)",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 37.75,
@@ -1138,7 +1149,23 @@
    "top": "Arkansas Titan II silo demolished",
    "bottom": "USAF photo, 1987 (not Damascus)",
    "now": true,
-   "y": 1330
+   "y": 1280
+  },
+  {
+   "a": 48.6,
+   "b": 50.74,
+   "top": "The Pentagon",
+   "bottom": "photo: David B. Gleason, CC BY-SA 2.0",
+   "now": true,
+   "y": 1280
+  },
+  {
+   "a": 51.04,
+   "b": 54.24,
+   "top": "Titan II silo door, Kansas",
+   "bottom": "USAF photo, 1984",
+   "now": true,
+   "y": 1280
   },
   {
    "a": 42.81,
@@ -1146,15 +1173,23 @@
    "top": "Titan II warhead on a truck",
    "bottom": "USAF photo, 1984 (not Damascus)",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 55.39,
-   "b": 58.59,
+   "b": 58.14,
+   "top": "Titan II warhead",
+   "bottom": "USAF photo, 1984 (not Damascus)",
+   "now": true,
+   "y": 1280
+  },
+  {
+   "a": 58.44,
+   "b": 60.15,
    "top": "\"What warhead?\" Air Force aides ask",
    "bottom": "Chicago Tribune headline, 21 Sep 1980",
    "now": true,
-   "y": 1330
+   "y": 1280
   }
  ],
  "marks": [],
