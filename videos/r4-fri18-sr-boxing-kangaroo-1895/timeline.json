@@ -518,10 +518,10 @@
    "b": 3.61,
    "kind": "clip",
    "src": "clips/kang.webm",
-   "from": 13.3,
+   "from": 13.6,
    "fit": "contain",
    "bg": true,
-   "zoom": 1.75,
+   "zoom": 2.1,
    "push": 0.05
   },
   {
@@ -577,7 +577,7 @@
    "from": 12.0,
    "fit": "contain",
    "bg": true,
-   "zoom": 1.75,
+   "zoom": 2.1,
    "push": 0.04
   },
   {
@@ -588,7 +588,7 @@
    "from": 2.0,
    "fit": "contain",
    "bg": true,
-   "zoom": 1.75,
+   "zoom": 2.1,
    "push": 0.04
   },
   {
@@ -599,7 +599,7 @@
    "from": 12.6,
    "fit": "contain",
    "bg": true,
-   "zoom": 1.75,
+   "zoom": 2.1,
    "push": 0.05
   },
   {
@@ -645,7 +645,7 @@
    "from": 9.0,
    "fit": "contain",
    "bg": true,
-   "zoom": 1.75,
+   "zoom": 2.1,
    "push": 0.06
   },
   {
@@ -747,16 +747,21 @@
    "a": 29.38,
    "b": 31.11,
    "ring": [
-    540,
-    1545,
-    440,
-    48
+    545,
+    1442,
+    505,
+    54
    ]
   }
  ],
  "capoff": [],
  "capband": [],
- "capup": [],
+ "capup": [
+  {
+   "a": 29.029999999999998,
+   "b": 31.16
+  }
+ ],
  "extra": [
   0.0,
   0.5,
