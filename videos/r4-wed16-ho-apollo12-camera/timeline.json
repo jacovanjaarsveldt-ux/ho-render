@@ -602,7 +602,7 @@
    "b": 8.7,
    "top": "Apollo 11 live TV",
    "bottom": "black and white, July 1969",
-   "now": true,
+   "now": false,
    "y": 1330
   },
   {
@@ -610,7 +610,7 @@
    "b": 11.65,
    "top": "Alan Bean",
    "bottom": "NASA portrait, 1969",
-   "now": true,
+   "now": false,
    "y": 1330
   },
   {
@@ -618,7 +618,7 @@
    "b": 18.8,
    "top": "Live TV from the Moon",
    "bottom": "19 Nov 1969: gone",
-   "now": true,
+   "now": false,
    "y": 1330
   },
   {
@@ -626,7 +626,7 @@
    "b": 34.67,
    "top": "The Sun, from Apollo 12",
    "bottom": "NASA 16 mm film",
-   "now": true,
+   "now": false,
    "y": 1330
   }
  ],
