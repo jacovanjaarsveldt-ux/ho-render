@@ -906,27 +906,18 @@
    "pos": "50% 35%",
    "z": 1.05,
    "mv": "push",
-   "k": 0.1,
-   "o": "50% 40%"
+   "k": 0.22,
+   "o": "52% 40%"
   },
   {
    "a": 2.95,
-   "b": 5.8,
+   "b": 8.09,
    "kind": "img",
    "src": "img/daybook.jpg",
    "fit": "contain",
    "mv": "push",
    "k": 0.06,
    "o": "50% 45%"
-  },
-  {
-   "a": 5.8,
-   "b": 8.09,
-   "kind": "img",
-   "src": "img/swn.jpg",
-   "pos": "45% 50%",
-   "mv": "push",
-   "k": 0.07
   },
   {
    "a": 8.09,
@@ -942,11 +933,10 @@
    "a": 11.96,
    "b": 15.75,
    "kind": "img",
-   "src": "img/b2078.jpg",
-   "pos": "50% 40%",
-   "mv": "push",
-   "k": 0.08,
-   "o": "50% 30%"
+   "src": "img/castleprint.jpg",
+   "pos": "50% 50%",
+   "z": 1.1,
+   "mv": "left"
   },
   {
    "a": 15.75,
@@ -961,10 +951,11 @@
    "a": 18.27,
    "b": 20.99,
    "kind": "img",
-   "src": "img/castleprint.jpg",
-   "pos": "50% 50%",
-   "z": 1.1,
-   "mv": "left"
+   "src": "img/holy.jpg",
+   "pos": "60% 40%",
+   "mv": "push",
+   "k": 0.07,
+   "o": "65% 25%"
   },
   {
    "a": 20.99,
@@ -990,8 +981,8 @@
    "a": 26.42,
    "b": 28.42,
    "kind": "img",
-   "src": "img/b2112.jpg",
-   "pos": "50% 50%",
+   "src": "img/npg.jpg",
+   "pos": "50% 60%",
    "mv": "pull"
   },
   {
@@ -1009,20 +1000,19 @@
    "b": 35.32,
    "kind": "img",
    "src": "img/swn.jpg",
-   "pos": "70% 50%",
-   "z": 1.2,
-   "mv": "right",
-   "o": "70% 50%"
+   "pos": "55% 50%",
+   "mv": "push",
+   "k": 0.07
   },
   {
    "a": 35.32,
    "b": 37.77,
    "kind": "img",
    "src": "img/medcard.jpg",
-   "pos": "20% 50%",
+   "fit": "contain",
    "mv": "push",
    "k": 0.06,
-   "o": "30% 40%"
+   "o": "50% 50%"
   },
   {
    "a": 37.77,
@@ -1077,22 +1067,21 @@
    "a": 56.5,
    "b": 60.04,
    "kind": "img",
-   "src": "img/medcard.jpg",
-   "pos": "55% 50%",
+   "src": "img/b2078.jpg",
+   "pos": "50% 40%",
    "mv": "push",
-   "k": 0.05,
-   "o": "55% 50%"
+   "k": 0.07,
+   "o": "50% 30%"
   },
   {
    "a": 60.04,
    "b": 65.18,
    "kind": "img",
-   "src": "img/cmbell.jpg",
-   "pos": "50% 30%",
-   "z": 1.5,
+   "src": "img/cmtight.jpg",
+   "pos": "50% 35%",
    "mv": "push",
    "k": 0.1,
-   "o": "52% 38%"
+   "o": "50% 60%"
   }
  ],
  "text": [
@@ -1102,8 +1091,16 @@
    "t": "The only woman\n|with this medal",
    "now": true,
    "y": 1060,
-   "fs": 104,
-   "cardFont": "type"
+   "fs": 104
+  },
+  {
+   "a": 35.419999999999995,
+   "b": 37.67,
+   "t": "911\n|NAMES",
+   "now": true,
+   "y": 360,
+   "fs": 200,
+   "keepcap": true
   },
   {
    "a": 53.35,
@@ -1112,6 +1109,15 @@
    "now": true,
    "y": 380,
    "fs": 170,
+   "keepcap": true
+  },
+  {
+   "a": 63.36,
+   "b": 65.18,
+   "t": "\"may have\n|erred\"",
+   "now": true,
+   "y": 300,
+   "fs": 130,
    "keepcap": true
   }
  ],
@@ -1126,17 +1132,9 @@
   },
   {
    "a": 3.15,
-   "b": 5.7,
+   "b": 6.35,
    "top": "Walker, medal on her coat",
    "bottom": "newspaper, January 1912",
-   "now": true,
-   "y": 1330
-  },
-  {
-   "a": 6.0,
-   "b": 7.99,
-   "top": "War Department, Washington",
-   "bottom": "photo, 1898",
    "now": true,
    "y": 1330
   },
@@ -1149,10 +1147,26 @@
    "y": 1330
   },
   {
+   "a": 12.16,
+   "b": 15.36,
+   "top": "Castle Thunder prison",
+   "bottom": "Richmond, Civil War print",
+   "now": true,
+   "y": 1330
+  },
+  {
    "a": 15.95,
    "b": 18.17,
-   "top": "Castle Thunder prison",
+   "top": "Castle Thunder",
    "bottom": "Richmond, 1865",
+   "now": true,
+   "y": 1330
+  },
+  {
+   "a": 18.47,
+   "b": 20.89,
+   "top": "Mary Walker",
+   "bottom": "J. Holyland photo, 1860s",
    "now": true,
    "y": 1330
   },
@@ -1173,10 +1187,26 @@
    "y": 1330
   },
   {
+   "a": 26.62,
+   "b": 28.32,
+   "top": "Walker in trousers",
+   "bottom": "Brady studio, 1860s",
+   "now": true,
+   "y": 1330
+  },
+  {
    "a": 28.62,
    "b": 30.98,
    "top": "Walker in her own clothes",
    "bottom": "newspaper, February 1911",
+   "now": true,
+   "y": 1330
+  },
+  {
+   "a": 31.28,
+   "b": 34.48,
+   "top": "War Department, Washington",
+   "bottom": "photo, 1898",
    "now": true,
    "y": 1330
   },
@@ -1186,7 +1216,7 @@
    "top": "27th Maine veterans",
    "bottom": "reunion photo, c.1905",
    "now": true,
-   "y": 1330
+   "y": 1700
   },
   {
    "a": 42.36,
@@ -1270,5 +1300,17 @@
  ],
  "cardFont": "type",
  "capFrom": 1.64,
- "capY": 300
+ "capY": 300,
+ "capbreak": [
+  3,
+  33,
+  41,
+  52,
+  99,
+  104,
+  112,
+  117,
+  124,
+  129
+ ]
 }
