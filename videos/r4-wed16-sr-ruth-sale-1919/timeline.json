@@ -1092,9 +1092,8 @@
    "a": 63.1,
    "b": 65.45,
    "t": "SINCE THE SALE\n|YANKEES 26\nRED SOX 1",
-   "y": 330,
-   "fs": 112,
-   "shade": 0.5
+   "y": 860,
+   "fs": 112
   }
  ],
  "tags": [
@@ -1103,32 +1102,45 @@
    "b": 32.7,
    "top": "\"Tea for Two\" record, 1924",
    "bottom": "from No, No, Nanette",
-   "y": 1290
+   "y": 1140
   },
   {
    "a": 40.45,
    "b": 43.65,
    "top": "Frazee, Yankee Stadium",
    "bottom": "with the Yankees' owners, 1923",
-   "y": 1290
+   "y": 1140
   },
   {
    "a": 53.6,
    "b": 56.2,
    "top": "World Series, October 1923",
    "bottom": "the Yankees' first title",
-   "y": 1290
+   "y": 1140
   },
   {
    "a": 56.5,
    "b": 58.55,
    "top": "Yankee Stadium opens",
    "bottom": "vs Boston, 18 April 1923",
-   "y": 1290
+   "y": 1140
   }
  ],
  "marks": [],
  "capFrom": 3.15,
+ "capbreak": [
+  18,
+  51,
+  86,
+  98,
+  104,
+  116,
+  126,
+  153,
+  162,
+  167,
+  176
+ ],
  "capoff": [],
  "capband": [],
  "music": {
