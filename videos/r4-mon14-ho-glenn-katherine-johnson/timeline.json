@@ -860,10 +860,10 @@
    "a": 18.7,
    "b": 21.65,
    "kind": "img",
-   "src": "img/mcc.jpg",
+   "src": "img/glenn2.jpg",
    "mv": "push",
-   "k": 0.06,
-   "o": "60% 40%"
+   "k": 0.07,
+   "o": "50% 25%"
   },
   {
    "a": 21.65,
@@ -889,8 +889,8 @@
    "kind": "img",
    "src": "img/kj1966.jpg",
    "mv": "push",
-   "k": 0.12,
-   "o": "25% 70%"
+   "k": 0.18,
+   "o": "12% 82%"
   },
   {
    "a": 35.2,
@@ -912,7 +912,7 @@
   },
   {
    "a": 41.68,
-   "b": 45.94,
+   "b": 44.64,
    "kind": "img",
    "src": "img/hatch.jpg",
    "mv": "push",
@@ -920,12 +920,21 @@
    "o": "60% 35%"
   },
   {
-   "a": 45.94,
-   "b": 49.28,
+   "a": 44.64,
+   "b": 47.18,
    "kind": "img",
    "src": "img/launch.jpg",
    "mv": "up",
    "o": "50% 40%"
+  },
+  {
+   "a": 47.18,
+   "b": 49.28,
+   "kind": "img",
+   "src": "img/home.jpg",
+   "mv": "push",
+   "k": 0.07,
+   "o": "50% 35%"
   },
   {
    "a": 49.28,
@@ -968,18 +977,26 @@
    "a": 20.49,
    "b": 21.65,
    "t": "\"GET\n|THE GIRL\"",
-   "y": 280,
+   "y": 820,
    "fs": 130
   }
  ],
  "tags": [
   {
+   "a": 0.2,
+   "b": 2.71,
+   "top": "John Glenn",
+   "bottom": "NASA, 20 February 1962",
+   "now": true,
+   "y": 300
+  },
+  {
    "a": 3.01,
    "b": 6.01,
-   "top": "John Glenn",
+   "top": "Glenn at the Cape",
    "bottom": "NASA, February 1962",
    "now": true,
-   "y": 1150
+   "y": 300
   },
   {
    "a": 6.69,
@@ -1008,8 +1025,8 @@
   {
    "a": 18.9,
    "b": 21.55,
-   "top": "Grissom and Glenn",
-   "bottom": "Mercury Control, 1962",
+   "top": "Glenn suits up",
+   "bottom": "NASA, 20 February 1962",
    "now": true,
    "y": 1150
   },
@@ -1055,17 +1072,25 @@
   },
   {
    "a": 41.88,
-   "b": 44.88,
+   "b": 44.54,
    "top": "Glenn boards Friendship 7",
    "bottom": "20 February 1962",
    "now": true,
    "y": 1150
   },
   {
-   "a": 46.14,
-   "b": 49.14,
+   "a": 44.84,
+   "b": 47.08,
    "top": "Liftoff",
    "bottom": "20 February 1962",
+   "now": true,
+   "y": 1150
+  },
+  {
+   "a": 47.38,
+   "b": 49.18,
+   "top": "Glenn, back on a carrier",
+   "bottom": "NASA, 21 February 1962",
    "now": true,
    "y": 1150
   },
@@ -1078,12 +1103,12 @@
    "y": 1150
   },
   {
-   "a": 53.62,
-   "b": 56.62,
+   "a": 58.15,
+   "b": 60.1,
    "top": "Medal of Freedom",
    "bottom": "NASA photo, 24 Nov 2015",
    "now": true,
-   "y": 1150
+   "y": 300
   }
  ],
  "marks": [],
