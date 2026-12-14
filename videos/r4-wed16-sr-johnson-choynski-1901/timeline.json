@@ -728,6 +728,15 @@
  "shots": [
   {
    "a": 0.0,
+   "b": 1.9,
+   "kind": "img",
+   "src": "img/jdwa.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "50% 25%"
+  },
+  {
+   "a": 1.9,
    "b": 3.45,
    "kind": "img",
    "src": "img/twisted.jpg",
@@ -739,19 +748,28 @@
    "a": 3.45,
    "b": 6.85,
    "kind": "img",
-   "src": "img/jdwa.jpg",
-   "mv": "zoomk",
-   "k": 0.1,
-   "o": "50% 25%"
-  },
-  {
-   "a": 6.85,
-   "b": 11.8,
-   "kind": "img",
    "src": "img/jsarony.jpg",
    "mv": "push",
    "k": 0.06,
    "o": "50% 30%"
+  },
+  {
+   "a": 6.85,
+   "b": 9.4,
+   "kind": "img",
+   "src": "img/jsmile.jpg",
+   "mv": "zoomk",
+   "k": 0.08,
+   "o": "50% 35%"
+  },
+  {
+   "a": 9.4,
+   "b": 11.8,
+   "kind": "clip",
+   "src": "clips/jk_s09.mp4",
+   "from": 0.0,
+   "rate": 0.62,
+   "push": 0.03
   },
   {
    "a": 11.8,
@@ -783,9 +801,11 @@
    "b": 26.05,
    "kind": "img",
    "src": "img/rangers.jpg",
-   "mv": "zoomk",
-   "k": 0.1,
-   "o": "50% 45%"
+   "mv": "panx",
+   "ar": 1.7021,
+   "p0": 0.15,
+   "p1": 0.55,
+   "pz": 0.03
   },
   {
    "a": 26.05,
@@ -845,9 +865,7 @@
    "kind": "clip",
    "src": "clips/galv.mp4",
    "from": 9.0,
-   "fit": "contain",
-   "bg": true,
-   "push": 0.02,
+   "push": 0.03,
    "filter": "contrast(1.08)"
   },
   {
@@ -873,7 +891,7 @@
   {
    "a": 0.0,
    "b": 3.45,
-   "t": "GALVESTON, TEXAS\n|FEBRUARY 1901",
+   "t": "JACK JOHNSON\n|KNOCKED OUT, 1901",
    "now": true,
    "y": 1150,
    "fs": 104
@@ -888,18 +906,18 @@
  ],
  "tags": [
   {
-   "a": 17.55,
-   "b": 20.75,
-   "top": "Johnson goes down",
+   "a": 9.6,
+   "b": 11.7,
+   "top": "Johnson in the ring",
    "bottom": "1909 fight film, not this fight",
    "now": true,
    "y": 1170
   },
   {
-   "a": 26.25,
-   "b": 29.45,
-   "top": "Galveston Tribune",
-   "bottom": "26 February 1901",
+   "a": 22.05,
+   "b": 25.25,
+   "top": "Texas Rangers, 1887",
+   "bottom": "Company D",
    "now": true,
    "y": 1170
   },
