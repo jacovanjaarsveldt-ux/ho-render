@@ -907,7 +907,7 @@
   },
   {
    "a": 21.38,
-   "b": 24.68,
+   "b": 25.88,
    "kind": "clip",
    "src": "clips/leyte.mp4",
    "from": 70.0,
@@ -915,13 +915,14 @@
    "push": 0.04
   },
   {
-   "a": 24.68,
+   "a": 25.88,
    "b": 28.02,
-   "kind": "clip",
-   "src": "clips/leyte.mp4",
-   "from": 25.0,
-   "pos": "50% 50%",
-   "push": 0.04
+   "kind": "img",
+   "src": "img/davison.jpg",
+   "pos": "30% 45%",
+   "mv": "push",
+   "k": 0.07,
+   "o": "30% 35%"
   },
   {
    "a": 28.02,
@@ -1065,7 +1066,7 @@
   },
   {
    "a": 21.58,
-   "b": 24.58,
+   "b": 24.78,
    "top": "Freed nurse on Leyte",
    "bottom": "Army film, February 1945",
    "now": true,
@@ -1136,10 +1137,10 @@
    "y": 1330
   },
   {
-   "a": 24.88,
+   "a": 26.08,
    "b": 27.92,
-   "top": "Freed nurse on Leyte",
-   "bottom": "Army film, February 1945",
+   "top": "Maj. Maude Davison, chief nurse",
+   "bottom": "US Army photo, 1945",
    "now": true,
    "y": 1330
   },
