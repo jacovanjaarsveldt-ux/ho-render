@@ -750,7 +750,7 @@
    "b": 21.0,
    "kind": "clip",
    "src": "clips/df.mp4",
-   "from": 68.0,
+   "from": 67.0,
    "pos": "50% 50%",
    "push": 0.04
   },
@@ -809,30 +809,22 @@
   {
    "a": 34.13,
    "b": 36.95,
-   "kind": "clip",
-   "src": "clips/df.mp4",
-   "from": 80.0,
-   "pos": "50% 50%",
-   "push": 0.04
+   "kind": "img",
+   "src": "img/sky86.jpg",
+   "pos": "50% 60%",
+   "mv": "push",
+   "k": 0.06,
+   "o": "50% 40%"
   },
   {
    "a": 36.95,
-   "b": 38.93,
+   "b": 41.61,
    "kind": "img",
    "src": "img/below.jpg",
    "pos": "50% 50%",
    "mv": "push",
    "k": 0.06,
    "o": "50% 50%"
-  },
-  {
-   "a": 38.93,
-   "b": 41.61,
-   "kind": "img",
-   "src": "img/nose83.jpg",
-   "pos": "30% 50%",
-   "mv": "right",
-   "z": 1.05
   },
   {
    "a": 41.61,
@@ -862,7 +854,7 @@
    "b": 3.37,
    "t": "FULTON SKYHOOK\n|1958",
    "now": true,
-   "y": 1400,
+   "y": 820,
    "fs": 120
   }
  ],
@@ -926,14 +918,14 @@
   {
    "a": 34.33,
    "b": 36.85,
-   "top": "Practice pickups",
-   "bottom": "Navy film, 1960",
+   "top": "Stand-in: Skyhook balloon up",
+   "bottom": "DoD photo, 1986",
    "now": true,
    "y": 1330
   },
   {
    "a": 37.15,
-   "b": 38.83,
+   "b": 40.35,
    "top": "Stand-in: MC-130",
    "bottom": "USAF photo, 1983",
    "now": true,
