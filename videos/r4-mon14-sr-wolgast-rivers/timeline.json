@@ -825,8 +825,8 @@
    "kind": "img",
    "src": "img/riot.jpg",
    "mv": "push",
-   "k": 0.12,
-   "o": "50% 45%"
+   "k": 0.1,
+   "o": "50% 20%"
   },
   {
    "a": 35.34,
@@ -849,9 +849,9 @@
    "b": 47.88,
    "kind": "img",
    "src": "img/riv.jpg",
-   "mv": "push",
-   "k": 0.1,
-   "o": "50% 45%"
+   "mv": "up",
+   "k": 0.08,
+   "o": "50% 50%"
   },
   {
    "a": 47.88,
@@ -876,10 +876,10 @@
   {
    "a": 0.0,
    "b": 3.4,
-   "t": "DOUBLE\n|KNOCKDOWN",
+   "t": "WOLGAST v RIVERS\n|DOUBLE KNOCKDOWN",
    "now": true,
    "y": 760,
-   "fs": 130
+   "fs": 104
   },
   {
    "a": 35.34,
@@ -936,6 +936,14 @@
    "b": 33.1,
    "top": "Los Angeles Times",
    "bottom": "5 July 1912",
+   "now": true,
+   "y": 1150
+  },
+  {
+   "a": 37.36,
+   "b": 40.36,
+   "top": "The champion's version",
+   "bottom": "LA Times, 5 July 1912",
    "now": true,
    "y": 1150
   },
