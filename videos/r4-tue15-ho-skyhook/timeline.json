@@ -685,8 +685,8 @@
    "src": "img/approach.jpg",
    "pos": "36% 50%",
    "mv": "push",
-   "k": 0.07,
-   "o": "36% 40%"
+   "k": 0.08,
+   "o": "30% 15%"
   },
   {
    "a": 3.42,
@@ -757,12 +757,11 @@
   {
    "a": 21.0,
    "b": 22.49,
-   "kind": "img",
-   "src": "img/cardb.jpg",
+   "kind": "clip",
+   "src": "clips/df.mp4",
+   "from": 59.0,
    "pos": "50% 50%",
-   "fit": "contain",
-   "mv": "push",
-   "k": 0.05
+   "push": 0.05
   },
   {
    "a": 22.49,
@@ -789,12 +788,12 @@
    "a": 28.96,
    "b": 31.3,
    "kind": "img",
-   "src": "img/cardb.jpg",
-   "pos": "25% 75%",
-   "z": 1.7,
+   "src": "img/lookup.jpg",
+   "pos": "30% 60%",
+   "z": 1.35,
    "mv": "push",
    "k": 0.05,
-   "o": "25% 75%"
+   "o": "30% 45%"
   },
   {
    "a": 31.3,
@@ -808,23 +807,24 @@
   },
   {
    "a": 34.13,
-   "b": 36.95,
-   "kind": "img",
-   "src": "img/sky86.jpg",
-   "pos": "50% 60%",
-   "mv": "push",
-   "k": 0.06,
-   "o": "50% 40%"
-  },
-  {
-   "a": 36.95,
-   "b": 41.61,
+   "b": 38.47,
    "kind": "img",
    "src": "img/below.jpg",
    "pos": "50% 50%",
    "mv": "push",
    "k": 0.06,
    "o": "50% 50%"
+  },
+  {
+   "a": 38.47,
+   "b": 41.61,
+   "kind": "img",
+   "src": "img/sky86.jpg",
+   "pos": "50% 12%",
+   "z": 1.5,
+   "mv": "push",
+   "k": 0.05,
+   "o": "50% 15%"
   },
   {
    "a": 41.61,
@@ -839,20 +839,19 @@
   {
    "a": 44.23,
    "b": 47.27,
-   "kind": "img",
-   "src": "img/approach.jpg",
-   "pos": "30% 30%",
-   "z": 1.25,
-   "mv": "push",
-   "k": 0.06,
-   "o": "28% 15%"
+   "kind": "clip",
+   "src": "clips/df.mp4",
+   "from": 54.0,
+   "pos": "50% 50%",
+   "zoom": 1.1,
+   "push": 0.04
   }
  ],
  "text": [
   {
    "a": 0.0,
    "b": 3.37,
-   "t": "FULTON SKYHOOK\n|1958",
+   "t": "THE FULTON\n|SKYHOOK",
    "now": true,
    "y": 820,
    "fs": 120
@@ -900,34 +899,26 @@
    "y": 1330
   },
   {
-   "a": 21.2,
-   "b": 22.39,
+   "a": 22.69,
+   "b": 25.89,
    "top": "CIA Skyhook instruction card",
    "bottom": "CIA",
    "now": true,
    "y": 1330
   },
   {
-   "a": 29.16,
-   "b": 31.2,
-   "top": "Sit facing the plane",
-   "bottom": "CIA Skyhook card",
-   "now": true,
-   "y": 1330
-  },
-  {
    "a": 34.33,
-   "b": 36.85,
-   "top": "Stand-in: Skyhook balloon up",
-   "bottom": "DoD photo, 1986",
-   "now": true,
-   "y": 1330
-  },
-  {
-   "a": 37.15,
-   "b": 40.35,
+   "b": 37.53,
    "top": "Stand-in: MC-130",
    "bottom": "USAF photo, 1983",
+   "now": true,
+   "y": 1330
+  },
+  {
+   "a": 38.67,
+   "b": 41.51,
+   "top": "Stand-in: Skyhook balloon",
+   "bottom": "DoD photo, 1986",
    "now": true,
    "y": 1330
   },
