@@ -522,7 +522,8 @@
    "fit": "contain",
    "bg": true,
    "zoom": 2.1,
-   "push": 0.05
+   "push": 0.05,
+   "o": "70% 50%"
   },
   {
    "a": 3.61,
@@ -577,8 +578,9 @@
    "from": 12.0,
    "fit": "contain",
    "bg": true,
-   "zoom": 2.1,
-   "push": 0.04
+   "zoom": 1.9,
+   "push": 0.04,
+   "o": "62% 45%"
   },
   {
    "a": 20.58,
@@ -588,7 +590,7 @@
    "from": 2.0,
    "fit": "contain",
    "bg": true,
-   "zoom": 2.1,
+   "zoom": 1.9,
    "push": 0.04
   },
   {
@@ -600,7 +602,8 @@
    "fit": "contain",
    "bg": true,
    "zoom": 2.1,
-   "push": 0.05
+   "push": 0.05,
+   "o": "75% 50%"
   },
   {
    "a": 24.15,
@@ -646,7 +649,8 @@
    "fit": "contain",
    "bg": true,
    "zoom": 2.1,
-   "push": 0.06
+   "push": 0.06,
+   "o": "55% 50%"
   },
   {
    "a": 38.67,
