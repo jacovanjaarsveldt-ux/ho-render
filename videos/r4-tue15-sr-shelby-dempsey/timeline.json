@@ -797,9 +797,9 @@
    "a": 0.0,
    "b": 3.8,
    "kind": "clip",
-   "src": "clips/A.mp4",
-   "from": 13.0,
-   "pos": "60% 50%",
+   "src": "clips/B.mp4",
+   "from": 14.0,
+   "pos": "50% 50%",
    "push": 0.05
   },
   {
@@ -961,21 +961,21 @@
    "b": 58.72,
    "kind": "img",
    "src": "img/arena.jpg",
-   "pos": "55% 92%",
-   "z": 1.6,
+   "pos": "60% 100%",
+   "z": 2.3,
    "mv": "push",
    "k": 0.05,
-   "o": "55% 90%"
+   "o": "60% 100%"
   }
  ],
  "text": [
   {
    "a": 0.0,
    "b": 3.7499999999999996,
-   "t": "SHELBY, MONTANA\n|JULY 4, 1923",
+   "t": "SHELBY, MONTANA\n|$300,000 FOR DEMPSEY",
    "now": true,
    "y": 1150,
-   "fs": 112
+   "fs": 100
   }
  ],
  "tags": [
@@ -985,7 +985,7 @@
    "top": "The Shelby arena",
    "bottom": "LOC photo, 4 July 1923",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 9.82,
@@ -993,7 +993,7 @@
    "top": "Shelby, 1923",
    "bottom": "from the fight film",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 14.21,
@@ -1001,15 +1001,15 @@
    "top": "Jack Dempsey",
    "bottom": "heavyweight champion, 1924",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 16.79,
    "b": 19.98,
-   "top": "Jack Kearns, left of Dempsey",
-   "bottom": "fight film, 1923",
+   "top": "In Dempsey's corner",
+   "bottom": "fight film, 4 July 1923",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 20.28,
@@ -1017,15 +1017,7 @@
    "top": "New York Times",
    "bottom": "10 July 1923",
    "now": true,
-   "y": 1330
-  },
-  {
-   "a": 27.29,
-   "b": 30.49,
-   "top": "Jack Kearns",
-   "bottom": "fight film, 1923",
-   "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 39.49,
@@ -1033,7 +1025,7 @@
    "top": "Dempsey v Gibbons",
    "bottom": "LOC photo, 4 July 1923",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 43.39,
@@ -1041,7 +1033,7 @@
    "top": "Tommy Gibbons",
    "bottom": "LOC photo",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 45.65,
@@ -1049,7 +1041,7 @@
    "top": "New York Times",
    "bottom": "5 July 1923",
    "now": true,
-   "y": 1330
+   "y": 1280
   },
   {
    "a": 53.06,
@@ -1057,7 +1049,7 @@
    "top": "Dempsey and Gibbons",
    "bottom": "before the fight, LOC photo",
    "now": true,
-   "y": 1330
+   "y": 1280
   }
  ],
  "marks": [],
@@ -1110,5 +1102,8 @@
   157
  ],
  "cardFont": "anton",
- "capFrom": 3.7499999999999996
+ "capFrom": 3.7499999999999996,
+ "capbreak": [
+  24
+ ]
 }
