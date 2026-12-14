@@ -114,9 +114,9 @@ const TagC: React.FC<{ g: Tag }> = ({ g }) => {
   const op = g.now ? interpolate(fr, [dur - 8, dur], [1, 0], clamp) : interpolate(fr, [0, 3, dur - 8, dur], [0, 1, 1, 0], clamp);
   const sh = "0 1px 1px rgba(0,0,0,.95), 0 0 8px rgba(0,0,0,.8)";
   return <div style={{ position: "absolute", left: (g.x ?? 120) - 18, top: (g.y ?? 1310) - 12, padding: "10px 16px", borderRadius: 6, background: "rgba(12,9,5,.62)", opacity: op, fontFamily: TYPE, color: "rgba(246,239,222,.98)", textShadow: sh, maxWidth: 860, whiteSpace: "nowrap" }}>
-    {g.top !== "" && <div style={{ fontSize: 34, letterSpacing: "0.16em", textTransform: "uppercase" }}>{p}</div>}
+    {g.top !== "" && <div style={{ fontSize: 42, letterSpacing: "0.12em", textTransform: "uppercase" }}>{p}</div>}
     {g.top !== "" && <div style={{ width: Math.min(1, a / Math.max(1, g.top.length)) * 46, height: 2, background: ACC, margin: "7px 0 6px" }} />}
-    <div style={{ fontSize: 46 }}>{w}</div>
+    <div style={{ fontSize: 50 }}>{w}</div>
   </div>;
 };
 
