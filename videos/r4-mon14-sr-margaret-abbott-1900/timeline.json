@@ -759,12 +759,10 @@
    "a": 24.64,
    "b": 30.04,
    "kind": "img",
-   "src": "img/bowl.jpg",
-   "mv": "panx",
-   "ar": 1.6693,
-   "p0": 0.25,
-   "p1": 0.6,
-   "pz": 0.03
+   "src": "img/bowl2.jpg",
+   "mv": "push",
+   "k": 0.1,
+   "o": "50% 45%"
   },
   {
    "a": 30.04,
@@ -827,9 +825,10 @@
    "a": 52.27,
    "b": 55.36,
    "t": "Olympic champion,\n|Paris 1900",
-   "y": 1010,
+   "y": 200,
    "fs": 96,
-   "keepcap": true
+   "keepcap": true,
+   "shade": 0.0
   }
  ],
  "tags": [
