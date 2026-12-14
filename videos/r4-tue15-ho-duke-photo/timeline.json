@@ -791,9 +791,7 @@
    "kind": "clip",
    "src": "clips/tv_lander.mp4",
    "from": 70.0,
-   "pos": "50% 50%",
-   "fit": "contain",
-   "bg": true,
+   "pos": "45% 50%",
    "push": 0.03
   },
   {
@@ -802,9 +800,7 @@
    "kind": "clip",
    "src": "clips/tv_lander.mp4",
    "from": 88.0,
-   "pos": "50% 50%",
-   "fit": "contain",
-   "bg": true,
+   "pos": "40% 50%",
    "push": 0.03
   },
   {
@@ -814,8 +810,6 @@
    "src": "clips/tv_liftoff.mp4",
    "from": 117.0,
    "pos": "50% 50%",
-   "fit": "contain",
-   "bg": true,
    "push": 0.04
   },
   {
