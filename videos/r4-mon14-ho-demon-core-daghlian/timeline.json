@@ -796,12 +796,21 @@
   },
   {
    "a": 35.35,
-   "b": 41.08,
+   "b": 37.89,
    "kind": "img",
    "src": "img/memorial.jpg",
    "mv": "push",
    "k": 0.07,
    "o": "50% 45%"
+  },
+  {
+   "a": 37.89,
+   "b": 41.08,
+   "kind": "img",
+   "src": "img/tickle.jpg",
+   "mv": "push",
+   "k": 0.06,
+   "o": "62% 35%"
   },
   {
    "a": 41.08,
@@ -826,7 +835,7 @@
   {
    "a": 0.0,
    "b": 3.86,
-   "t": "One dropped\n|brick",
+   "t": "One brick\n|killed him",
    "now": true,
    "y": 1130,
    "fs": 120
@@ -858,7 +867,7 @@
   },
   {
    "a": 35.55,
-   "b": 38.75,
+   "b": 37.79,
    "top": "His memorial",
    "bottom": "New London, Connecticut",
    "now": true,
@@ -873,10 +882,18 @@
    "y": 1150
   },
   {
+   "a": 38.09,
+   "b": 40.98,
+   "top": "The same core",
+   "bottom": "Los Alamos re-creation, 1946",
+   "now": true,
+   "y": 1150
+  },
+  {
    "a": 45.83,
    "b": 49.03,
-   "top": "The same core",
-   "bottom": "Los Alamos re-creation, May 1946",
+   "top": "The same core again",
+   "bottom": "Los Alamos photo, 1946",
    "now": true,
    "y": 1150
   }
@@ -901,14 +918,22 @@
    "a": 42.52,
    "b": 45.58,
    "ring": [
-    752,
-    578,
-    88,
-    108
+    684,
+    512,
+    92,
+    112
    ]
   }
  ],
  "capFrom": 3.86,
+ "capbreak": [
+  25,
+  56,
+  59,
+  88,
+  101,
+  132
+ ],
  "capoff": [],
  "capband": [],
  "music": {
