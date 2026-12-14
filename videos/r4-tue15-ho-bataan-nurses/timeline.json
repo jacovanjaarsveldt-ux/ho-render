@@ -840,7 +840,7 @@
  "shots": [
   {
    "a": 0.0,
-   "b": 4.12,
+   "b": 2.62,
    "kind": "clip",
    "src": "clips/leyte.mp4",
    "from": 5.0,
@@ -848,14 +848,24 @@
    "push": 0.04
   },
   {
-   "a": 4.12,
-   "b": 8.68,
+   "a": 2.62,
+   "b": 5.98,
    "kind": "img",
    "src": "img/truck.jpg",
    "pos": "55% 50%",
    "mv": "push",
    "k": 0.07,
    "o": "55% 45%"
+  },
+  {
+   "a": 5.98,
+   "b": 8.68,
+   "kind": "img",
+   "src": "img/truck.jpg",
+   "pos": "15% 50%",
+   "z": 1.3,
+   "mv": "left",
+   "o": "20% 40%"
   },
   {
    "a": 8.68,
@@ -892,8 +902,8 @@
    "kind": "img",
    "src": "img/hosp.jpg",
    "pos": "50% 50%",
-   "mv": "push",
-   "k": 0.06
+   "mv": "right",
+   "z": 1.1
   },
   {
    "a": 21.38,
@@ -940,9 +950,8 @@
    "kind": "img",
    "src": "img/navy2.jpg",
    "pos": "50% 45%",
-   "mv": "push",
-   "k": 0.07,
-   "o": "50% 40%"
+   "mv": "left",
+   "z": 1.1
   },
   {
    "a": 42.12,
@@ -957,9 +966,9 @@
    "b": 48.34,
    "kind": "img",
    "src": "img/pin.jpg",
-   "fit": "contain",
-   "mv": "push",
-   "k": 0.06
+   "pos": "30% 40%",
+   "mv": "right",
+   "z": 1.1
   },
   {
    "a": 48.34,
@@ -967,9 +976,8 @@
    "kind": "img",
    "src": "img/orders.jpg",
    "pos": "50% 45%",
-   "mv": "push",
-   "k": 0.06,
-   "o": "50% 40%"
+   "mv": "hold",
+   "z": 1.05
   },
   {
    "a": 52.32,
@@ -1017,15 +1025,15 @@
  "tags": [
   {
    "a": 0.2,
-   "b": 3.4,
+   "b": 2.52,
    "top": "Freed nurses on Leyte",
    "bottom": "Army film, February 1945",
    "now": true,
    "y": 1330
   },
   {
-   "a": 4.32,
-   "b": 7.52,
+   "a": 2.82,
+   "b": 5.88,
    "top": "Freed Army nurses, Santo Tomas",
    "bottom": "US Army photo, February 1945",
    "now": true,
@@ -1099,6 +1107,30 @@
    "a": 52.52,
    "b": 54.8,
    "top": "Going home",
+   "bottom": "US Army photo, 1945",
+   "now": true,
+   "y": 1330
+  },
+  {
+   "a": 28.22,
+   "b": 31.42,
+   "top": "Leaving Santo Tomas",
+   "bottom": "US Army photo, February 1945",
+   "now": true,
+   "y": 1330
+  },
+  {
+   "a": 45.46,
+   "b": 48.24,
+   "top": "New rank bars, Leyte",
+   "bottom": "US Army photo, 1945",
+   "now": true,
+   "y": 1330
+  },
+  {
+   "a": 48.54,
+   "b": 51.74,
+   "top": "Orders home",
    "bottom": "US Army photo, 1945",
    "now": true,
    "y": 1330
