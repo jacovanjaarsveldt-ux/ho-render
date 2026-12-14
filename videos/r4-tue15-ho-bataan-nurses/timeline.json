@@ -765,16 +765,6 @@
  "shots": [
   {
    "a": 0.0,
-   "b": 2.62,
-   "kind": "img",
-   "src": "img/truck.jpg",
-   "pos": "55% 50%",
-   "mv": "push",
-   "k": 0.07,
-   "o": "55% 45%"
-  },
-  {
-   "a": 2.62,
    "b": 5.98,
    "kind": "clip",
    "src": "clips/leyte.mp4",
@@ -786,10 +776,11 @@
    "a": 5.98,
    "b": 8.68,
    "kind": "img",
-   "src": "img/door.jpg",
-   "pos": "30% 50%",
-   "mv": "right",
-   "z": 1.05
+   "src": "img/truck.jpg",
+   "pos": "55% 50%",
+   "mv": "push",
+   "k": 0.07,
+   "o": "55% 45%"
   },
   {
    "a": 8.68,
@@ -813,22 +804,12 @@
   },
   {
    "a": 13.75,
-   "b": 17.24,
+   "b": 19.48,
    "kind": "img",
    "src": "img/aerial.jpg",
    "pos": "45% 50%",
    "mv": "push",
    "k": 0.06
-  },
-  {
-   "a": 17.24,
-   "b": 19.48,
-   "kind": "img",
-   "src": "img/truck.jpg",
-   "pos": "15% 50%",
-   "z": 1.3,
-   "mv": "left",
-   "o": "20% 40%"
   },
   {
    "a": 19.48,
@@ -930,10 +911,10 @@
  "text": [
   {
    "a": 0.0,
-   "b": 4.07,
+   "b": 2.6199999999999997,
    "t": "PRISONERS\n|1942",
    "now": true,
-   "y": 300,
+   "y": 110,
    "fs": 130,
    "cardFont": "archivo"
   }
@@ -941,7 +922,15 @@
  "tags": [
   {
    "a": 0.2,
-   "b": 2.52,
+   "b": 3.4,
+   "top": "Freed nurses on Leyte",
+   "bottom": "Army film, February 1945",
+   "now": true,
+   "y": 1330
+  },
+  {
+   "a": 6.18,
+   "b": 8.58,
    "top": "Freed Army nurses, Santo Tomas",
    "bottom": "US Army photo, February 1945",
    "now": true,
@@ -957,7 +946,7 @@
   },
   {
    "a": 13.95,
-   "b": 17.14,
+   "b": 17.15,
    "top": "Santo Tomas camp",
    "bottom": "Manila, 1945",
    "now": true,
@@ -975,7 +964,7 @@
    "a": 22.38,
    "b": 25.38,
    "top": "Maj. Maude Davison, chief nurse",
-   "bottom": "US Army photo",
+   "bottom": "US Army photo, 1945",
    "now": true,
    "y": 1330
   },
@@ -992,14 +981,6 @@
    "b": 13.65,
    "top": "Navy nurses, freed 1945",
    "bottom": "US Navy photo, 1945",
-   "now": true,
-   "y": 1330
-  },
-  {
-   "a": 2.82,
-   "b": 5.88,
-   "top": "Freed nurses on Leyte",
-   "bottom": "Army film, February 1945",
    "now": true,
    "y": 1330
   },
@@ -1066,5 +1047,5 @@
  "cap": "anton",
  "hi": "karaoke",
  "cardFont": "archivo",
- "capFrom": 4.07
+ "capFrom": 2.6199999999999997
 }
