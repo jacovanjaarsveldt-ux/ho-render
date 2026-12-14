@@ -752,10 +752,10 @@
    "a": 0.0,
    "b": 4.57,
    "kind": "img",
-   "src": "img/front.jpg",
+   "src": "img/front_full.jpg",
    "mv": "push",
-   "k": 0.06,
-   "o": "40% 45%"
+   "k": 0.07,
+   "o": "35% 55%"
   },
   {
    "a": 4.57,
@@ -887,11 +887,10 @@
    "a": 54.33,
    "b": 59.82,
    "kind": "img",
-   "src": "img/side.jpg",
-   "mv": "panx",
-   "ar": 1.5005,
-   "p0": 0.75,
-   "p1": 0.25
+   "src": "img/side_full.jpg",
+   "mv": "push",
+   "k": 0.08,
+   "o": "30% 50%"
   }
  ],
  "text": [
