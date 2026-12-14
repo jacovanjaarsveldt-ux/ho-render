@@ -1116,10 +1116,11 @@
    "a": 63.1,
    "b": 66.7,
    "kind": "img",
-   "src": "img/miller.jpg",
-   "mv": "push",
-   "k": 0.05,
-   "o": "35% 30%"
+   "src": "img/flag16.jpg",
+   "mv": "panx",
+   "ar": 1.499,
+   "p0": 0.3,
+   "p1": 0.55
   },
   {
    "a": 66.7,
@@ -1149,7 +1150,8 @@
    "top": "Avenger Field, Texas",
    "bottom": "Army film, 1943",
    "now": false,
-   "y": 1180
+   "y": 1180,
+   "plate": 0.85
   },
   {
    "a": 47.0,
@@ -1157,7 +1159,8 @@
    "top": "Elaine Harmon, left",
    "bottom": "Oval Office, 1 July 2009",
    "now": false,
-   "y": 1180
+   "y": 1180,
+   "plate": 0.85
   },
   {
    "a": 52.8,
@@ -1165,15 +1168,17 @@
    "top": "Her daughter and granddaughter",
    "bottom": "Arlington, January 2016",
    "now": false,
-   "y": 1180
+   "y": 1180,
+   "plate": 0.85
   },
   {
    "a": 63.3,
    "b": 66.5,
-   "top": "Erin Miller, her granddaughter",
+   "top": "Terry Harmon, her daughter",
    "bottom": "Arlington, 7 Sep 2016",
    "now": false,
-   "y": 1180
+   "y": 1180,
+   "plate": 0.85
   }
  ],
  "marks": [
@@ -1191,10 +1196,10 @@
    "a": 56.0,
    "b": 59.0,
    "ring": [
-    748,
-    753,
-    305,
-    28
+    675,
+    757,
+    245,
+    30
    ]
   },
   {
