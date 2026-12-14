@@ -786,10 +786,10 @@
    "a": 19.68,
    "b": 21.98,
    "kind": "img",
-   "src": "img/glare.jpg",
+   "src": "img/lamp.jpg",
    "mv": "push",
-   "k": 0.08,
-   "o": "50% 40%"
+   "k": 0.07,
+   "o": "50% 70%"
   },
   {
    "a": 21.98,
@@ -820,10 +820,8 @@
    "a": 34.66,
    "b": 37.85,
    "kind": "img",
-   "src": "img/ribs.jpg",
-   "mv": "push",
-   "k": 0.06,
-   "o": "50% 40%"
+   "src": "img/vs2.jpg",
+   "mv": "left"
   },
   {
    "a": 37.85,
@@ -874,10 +872,10 @@
    "a": 51.75,
    "b": 54.5,
    "kind": "img",
-   "src": "img/arclamp.jpg",
+   "src": "img/glare.jpg",
    "mv": "push",
-   "k": 0.08,
-   "o": "50% 35%"
+   "k": 0.09,
+   "o": "45% 45%"
   }
  ],
  "text": [
@@ -890,8 +888,8 @@
    "fs": 118
   },
   {
-   "a": 52.199999999999996,
-   "b": 54.5,
+   "a": 51.8,
+   "b": 52.49,
    "t": "|PIRATED",
    "y": 330,
    "fs": 150
@@ -919,14 +917,6 @@
    "b": 42.65,
    "top": "Albert E. Smith (right)",
    "bottom": "Vitagraph, in 1916",
-   "now": false,
-   "y": 1180
-  },
-  {
-   "a": 51.95,
-   "b": 54.4,
-   "top": "Stand-in: an arc lamp",
-   "bottom": "Ohio, 1906",
    "now": false,
    "y": 1180
   }
