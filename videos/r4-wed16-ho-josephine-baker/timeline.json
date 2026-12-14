@@ -1012,6 +1012,12 @@
  ],
  "marks": [],
  "capFrom": 3.05,
+ "capbreak": [
+  11,
+  76,
+  85,
+  87
+ ],
  "capoff": [],
  "capband": [],
  "capup": [
