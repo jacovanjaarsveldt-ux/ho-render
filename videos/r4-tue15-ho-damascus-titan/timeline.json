@@ -1047,19 +1047,11 @@
    "b": 2.85,
    "t": "WHAT\n|WARHEAD?",
    "now": true,
-   "y": 1150,
-   "fs": 130
+   "y": 380,
+   "fs": 135
   }
  ],
  "tags": [
-  {
-   "a": 0.2,
-   "b": 2.8,
-   "top": "Titan II warhead",
-   "bottom": "USAF photo, 1984",
-   "now": true,
-   "y": 1330
-  },
   {
    "a": 3.1,
    "b": 4.48,
@@ -1140,7 +1132,14 @@
  "stillScale": 0.5,
  "accent": "#168AFF",
  "cap": "anton",
- "hi": "karaoke",
+ "hi": "key",
+ "keyw": [
+  38,
+  80,
+  91,
+  117,
+  153
+ ],
  "cardFont": "anton",
  "capFrom": 2.9
 }
