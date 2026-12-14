@@ -1200,7 +1200,7 @@
    "top": "Same class of submarine",
    "bottom": "US Navy photo, 1978",
    "now": true,
-   "y": 1330
+   "y": 1190
   },
   {
    "a": 20.45,
@@ -1208,7 +1208,7 @@
    "top": "Howard Hughes",
    "bottom": "photo, 1938",
    "now": true,
-   "y": 1330
+   "y": 1190
   },
   {
    "a": 45.2,
@@ -1216,7 +1216,7 @@
    "top": "CIA film",
    "bottom": "burial at sea, 4 Sept 1974",
    "now": true,
-   "y": 1330
+   "y": 1190
   },
   {
    "a": 57.65,
@@ -1224,7 +1224,7 @@
    "top": "A Glomar reply",
    "bottom": "NRO letter, 2025",
    "now": true,
-   "y": 1330
+   "y": 1190
   }
  ],
  "marks": [
