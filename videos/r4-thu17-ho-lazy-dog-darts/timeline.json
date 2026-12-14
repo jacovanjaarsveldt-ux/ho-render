@@ -651,9 +651,9 @@
    "a": 3.9,
    "b": 8.4,
    "kind": "img",
-   "src": "img/fig14.jpg",
+   "src": "img/dart1.jpg",
    "mv": "push",
-   "k": 0.08,
+   "k": 0.05,
    "o": "50% 45%"
   },
   {
@@ -726,10 +726,10 @@
    "a": 38.9,
    "b": 40.4,
    "kind": "img",
-   "src": "img/core.jpg",
+   "src": "img/ammo.jpg",
    "mv": "push",
    "k": 0.05,
-   "o": "50% 40%"
+   "o": "50% 55%"
   },
   {
    "a": 40.4,
@@ -764,7 +764,7 @@
    "a": 20.4,
    "b": 23.6,
    "top": "F-84 Thunderjet",
-   "bottom": "the type used in the 1951 test",
+   "bottom": "400 knots, 75 feet up",
    "now": false,
    "y": 300
   },
