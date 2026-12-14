@@ -828,8 +828,8 @@
    "b": 11.38,
    "kind": "clip",
    "src": "clips/A.mp4",
-   "from": 0.2,
-   "pos": "50% 50%",
+   "from": 17.0,
+   "pos": "40% 50%",
    "push": 0.05
   },
   {
@@ -864,12 +864,11 @@
    "a": 20.08,
    "b": 24.45,
    "kind": "img",
-   "src": "img/nyt10.jpg",
-   "pos": "80% 41%",
-   "z": 2.6,
+   "src": "img/nyt5.jpg",
+   "fit": "contain",
    "mv": "push",
-   "k": 0.06,
-   "o": "80% 41%"
+   "k": 0.05,
+   "o": "50% 30%"
   },
   {
    "a": 24.45,
@@ -884,8 +883,8 @@
    "a": 27.09,
    "b": 32.74,
    "kind": "clip",
-   "src": "clips/B.mp4",
-   "from": 39.5,
+   "src": "clips/A.mp4",
+   "from": 0.2,
    "pos": "50% 50%",
    "push": 0.05
   },
@@ -910,12 +909,11 @@
   {
    "a": 39.29,
    "b": 43.19,
-   "kind": "img",
-   "src": "img/nyt5.jpg",
-   "fit": "contain",
-   "mv": "push",
-   "k": 0.05,
-   "o": "50% 30%"
+   "kind": "clip",
+   "src": "clips/C.mp4",
+   "from": 2.0,
+   "pos": "72% 50%",
+   "push": 0.03
   },
   {
    "a": 43.19,
@@ -998,8 +996,8 @@
    "y": 1280
   },
   {
-   "a": 9.82,
-   "b": 11.28,
+   "a": 27.29,
+   "b": 30.49,
    "top": "Shelby, 1923",
    "bottom": "from the fight film",
    "now": true,
@@ -1025,7 +1023,7 @@
    "a": 20.28,
    "b": 23.48,
    "top": "New York Times",
-   "bottom": "10 July 1923",
+   "bottom": "5 July 1923",
    "now": true,
    "y": 1280
   },
@@ -1040,8 +1038,8 @@
   {
    "a": 39.49,
    "b": 42.69,
-   "top": "New York Times",
-   "bottom": "5 July 1923",
+   "top": "Dempsey v Gibbons",
+   "bottom": "fight film, 4 July 1923",
    "now": true,
    "y": 1280
   },
