@@ -678,9 +678,10 @@
    "b": 6.99,
    "kind": "img",
    "src": "img/inset.jpg",
-   "pos": "50% 45%",
+   "fit": "contain",
    "mv": "push",
-   "k": 0.08
+   "k": 0.06,
+   "o": "50% 45%"
   },
   {
    "a": 6.99,
@@ -715,11 +716,11 @@
    "a": 15.99,
    "b": 17.53,
    "kind": "img",
-   "src": "img/thorpeB.jpg",
+   "src": "img/arcasa.jpg",
    "pos": "50% 40%",
    "mv": "push",
-   "k": 0.08,
-   "o": "50% 25%"
+   "k": 0.07,
+   "o": "50% 30%"
   },
   {
    "a": 17.53,
@@ -842,10 +843,10 @@
   {
    "a": 0.0,
    "b": 1.43,
-   "t": "IKE VS\n|JIM THORPE",
+   "t": "EISENHOWER\n|VS JIM THORPE",
    "now": true,
    "y": 1020,
-   "fs": 112
+   "fs": 104
   }
  ],
  "tags": [
@@ -871,7 +872,7 @@
    "top": "Captain Jim Thorpe, Carlisle",
    "bottom": "New York Times, 10 Nov 1912",
    "now": true,
-   "y": 1330
+   "y": 1700
   },
   {
    "a": 7.19,
@@ -887,7 +888,7 @@
    "top": "Carlisle Indian School team",
    "bottom": "1911",
    "now": true,
-   "y": 1330
+   "y": 1700
   },
   {
    "a": 12.51,
@@ -900,8 +901,8 @@
   {
    "a": 16.19,
    "b": 17.43,
-   "top": "Jim Thorpe",
-   "bottom": "Stockholm, 1912",
+   "top": "Carlisle players Arcasa and Powell",
+   "bottom": "Bain News, 1912",
    "now": true,
    "y": 1330
   },
@@ -951,7 +952,7 @@
    "top": "President Eisenhower",
    "bottom": "White House photo, 1959",
    "now": true,
-   "y": 1330
+   "y": 1700
   },
   {
    "a": 41.79,
@@ -967,10 +968,10 @@
    "a": 22.119999999999997,
    "b": 23.91,
    "ring": [
-    385,
-    966,
-    220,
-    44
+    395,
+    952,
+    232,
+    30
    ]
   }
  ],
