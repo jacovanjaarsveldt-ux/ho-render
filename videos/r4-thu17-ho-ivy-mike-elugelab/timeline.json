@@ -574,7 +574,7 @@
  "shots": [
   {
    "a": 0.0,
-   "b": 2.9,
+   "b": 3.4,
    "kind": "img",
    "src": "img/hr.jpg",
    "mv": "push",
@@ -582,14 +582,14 @@
    "o": "55% 50%"
   },
   {
-   "a": 2.9,
+   "a": 3.4,
    "b": 5.42,
    "kind": "clip",
    "src": "clips/mike_hs.webm",
-   "from": 4.0,
-   "pos": "58% 50%",
+   "from": 7.0,
+   "pos": "50% 50%",
    "zoom": 1.0,
-   "push": 0.04
+   "push": 0.05
   },
   {
    "a": 5.42,
@@ -631,12 +631,11 @@
   {
    "a": 20.76,
    "b": 23.81,
-   "kind": "clip",
-   "src": "clips/mike_hs.webm",
-   "from": 9.0,
-   "pos": "50% 50%",
-   "zoom": 1.0,
-   "push": 0.06
+   "kind": "img",
+   "src": "img/fire2.jpg",
+   "mv": "zoomk",
+   "k": 0.08,
+   "o": "50% 60%"
   },
   {
    "a": 23.81,
@@ -654,44 +653,34 @@
   },
   {
    "a": 29.91,
-   "b": 34.6,
+   "b": 31.8,
    "kind": "img",
    "src": "img/nara.jpg",
    "mv": "zoomk",
-   "k": 0.08,
+   "k": 0.06,
    "o": "50% 45%"
   },
   {
-   "a": 34.6,
+   "a": 31.8,
    "b": 39.6,
    "kind": "img",
    "src": "img/elu2.jpg",
    "mv": "push",
-   "k": 0.04,
-   "o": "27% 54%"
+   "k": 0.05,
+   "o": "30% 45%"
   },
   {
    "a": 39.6,
-   "b": 41.6,
+   "b": 44.36,
    "kind": "img",
    "src": "img/over.jpg",
    "mv": "up"
-  },
-  {
-   "a": 41.6,
-   "b": 44.36,
-   "kind": "clip",
-   "src": "clips/mike_hs.webm",
-   "from": 16.5,
-   "pos": "22% 50%",
-   "zoom": 1.0,
-   "push": 0.05
   }
  ],
  "text": [
   {
    "a": 0.0,
-   "b": 2.9,
+   "b": 3.4,
    "t": "IVY MIKE\n|1 NOV 1952",
    "now": true,
    "y": 300,
@@ -712,7 +701,7 @@
    "top": "The Mike device",
    "bottom": "Elugelab, 1952",
    "now": false,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 16.86,
@@ -720,23 +709,23 @@
    "top": "Operation Ivy film",
    "bottom": "Task force at sea, 1952",
    "now": false,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 30.11,
-   "b": 33.31,
+   "b": 31.7,
    "top": "USAF aerial photo",
    "bottom": "The Mike cloud, minutes later",
    "now": false,
-   "y": 1330
+   "y": 1150
   },
   {
-   "a": 34.8,
-   "b": 38.0,
+   "a": 32.0,
+   "b": 35.2,
    "top": "Same reef, after Mike",
    "bottom": "US government recon photo",
    "now": false,
-   "y": 1330
+   "y": 300
   }
  ],
  "marks": [
@@ -744,10 +733,10 @@
    "a": 14.2,
    "b": 16.5,
    "ring": [
-    480,
-    990,
-    165,
-    115
+    570,
+    890,
+    145,
+    100
    ]
   },
   {
@@ -761,17 +750,17 @@
    ]
   },
   {
-   "a": 35.0,
+   "a": 32.9,
    "b": 39.5,
    "ring": [
-    290,
-    1040,
-    215,
-    245
+    320,
+    860,
+    235,
+    300
    ]
   }
  ],
- "capFrom": 2.9,
+ "capFrom": 3.4,
  "capoff": [],
  "capband": [],
  "music": {
