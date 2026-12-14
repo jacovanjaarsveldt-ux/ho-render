@@ -830,23 +830,24 @@
  "shots": [
   {
    "a": 0.0,
-   "b": 3.05,
+   "b": 4.85,
    "kind": "img",
    "src": "img/portrait.jpg",
    "mv": "push",
-   "k": 0.07,
+   "k": 0.06,
    "o": "50% 28%"
   },
   {
-   "a": 3.05,
-   "b": 6.0,
+   "a": 4.85,
+   "b": 7.0,
    "kind": "img",
-   "src": "img/coat.jpg",
-   "mv": "pull",
-   "o": "50% 30%"
+   "src": "img/sheet.jpg",
+   "mv": "push",
+   "k": 0.08,
+   "o": "45% 25%"
   },
   {
-   "a": 6.0,
+   "a": 7.0,
    "b": 8.4,
    "kind": "img",
    "src": "img/poster.jpg",
@@ -863,28 +864,37 @@
   },
   {
    "a": 11.0,
+   "b": 13.1,
+   "kind": "img",
+   "src": "img/moulin.jpg",
+   "mv": "push",
+   "k": 0.06,
+   "o": "45% 45%"
+  },
+  {
+   "a": 13.1,
    "b": 15.7,
    "kind": "img",
-   "src": "img/paris40.jpg",
-   "mv": "push",
-   "k": 0.05,
-   "o": "50% 45%"
+   "src": "img/stage.jpg",
+   "mv": "pull",
+   "o": "50% 50%"
   },
   {
    "a": 15.7,
-   "b": 20.4,
+   "b": 20.1,
    "kind": "img",
-   "src": "img/sheet.jpg",
+   "src": "img/sheet2.jpg",
    "mv": "push",
    "k": 0.12,
-   "o": "50% 30%"
+   "o": "50% 28%"
   },
   {
-   "a": 20.4,
+   "a": 20.1,
    "b": 25.1,
    "kind": "img",
-   "src": "img/he111.jpg",
-   "mv": "left"
+   "src": "img/coat.jpg",
+   "mv": "pull",
+   "o": "50% 30%"
   },
   {
    "a": 25.1,
@@ -913,6 +923,13 @@
   },
   {
    "a": 35.0,
+   "b": 37.45,
+   "kind": "img",
+   "src": "img/air.jpg",
+   "mv": "left"
+  },
+  {
+   "a": 37.45,
    "b": 39.3,
    "kind": "img",
    "src": "img/london.jpg",
@@ -922,7 +939,7 @@
   },
   {
    "a": 39.3,
-   "b": 43.2,
+   "b": 43.3,
    "kind": "img",
    "src": "img/oran.jpg",
    "mv": "push",
@@ -930,19 +947,19 @@
    "o": "58% 38%"
   },
   {
-   "a": 43.2,
+   "a": 43.3,
    "b": 46.3,
    "kind": "img",
-   "src": "img/jacket.jpg",
-   "mv": "right"
+   "src": "img/medal.jpg",
+   "mv": "pull",
+   "o": "40% 75%"
   },
   {
    "a": 46.3,
    "b": 48.75,
    "kind": "img",
-   "src": "img/medal.jpg",
-   "mv": "pull",
-   "o": "40% 75%"
+   "src": "img/jacket.jpg",
+   "mv": "right"
   },
   {
    "a": 48.75,
@@ -982,10 +999,10 @@
  ],
  "tags": [
   {
-   "a": 20.6,
-   "b": 23.8,
-   "top": "German bomber, 1940",
-   "bottom": "Bundesarchiv photo",
+   "a": 11.2,
+   "b": 13.0,
+   "top": "Paris, June 1940",
+   "bottom": "German soldiers",
    "y": 1140
   },
   {
@@ -996,15 +1013,15 @@
    "y": 1140
   },
   {
-   "a": 39.5,
-   "b": 42.7,
-   "top": "Oran, Algeria, May 1943",
-   "bottom": "US Army photo",
+   "a": 35.2,
+   "b": 37.35,
+   "top": "Amsterdam airport, 1956",
+   "bottom": "arriving by air",
    "y": 1140
   },
   {
-   "a": 46.5,
-   "b": 48.65,
+   "a": 43.5,
+   "b": 46.2,
    "top": "Her Free French medal",
    "bottom": "certificate, 1946",
    "y": 1140
@@ -1019,7 +1036,12 @@
   87
  ],
  "capoff": [],
- "capband": [],
+ "capband": [
+  {
+   "a": 37.45,
+   "b": 39.3
+  }
+ ],
  "capup": [
   {
    "a": 48.75,
