@@ -525,13 +525,10 @@
    "a": 23.25,
    "b": 29.25,
    "kind": "img",
-   "src": "img/poster.jpg",
-   "mv": "pany",
-   "ar": 0.5068,
-   "p0": 0.0,
-   "p1": 1.0,
-   "pd": 3.0,
-   "pz": 0.03
+   "src": "img/posterf.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "79% 71%"
   },
   {
    "a": 29.25,
@@ -577,7 +574,7 @@
    "top": "Louis Cyr",
    "bottom": "strongman photo, 1890s",
    "now": true,
-   "y": 1150
+   "y": 1060
   },
   {
    "a": 11.45,
@@ -593,7 +590,7 @@
    "top": "Austin and Stone's museum",
    "bottom": "Boston, 27 May 1895",
    "now": true,
-   "y": 1150
+   "y": 1060
   },
   {
    "a": 23.45,
@@ -601,7 +598,7 @@
    "top": "John Robinson's circus",
    "bottom": "poster, 1898",
    "now": true,
-   "y": 1150
+   "y": 1060
   },
   {
    "a": 29.45,
@@ -609,22 +606,23 @@
    "top": "Montreal, today",
    "bottom": "statue by Robert Pelletier, 1973",
    "now": true,
-   "y": 1150
+   "y": 1060
   }
  ],
  "marks": [
   {
-   "a": 26.41,
+   "a": 24.89,
    "b": 29.2,
    "ring": [
-    868,
-    1196,
-    158,
-    72
+    850,
+    1366,
+    205,
+    58
    ]
   }
  ],
  "capFrom": 5.76,
+ "capY": 620,
  "capoff": [],
  "capband": [],
  "music": {
