@@ -769,8 +769,8 @@
    "kind": "img",
    "src": "img/oeschger.jpg",
    "mv": "push",
-   "k": 0.06,
-   "o": "50% 25%"
+   "k": 0.08,
+   "o": "50% 18%"
   },
   {
    "a": 12.44,
@@ -779,7 +779,7 @@
    "src": "img/line.jpg",
    "mv": "push",
    "k": 0.05,
-   "o": "74% 51%"
+   "o": "80% 61%"
   },
   {
    "a": 16.51,
@@ -853,10 +853,10 @@
    "a": 46.17,
    "b": 51.16,
    "kind": "img",
-   "src": "img/bkngroup.jpg",
+   "src": "img/lyons.jpg",
    "mv": "push",
-   "k": 0.05,
-   "o": "55% 25%"
+   "k": 0.06,
+   "o": "45% 30%"
   },
   {
    "a": 51.16,
@@ -872,33 +872,35 @@
    "b": 60.0,
    "kind": "img",
    "src": "img/plaque.jpg",
-   "mv": "panx"
+   "mv": "push",
+   "k": 0.05,
+   "o": "30% 72%"
   }
  ],
  "text": [
   {
    "a": 0.0,
    "b": 3.9,
-   "t": "STILL THE RECORD\n|106 YEARS LATER",
+   "t": "STILL THE\n|RECORD",
    "now": true,
-   "y": 330,
-   "fs": 92
+   "y": 300,
+   "fs": 104
   }
  ],
  "tags": [
+  {
+   "a": 10.45,
+   "b": 12.34,
+   "top": "Joe Oeschger",
+   "bottom": "Boston Braves pitcher",
+   "now": true,
+   "y": 1170
+  },
   {
    "a": 19.91,
    "b": 23.11,
    "top": "George Stallings",
    "bottom": "Boston Braves manager",
-   "now": true,
-   "y": 1170
-  },
-  {
-   "a": 27.18,
-   "b": 30.38,
-   "top": "Ivy Olson",
-   "bottom": "Brooklyn infielder",
    "now": true,
    "y": 1170
   },
@@ -911,28 +913,42 @@
    "y": 1170
   },
   {
-   "a": 51.36,
-   "b": 54.56,
-   "top": "Oakland A's mound visit",
-   "bottom": "2010",
+   "a": 46.37,
+   "b": 49.57,
+   "top": "Ted Lyons, White Sox",
+   "bottom": "21 innings in 1929, the last to go 20",
    "now": true,
    "y": 1170
   }
  ],
  "marks": [
   {
-   "a": 12.94,
+   "a": 13.540000000000001,
    "b": 16.36,
    "ring": [
-    798,
-    985,
-    88,
-    80
+    840,
+    1135,
+    36,
+    42
+   ]
+  },
+  {
+   "a": 15.540000000000001,
+   "b": 16.36,
+   "ring": [
+    892,
+    1230,
+    36,
+    42
    ]
   }
  ],
  "capoff": [],
  "capband": [
+  {
+   "a": 3.9,
+   "b": 8.01
+  },
   {
    "a": 8.01,
    "b": 16.51
@@ -946,7 +962,12 @@
    "b": 60.0
   }
  ],
- "capup": [],
+ "capup": [
+  {
+   "a": 56.16,
+   "b": 60.0
+  }
+ ],
  "extra": [
   0.0,
   0.5,
