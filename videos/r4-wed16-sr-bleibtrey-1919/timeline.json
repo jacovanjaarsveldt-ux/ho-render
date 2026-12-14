@@ -620,7 +620,7 @@
    "t": "ETHELDA BLEIBTREY\n|NEW YORK SWIMMER",
    "now": true,
    "y": 1180,
-   "fs": 104
+   "fs": 84
   },
   {
    "a": 26.3,
@@ -637,7 +637,7 @@
    "top": "Bleibtrey, in the middle",
    "bottom": "Bain News Service photo",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 14.35,
@@ -645,7 +645,7 @@
    "top": "Paris, September 1920",
    "bottom": "Agence Rol photo",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 21.7,
@@ -653,7 +653,7 @@
    "top": "Antwerp Olympic stadium",
    "bottom": "La Vie au Grand Air, Aug 1920",
    "now": true,
-   "y": 1330
+   "y": 1150
   },
   {
    "a": 33.25,
@@ -661,7 +661,7 @@
    "top": "Washington, 1922",
    "bottom": "a beach policeman checks a swimsuit",
    "now": true,
-   "y": 1330
+   "y": 1150
   }
  ],
  "marks": [],
