@@ -746,12 +746,10 @@
    "a": 0.0,
    "b": 5.3,
    "kind": "img",
-   "src": "img/first.jpg",
-   "mv": "panx",
-   "ar": 1.2859,
-   "p0": 0.3,
-   "p1": 0.52,
-   "pz": 0.05
+   "src": "img/b50.jpg",
+   "mv": "push",
+   "k": 0.06,
+   "o": "45% 45%"
   },
   {
    "a": 5.3,
@@ -818,10 +816,10 @@
    "a": 28.35,
    "b": 31.7,
    "kind": "img",
-   "src": "img/b50.jpg",
-   "mv": "push",
+   "src": "img/b50solo.jpg",
+   "mv": "zoomk",
    "k": 0.08,
-   "o": "55% 20%"
+   "o": "50% 45%"
   },
   {
    "a": 31.7,
@@ -900,7 +898,7 @@
    "top": "Nuclear jet engine test",
    "bottom": "Idaho, US Dept of Energy photo",
    "now": true,
-   "y": 1330
+   "y": 1170
   },
   {
    "a": 25.8,
@@ -908,7 +906,7 @@
    "top": "Pie Town, New Mexico",
    "bottom": "FSA photo, 1940",
    "now": true,
-   "y": 1330
+   "y": 1170
   },
   {
    "a": 31.9,
@@ -916,7 +914,7 @@
    "top": "C-119 paratroopers, Korea 1950",
    "bottom": "same type of plane",
    "now": true,
-   "y": 1330
+   "y": 1170
   },
   {
    "a": 49.8,
@@ -924,18 +922,18 @@
    "top": "What turned the propellers",
    "bottom": "a B-36 piston engine",
    "now": true,
-   "y": 1330
+   "y": 1170
   }
  ],
  "marks": [
   {
-   "a": 7.35,
+   "a": 6.9,
    "b": 9.4,
    "ring": [
-    522,
-    588,
-    105,
-    105
+    640,
+    765,
+    115,
+    115
    ]
   }
  ],
