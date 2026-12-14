@@ -885,20 +885,13 @@
  "shots": [
   {
    "a": 0.0,
-   "b": 3.7,
+   "b": 6.85,
    "kind": "img",
    "src": "img/crew.jpg",
    "mv": "panx",
    "ar": 1.2458,
    "p0": 0.05,
-   "p1": 0.55
-  },
-  {
-   "a": 3.7,
-   "b": 6.85,
-   "kind": "img",
-   "src": "img/walkout.jpg",
-   "mv": "right"
+   "p1": 1.0
   },
   {
    "a": 6.85,
@@ -1025,10 +1018,10 @@
    "a": 50.4,
    "b": 55.3,
    "kind": "img",
-   "src": "img/patch.jpg",
+   "src": "img/coverfull.jpg",
    "mv": "push",
-   "k": 0.08,
-   "o": "50% 45%"
+   "k": 0.05,
+   "o": "50% 46%"
   },
   {
    "a": 55.3,
@@ -1048,6 +1041,14 @@
    "now": true,
    "y": 1180,
    "fs": 112
+  },
+  {
+   "a": 50.6,
+   "b": 55.25,
+   "t": "AN APOLLO 12 EXAMPLE\n|POSTAGE: 10 CENTS",
+   "y": 330,
+   "fs": 84,
+   "keepcap": true
   }
  ],
  "tags": [
@@ -1055,9 +1056,11 @@
    "a": 19.4,
    "b": 22.6,
    "top": "A crew-signed cover",
-   "bottom": "Apollo 12 crew, Nov 1969",
+   "bottom": "Apollo 12, Nov 1969",
    "now": false,
-   "y": 300
+   "y": 640,
+   "x": 140,
+   "k": 1.4
   },
   {
    "a": 27.35,
