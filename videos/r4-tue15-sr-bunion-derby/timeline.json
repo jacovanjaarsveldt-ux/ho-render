@@ -749,8 +749,9 @@
    "kind": "img",
    "src": "img/salo.jpg",
    "pos": "50% 45%",
+   "z": 1.14,
    "mv": "push",
-   "k": 0.07,
+   "k": 0.06,
    "o": "50% 40%"
   },
   {
@@ -758,7 +759,8 @@
    "b": 5.38,
    "kind": "img",
    "src": "img/garner.jpg",
-   "pos": "50% 45%",
+   "pos": "50% 40%",
+   "z": 1.14,
    "mv": "push",
    "k": 0.06,
    "o": "45% 35%"
@@ -785,23 +787,13 @@
   },
   {
    "a": 11.89,
-   "b": 13.83,
+   "b": 16.93,
    "kind": "img",
    "src": "img/kerr.jpg",
    "pos": "50% 50%",
    "mv": "push",
    "k": 0.06,
    "o": "50% 35%"
-  },
-  {
-   "a": 13.83,
-   "b": 16.93,
-   "kind": "img",
-   "src": "img/gavuzzi.jpg",
-   "pos": "55% 40%",
-   "mv": "push",
-   "k": 0.07,
-   "o": "60% 30%"
   },
   {
    "a": 16.93,
@@ -826,11 +818,10 @@
    "a": 23.02,
    "b": 25.62,
    "kind": "img",
-   "src": "img/grange.jpg",
-   "pos": "60% 40%",
-   "mv": "push",
-   "k": 0.06,
-   "o": "65% 25%"
+   "src": "img/salochi.jpg",
+   "pos": "45% 50%",
+   "z": 1.05,
+   "mv": "right"
   },
   {
    "a": 25.62,
@@ -856,10 +847,11 @@
    "a": 30.18,
    "b": 32.2,
    "kind": "img",
-   "src": "img/salochi.jpg",
-   "pos": "75% 50%",
-   "mv": "left",
-   "z": 1.05
+   "src": "img/gavuzzi.jpg",
+   "pos": "55% 40%",
+   "mv": "push",
+   "k": 0.07,
+   "o": "60% 30%"
   },
   {
    "a": 32.2,
@@ -877,11 +869,9 @@
    "b": 37.84,
    "kind": "img",
    "src": "img/kaibab.jpg",
-   "pos": "38% 55%",
-   "z": 1.9,
+   "fit": "contain",
    "mv": "push",
-   "k": 0.05,
-   "o": "38% 55%"
+   "k": 0.06
   },
   {
    "a": 37.84,
@@ -938,21 +928,13 @@
   {
    "a": 0.0,
    "b": 2.21,
-   "t": "THE BUNION DERBY\n|1928",
+   "t": "BUNION DERBY 1928\n|199 MEN, 3,400 MILES",
    "now": true,
    "y": 1150,
-   "fs": 112
+   "fs": 96
   }
  ],
  "tags": [
-  {
-   "a": 0.2,
-   "b": 2.16,
-   "top": "Johnny Salo, bib 'C.C. Pyle's'",
-   "bottom": "Needles, California, March 1928",
-   "now": true,
-   "y": 1330
-  },
   {
    "a": 5.58,
    "b": 8.78,
@@ -970,10 +952,10 @@
    "y": 1330
   },
   {
-   "a": 14.03,
-   "b": 16.83,
-   "top": "Race leader Pete Gavuzzi",
-   "bottom": "Chicago, 1928",
+   "a": 12.09,
+   "b": 15.29,
+   "top": "Entrant Bill Kerr",
+   "bottom": "Minneapolis, 1928",
    "now": true,
    "y": 1330
   },
@@ -988,8 +970,8 @@
   {
    "a": 23.22,
    "b": 25.52,
-   "top": "Pyle with client Red Grange",
-   "bottom": "LA Daily News, UCLA, CC BY 4.0",
+   "top": "Johnny Salo reaches Chicago",
+   "bottom": "April 1928",
    "now": true,
    "y": 1330
   },
@@ -1004,8 +986,8 @@
   {
    "a": 30.38,
    "b": 32.1,
-   "top": "Johnny Salo reaches Chicago",
-   "bottom": "April 1928",
+   "top": "Pete Gavuzzi led, then quit",
+   "bottom": "Chicago, 1928",
    "now": true,
    "y": 1330
   },
@@ -1020,7 +1002,7 @@
   {
    "a": 35.72,
    "b": 37.74,
-   "top": "Andy Payne, bib 43, on the left",
+   "top": "Andy Payne, bib 43, left",
    "bottom": "Arizona, March 1928",
    "now": true,
    "y": 1330
@@ -1038,6 +1020,14 @@
    "b": 46.16,
    "top": "As the UP wire told it",
    "bottom": "Circleville Herald, 28 May 1928",
+   "now": true,
+   "y": 1330
+  },
+  {
+   "a": 48.2,
+   "b": 49.92,
+   "top": "Pyle, as the UP story quoted him",
+   "bottom": "Circleville Herald, 1928",
    "now": true,
    "y": 1330
   },
