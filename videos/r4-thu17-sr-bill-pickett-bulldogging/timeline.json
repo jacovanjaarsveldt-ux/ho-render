@@ -699,7 +699,7 @@
    "kind": "img",
    "src": "img/invented.jpg",
    "mv": "push",
-   "k": 0.1,
+   "k": 0.04,
    "o": "50% 42%"
   },
   {
@@ -780,8 +780,8 @@
    "kind": "img",
    "src": "img/champion.jpg",
    "mv": "push",
-   "k": 0.06,
-   "o": "50% 60%"
+   "k": 0.05,
+   "o": "50% 40%"
   },
   {
    "a": 41.1,
