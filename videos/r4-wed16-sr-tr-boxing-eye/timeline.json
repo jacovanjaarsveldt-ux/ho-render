@@ -738,8 +738,8 @@
    "kind": "img",
    "src": "img/page48.jpg",
    "mv": "zoomk",
-   "k": 0.12,
-   "o": "38% 45%"
+   "k": 0.14,
+   "o": "50% 14%"
   },
   {
    "a": 6.4,
@@ -795,10 +795,10 @@
    "a": 28.1,
    "b": 32.95,
    "kind": "img",
-   "src": "img/coles.jpg",
+   "src": "img/nyt.jpg",
    "mv": "push",
-   "k": 0.07,
-   "o": "30% 25%"
+   "k": 0.06,
+   "o": "50% 12%"
   },
   {
    "a": 32.95,
@@ -862,18 +862,18 @@
    "y": 1330
   },
   {
-   "a": 6.6,
-   "b": 8.9,
-   "top": "The White House",
-   "bottom": "photo, about 1904",
+   "a": 16.7,
+   "b": 19.7,
+   "top": "Dan T. Moore, 1917",
+   "bottom": "Bain News Service photo",
    "now": true,
    "y": 1330
   },
   {
    "a": 28.3,
    "b": 31.3,
-   "top": "Roosevelt in 1917",
-   "bottom": "the year the story came out",
+   "top": "The New York Times",
+   "bottom": "front page, 22 Oct 1917",
    "now": true,
    "y": 1330
   },
