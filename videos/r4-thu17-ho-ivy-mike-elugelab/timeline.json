@@ -575,12 +575,11 @@
   {
    "a": 0.0,
    "b": 2.9,
-   "kind": "clip",
-   "src": "clips/mike_hs.webm",
-   "from": 1.0,
-   "pos": "55% 50%",
-   "zoom": 1.0,
-   "push": 0.05
+   "kind": "img",
+   "src": "img/hr.jpg",
+   "mv": "push",
+   "k": 0.07,
+   "o": "55% 50%"
   },
   {
    "a": 2.9,
@@ -609,7 +608,7 @@
    "src": "clips/ivy_1285.mp4",
    "from": 5.0,
    "pos": "50% 50%",
-   "zoom": 1.0,
+   "zoom": 1.14,
    "push": 0.05
   },
   {
@@ -626,7 +625,7 @@
    "src": "clips/ivy_1766.mp4",
    "from": 4.0,
    "pos": "45% 50%",
-   "zoom": 1.0,
+   "zoom": 1.12,
    "push": 0.04
   },
   {
@@ -650,10 +649,8 @@
    "a": 26.56,
    "b": 29.91,
    "kind": "img",
-   "src": "img/hr.jpg",
-   "mv": "push",
-   "k": 0.06,
-   "o": "55% 45%"
+   "src": "img/m002.jpg",
+   "mv": "hold"
   },
   {
    "a": 29.91,
@@ -729,7 +726,7 @@
    "a": 30.11,
    "b": 33.31,
    "top": "USAF aerial photo",
-   "bottom": "The Mike cloud, 1 Nov 1952",
+   "bottom": "The Mike cloud, minutes later",
    "now": false,
    "y": 1330
   },
