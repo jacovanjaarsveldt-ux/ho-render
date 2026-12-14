@@ -798,11 +798,11 @@
    "b": 3.8,
    "kind": "img",
    "src": "img/arena.jpg",
-   "pos": "50% 78%",
-   "z": 1.35,
+   "pos": "50% 90%",
+   "z": 1.8,
    "mv": "push",
-   "k": 0.06,
-   "o": "50% 72%"
+   "k": 0.05,
+   "o": "50% 88%"
   },
   {
    "a": 3.8,
@@ -816,11 +816,12 @@
   {
    "a": 6.82,
    "b": 9.62,
-   "kind": "clip",
-   "src": "clips/B.mp4",
-   "from": 0.5,
-   "pos": "50% 50%",
-   "push": 0.04
+   "kind": "img",
+   "src": "img/ring58105.jpg",
+   "pos": "38% 50%",
+   "mv": "push",
+   "k": 0.06,
+   "o": "38% 45%"
   },
   {
    "a": 9.62,
@@ -910,11 +911,11 @@
    "a": 39.29,
    "b": 43.19,
    "kind": "img",
-   "src": "img/ring58105.jpg",
-   "pos": "38% 50%",
+   "src": "img/nyt5.jpg",
+   "fit": "contain",
    "mv": "push",
-   "k": 0.06,
-   "o": "38% 45%"
+   "k": 0.05,
+   "o": "50% 30%"
   },
   {
    "a": 43.19,
@@ -929,11 +930,12 @@
    "a": 45.45,
    "b": 48.6,
    "kind": "img",
-   "src": "img/nyt5.jpg",
-   "fit": "contain",
+   "src": "img/kearns.jpg",
+   "pos": "50% 40%",
+   "z": 1.3,
    "mv": "push",
-   "k": 0.05,
-   "o": "50% 30%"
+   "k": 0.06,
+   "o": "50% 35%"
   },
   {
    "a": 48.6,
@@ -961,11 +963,11 @@
    "b": 58.72,
    "kind": "img",
    "src": "img/arena.jpg",
-   "pos": "60% 100%",
-   "z": 2.3,
+   "pos": "70% 100%",
+   "z": 2.6,
    "mv": "push",
-   "k": 0.05,
-   "o": "60% 100%"
+   "k": 0.04,
+   "o": "70% 100%"
   }
  ],
  "text": [
@@ -1028,10 +1030,18 @@
    "y": 1280
   },
   {
-   "a": 39.49,
-   "b": 42.69,
+   "a": 7.02,
+   "b": 9.52,
    "top": "Dempsey v Gibbons",
    "bottom": "LOC photo, 4 July 1923",
+   "now": true,
+   "y": 1280
+  },
+  {
+   "a": 39.49,
+   "b": 42.69,
+   "top": "New York Times",
+   "bottom": "5 July 1923",
    "now": true,
    "y": 1280
   },
@@ -1046,8 +1056,8 @@
   {
    "a": 45.65,
    "b": 48.5,
-   "top": "New York Times",
-   "bottom": "5 July 1923",
+   "top": "Jack Dempsey and Jack Kearns",
+   "bottom": "LOC photo, Feb 1924",
    "now": true,
    "y": 1280
   },
@@ -1112,6 +1122,7 @@
  "cardFont": "anton",
  "capFrom": 3.7499999999999996,
  "capbreak": [
-  24
+  24,
+  27
  ]
 }
