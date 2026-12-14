@@ -935,11 +935,11 @@
    "a": 20.31,
    "b": 23.97,
    "kind": "img",
-   "src": "img/fuelcrew.jpg",
-   "pos": "20% 50%",
-   "z": 1.25,
+   "src": "img/sockets.jpg",
+   "pos": "25% 50%",
+   "z": 1.3,
    "mv": "right",
-   "o": "30% 40%"
+   "o": "30% 30%"
   },
   {
    "a": 23.97,
@@ -1049,14 +1049,38 @@
    "now": true,
    "y": 380,
    "fs": 135
+  },
+  {
+   "a": 58.24,
+   "b": 60.25,
+   "t": "WHAT\n|WARHEAD?",
+   "now": true,
+   "y": 380,
+   "fs": 135
   }
  ],
  "tags": [
+  {
+   "a": 0.2,
+   "b": 2.8,
+   "top": "Titan II warhead",
+   "bottom": "USAF photo, 1984 (not Damascus)",
+   "now": true,
+   "y": 1330
+  },
   {
    "a": 3.1,
    "b": 4.48,
    "top": "Titan II launch",
    "bottom": "USAF photo, 1975",
+   "now": true,
+   "y": 1330
+  },
+  {
+   "a": 4.78,
+   "b": 7.98,
+   "top": "Titan II silo door, Kansas",
+   "bottom": "USAF photo, 1984",
    "now": true,
    "y": 1330
   },
@@ -1093,10 +1117,26 @@
    "y": 1330
   },
   {
+   "a": 31.04,
+   "b": 34.24,
+   "top": "Same demolition, Arizona",
+   "bottom": "1983 (not Damascus)",
+   "now": true,
+   "y": 1330
+  },
+  {
+   "a": 35.88,
+   "b": 37.45,
+   "top": "Same demolition, Arizona",
+   "bottom": "1983 (not Damascus)",
+   "now": true,
+   "y": 1330
+  },
+  {
    "a": 37.75,
    "b": 40.95,
-   "top": "Titan II site, Arkansas",
-   "bottom": "USAF photo, 1987",
+   "top": "Arkansas Titan II silo demolished",
+   "bottom": "USAF photo, 1987 (not Damascus)",
    "now": true,
    "y": 1330
   },
@@ -1111,8 +1151,8 @@
   {
    "a": 55.39,
    "b": 58.59,
-   "top": "Chicago Tribune headline",
-   "bottom": "21 September 1980",
+   "top": "\"What warhead?\" Air Force aides ask",
+   "bottom": "Chicago Tribune headline, 21 Sep 1980",
    "now": true,
    "y": 1330
   }
