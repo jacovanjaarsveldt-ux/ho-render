@@ -703,7 +703,7 @@
    "kind": "img",
    "src": "img/gazrangers.jpg",
    "mv": "push",
-   "k": 0.3,
+   "k": 0.07,
    "o": "50% 42%"
   },
   {
@@ -712,7 +712,7 @@
    "kind": "img",
    "src": "img/ctcliffs.jpg",
    "mv": "push",
-   "k": 0.3,
+   "k": 0.07,
    "o": "50% 42%"
   },
   {
@@ -774,15 +774,7 @@
    "top": "Judge Roy Bean's saloon",
    "bottom": "Langtry, Texas, 1900",
    "now": true,
-   "y": 1150
-  },
-  {
-   "a": 4.3,
-   "b": 7.5,
-   "top": "National Police Gazette",
-   "bottom": "29 Feb 1896",
-   "now": true,
-   "y": 1150
+   "y": 1400
   },
   {
    "a": 8.75,
@@ -880,6 +872,10 @@
  "capFrom": 4.1,
  "capoff": [],
  "capband": [
+  {
+   "a": 4.1,
+   "b": 8.55
+  },
   {
    "a": 23.75,
    "b": 32.7
