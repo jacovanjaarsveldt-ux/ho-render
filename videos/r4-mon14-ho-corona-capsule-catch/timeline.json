@@ -725,10 +725,10 @@
    "b": 34.9,
    "kind": "clip",
    "src": "clips/catch.mp4",
-   "from": 41.6,
-   "pos": "41.4% 50%",
-   "zoom": 1.05,
-   "push": 0.05
+   "from": 25.7,
+   "pos": "70.8% 50%",
+   "zoom": 1.15,
+   "push": 0.06
   },
   {
    "a": 34.9,
@@ -744,10 +744,11 @@
    "b": 41.85,
    "kind": "clip",
    "src": "clips/catch.mp4",
-   "from": 25.7,
-   "pos": "70.8% 50%",
-   "zoom": 1.15,
-   "push": 0.06
+   "from": 34.3,
+   "rate": 0.6,
+   "pos": "24.1% 50%",
+   "zoom": 1.05,
+   "push": 0.05
   },
   {
    "a": 41.85,
@@ -840,6 +841,14 @@
    "bottom": "Soviet airfield, Aug 1960",
    "now": true,
    "y": 1170
+  },
+  {
+   "a": 39.35,
+   "b": 41.75,
+   "top": "Pulled aboard",
+   "bottom": "newsreel, slowed down",
+   "now": true,
+   "y": 1170
   }
  ],
  "marks": [
@@ -896,7 +905,8 @@
   27.8,
   33.3,
   34.7,
-  41.9,
+  39.3,
+  41.7,
   44.0,
   46.63
  ],
