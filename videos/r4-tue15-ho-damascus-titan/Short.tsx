@@ -111,7 +111,7 @@ type Tag = { a: number; b: number; top: string; bottom: string; x?: number; y?: 
 const TagC: React.FC<{ g: Tag }> = ({ g }) => {
   const fr = useCurrentFrame(); const dur = f(g.b - g.a); const a = g.now ? 9999 : Math.floor(fr * 2.8);
   const p = g.top.slice(0, a); const w = g.bottom.slice(0, Math.max(0, a - (g.top === "" ? 0 : g.top.length + 2)));
-  const op = interpolate(fr, [0, g.now ? 0 : 3, dur - 8, dur], [g.now ? 1 : 0, 1, 1, 0], clamp);
+  const op = interpolate(fr, [0, g.now ? 1 : 3, dur - 8, dur], [g.now ? 1 : 0, 1, 1, 0], clamp);
   const sh = "0 1px 1px rgba(0,0,0,.95), 0 0 8px rgba(0,0,0,.8)";
   return <div style={{ position: "absolute", left: (g.x ?? 120) - 18, top: (g.y ?? 1310) - 12, padding: "10px 16px", borderRadius: 6, background: "rgba(12,9,5,.62)", opacity: op, fontFamily: TYPE, color: "rgba(246,239,222,.98)", textShadow: sh, maxWidth: 860, whiteSpace: "nowrap" }}>
     {g.top !== "" && <div style={{ fontSize: 26, letterSpacing: "0.18em", textTransform: "uppercase" }}>{p}</div>}
