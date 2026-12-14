@@ -876,10 +876,10 @@
    "a": 18.06,
    "b": 22.64,
    "kind": "img",
-   "src": "img/h1938.jpg",
+   "src": "img/poster.jpg",
    "mv": "push",
    "k": 0.06,
-   "o": "50% 40%"
+   "o": "45% 45%"
   },
   {
    "a": 22.64,
@@ -919,10 +919,10 @@
    "a": 35.56,
    "b": 40.49,
    "kind": "img",
-   "src": "img/ba1930.jpg",
+   "src": "img/home53.jpg",
    "mv": "push",
    "k": 0.06,
-   "o": "50% 35%"
+   "o": "62% 45%"
   },
   {
    "a": 40.49,
@@ -951,22 +951,15 @@
   },
   {
    "a": 50.93,
-   "b": 54.27,
+   "b": 54.85,
    "kind": "img",
-   "src": "img/home53.jpg",
+   "src": "img/seated53.jpg",
    "mv": "push",
    "k": 0.05,
-   "o": "62% 40%"
+   "o": "55% 40%"
   },
   {
-   "a": 54.27,
-   "b": 57.79,
-   "kind": "img",
-   "src": "img/jordal1953.jpg",
-   "mv": "right"
-  },
-  {
-   "a": 57.79,
+   "a": 54.85,
    "b": 59.81,
    "kind": "img",
    "src": "img/show53.jpg",
@@ -978,20 +971,20 @@
    "a": 59.81,
    "b": 64.7,
    "kind": "img",
-   "src": "img/hamar1934.jpg",
+   "src": "img/jordal1953.jpg",
    "mv": "push",
-   "k": 0.07,
-   "o": "50% 55%"
+   "k": 0.06,
+   "o": "45% 45%"
   }
  ],
  "text": [
   {
    "a": 0.0,
    "b": 3.12,
-   "t": "SONJA HENIE\n|NORWAY",
+   "t": "SONJA HENIE\n|HERO OR TRAITOR?",
    "now": true,
-   "y": 1150,
-   "fs": 120
+   "y": 1270,
+   "fs": 104
   }
  ],
  "tags": [
@@ -1004,26 +997,26 @@
    "y": 1170
   },
   {
-   "a": 30.28,
-   "b": 32.07,
-   "top": "A Hitler portrait",
-   "bottom": "1937",
+   "a": 40.69,
+   "b": 42.4,
+   "top": "German troops in Oslo",
+   "bottom": "April 1940",
    "now": true,
    "y": 1170
   },
   {
-   "a": 42.7,
-   "b": 45.9,
-   "top": "Little Norway, Toronto",
-   "bottom": "Norwegian air force camp, 1941",
+   "a": 55.05,
+   "b": 58.25,
+   "top": "Back in Norway",
+   "bottom": "Sonja Henie, 1953",
    "now": true,
    "y": 1170
   },
   {
    "a": 60.01,
    "b": 63.21,
-   "top": "Crowd for Henie, Hamar",
-   "bottom": "Norway, 1934",
+   "top": "Henie's ice show, Oslo",
+   "bottom": "Jordal Amfi, 1953",
    "now": true,
    "y": 1170
   }
