@@ -68,13 +68,13 @@ def build(j, p, i):
     src = frames(p, i, n - POP, n) if pop else frames(p, i, n - 1, n)
     new = list(popup(src, j["ch"]) if pop else endcard(src[0], j["ch"]))
     dst = f"{out}/{os.path.basename(j['src'])[:-4]}-cta.mp4"; rr = "tv" if r == "limited" else "pc"
-    fc = (f"[0:v]trim=end_frame={keep},setpts=N/30/TB,format=yuv420p,setsar=1[a];[1:v]scale=in_range=full:out_color_matrix={m}:out_range={r}:{FL},format=yuv420p,setpts=N/30/TB,setsar=1[b];[a][b]concat=n=2:v=1:a=0[v]")
+    fc = (f"[0:v]trim=end_frame={keep},setpts=N/30/TB,format={i["pix"]},setsar=1[a];[1:v]scale=in_range=full:out_color_matrix={m}:out_range={r}:{FL},format={i["pix"]},setpts=N/30/TB,setsar=1[b];[a][b]concat=n=2:v=1:a=0[v]")
     ab = str(int(i["abr"] or 192000)); aud = ["-map", "0:a", "-c:a", "copy"]
     if not pop:
         T = n / 30; fc += f";[0:a]atrim=end={T},afade=t=out:st={T-.25}:d=.25,apad=whole_dur={T+2}[au]"; aud = ["-map", "[au]", "-c:a", "aac", "-b:a", "192k", "-ar", i["ar"], "-ac", str(i["ach"])]
     tags = sum([[f, v] for f, v in (("-colorspace", i["space"]), ("-color_primaries", i["prim"]), ("-color_trc", i["trc"]), ("-color_range", i["range"])) if v and v != "unknown"], [])
-    cmd = ["ffmpeg", "-nostdin" if 0 else "-y", "-v", "error", "-i", p, "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", "30", "-i", "-", "-filter_complex", fc, "-map", "[v]", *aud,
-           "-r", "30", "-c:v", "libx264", "-preset", "slow", "-crf", "15", "-maxrate", "16000k", "-bufsize", "32000k", "-pix_fmt", "yuv420p", *tags, "-movflags", "+faststart", dst]
+    cmd = ["ffmpeg", "-y", "-v", "error", "-i", p, "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", "30", "-i", "-", "-filter_complex", fc, "-map", "[v]", *aud,
+           "-r", "30", "-c:v", "libx264", "-preset", "slow", "-crf", "15", "-maxrate", "16000k", "-bufsize", "32000k", "-pix_fmt", i["pix"], *tags, "-movflags", "+faststart", dst]
     q = sp.Popen(cmd, stdin=sp.PIPE, stderr=sp.PIPE)
     for f in new: q.stdin.write(f.tobytes())
     _, e = q.communicate(); assert q.returncode == 0, e.decode()[-800:]
@@ -84,7 +84,7 @@ def qa(j, p, i, dst, keep, extra):
     o = probe(dst); pop = j["arm"] == "popup"; want = i["n"] + (0 if pop else END); f = []
     if o["n"] != want: f.append(f"frames {o['n']} want {want}")
     if abs(o["ad"] - o["vd"]) > .12 and abs((o["ad"] - o["vd"]) - (i["ad"] - i["vd"])) > .05: f.append(f"audio {o['ad']} video {o['vd']}")
-    if (o["ar"], o["ach"], o["fps"], o["w"], o["h"], o["pix"]) != (i["ar"], i["ach"], i["fps"], i["w"], i["h"], "yuv420p"): f.append("spec changed")
+    if (o["ar"], o["ach"], o["fps"], o["w"], o["h"], o["pix"]) != (i["ar"], i["ach"], i["fps"], i["w"], i["h"], i["pix"]): f.append("spec changed")
     bl = lambda q: len(re.findall("black_start", sp.run(["ffmpeg", "-nostdin", "-i", q, "-an", "-vf", "blackdetect=d=0.03:pix_th=0.08:pic_th=0.98", "-f", "null", "-"], capture_output=True, text=True).stderr))
     b0, b1 = bl(p), bl(dst)
     if b1 > b0: f.append(f"black runs {b1} source {b0}")
