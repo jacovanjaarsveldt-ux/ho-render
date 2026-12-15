@@ -190,7 +190,7 @@ const Page: React.FC<{ s: any; dur: number }> = ({ s, dur }) => {
   const z = interpolate(t, [0, dur], s.z ?? [1, 1.05], { ...clamp, easing: ease });
   const litAt = s.litAt ?? 0.5;
   const lit = interpolate(t, [litAt - 0.1, litAt + 0.45], [0, 1], { ...clamp, easing: ease });
-  const fade = interpolate(t, [0, 0.2], [0, 1], clamp);
+  const fade = 1;  // this build: hard cut into a page (the 0.2 s fade showed a near-black frame)
   const fl = useFlicker(STILLFL);
   const box = { position: "absolute" as const, left: W / 2 - cx * sc, top: ay - cy * sc, width: s.w * sc, height: s.h * sc };
   const pad = s.pad ?? 8;
