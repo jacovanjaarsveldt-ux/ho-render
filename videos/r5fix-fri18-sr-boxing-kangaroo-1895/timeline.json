@@ -545,13 +545,11 @@
   {
    "a": 5.96,
    "b": 9.25,
-   "kind": "clip",
-   "src": "clips/reck.webm",
-   "from": 8.0,
-   "fit": "contain",
-   "bg": true,
-   "zoom": 0.94,
-   "push": 0.03
+   "kind": "img",
+   "src": "img/wg.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "50% 45%"
   },
   {
    "a": 9.25,
@@ -575,7 +573,7 @@
   },
   {
    "a": 18.54,
-   "b": 20.84,
+   "b": 20.08,
    "kind": "clip",
    "src": "clips/jongleur.webm",
    "from": 12.0,
@@ -585,11 +583,22 @@
    "push": 0.03
   },
   {
-   "a": 20.84,
+   "a": 20.08,
+   "b": 22.33,
+   "kind": "clip",
+   "src": "clips/ringkampf.webm",
+   "from": 10.0,
+   "fit": "contain",
+   "bg": true,
+   "zoom": 0.94,
+   "push": 0.03
+  },
+  {
+   "a": 22.33,
    "b": 24.15,
    "kind": "clip",
-   "src": "clips/serp.mp4",
-   "from": 2.0,
+   "src": "clips/kang.webm",
+   "from": 12.6,
    "fit": "contain",
    "bg": true,
    "zoom": 0.94,
@@ -625,27 +634,12 @@
   },
   {
    "a": 36.59,
-   "b": 38.67,
-   "kind": "clip",
-   "src": "clips/kang.webm",
-   "from": 12.6,
-   "fit": "contain",
-   "bg": true,
-   "zoom": 0.94,
-   "push": 0.03
-  },
-  {
-   "a": 38.67,
    "b": 41.45,
    "kind": "img",
-   "src": "img/adname.jpg",
-   "spot": [
-    0.175,
-    0.039
-   ],
-   "o": "50% 18%",
-   "mv": "push",
-   "k": 0.03
+   "src": "img/side.jpg",
+   "mv": "pull",
+   "k": 0.05,
+   "o": "60% 30%"
   }
  ],
  "text": [
@@ -680,6 +674,14 @@
    "b": 12.05,
    "top": "Max and Emil Skladanowsky",
    "bottom": "with their Bioscop, 1930s",
+   "now": true,
+   "y": 1180
+  },
+  {
+   "a": 14.12,
+   "b": 16.72,
+   "top": "Wintergarten music hall",
+   "bottom": "Berlin, engraving 1888",
    "now": true,
    "y": 1180
   },
