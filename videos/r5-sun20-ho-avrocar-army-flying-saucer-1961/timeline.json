@@ -814,7 +814,10 @@
    "b": 10.61,
    "kind": "img",
    "src": "img/over.jpg",
-   "mv": "hold",
+   "mv": "push",
+   "k": 0.03,
+   "o": "50% 60%",
+   "filter": "brightness(.84)",
    "vig": 0.35
   },
   {
@@ -909,7 +912,7 @@
    "mv": "panx",
    "ar": 1.2026,
    "p0": 0.0,
-   "p1": 0.55,
+   "p1": 0.22,
    "pz": 0.0,
    "color": true,
    "vig": 0.35
@@ -939,7 +942,7 @@
    "b": 3.2,
    "t": "NOT A\n|MOVIE PROP",
    "now": true,
-   "y": 285,
+   "y": 255,
    "fs": 124
   }
  ],
@@ -963,6 +966,15 @@
    "y": 1170
   },
   {
+   "a": 38.78,
+   "b": 41.42,
+   "top": "The tunnel, NASA Ames",
+   "bottom": "1943, still being built",
+   "now": true,
+   "x": 140,
+   "y": 1170
+  },
+  {
    "a": 41.72,
    "b": 43.34,
    "top": "Same tunnel, 1955",
@@ -978,7 +990,7 @@
    "bottom": "Air Force Museum, Ohio",
    "now": true,
    "x": 140,
-   "y": 1170
+   "y": 700
   }
  ],
  "marks": [
