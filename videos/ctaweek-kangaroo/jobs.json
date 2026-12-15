@@ -1,0 +1,13 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "fri18",
+   "time": "17:11",
+   "ch": "sr",
+   "slug": "boxing-kangaroo-1895",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r5-fri18-sr-boxing-kangaroo-1895.mp4",
+   "arm": "endcard"
+  }
+ ]
+}
