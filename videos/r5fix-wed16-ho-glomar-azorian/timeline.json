@@ -1019,7 +1019,7 @@
    "a": 37.47,
    "b": 40.92,
    "kind": "img",
-   "src": "img/model.jpg",
+   "src": "img/model2.jpg",
    "mv": "hold"
   },
   {
@@ -1058,12 +1058,12 @@
    "src": "img/spotnro.jpg",
    "spot": [
     0.5,
-    0.023
+    0.011
    ],
    "blur": 10,
    "mv": "push",
-   "k": 0.04,
-   "o": "20% 50%"
+   "k": 0.03,
+   "o": "45% 50%"
   },
   {
    "a": 55.75,
@@ -1083,6 +1083,7 @@
     0.148,
     0.027
    ],
+   "blur": 2,
    "mv": "push",
    "k": 0.03,
    "o": "50% 15%"
@@ -1112,29 +1113,37 @@
    "t": "HUGHES GLOMAR EXPLORER\n|LONG BEACH, 1976",
    "now": true,
    "y": 1150,
-   "fs": 92
+   "fs": 80
   }
  ],
  "tags": [
   {
    "a": 5.45,
-   "b": 8.05,
+   "b": 11.3,
    "top": "Same class of submarine",
    "bottom": "US Navy photo, 1978",
    "now": true,
    "y": 1190
   },
   {
-   "a": 20.15,
-   "b": 22.75,
+   "a": 2.95,
+   "b": 5.15,
    "top": "Howard Hughes",
    "bottom": "photo, 1938",
    "now": true,
    "y": 1190
   },
   {
+   "a": 37.67,
+   "b": 40.07,
+   "top": "CIA model of the wreck",
+   "bottom": "CIA Museum",
+   "now": true,
+   "y": 1190
+  },
+  {
    "a": 41.12,
-   "b": 43.72,
+   "b": 43.52,
    "top": "Soviet naval ensign",
    "bottom": "museum, today",
    "now": true,
@@ -1142,7 +1151,7 @@
   },
   {
    "a": 47.95,
-   "b": 50.55,
+   "b": 50.35,
    "top": "CIA headquarters",
    "bottom": "Langley, 1973",
    "now": true,
@@ -1150,7 +1159,7 @@
   },
   {
    "a": 52.2,
-   "b": 54.8,
+   "b": 54.6,
    "top": "A Glomar reply",
    "bottom": "NRO letter, 2025",
    "now": true,
