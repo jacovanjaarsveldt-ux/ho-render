@@ -1,0 +1,23 @@
+name: layers
+# Renders the transparent newsletter CTA layers (PNG sequences) from videos/ctalayers and uploads one zip artifact.
+on: { workflow_dispatch: {} }
+jobs:
+  layers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx remotion browser ensure
+      - name: Render
+        run: |
+          V=videos/ctalayers; mkdir -p out/layers
+          for c in ho-popup sr-popup ho-popupx sr-popupx ho-popupmatte ho-popupmattex ho-endcard sr-endcard; do
+            npx remotion render $V/index.tsx $c out/layers/$c --sequence --image-format=png --public-dir=$V/public --concurrency=$(nproc) --log=error
+            ls out/layers/$c | wc -l
+          done
+          cd out/layers && zip -qr ../cta-layers-long.zip .
+      - uses: actions/upload-artifact@v4
+        with: { name: cta-layers-long, path: out/cta-layers-long.zip, retention-days: 7, compression-level: 0 }
