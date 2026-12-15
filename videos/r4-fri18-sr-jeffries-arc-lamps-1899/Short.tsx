@@ -130,8 +130,10 @@ const Captions: React.FC = () => {
   const maxw = mode === "anton" ? 3 : mode === "box" ? 4 : 5;
   const groups: { w: Wd; i: number }[][] = []; let cur: { w: Wd; i: number }[] = [];
   const brk = new Set<number>((tl.capbreak ?? []) as number[]);
-  words.forEach((w, i) => { if (brk.has(i) && cur.length) { groups.push(cur); cur = []; } cur.push({ w, i }); if (cur.length >= maxw || /[.,!?…:]$/.test(w.w)) { groups.push(cur); cur = []; } });
-  if (cur.length) groups.push(cur);
+  const capg = ((tl as any).capg ?? []) as number[][];
+  if (capg.length) capg.forEach(([a0, a1]) => groups.push(words.slice(a0, a1).map((w, k) => ({ w, i: a0 + k }))));
+  else words.forEach((w, i) => { if (brk.has(i) && cur.length) { groups.push(cur); cur = []; } cur.push({ w, i }); if (cur.length >= maxw || /[.,!?…:]$/.test(w.w)) { groups.push(cur); cur = []; } });
+  if (cur.length && !capg.length) groups.push(cur);
   const gi = groups.findIndex((gr, i) => t >= gr[0].w.s - 0.08 && t < Math.min(groups[i + 1]?.[0].w.s ?? 1e9, gr[gr.length - 1].w.e + 0.5));
   if (gi < 0) return null; const g = groups[gi];
   const up = ((tl.capup ?? []) as any[]).some((c) => t >= c.a && t < c.b);
@@ -141,7 +143,7 @@ const Captions: React.FC = () => {
   const word = (w: Wd, i: number, k: number) => {
     const txt = mode === "anton" ? w.w : w.w;
     if (mode === "type") return <span key={k} style={{ display: "inline-block", color: on(w, i) ? ACC : "#1b1610", marginRight: 12 }}>{txt}</span>;
-    return <span key={k} style={{ display: "inline-block", color: on(w, i) ? ACC : "#fff", WebkitTextStroke: mode === "box" ? "0" : "6px #000", paintOrder: "stroke fill", textShadow: mode === "box" ? "none" : "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)", marginRight: mode === "anton" ? 14 : 12 }}>{txt}</span>;
+    return <span key={k} style={{ display: "inline-block", color: on(w, i) ? ((tl as any).capAcc ?? ACC) : "#fff", WebkitTextStroke: mode === "box" ? "0" : "6px #000", paintOrder: "stroke fill", textShadow: mode === "box" ? "none" : "0 4px 0 #000, 0 0 14px rgba(0,0,0,.9)", marginRight: mode === "anton" ? 14 : 12 }}>{txt}</span>;
   };
   const pb = up ? 1340 : (tl.capY ?? (mode === "lower" ? 470 : 440));
   if (mode === "type") return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: pb }}>
@@ -151,7 +153,7 @@ const Captions: React.FC = () => {
     : mode === "lower" ? { fontFamily: ARCH, fontWeight: 900, fontSize: 56, lineHeight: 1.12 }
     : { fontFamily: ARCH, fontWeight: 900, fontSize: 54, lineHeight: 1.15 };
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: pb }}>
-    <div style={{ ...style, textAlign: "center", maxWidth: 900, ...(bx ? { background: "rgba(10,8,6,.78)", padding: "8px 8px 12px 22px", borderRadius: 12 } : {}) }}>
+    <div style={{ ...style, textAlign: "center", maxWidth: 840, ...(bx ? { background: "rgba(10,8,6,.78)", padding: "8px 8px 12px 22px", borderRadius: 12 } : {}) }}>
       {g.map((x, k) => word(x.w, x.i, k))}
     </div>
   </AbsoluteFill>;
