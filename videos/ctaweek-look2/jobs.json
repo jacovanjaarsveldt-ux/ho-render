@@ -1,0 +1,75 @@
+{
+ "mode": "look",
+ "jobs": [
+  {
+   "day": "thu17",
+   "time": "05:09",
+   "ch": "sr",
+   "slug": "bill-pickett-bulldogging",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-sr-bill-pickett-bulldogging.mp4"
+  },
+  {
+   "day": "thu17",
+   "time": "08:06",
+   "ch": "ho",
+   "slug": "lazy-dog-darts",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-ho-lazy-dog-darts.mp4"
+  },
+  {
+   "day": "thu17",
+   "time": "11:04",
+   "ch": "ho",
+   "slug": "apollo11-insurance-covers",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-ho-apollo11-insurance-covers.mp4"
+  },
+  {
+   "day": "thu17",
+   "time": "11:12",
+   "ch": "sr",
+   "slug": "wilma-rudolph",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-sr-wilma-rudolph.mp4"
+  },
+  {
+   "day": "thu17",
+   "time": "14:05",
+   "ch": "ho",
+   "slug": "betty-lou-oliver",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-ho-betty-lou-oliver.mp4"
+  },
+  {
+   "day": "thu17",
+   "time": "17:11",
+   "ch": "sr",
+   "slug": "honus-wagner-t206",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-sr-honus-wagner-t206.mp4"
+  },
+  {
+   "day": "thu17",
+   "time": "20:05",
+   "ch": "ho",
+   "slug": "ivy-mike-elugelab",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-ho-ivy-mike-elugelab.mp4"
+  },
+  {
+   "day": "thu17",
+   "time": "20:12",
+   "ch": "sr",
+   "slug": "shoeless-joe-375",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-sr-shoeless-joe-375.mp4"
+  },
+  {
+   "day": "thu17",
+   "time": "23:10",
+   "ch": "sr",
+   "slug": "owens-raced-horses",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-sr-owens-raced-horses.mp4"
+  },
+  {
+   "day": "fri18",
+   "time": "02:07",
+   "ch": "ho",
+   "slug": "gasbuggy-1967",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-ho-gasbuggy-1967.mp4"
+  }
+ ]
+}

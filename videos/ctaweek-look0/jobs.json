@@ -1,0 +1,75 @@
+{
+ "mode": "look",
+ "jobs": [
+  {
+   "day": "tue15",
+   "time": "05:09",
+   "ch": "sr",
+   "slug": "shelby-dempsey",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r4-tue15-sr-shelby-dempsey.mp4"
+  },
+  {
+   "day": "tue15",
+   "time": "08:06",
+   "ch": "ho",
+   "slug": "skyhook",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r4-tue15-ho-skyhook.mp4"
+  },
+  {
+   "day": "tue15",
+   "time": "11:04",
+   "ch": "ho",
+   "slug": "mary-walker",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r4-tue15-ho-mary-walker.mp4"
+  },
+  {
+   "day": "tue15",
+   "time": "11:12",
+   "ch": "sr",
+   "slug": "bunion-derby",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r4-tue15-sr-bunion-derby.mp4"
+  },
+  {
+   "day": "tue15",
+   "time": "14:05",
+   "ch": "ho",
+   "slug": "damascus-titan",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r4-tue15-ho-damascus-titan.mp4"
+  },
+  {
+   "day": "tue15",
+   "time": "17:12",
+   "ch": "sr",
+   "slug": "blankers-koen",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r4-tue15-sr-blankers-koen.mp4"
+  },
+  {
+   "day": "tue15",
+   "time": "20:06",
+   "ch": "ho",
+   "slug": "bataan-nurses",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r4-tue15-ho-bataan-nurses.mp4"
+  },
+  {
+   "day": "tue15",
+   "time": "20:13",
+   "ch": "sr",
+   "slug": "eisenhower-thorpe",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r4-tue15-sr-eisenhower-thorpe.mp4"
+  },
+  {
+   "day": "tue15",
+   "time": "23:09",
+   "ch": "sr",
+   "slug": "lincoln-wrestling",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r4-tue15-sr-lincoln-wrestling.mp4"
+  },
+  {
+   "day": "wed16",
+   "time": "02:07",
+   "ch": "ho",
+   "slug": "josephine-baker",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r4-wed16-ho-josephine-baker.mp4"
+  }
+ ]
+}
