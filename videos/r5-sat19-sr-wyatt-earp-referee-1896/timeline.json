@@ -907,7 +907,7 @@
   },
   {
    "a": 10.58,
-   "b": 14.0,
+   "b": 14.12,
    "kind": "page",
    "src": "img/pg_cap.jpg",
    "w": 2800,
@@ -925,7 +925,7 @@
    ]
   },
   {
-   "a": 14.0,
+   "a": 14.12,
    "b": 15.76,
    "kind": "img",
    "src": "img/fitz.jpg",
@@ -1148,7 +1148,7 @@
    "y": 1190
   },
   {
-   "a": 14.2,
+   "a": 14.32,
    "b": 15.66,
    "top": "Bob Fitzsimmons",
    "bottom": "boxer",
@@ -1168,7 +1168,7 @@
   {
    "a": 31.54,
    "b": 34.74,
-   "top": "Fitzsimmons, left",
+   "top": "Fitzsimmons in court",
    "bottom": "drawn for the Call, 1896",
    "now": true,
    "x": 140,
