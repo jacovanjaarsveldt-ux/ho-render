@@ -1,5 +1,5 @@
-import React from "react";
-import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, Easing } from "remotion";
+import React, { useEffect, useState } from "react";
+import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, Easing, delayRender, continueRender } from "remotion";
 
 // Newsletter call-to-action for r5 Shorts (15 Dec 2026): "The Morning Replay", free daily email.
 // Two variants, switched in timeline.json by "cta": "popup" | "endcard" | "none" (default none) and "ch": "ho" | "sr".
@@ -16,7 +16,19 @@ export type Ch = "ho" | "sr";
 export const ACCENT: Record<Ch, string> = { ho: "#168AFF", sr: "#E5322D" };
 const FPS = 30;
 const LOGO = "cta/morning-replay-logo.jpg";
-const ANTON = "Anton, Impact, sans-serif", ARCH = "Archivo, 'Arial Black', sans-serif";
+const ANTON = "CtaAnton, Anton, Impact, sans-serif", ARCH = "CtaArchivo, Archivo, 'Arial Black', sans-serif";
+// own font faces, loaded before any CTA frame is captured, so the shrink-to-fit and the pill width are measured with the real fonts
+let FONTS_OK = false;
+const FONTS = typeof document === "undefined" ? Promise.resolve() : Promise.all([
+  ["CtaAnton", "Anton.woff2", "400"], ["CtaArchivo", "Archivo-900.woff2", "900"],
+].map(([n, file, w]) => new FontFace(n, `url(${staticFile(file)})`, { weight: w }).load().then((ff) => (document.fonts as any).add(ff)))).then(() => { FONTS_OK = true; });
+const useCtaFonts = () => {
+  const [ok, setOk] = useState(FONTS_OK);
+  const [h] = useState(() => (FONTS_OK ? null : delayRender("cta fonts")));
+  useEffect(() => { if (!ok) FONTS.then(() => setOk(true)); }, [ok]);
+  useEffect(() => { if (ok && h !== null) continueRender(h); }, [ok, h]);
+  return ok;
+};
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const outCubic = Easing.out(Easing.cubic);
 const outQuad = Easing.out(Easing.quad);
@@ -123,6 +135,7 @@ const POP_TM: Tm = { card: 0, logo: 4, line0: 7, step: 3, cur: { in0: 24, in1: 4
 const END_TM: Tm = { card: 3, logo: 7, line0: 10, step: 3, cur: { in0: 18, in1: 34, C: 38, off0: 48, off1: 58 }, from: [1130, 1560], ctrlK: [0.42, 0.78], awayD: [46, 40] };
 
 const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm }) => {
+  useCtaFonts();
   const acc = ACCENT[ch];
   const C = tm.cur.C;
   // entrance: near-critically damped spring, no cartoon overshoot
@@ -158,7 +171,6 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm 
       fontSize: fs[i], color: col(l.color), whiteSpace: "nowrap", opacity: o,
       transform: g.stack ? `translateY(${off}px)` : `translateX(${off}px)`,
       ...(g.stack ? { left: (l.cx as number) - 600, width: 1200, textAlign: "center" } : { left: l.x }),
-      letterSpacing: l.fam === ANTON ? "0.01em" : "-0.005em",
     };
     if (i < 3) return <div key={i} style={st}>{TEXT[i]}</div>;
     // line 4 is the click target: hover tint, then an accent pill sweeps in under it on the click
@@ -166,7 +178,7 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm 
       <div style={{ position: "absolute", inset: 0, borderRadius: pillH * 0.26, background: rgba(acc, 0.2 * hover * (1 - sweep)) }} />
       <div style={{ position: "absolute", inset: 0, borderRadius: pillH * 0.26, background: acc, clipPath: `inset(0 ${(100 * (1 - sweep)).toFixed(3)}% 0 0 round ${pillH * 0.26}px)`,
         boxShadow: `0 0 ${28 * glow}px ${rgba(acc, 0.55 * glow)}` }} />
-      <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: ANTON, fontSize: fs[3], color: "#fff", whiteSpace: "nowrap", letterSpacing: "0.01em", lineHeight: 1 }}>{TEXT[3]}</div>
+      <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: ANTON, fontSize: fs[3], color: "#fff", whiteSpace: "nowrap", lineHeight: 1 }}>{TEXT[3]}</div>
     </div>;
   };
   return <>
