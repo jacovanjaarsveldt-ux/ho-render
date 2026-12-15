@@ -505,12 +505,21 @@
  "shots": [
   {
    "a": 0.0,
-   "b": 4.78,
+   "b": 3.1,
    "kind": "img",
    "src": "img/ruth1922.jpg",
    "mv": "push",
    "k": 0.1,
    "o": "42% 30%"
+  },
+  {
+   "a": 3.1,
+   "b": 4.78,
+   "kind": "img",
+   "src": "img/ruth1920.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "50% 35%"
   },
   {
    "a": 4.78,
@@ -526,13 +535,11 @@
    "b": 12.76,
    "kind": "img",
    "src": "img/pack.jpg",
-   "mv": "push",
-   "k": 0.05,
-   "o": "45% 45%"
+   "mv": "hold"
   },
   {
    "a": 12.76,
-   "b": 15.0,
+   "b": 15.7,
    "kind": "img",
    "src": "img/helen.jpg",
    "mv": "push",
@@ -540,7 +547,7 @@
    "o": "55% 40%"
   },
   {
-   "a": 15.0,
+   "a": 15.7,
    "b": 18.1,
    "kind": "img",
    "src": "img/tele.jpg",
@@ -550,7 +557,7 @@
    ],
    "spotE": 0.003,
    "blur": 30,
-   "dim": 0.68,
+   "dim": 0.55,
    "mv": "push",
    "k": 0.04,
    "o": "50% 50%"
@@ -624,21 +631,21 @@
    "now": true,
    "y": 1080,
    "fs": 104
-  },
-  {
-   "a": 34.77,
-   "b": 37.27,
-   "t": "25 HOMERS\n|IN 98 GAMES",
-   "now": true,
-   "y": 300,
-   "fs": 116,
-   "keepcap": true
   }
  ],
  "tags": [
   {
+   "a": 4.98,
+   "b": 6.98,
+   "top": "Penn Station, New York",
+   "bottom": "photo 1911",
+   "now": true,
+   "y": 1170,
+   "x": 140
+  },
+  {
    "a": 12.96,
-   "b": 14.56,
+   "b": 14.96,
    "top": "Helen Ruth, his wife",
    "bottom": "photo 1921",
    "now": true,
@@ -647,7 +654,7 @@
   },
   {
    "a": 22.22,
-   "b": 23.82,
+   "b": 24.22,
    "top": "Ballpark food stand",
    "bottom": "Ebbets Field, Brooklyn",
    "now": true,
@@ -656,7 +663,7 @@
   },
   {
    "a": 24.56,
-   "b": 26.16,
+   "b": 27.76,
    "top": "Ruth knocked out",
    "bottom": "Washington, July 1924",
    "now": true,
@@ -665,7 +672,7 @@
   },
   {
    "a": 32.1,
-   "b": 33.7,
+   "b": 34.1,
    "top": "Babe Ruth batting",
    "bottom": "photo c.1921",
    "now": true,
