@@ -387,13 +387,13 @@ const SHOTS = tl.shots as any[];
 const shotAt = (t: number) => SHOTS.findIndex((s) => t >= s.a && t < s.b);
 const MARKS = (() => { const seen = new Set<number>(); return ((tl.marks ?? []) as any[]).filter((m) => { const i = shotAt(m.a + 0.01); if (seen.has(i)) return false; seen.add(i); return true; }); })();
 
-const Reel: React.FC = () => <AbsoluteFill style={{ background: INK }}>
+const Reel: React.FC<{ bare?: boolean }> = ({ bare }) => <AbsoluteFill style={{ background: INK }}>
   {SHOTS.map((s, i) => <Sequence key={i} from={f(s.a)} durationInFrames={Math.max(1, f(s.b) - f(s.a))}><ShotView s={s} /></Sequence>)}
   <Grain />
   {MARKS.map((m, i) => <Sequence key={`m${i}`} from={f(m.a)} durationInFrames={Math.max(1, f(m.b) - f(m.a))}><Mark m={m} i={i} dur={f(m.b) - f(m.a)} /></Sequence>)}
-  {(tl.tags as Tag[]).map((g, i) => <Sequence key={`g${i}`} from={f(g.a)} durationInFrames={Math.max(1, f(g.b) - f(g.a))}><TagC g={g} /></Sequence>)}
-  {(tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={Math.max(1, f(x.b) - f(x.a))}><Big x={x} dur={f(x.b) - f(x.a)} /></Sequence>)}
-  <Captions />
+  {!bare && (tl.tags as Tag[]).map((g, i) => <Sequence key={`g${i}`} from={f(g.a)} durationInFrames={Math.max(1, f(g.b) - f(g.a))}><TagC g={g} /></Sequence>)}
+  {!bare && (tl.text as any[]).map((x, i) => <Sequence key={`t${i}`} from={f(x.a)} durationInFrames={Math.max(1, f(x.b) - f(x.a))}><Big x={x} dur={f(x.b) - f(x.a)} /></Sequence>)}
+  {!bare && <Captions />}
 </AbsoluteFill>;
 
 // ---- newsletter CTA switch (optional module: without NewsletterCta.tsx next to this file the Short still bundles; cta must then be "none")
@@ -410,7 +410,7 @@ const WIN: number[] = tl.ctaWin ?? [Math.max(0, END - 2.7), END];
 const Root: React.FC = () => CTA === "none" ? <Reel /> : <AbsoluteFill style={{ background: INK }}>
   <Sequence durationInFrames={ENDF}><Reel /></Sequence>
   {CTA === "popup" && <Sequence from={f(WIN[0])} durationInFrames={Math.max(1, Math.min(ENDF, f(WIN[1])) - f(WIN[0]))}><CTAMOD.NewsletterPopup ch={CH} /></Sequence>}
-  {CTA === "endcard" && <Sequence from={ENDF} durationInFrames={XF}><CTAMOD.NewsletterEndCard ch={CH} bg={<Freeze frame={ENDF - 1}><Reel /></Freeze>} /></Sequence>}
+  {CTA === "endcard" && <Sequence from={ENDF} durationInFrames={XF}><CTAMOD.NewsletterEndCard ch={CH} bg={<Freeze frame={ENDF - 1}><Reel bare /></Freeze>} /></Sequence>}
 </AbsoluteFill>;
 const TAILF = Math.min(TOTALF - 1, Math.max(0, TOTALF - f(tl.tailSec ?? 9)));
 const Tail: React.FC = () => <Sequence from={-TAILF}><Root /></Sequence>;
