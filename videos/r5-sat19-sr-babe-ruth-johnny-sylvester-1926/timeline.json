@@ -755,7 +755,7 @@
    "kind": "img",
    "src": "img/bed.jpg",
    "mv": "push",
-   "k": 0.05,
+   "k": 0.04,
    "o": "45% 42%"
   },
   {
@@ -865,7 +865,7 @@
    "kind": "img",
    "src": "img/visit.jpg",
    "mv": "push",
-   "k": 0.05,
+   "k": 0.03,
    "o": "45% 32%"
   },
   {
@@ -894,7 +894,7 @@
    "kind": "img",
    "src": "img/r21.jpg",
    "mv": "push",
-   "k": 0.05,
+   "k": 0.06,
    "o": "54% 20%"
   },
   {
@@ -938,7 +938,7 @@
   },
   {
    "a": 4.36,
-   "b": 7.56,
+   "b": 6.76,
    "top": "Johnny Sylvester, aged 11",
    "bottom": "with Babe Ruth, 11 Oct 1926",
    "now": true,
@@ -956,7 +956,7 @@
   },
   {
    "a": 20.56,
-   "b": 23.76,
+   "b": 22.96,
    "top": "Babe Ruth signing",
    "bottom": "A later season",
    "now": true,
@@ -965,7 +965,7 @@
   },
   {
    "a": 31.79,
-   "b": 34.26,
+   "b": 34.19,
    "top": "Babe Ruth, 1926",
    "bottom": "On another hospital visit",
    "now": true,
@@ -974,7 +974,7 @@
   },
   {
    "a": 34.56,
-   "b": 37.54,
+   "b": 36.96,
    "top": "Ruth at bat",
    "bottom": "An earlier season",
    "now": true,
@@ -983,6 +983,16 @@
   }
  ],
  "marks": [
+  {
+   "a": 11.59,
+   "b": 12.78,
+   "underline": [
+    648,
+    708,
+    918
+   ],
+   "w": 8
+  },
   {
    "a": 29.16,
    "b": 31.54,
