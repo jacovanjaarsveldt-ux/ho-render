@@ -784,8 +784,8 @@
    "kind": "img",
    "src": "img/tirpitz.jpg",
    "mv": "push",
-   "k": 0.05,
-   "o": "50% 78%",
+   "k": 0.04,
+   "o": "50% 62%",
    "vig": 0.4
   },
   {
@@ -883,7 +883,9 @@
    "b": 50.52,
    "kind": "img",
    "src": "img/pows.jpg",
-   "mv": "hold",
+   "mv": "push",
+   "k": 0.03,
+   "o": "50% 50%",
    "vig": 0.3
   },
   {
@@ -924,13 +926,13 @@
    "bottom": "Norway, April 1944",
    "now": true,
    "x": 140,
-   "y": 1000
+   "y": 560
   },
   {
    "a": 10.62,
    "b": 12.48,
-   "top": "Hull 131, USS Buchanan",
-   "bottom": "1940, later HMS Campbeltown",
+   "top": "USS Buchanan, 1940",
+   "bottom": "Later HMS Campbeltown",
    "now": true,
    "x": 140,
    "y": 1170
@@ -959,10 +961,10 @@
    "a": 19.52,
    "b": 21.78,
    "ring": [
-    290,
+    330,
     965,
-    265,
-    150
+    255,
+    145
    ]
   },
   {
@@ -978,12 +980,7 @@
  ],
  "capoff": [],
  "capband": [],
- "capup": [
-  {
-   "a": 8.04,
-   "b": 10.42
-  }
- ],
+ "capup": [],
  "extra": [
   0.0,
   0.5,
