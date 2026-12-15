@@ -936,7 +936,8 @@
    "kind": "img",
    "src": "img/brooksR.jpg",
    "pos": "50% 50%",
-   "mv": "hold"
+   "mv": "left",
+   "z": 1.08
   },
   {
    "a": 23.65,
@@ -971,9 +972,7 @@
    "kind": "img",
    "src": "img/camp.jpg",
    "pos": "50% 50%",
-   "mv": "push",
-   "k": 0.05,
-   "o": "80% 35%"
+   "mv": "hold"
   },
   {
    "a": 37.89,
@@ -1046,7 +1045,9 @@
    "b": 64.28,
    "kind": "img",
    "src": "img/wrestle.jpg",
-   "mv": "hold"
+   "mv": "pull",
+   "k": 0.08,
+   "o": "45% 35%"
   }
  ],
  "text": [
@@ -1159,7 +1160,7 @@
   173
  ],
  "cardFont": "archivo",
- "capFrom": 2.87,
+ "capFrom": 2.98,
  "capY": 380,
  "capbreak": [
   2,
