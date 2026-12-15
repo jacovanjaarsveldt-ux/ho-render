@@ -690,19 +690,17 @@
    "src": "img/bullfight.jpg",
    "mv": "panx",
    "ar": 1.8036,
-   "p0": 0.62,
-   "p1": 0.5
+   "p0": 0.36,
+   "p1": 0.44
   },
   {
    "a": 3.7,
    "b": 6.6,
    "kind": "img",
-   "src": "img/statuepan.jpg",
-   "mv": "panx",
-   "ar": 1.2224,
-   "p0": 0.0,
-   "p1": 0.82,
-   "pd": 1.7
+   "src": "img/brothers.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "50% 35%"
   },
   {
    "a": 6.6,
@@ -733,6 +731,16 @@
    "a": 18.2,
    "b": 23.2,
    "kind": "img",
+   "src": "img/bullfight.jpg",
+   "mv": "panx",
+   "ar": 1.8036,
+   "p0": 0.0,
+   "p1": 0.42
+  },
+  {
+   "a": 23.2,
+   "b": 26.2,
+   "kind": "img",
    "src": "img/mexcity.jpg",
    "mv": "panx",
    "ar": 1.2542,
@@ -740,24 +748,14 @@
    "p1": 0.65
   },
   {
-   "a": 23.2,
-   "b": 26.2,
-   "kind": "img",
-   "src": "img/bullfight.jpg",
-   "mv": "panx",
-   "ar": 1.8036,
-   "p0": 0.05,
-   "p1": 0.35
-  },
-  {
    "a": 26.2,
    "b": 29.3,
    "kind": "img",
    "src": "img/mexring.jpg",
    "mv": "panx",
-   "ar": 1.4833,
-   "p0": 0.35,
-   "p1": 0.6
+   "ar": 2.4578,
+   "p0": 0.25,
+   "p1": 0.5
   },
   {
    "a": 29.3,
@@ -773,10 +771,12 @@
    "a": 34.3,
    "b": 39.3,
    "kind": "img",
-   "src": "img/brothers.jpg",
-   "mv": "push",
-   "k": 0.05,
-   "o": "50% 35%"
+   "src": "img/statuepan.jpg",
+   "mv": "panx",
+   "ar": 1.2224,
+   "p0": 0.0,
+   "p1": 0.82,
+   "pd": 4.2
   },
   {
    "a": 39.3,
@@ -810,63 +810,63 @@
  ],
  "tags": [
   {
-   "a": 6.8,
-   "b": 9.2,
-   "top": "Buffalo Vernon, 1910",
-   "bottom": "another bulldogger",
-   "now": false,
-   "s": 1.3,
-   "x": 70,
-   "y": 1180
-  },
-  {
-   "a": 15.4,
-   "b": 17.8,
-   "top": "Rodeo postcard, c.1915",
-   "bottom": "another cowboy",
-   "now": false,
-   "s": 1.3,
-   "x": 70,
-   "y": 1180
-  },
-  {
-   "a": 18.4,
-   "b": 20.8,
-   "top": "Bullfight, Mexico City",
-   "bottom": "c.1905",
-   "now": false,
-   "s": 1.3,
-   "x": 70,
-   "y": 1180
-  },
-  {
-   "a": 29.5,
-   "b": 31.9,
-   "top": "The 101 Ranch, Oklahoma",
-   "bottom": "what was left by the 1980s",
-   "now": false,
-   "s": 1.3,
-   "x": 70,
-   "y": 1180
-  },
-  {
-   "a": 34.5,
-   "b": 36.9,
+   "a": 3.85,
+   "b": 5.75,
    "top": "Pickett brothers, Texas, 1890s",
    "bottom": "Bill is one of these three",
    "now": false,
    "s": 1.3,
-   "x": 70,
+   "x": 130,
    "y": 1180
   },
   {
-   "a": 39.5,
-   "b": 41.9,
+   "a": 6.7,
+   "b": 11.9,
+   "top": "Buffalo Vernon, 1910",
+   "bottom": "another bulldogger",
+   "now": false,
+   "s": 1.3,
+   "x": 130,
+   "y": 300
+  },
+  {
+   "a": 15.3,
+   "b": 17.1,
+   "top": "Rodeo postcard, c.1915",
+   "bottom": "another cowboy",
+   "now": false,
+   "s": 1.3,
+   "x": 130,
+   "y": 1180
+  },
+  {
+   "a": 24.9,
+   "b": 27.5,
+   "top": "Mexican bull rings",
+   "bottom": "c.1905 and c.1915",
+   "now": false,
+   "s": 1.3,
+   "x": 130,
+   "y": 1180
+  },
+  {
+   "a": 29.5,
+   "b": 31.2,
+   "top": "The 101 Ranch, Oklahoma",
+   "bottom": "what was left by the 1980s",
+   "now": false,
+   "s": 1.3,
+   "x": 130,
+   "y": 1180
+  },
+  {
+   "a": 39.4,
+   "b": 41.1,
    "top": "Steer wrestling",
    "bottom": "today",
    "now": false,
    "s": 1.3,
-   "x": 70,
+   "x": 130,
    "y": 1180
   }
  ],
