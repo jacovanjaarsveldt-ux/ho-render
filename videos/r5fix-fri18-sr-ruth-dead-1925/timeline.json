@@ -588,10 +588,10 @@
    "kind": "img",
    "src": "img/op.jpg",
    "spot": [
-    0.5,
-    0.015
+    0.4962,
+    0.0173
    ],
-   "spotE": 0.008,
+   "spotE": 0.003,
    "blur": 14,
    "mv": "push",
    "k": 0.04,
@@ -638,7 +638,7 @@
  "tags": [
   {
    "a": 12.96,
-   "b": 14.9,
+   "b": 14.56,
    "top": "Helen Ruth, his wife",
    "bottom": "photo 1921",
    "now": true,
@@ -647,20 +647,29 @@
   },
   {
    "a": 22.22,
-   "b": 24.26,
+   "b": 23.82,
    "top": "Ballpark food stand",
-   "bottom": "Brooklyn, 1915",
+   "bottom": "Ebbets Field, Brooklyn",
    "now": true,
    "y": 1170,
    "x": 140
   },
   {
    "a": 24.56,
-   "b": 26.66,
+   "b": 26.16,
    "top": "Ruth knocked out",
    "bottom": "Washington, July 1924",
    "now": true,
    "y": 300,
+   "x": 140
+  },
+  {
+   "a": 32.1,
+   "b": 33.7,
+   "top": "Babe Ruth batting",
+   "bottom": "photo c.1921",
+   "now": true,
+   "y": 1170,
    "x": 140
   }
  ],
