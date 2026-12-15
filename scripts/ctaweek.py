@@ -67,7 +67,7 @@ def build(j, p, i):
     m, r = cs(i); n = i["n"]; pop = j["arm"] == "popup"; keep = n - POP if pop else n; extra = POP if pop else END
     src = frames(p, i, n - POP, n) if pop else frames(p, i, n - 1, n)
     new = list(popup(src, j["ch"]) if pop else endcard(src[0], j["ch"]))
-    dst = f"{out}/{os.path.basename(j['src'])[:-4]}-cta.mp4"; rr = "tv" if r == "limited" else "pc"
+    dst = f"{out}/{j.get('out') or os.path.basename(j['src'])[:-4]}-cta.mp4"; rr = "tv" if r == "limited" else "pc"
     fc = (f"[0:v]trim=end_frame={keep},setpts=N/30/TB,format={i["pix"]},setsar=1[a];[1:v]scale=in_range=full:out_color_matrix={m}:out_range={r}:{FL},format={i["pix"]},setpts=N/30/TB,setsar=1[b];[a][b]concat=n=2:v=1:a=0[v]")
     ab = str(int(i["abr"] or 192000)); aud = ["-map", "0:a", "-c:a", "copy"]
     if not pop:

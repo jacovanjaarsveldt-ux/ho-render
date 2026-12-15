@@ -1,0 +1,14 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "tue15",
+   "time": "11:12",
+   "ch": "sr",
+   "slug": "bunion-derby",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r4-tue15-sr-bunion-derby-v2.mp4",
+   "arm": "popup",
+   "out": "r4-tue15-sr-bunion-derby-v2-v2"
+  }
+ ]
+}
