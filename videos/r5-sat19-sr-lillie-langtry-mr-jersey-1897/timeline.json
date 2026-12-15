@@ -714,8 +714,8 @@
    "src": "img/merman_w.jpg",
    "mv": "panx",
    "ar": 1.2974,
-   "p0": 0.5,
-   "p1": 0.645,
+   "p0": 0.585,
+   "p1": 0.66,
    "pz": 0
   },
   {
@@ -768,7 +768,7 @@
   },
   {
    "a": 26.21,
-   "b": 29.52,
+   "b": 28.72,
    "kind": "img",
    "src": "img/start_w.jpg",
    "mv": "panx",
@@ -778,19 +778,19 @@
    "pz": 0
   },
   {
-   "a": 29.52,
-   "b": 34.8,
+   "a": 28.72,
+   "b": 33.12,
    "kind": "img",
    "src": "img/finish_w.jpg",
    "mv": "panx",
-   "ar": 2.6594,
-   "p0": 0.8,
-   "p1": 0.06,
+   "ar": 3.5068,
+   "p0": 0.5,
+   "p1": 0.085,
    "pz": 0,
-   "pd": 3.120000000000001
+   "pd": 3.9200000000000017
   },
   {
-   "a": 34.8,
+   "a": 33.12,
    "b": 36.99,
    "kind": "img",
    "src": "img/snap.jpg",
@@ -840,7 +840,7 @@
  "text": [
   {
    "a": 0.0,
-   "b": 3.1,
+   "b": 1.9,
    "t": "THE OWNER:\n|MR JERSEY",
    "now": true,
    "y": 1245,
@@ -859,7 +859,7 @@
   },
   {
    "a": 10.78,
-   "b": 13.98,
+   "b": 13.18,
    "top": "Newmarket races",
    "bottom": "1900",
    "now": true,
@@ -868,16 +868,16 @@
   },
   {
    "a": 17.61,
-   "b": 20.81,
+   "b": 20.01,
    "top": "The cheap seats",
    "bottom": "London cartoon, 1811",
    "now": true,
    "x": 140,
-   "y": 1150
+   "y": 290
   },
   {
    "a": 26.41,
-   "b": 29.42,
+   "b": 28.62,
    "top": "The start, Newmarket",
    "bottom": "13 October 1897",
    "now": true,
@@ -886,7 +886,7 @@
   },
   {
    "a": 46.41,
-   "b": 49.61,
+   "b": 48.81,
    "top": "Yentoi",
    "bottom": "Her 1908 winner",
    "now": true,
@@ -897,7 +897,7 @@
  "marks": [
   {
    "a": 22.3,
-   "b": 13.38,
+   "b": 24.88,
    "ring": [
     510,
     715,
@@ -980,7 +980,7 @@
  "cap": "lower",
  "hi": "karaoke",
  "cardFont": "archivo",
- "capFrom": 3.1,
+ "capFrom": 1.9,
  "capbreak": [
   34,
   66,
