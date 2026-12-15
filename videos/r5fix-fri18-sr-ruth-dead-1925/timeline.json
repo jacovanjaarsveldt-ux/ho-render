@@ -516,10 +516,10 @@
    "a": 4.78,
    "b": 8.64,
    "kind": "img",
-   "src": "img/penn.jpg",
+   "src": "img/nypenn.jpg",
    "mv": "push",
-   "k": 0.07,
-   "o": "60% 55%"
+   "k": 0.06,
+   "o": "50% 60%"
   },
   {
    "a": 8.64,
@@ -545,10 +545,10 @@
    "kind": "img",
    "src": "img/tele.jpg",
    "spot": [
-    0.5,
-    0.014
+    0.497,
+    0.012
    ],
-   "spotE": 0.008,
+   "spotE": 0.003,
    "blur": 30,
    "dim": 0.68,
    "mv": "push",
@@ -657,7 +657,7 @@
   {
    "a": 24.56,
    "b": 26.66,
-   "top": "Ruth knocked out cold",
+   "top": "Ruth knocked out",
    "bottom": "Washington, July 1924",
    "now": true,
    "y": 300,
