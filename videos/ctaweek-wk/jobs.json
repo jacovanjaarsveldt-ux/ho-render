@@ -1,0 +1,52 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "slug": "sat19-ho-st-nazaire-campbeltown-1942",
+   "ch": "ho",
+   "arm": "popup",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/cta-week-long/wkclean-sat19-ho-st-nazaire-campbeltown-1942-upload.mp4",
+   "out": "sat19-ho-st-nazaire-campbeltown-1942",
+   "slot": "end",
+   "start": 50.0,
+   "len": 165
+  },
+  {
+   "slug": "sat19-ho-thule-b52-1968",
+   "ch": "ho",
+   "arm": "popup",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/cta-week-long/wkclean-sat19-ho-thule-b52-1968-upload.mp4",
+   "out": "sat19-ho-thule-b52-1968",
+   "slot": "mid",
+   "start": 26.88,
+   "len": 165
+  },
+  {
+   "slug": "sun20-ho-nuts-bastogne-1944",
+   "ch": "ho",
+   "arm": "popup",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/cta-week-long/wkclean-sun20-ho-nuts-bastogne-1944-upload.mp4",
+   "out": "sun20-ho-nuts-bastogne-1944",
+   "slot": "late",
+   "start": 39.52,
+   "len": 165
+  },
+  {
+   "slug": "sat19-sr-lillie-langtry-mr-jersey-1897",
+   "ch": "sr",
+   "arm": "popup",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/cta-week-long/wkclean-sat19-sr-lillie-langtry-mr-jersey-1897-upload.mp4",
+   "out": "sat19-sr-lillie-langtry-mr-jersey-1897",
+   "slot": "late",
+   "start": 36.75,
+   "len": 165
+  },
+  {
+   "slug": "sat19-ho-apollo-14-esp-1971",
+   "ch": "ho",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/cta-week-long/wkclean-sat19-ho-apollo-14-esp-1971-upload.mp4",
+   "out": "sat19-ho-apollo-14-esp-1971"
+  }
+ ]
+}
