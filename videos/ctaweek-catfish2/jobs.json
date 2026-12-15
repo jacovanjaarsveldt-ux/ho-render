@@ -1,0 +1,14 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "fri18",
+   "time": "08:06",
+   "ch": "ho",
+   "slug": "cia-robot-catfish",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-ho-cia-robot-catfish-v2.mp4",
+   "arm": "popup",
+   "out": "r4-fri18-ho-cia-robot-catfish-v2"
+  }
+ ]
+}
