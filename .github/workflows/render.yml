@@ -15,6 +15,16 @@ jobs:
     timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
+      - name: Inputs from main for a clean re-render with CTA off
+        if: inputs.mode == 'final' && startsWith(inputs.video, 'wkclean-')
+        run: |
+          V=videos/${{ inputs.video }}; F=$(cat $V/from.txt)
+          git fetch -q --depth 1 origin main && git checkout FETCH_HEAD -- videos/$F
+          cp -a videos/$F/. $V/
+          python3 - <<PY
+          import json; p="$V/timeline.json"; t=json.load(open(p)); t["cta"]="none"; t.pop("ctaWin",None); t.pop("ctaSkip",None); json.dump(t,open(p,"w"))
+          PY
+          rm -f $V/NewsletterCta.tsx
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: npm ci

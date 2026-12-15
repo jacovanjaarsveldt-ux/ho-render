@@ -1,0 +1,22 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "slug": "apollo12-camera",
+   "ch": "ho",
+   "arm": "popup",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r4-wed16-ho-apollo12-camera.mp4",
+   "out": "r4-wed16-ho-apollo12-camera",
+   "slot": "mid",
+   "start": 18.75,
+   "len": 165
+  },
+  {
+   "slug": "bleibtrey-1919",
+   "ch": "sr",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r4-wed16-sr-bleibtrey-1919-v2.mp4",
+   "out": "r4-wed16-sr-bleibtrey-1919-v2"
+  }
+ ]
+}
