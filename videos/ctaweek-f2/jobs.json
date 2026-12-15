@@ -1,0 +1,21 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "fri18",
+   "time": "11:04",
+   "ch": "ho",
+   "slug": "apollo11-1202",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-ho-apollo11-1202.mp4",
+   "arm": "endcard"
+  },
+  {
+   "day": "fri18",
+   "time": "14:05",
+   "ch": "ho",
+   "slug": "princess-elizabeth-ats",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-ho-princess-elizabeth-ats.mp4",
+   "arm": "popup"
+  }
+ ]
+}

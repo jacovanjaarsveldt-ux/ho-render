@@ -1,0 +1,21 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "thu17",
+   "time": "14:05",
+   "ch": "ho",
+   "slug": "betty-lou-oliver",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-ho-betty-lou-oliver.mp4",
+   "arm": "popup"
+  },
+  {
+   "day": "thu17",
+   "time": "17:11",
+   "ch": "sr",
+   "slug": "honus-wagner-t206",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-sr-honus-wagner-t206.mp4",
+   "arm": "endcard"
+  }
+ ]
+}

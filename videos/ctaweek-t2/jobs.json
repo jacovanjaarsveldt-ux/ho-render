@@ -1,0 +1,21 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "thu17",
+   "time": "11:04",
+   "ch": "ho",
+   "slug": "apollo11-insurance-covers",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-ho-apollo11-insurance-covers.mp4",
+   "arm": "popup"
+  },
+  {
+   "day": "thu17",
+   "time": "11:12",
+   "ch": "sr",
+   "slug": "wilma-rudolph",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-sr-wilma-rudolph.mp4",
+   "arm": "endcard"
+  }
+ ]
+}

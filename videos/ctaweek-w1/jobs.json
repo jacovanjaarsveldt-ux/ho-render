@@ -1,0 +1,21 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "wed16",
+   "time": "02:07",
+   "ch": "ho",
+   "slug": "josephine-baker",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r4-wed16-ho-josephine-baker.mp4",
+   "arm": "endcard"
+  },
+  {
+   "day": "wed16",
+   "time": "11:04",
+   "ch": "ho",
+   "slug": "nb36h-reactor",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r4-wed16-ho-nb36h-reactor.mp4",
+   "arm": "endcard"
+  }
+ ]
+}

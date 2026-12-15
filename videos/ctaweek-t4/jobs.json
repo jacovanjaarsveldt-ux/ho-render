@@ -1,0 +1,29 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "thu17",
+   "time": "20:05",
+   "ch": "ho",
+   "slug": "ivy-mike-elugelab",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-ho-ivy-mike-elugelab.mp4",
+   "arm": "popup"
+  },
+  {
+   "day": "thu17",
+   "time": "20:12",
+   "ch": "sr",
+   "slug": "shoeless-joe-375",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-sr-shoeless-joe-375.mp4",
+   "arm": "endcard"
+  },
+  {
+   "day": "thu17",
+   "time": "23:10",
+   "ch": "sr",
+   "slug": "owens-raced-horses",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-sr-owens-raced-horses.mp4",
+   "arm": "endcard"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "thu17",
+   "time": "02:07",
+   "ch": "ho",
+   "slug": "wasp-no-flag",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-ho-wasp-no-flag.mp4",
+   "arm": "endcard"
+  },
+  {
+   "day": "thu17",
+   "time": "08:06",
+   "ch": "ho",
+   "slug": "lazy-dog-darts",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-ho-lazy-dog-darts.mp4",
+   "arm": "popup"
+  }
+ ]
+}

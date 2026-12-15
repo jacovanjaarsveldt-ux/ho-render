@@ -1,0 +1,21 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "fri18",
+   "time": "02:07",
+   "ch": "ho",
+   "slug": "gasbuggy-1967",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-ho-gasbuggy-1967.mp4",
+   "arm": "endcard"
+  },
+  {
+   "day": "fri18",
+   "time": "08:06",
+   "ch": "ho",
+   "slug": "cia-robot-catfish",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-ho-cia-robot-catfish.mp4",
+   "arm": "popup"
+  }
+ ]
+}
