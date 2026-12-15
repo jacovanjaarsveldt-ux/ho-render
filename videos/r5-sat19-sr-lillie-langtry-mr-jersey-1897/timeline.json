@@ -734,7 +734,7 @@
   },
   {
    "a": 10.58,
-   "b": 15.94,
+   "b": 15.77,
    "kind": "img",
    "src": "img/newmkt_w.jpg",
    "mv": "panx",
@@ -744,7 +744,7 @@
    "pz": 0
   },
   {
-   "a": 15.94,
+   "a": 15.77,
    "b": 17.41,
    "kind": "img",
    "src": "img/hat.jpg",
@@ -763,8 +763,8 @@
    "kind": "img",
    "src": "img/colours.jpg",
    "mv": "push",
-   "k": 0.05,
-   "o": "50% 32%"
+   "k": 0.14,
+   "o": "48% 42%"
   },
   {
    "a": 26.21,
@@ -849,15 +849,6 @@
  ],
  "tags": [
   {
-   "a": 8.4,
-   "b": 10.48,
-   "top": "The Prince of Wales",
-   "bottom": "Albert Edward",
-   "now": true,
-   "x": 140,
-   "y": 1150
-  },
-  {
    "a": 10.78,
    "b": 13.18,
    "top": "Newmarket races",
@@ -885,6 +876,15 @@
    "y": 1150
   },
   {
+   "a": 41.2,
+   "b": 43.6,
+   "top": "Langtry at the races",
+   "bottom": "Photo published 1910",
+   "now": true,
+   "x": 140,
+   "y": 1150
+  },
+  {
    "a": 46.41,
    "b": 48.81,
    "top": "Yentoi",
@@ -899,10 +899,10 @@
    "a": 22.3,
    "b": 24.88,
    "ring": [
-    510,
-    715,
-    170,
-    112
+    512,
+    712,
+    182,
+    120
    ]
   }
  ],
