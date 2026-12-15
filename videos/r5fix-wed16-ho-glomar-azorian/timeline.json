@@ -1080,8 +1080,8 @@
    "kind": "img",
    "src": "img/spotaz8.jpg",
    "spot": [
-    0.148,
-    0.027
+    0.43,
+    0.31
    ],
    "blur": 2,
    "mv": "push",
@@ -1121,7 +1121,7 @@
    "a": 5.45,
    "b": 11.3,
    "top": "Same class of submarine",
-   "bottom": "US Navy photo, 1978",
+   "bottom": "US Navy and DoD photos",
    "now": true,
    "y": 1190
   },
@@ -1150,10 +1150,10 @@
    "y": 1190
   },
   {
-   "a": 47.95,
-   "b": 50.35,
-   "top": "CIA headquarters",
-   "bottom": "Langley, 1973",
+   "a": 45.67,
+   "b": 47.65,
+   "top": "CIA film",
+   "bottom": "burial at sea, 1974",
    "now": true,
    "y": 1190
   },
