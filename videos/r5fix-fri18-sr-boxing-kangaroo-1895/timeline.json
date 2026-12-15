@@ -527,7 +527,7 @@
    "b": 3.55,
    "kind": "clip",
    "src": "clips/kang.webm",
-   "from": 9.0,
+   "from": 9.55,
    "fit": "contain",
    "bg": true,
    "zoom": 0.94,
@@ -638,8 +638,8 @@
    "src": "img/lposter.jpg",
    "mv": "panx",
    "ar": 1.3583,
-   "p0": 0.05,
-   "p1": 0.6
+   "p0": 0.35,
+   "p1": 0.97
   },
   {
    "a": 29.08,
@@ -661,12 +661,23 @@
   },
   {
    "a": 36.59,
-   "b": 41.45,
+   "b": 38.53,
    "kind": "img",
    "src": "img/side.jpg",
    "mv": "pull",
    "k": 0.05,
    "o": "60% 30%"
+  },
+  {
+   "a": 38.53,
+   "b": 41.45,
+   "kind": "img",
+   "src": "img/brosw.jpg",
+   "mv": "panx",
+   "ar": 1.1693,
+   "p0": 0.02,
+   "p1": 0.98,
+   "pz": 0.02
   }
  ],
  "text": [
@@ -675,7 +686,7 @@
    "b": 1.85,
    "t": "BOXING KANGAROO,\n|ON FILM",
    "now": true,
-   "y": 1230,
+   "y": 1110,
    "fs": 100
   }
  ],
@@ -686,7 +697,7 @@
    "top": "Sideshow poster",
    "bottom": "Hamburg, 1890s",
    "now": true,
-   "y": 1560
+   "y": 1440
   },
   {
    "a": 3.75,
