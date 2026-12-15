@@ -592,14 +592,10 @@
    "a": 15.8,
    "b": 19.8,
    "kind": "img",
-   "src": "img/spot647.jpg",
-   "spot": [
-    0.5,
-    0.035
-   ],
+   "src": "img/range1912.jpg",
    "mv": "push",
-   "k": 0.04,
-   "o": "94% 51%"
+   "k": 0.05,
+   "o": "40% 30%"
   },
   {
    "a": 19.8,
@@ -617,8 +613,9 @@
    "src": "img/spot656.jpg",
    "spot": [
     0.624,
-    0.026
+    0.01
    ],
+   "spotFade": 0.008,
    "mv": "push",
    "k": 0.04,
    "o": "79% 62%"
@@ -632,7 +629,7 @@
   },
   {
    "a": 29.6,
-   "b": 33.5,
+   "b": 32.4,
    "kind": "img",
    "src": "img/arch238.jpg",
    "mv": "push",
@@ -640,7 +637,7 @@
    "o": "55% 60%"
   },
   {
-   "a": 33.5,
+   "a": 32.4,
    "b": 36.9,
    "kind": "img",
    "src": "img/flags241.jpg",
@@ -660,17 +657,21 @@
    "a": 39.6,
    "b": 43.33,
    "kind": "img",
-   "src": "img/p1943.jpg",
+   "src": "img/spot647.jpg",
+   "spot": [
+    0.508,
+    0.024
+   ],
+   "spotFade": 0.008,
    "mv": "push",
-   "k": 0.05,
-   "o": "50% 30%",
-   "callback": true
+   "k": 0.04,
+   "o": "94% 51%"
   }
  ],
  "text": [
   {
    "a": 0.0,
-   "b": 3.9,
+   "b": 3.1,
    "t": "GEORGE S. PATTON\n|OLYMPIAN",
    "now": true,
    "y": 1180,
@@ -695,33 +696,31 @@
    "y": 1330
   },
   {
-   "a": 29.8,
-   "b": 32.5,
-   "top": "Cross-country run, 1912",
-   "bottom": "Gr\u00f6nhagen, Sweden",
+   "a": 16.0,
+   "b": 18.2,
+   "top": "Olympic range, Stockholm",
+   "bottom": "rifle event, 1912",
    "now": false,
    "y": 1330
   },
   {
-   "a": 33.7,
-   "b": 36.4,
-   "top": "Swedish flags raised",
-   "bottom": "Pentathlon, 1912",
+   "a": 20.0,
+   "b": 22.2,
+   "top": "Lt. George S. Patton",
+   "bottom": "1916",
+   "now": false,
+   "y": 1330
+  },
+  {
+   "a": 29.8,
+   "b": 32.0,
+   "top": "Swedish rival Gr\u00f6nhagen",
+   "bottom": "Cross-country run, 1912",
    "now": false,
    "y": 1330
   }
  ],
  "marks": [
-  {
-   "a": 18.5,
-   "b": 19.7,
-   "ring": [
-    1022,
-    972,
-    44,
-    30
-   ]
-  },
   {
    "a": 25.3,
    "b": 27.7,
@@ -730,6 +729,16 @@
     1198,
     48,
     34
+   ]
+  },
+  {
+   "a": 41.6,
+   "b": 43.33,
+   "ring": [
+    1016,
+    992,
+    38,
+    46
    ]
   }
  ],

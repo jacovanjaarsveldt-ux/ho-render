@@ -53,7 +53,7 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
   }
   const z0 = x.z ?? 1; const fl = `${x.filter ?? ""} ${GRADE === "none" ? "" : GRADE}`.trim() || "none";
   if (x.spot) {  // r5fix Spot: a real page with ONE line lit. spot=[yCentre, halfHeight] as fractions of the frame; the rest blurred and dimmed.
-    const [yc, hh] = x.spot; const e = 0.025;
+    const [yc, hh] = x.spot; const e = x.spotFade ?? 0.025;
     const mask = `linear-gradient(to bottom, transparent ${(yc - hh - e) * 100}%, #000 ${(yc - hh) * 100}%, #000 ${(yc + hh) * 100}%, transparent ${(yc + hh + e) * 100}%)`;
     const lit = interpolate(fr, [0, 10], [0, 1], clamp);
     const tone = "grayscale(1) sepia(0.3) contrast(1.12)";
