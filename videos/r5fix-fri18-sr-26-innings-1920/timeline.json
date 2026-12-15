@@ -934,7 +934,7 @@
    "top": "Umpire Barry McCormick",
    "bottom": "he called the game",
    "now": true,
-   "y": 1440
+   "y": 1385
   },
   {
    "a": 46.37,
@@ -984,7 +984,12 @@
    "b": 60.0
   }
  ],
- "capup": [],
+ "capup": [
+  {
+   "a": 56.16,
+   "b": 60.0
+  }
+ ],
  "extra": [
   0.0,
   0.5,
