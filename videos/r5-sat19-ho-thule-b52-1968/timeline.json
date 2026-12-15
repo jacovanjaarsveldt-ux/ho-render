@@ -738,13 +738,15 @@
    "ar": 1.5734,
    "p0": 0.25,
    "p1": 0.8,
-   "pz": 0.02
+   "pz": 0.02,
+   "color": true
   },
   {
    "a": 8.55,
    "b": 12.06,
    "kind": "img",
    "src": "img/lower.jpg",
+   "color": true,
    "mv": "push",
    "k": 0.07,
    "o": "50% 55%"
@@ -776,16 +778,17 @@
    "a": 23.54,
    "b": 26.42,
    "kind": "img",
-   "src": "img/mcraney.jpg",
+   "src": "img/barrels.jpg",
    "mv": "push",
    "k": 0.06,
-   "o": "50% 50%"
+   "o": "55% 45%"
   },
   {
    "a": 26.42,
    "b": 28.85,
    "kind": "img",
    "src": "img/camp.jpg",
+   "color": true,
    "mv": "push",
    "k": 0.08,
    "o": "45% 55%"
@@ -795,6 +798,7 @@
    "b": 30.21,
    "kind": "img",
    "src": "img/heli.jpg",
+   "color": true,
    "mv": "hold"
   },
   {
@@ -804,9 +808,10 @@
    "src": "img/loader.jpg",
    "mv": "panx",
    "ar": 1.1521,
-   "p0": 0.1,
-   "p1": 0.75,
-   "pz": 0.0
+   "p0": 0.05,
+   "p1": 0.55,
+   "pz": 0.0,
+   "color": true
   },
   {
    "a": 32.14,
@@ -829,6 +834,7 @@
    "b": 41.53,
    "kind": "img",
    "src": "img/sleds.jpg",
+   "color": true,
    "mv": "hold"
   },
   {
@@ -836,6 +842,7 @@
    "b": 44.65,
    "kind": "img",
    "src": "img/b28.jpg",
+   "color": true,
    "mv": "hold"
   },
   {
@@ -843,6 +850,7 @@
    "b": 46.85,
    "kind": "img",
    "src": "img/seabed.jpg",
+   "color": true,
    "mv": "push",
    "k": 0.08,
    "o": "50% 46%"
@@ -873,7 +881,7 @@
  "text": [
   {
    "a": 0.0,
-   "b": 2.9,
+   "b": 2.4,
    "t": "THULE, GREENLAND\n|1968",
    "now": true,
    "y": 700,
