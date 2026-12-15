@@ -726,7 +726,7 @@
    "a": 3.06,
    "b": 4.52,
    "kind": "img",
-   "src": "img/hangar.jpg",
+   "src": "img/towle.jpg",
    "mv": "hold"
   },
   {
@@ -760,28 +760,36 @@
   },
   {
    "a": 14.73,
-   "b": 20.18,
+   "b": 18.18,
    "kind": "img",
    "src": "img/scar.jpg",
    "mv": "push",
-   "k": 0.06,
-   "o": "50% 20%"
+   "k": 0.05,
+   "o": "50% 15%"
+  },
+  {
+   "a": 18.18,
+   "b": 20.18,
+   "kind": "img",
+   "src": "img/barrels.jpg",
+   "mv": "hold"
   },
   {
    "a": 20.18,
    "b": 23.54,
    "kind": "img",
-   "src": "img/core.jpg",
+   "src": "img/gear.jpg",
+   "color": true,
    "mv": "hold"
   },
   {
    "a": 23.54,
    "b": 26.42,
    "kind": "img",
-   "src": "img/barrels.jpg",
+   "src": "img/core.jpg",
    "mv": "push",
    "k": 0.06,
-   "o": "55% 45%"
+   "o": "50% 40%"
   },
   {
    "a": 26.42,
@@ -806,18 +814,15 @@
    "b": 32.14,
    "kind": "img",
    "src": "img/loader.jpg",
-   "mv": "panx",
-   "ar": 1.1521,
-   "p0": 0.0,
-   "p1": 0.4,
-   "pz": 0.0,
-   "color": true
+   "color": true,
+   "mv": "hold"
   },
   {
    "a": 32.14,
    "b": 33.78,
    "kind": "img",
-   "src": "img/lift.jpg",
+   "src": "img/weld.jpg",
+   "color": true,
    "mv": "hold"
   },
   {
@@ -849,40 +854,39 @@
    "a": 44.65,
    "b": 46.85,
    "kind": "img",
-   "src": "img/seabed.jpg",
-   "color": true,
-   "mv": "push",
-   "k": 0.08,
-   "o": "50% 46%"
+   "src": "img/star3b.jpg",
+   "mv": "panx",
+   "ar": 1.3005,
+   "p0": 0.04,
+   "p1": 0.2,
+   "pz": 0.0
   },
   {
    "a": 46.85,
    "b": 49.53,
    "kind": "img",
-   "src": "img/star3.jpg",
-   "mv": "panx",
-   "ar": 1.2745,
-   "p0": 0.3,
-   "p1": 0.62,
-   "pz": 0.0
+   "src": "img/star3c.jpg",
+   "mv": "push",
+   "k": 0.06,
+   "o": "55% 50%"
   },
   {
    "a": 49.53,
    "b": 52.41,
    "kind": "img",
-   "src": "img/star3b.jpg",
+   "src": "img/star3.jpg",
    "mv": "panx",
-   "ar": 1.3005,
-   "p0": 0.35,
-   "p1": 0.75,
+   "ar": 1.2745,
+   "p0": 0.3,
+   "p1": 0.5,
    "pz": 0.0
   }
  ],
  "text": [
   {
    "a": 0.0,
-   "b": 2.4,
-   "t": "THULE, GREENLAND\n|1968",
+   "b": 2.3,
+   "t": "RADIOACTIVE SNOW\n|INSIDE, 1968",
    "now": true,
    "y": 700,
    "fs": 84
@@ -941,10 +945,31 @@
    "bottom": "Thule, August 1968",
    "now": true,
    "x": 140,
-   "y": 1170
+   "y": 560
   }
  ],
- "marks": [],
+ "marks": [
+  {
+   "a": 15.08,
+   "b": 17.88,
+   "ring": [
+    540,
+    340,
+    280,
+    165
+   ]
+  },
+  {
+   "a": 43.93,
+   "b": 44.6,
+   "ring": [
+    450,
+    545,
+    385,
+    205
+   ]
+  }
+ ],
  "capoff": [],
  "capband": [],
  "capup": [],
