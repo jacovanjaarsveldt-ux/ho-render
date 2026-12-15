@@ -703,7 +703,14 @@
    "src": "img/brspot.jpg",
    "spot": [
     0.5,
-    0.05
+    0.017
+   ],
+   "spote": 0.008,
+   "spot2": [
+    854,
+    921,
+    95,
+    130
    ],
    "o": "50% 50%",
    "mv": "push",
@@ -722,8 +729,8 @@
  "text": [
   {
    "a": 0.0,
-   "b": 2.7,
-   "t": "46\u00a2\n|NORAD 1980",
+   "b": 2.5,
+   "t": "46\u00a2\n|FALSE ALARM",
    "now": true,
    "y": 330,
    "fs": 150
@@ -732,15 +739,15 @@
  "tags": [
   {
    "a": 0.0,
-   "b": 2.8,
+   "b": 3.5,
    "top": "Stand-ins: 1970s chips",
-   "bottom": "Intel 1103",
+   "bottom": "not the NORAD part",
    "now": true,
    "y": 1180
   },
   {
    "a": 9.48,
-   "b": 12.08,
+   "b": 11.48,
    "top": "NORAD command center",
    "bottom": "photo 1984",
    "now": false,
@@ -748,7 +755,7 @@
   },
   {
    "a": 6.47,
-   "b": 9.07,
+   "b": 8.47,
    "top": "Cheyenne Mountain, NORAD",
    "bottom": "photo 1968",
    "now": false,
@@ -758,6 +765,14 @@
    "a": 18.62,
    "b": 20.1,
    "top": "SAC alert drill, 1960s",
+   "bottom": "stand-in",
+   "now": false,
+   "y": 1180
+  },
+  {
+   "a": 20.4,
+   "b": 21.74,
+   "top": "B-52 engine start",
    "bottom": "stand-in",
    "now": false,
    "y": 1180
@@ -776,10 +791,10 @@
    "a": 38.0,
    "b": 39.96,
    "ring": [
-    880,
-    955,
-    55,
-    80
+    854,
+    921,
+    62,
+    92
    ]
   }
  ],

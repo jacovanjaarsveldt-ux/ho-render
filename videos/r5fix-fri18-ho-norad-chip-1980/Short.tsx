@@ -53,7 +53,7 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
   }
   const z0 = x.z ?? 1; const fl = `${x.filter ?? ""} ${GRADE === "none" ? "" : GRADE}`.trim() || "none";
   if (x.spot) {  // r5fix Spot: a real page with ONE line lit. spot=[yCentre, halfHeight] as fractions of the frame; the rest blurred and dimmed.
-    const [yc, hh] = x.spot; const e = 0.025;
+    const [yc, hh] = x.spot; const e = x.spote ?? 0.025; const s2 = x.spot2;  // spot2=[cx,cy,rx,ry] px: a second lit patch on the same page (a margin mark)
     const mask = `linear-gradient(to bottom, transparent ${(yc - hh - e) * 100}%, #000 ${(yc - hh) * 100}%, #000 ${(yc + hh) * 100}%, transparent ${(yc + hh + e) * 100}%)`;
     const lit = interpolate(fr, [0, 10], [0, 1], clamp);
     const tone = "grayscale(1) sepia(0.3) contrast(1.12)";
@@ -63,6 +63,9 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
       <AbsoluteFill style={{ WebkitMaskImage: mask, maskImage: mask, opacity: lit }}>
         <Img src={staticFile(s.src)} style={{ ...st, filter: `${tone} brightness(1.06)` }} />
       </AbsoluteFill>
+      {s2 && <AbsoluteFill style={{ WebkitMaskImage: `radial-gradient(ellipse ${s2[2]}px ${s2[3]}px at ${s2[0]}px ${s2[1]}px, #000 75%, transparent 100%)`, maskImage: `radial-gradient(ellipse ${s2[2]}px ${s2[3]}px at ${s2[0]}px ${s2[1]}px, #000 75%, transparent 100%)`, opacity: lit }}>
+        <Img src={staticFile(s.src)} style={{ ...st, filter: `${tone} brightness(1.06)` }} />
+      </AbsoluteFill>}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 60% at 50% 50%, transparent 55%, rgba(0,0,0,.55) 100%)" }} />
     </AbsoluteFill>;
   }
