@@ -1,0 +1,14 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "wed16",
+   "time": "02:07",
+   "ch": "ho",
+   "slug": "josephine-baker",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r4-wed16-ho-josephine-baker-v2.mp4",
+   "arm": "endcard",
+   "out": "r4-wed16-ho-josephine-baker-v2"
+  }
+ ]
+}
