@@ -527,7 +527,7 @@
    "b": 3.55,
    "kind": "clip",
    "src": "clips/kang.webm",
-   "from": 9.55,
+   "from": 10.35,
    "fit": "contain",
    "bg": true,
    "zoom": 0.94,
@@ -638,8 +638,8 @@
    "src": "img/lposter.jpg",
    "mv": "panx",
    "ar": 1.3583,
-   "p0": 0.35,
-   "p1": 0.97
+   "p0": 0.6,
+   "p1": 1.0
   },
   {
    "a": 29.08,
@@ -670,14 +670,21 @@
   },
   {
    "a": 38.53,
+   "b": 39.47,
+   "kind": "img",
+   "src": "img/brosemil.jpg",
+   "mv": "push",
+   "k": 0.03,
+   "o": "50% 20%"
+  },
+  {
+   "a": 39.47,
    "b": 41.45,
    "kind": "img",
-   "src": "img/brosw.jpg",
-   "mv": "panx",
-   "ar": 1.1693,
-   "p0": 0.02,
-   "p1": 0.98,
-   "pz": 0.02
+   "src": "img/brosmax.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "50% 20%"
   }
  ],
  "text": [
@@ -686,7 +693,7 @@
    "b": 1.85,
    "t": "BOXING KANGAROO,\n|ON FILM",
    "now": true,
-   "y": 1110,
+   "y": 1080,
    "fs": 100
   }
  ],
@@ -697,7 +704,7 @@
    "top": "Sideshow poster",
    "bottom": "Hamburg, 1890s",
    "now": true,
-   "y": 1440
+   "y": 1400
   },
   {
    "a": 3.75,
@@ -718,16 +725,16 @@
   {
    "a": 9.45,
    "b": 10.73,
-   "top": "Max and Emil Skladanowsky",
-   "bottom": "with their Bioscop, 1930s",
+   "top": "Max Skladanowsky",
+   "bottom": "photo 1930s",
    "now": true,
    "y": 1180
   },
   {
-   "a": 14.12,
-   "b": 16.22,
-   "top": "Wintergarten music hall",
-   "bottom": "photo 1881",
+   "a": 24.35,
+   "b": 26.45,
+   "top": "Cinematographe Lumiere",
+   "bottom": "poster 1896",
    "now": true,
    "y": 1180
   },
