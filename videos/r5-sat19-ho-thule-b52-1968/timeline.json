@@ -787,9 +787,7 @@
    "b": 26.42,
    "kind": "img",
    "src": "img/core.jpg",
-   "mv": "push",
-   "k": 0.06,
-   "o": "50% 40%"
+   "mv": "hold"
   },
   {
    "a": 26.42,
@@ -840,7 +838,9 @@
    "kind": "img",
    "src": "img/sleds.jpg",
    "color": true,
-   "mv": "hold"
+   "mv": "push",
+   "k": 0.05,
+   "o": "60% 45%"
   },
   {
    "a": 41.53,
@@ -885,7 +885,7 @@
  "text": [
   {
    "a": 0.0,
-   "b": 2.3,
+   "b": 1.9,
    "t": "RADIOACTIVE SNOW\n|INSIDE, 1968",
    "now": true,
    "y": 700,
@@ -905,8 +905,8 @@
   {
    "a": 8.75,
    "b": 11.25,
-   "top": "B-52 lower deck",
-   "bottom": "Same type, 2006",
+   "top": "Lower deck, later B-52",
+   "bottom": "Photo from 2006",
    "now": true,
    "x": 140,
    "y": 1170
@@ -972,12 +972,7 @@
  ],
  "capoff": [],
  "capband": [],
- "capup": [
-  {
-   "a": 20.18,
-   "b": 23.54
-  }
- ],
+ "capup": [],
  "extra": [
   0.0,
   0.5,
@@ -1029,7 +1024,7 @@
    },
    {
     "a": 41.48,
-    "b": 46.45,
+    "b": 44.55,
     "from": 48.0,
     "db": -24,
     "fin": 0.4,
