@@ -3,7 +3,7 @@
 # any other mode composites the newsletter CTA onto finished Shorts (scripts/ctaweek.py). Output in out/strips.
 set -e
 J="$(dirname "$(dirname "$1")")/jobs.json"; mkdir -p out/strips
-if grep -q '"mode": "publish"' "$J"; then
+if grep -qE '"mode": ?"publish"' "$J"; then
   # videos/<v>/jobs.json {"mode":"publish","runs":[ids]}: copies every mp4 / jpg / json of those runs' artifacts into release cta-week-long
   for id in $(python3 -c "import json,sys;print(' '.join(str(x) for x in json.load(open(sys.argv[1]))['runs']))" "$J"); do
     mkdir -p pub/$id && gh run download $id -R jacovanjaarsveldt-ux/ho-render -D pub/$id
