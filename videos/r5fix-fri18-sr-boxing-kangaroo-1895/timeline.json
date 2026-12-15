@@ -651,10 +651,10 @@
    "kind": "img",
    "src": "img/adname.jpg",
    "spot": [
-    0.276,
-    0.14
+    0.175,
+    0.039
    ],
-   "o": "50% 28%",
+   "o": "50% 18%",
    "mv": "push",
    "k": 0.03
   }
@@ -662,8 +662,8 @@
  "text": [
   {
    "a": 0.0,
-   "b": 2.5,
-   "t": "THE BOXING\n|KANGAROO",
+   "b": 1.85,
+   "t": "THE ORIGINAL\n|MOVIE STAR",
    "now": true,
    "y": 1230,
    "fs": 116
@@ -676,7 +676,7 @@
    "top": "Sideshow poster",
    "bottom": "Hamburg, 1890s",
    "now": true,
-   "y": 300
+   "y": 1560
   },
   {
    "a": 3.75,
