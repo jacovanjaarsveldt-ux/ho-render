@@ -1002,8 +1002,8 @@
    "src": "img/camp.jpg",
    "pos": "50% 50%",
    "mv": "push",
-   "k": 0.07,
-   "o": "62% 35%"
+   "k": 0.05,
+   "o": "80% 35%"
   },
   {
    "a": 41.84,
@@ -1053,9 +1053,10 @@
    "a": 57.78,
    "b": 60.25,
    "kind": "img",
-   "src": "img/map.jpg",
-   "pos": "50% 40%",
-   "mv": "hold"
+   "src": "img/stevens.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "55% 40%"
   },
   {
    "a": 60.25,
@@ -1114,18 +1115,18 @@
    "y": 1330
   },
   {
-   "a": 34.81,
-   "b": 36.59,
-   "top": "Lincoln, about 1846",
-   "bottom": "his earliest known photo",
+   "a": 36.89,
+   "b": 39.69,
+   "top": "Captain Lincoln in camp",
+   "bottom": "illustration, 1915",
    "now": true,
    "y": 1330
   },
   {
    "a": 57.98,
    "b": 60.15,
-   "top": "The Black Hawk War",
-   "bottom": "Frank E. Stevens, 1903",
+   "top": "Frank E. Stevens",
+   "bottom": "wrote The Black Hawk War, 1903",
    "now": true,
    "y": 1330
   }
