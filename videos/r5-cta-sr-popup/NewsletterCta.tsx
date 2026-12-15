@@ -215,7 +215,7 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm; fx: Fx }> = ({ ch, fr
   // envelope: glides along the button (eased), the accent wipes in behind it under the text, flap snaps shut, small bounce, whooshes off up-right
   const eh = bh * 0.5, ew = eh * 68 / 62;
   const u = interpolate(fr, [E_.a, E_.s1], [0, 1], { ...clamp, easing: Easing.bezier(0.45, 0, 0.2, 1) });
-  const ex0 = bx - ew * 0.25, ex1 = bx + bw - ew * 0.6;
+  const ex0 = bx - ew * 0.5, ex1 = bx + bw + ew * 0.04;   // ends straddling the button's right edge, off the words
   const ecx = ex0 + (ex1 - ex0) * u, ecy = by + bh / 2 - 8 * Math.sin(Math.PI * u);
   const wipe = Math.max(Math.min(1, Math.max(0, (ecx - bx) / bw)), interpolate(fr, [E_.s1, E_.f + 4], [Math.max(0, (ex1 - bx) / bw), 1], { ...clamp, easing: outCubic }) * (fr >= E_.s1 ? 1 : 0));
   const flapK = interpolate(fr, [E_.f, E_.f + 3], [0, 1], { ...clamp, easing: Easing.in(Easing.quad) });
