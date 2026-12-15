@@ -549,7 +549,8 @@
     0.014
    ],
    "spotE": 0.008,
-   "blur": 14,
+   "blur": 30,
+   "dim": 0.68,
    "mv": "push",
    "k": 0.04,
    "o": "50% 50%"
@@ -576,10 +577,10 @@
    "a": 24.36,
    "b": 28.09,
    "kind": "img",
-   "src": "img/ruthny.jpg",
+   "src": "img/knocked.jpg",
    "mv": "push",
    "k": 0.05,
-   "o": "50% 35%"
+   "o": "55% 72%"
   },
   {
    "a": 28.09,
@@ -618,7 +619,7 @@
  "text": [
   {
    "a": 0.0,
-   "b": 2.0,
+   "b": 1.8,
    "t": "PREMATURE\n|OBITUARY",
    "now": true,
    "y": 1080,
@@ -626,7 +627,7 @@
   },
   {
    "a": 34.77,
-   "b": 37.57,
+   "b": 37.27,
    "t": "25 HOMERS\n|IN 98 GAMES",
    "now": true,
    "y": 300,
@@ -651,6 +652,15 @@
    "bottom": "Brooklyn, 1915",
    "now": true,
    "y": 1170,
+   "x": 140
+  },
+  {
+   "a": 24.56,
+   "b": 26.66,
+   "top": "Ruth knocked out cold",
+   "bottom": "Washington, July 1924",
+   "now": true,
+   "y": 300,
    "x": 140
   }
  ],
@@ -693,7 +703,7 @@
  "hi": "karaoke",
  "cardFont": "archivo",
  "grade": "none",
- "capFrom": 2.0,
+ "capFrom": 1.9,
  "silence": [
   {
    "a": 12.45,

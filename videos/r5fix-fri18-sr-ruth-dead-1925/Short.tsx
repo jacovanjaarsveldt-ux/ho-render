@@ -59,7 +59,7 @@ const Still: React.FC<{ s: Shot }> = ({ s }) => {
     const tone = "grayscale(1) sepia(0.3) contrast(1.12)";
     const st: any = { position: "absolute", width: "100%", height: "100%", objectFit: "cover", objectPosition: x.pos ?? "50% 50%", transformOrigin: o, transform: `scale(${scl * z0})` };
     return <AbsoluteFill style={{ overflow: "hidden", background: INK }}>
-      <Img src={staticFile(s.src)} style={{ ...st, filter: `${tone} blur(${x.blur ?? 7}px) brightness(${1 - 0.5 * lit})` }} />
+      <Img src={staticFile(s.src)} style={{ ...st, filter: `${tone} blur(${x.blur ?? 7}px) brightness(${1 - (x.dim ?? 0.5) * lit})` }} />
       <AbsoluteFill style={{ WebkitMaskImage: mask, maskImage: mask, opacity: lit }}>
         <Img src={staticFile(s.src)} style={{ ...st, filter: `${tone} brightness(1.06)` }} />
       </AbsoluteFill>
