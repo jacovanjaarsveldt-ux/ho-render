@@ -1,0 +1,39 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "slug": "ruth-dead-1925",
+   "ch": "sr",
+   "arm": "popup",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r5-fri18-sr-ruth-dead-1925.mp4",
+   "out": "r5-fri18-sr-ruth-dead-1925",
+   "slot": "mid",
+   "start": 18.32,
+   "len": 165
+  },
+  {
+   "slug": "cia-robot-catfish",
+   "ch": "ho",
+   "arm": "popup",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-ho-cia-robot-catfish-v2.mp4",
+   "out": "r4-fri18-ho-cia-robot-catfish-v2",
+   "slot": "mid",
+   "start": 31.21,
+   "len": 165
+  },
+  {
+   "slug": "apollo11-1202",
+   "ch": "ho",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-ho-apollo11-1202.mp4",
+   "out": "r4-fri18-ho-apollo11-1202"
+  },
+  {
+   "slug": "26-innings-1920",
+   "ch": "sr",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r5-fri18-sr-26-innings-1920.mp4",
+   "out": "r5-fri18-sr-26-innings-1920"
+  }
+ ]
+}

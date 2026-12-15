@@ -1,0 +1,36 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "slug": "lincoln-wrestling",
+   "ch": "sr",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r5-tue15-sr-lincoln-wrestling.mp4",
+   "out": "r5-tue15-sr-lincoln-wrestling"
+  },
+  {
+   "slug": "josephine-baker",
+   "ch": "ho",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r4-wed16-ho-josephine-baker-v2.mp4",
+   "out": "r4-wed16-ho-josephine-baker-v2"
+  },
+  {
+   "slug": "patton-1912",
+   "ch": "sr",
+   "arm": "popup",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r5-wed16-sr-patton-1912.mp4",
+   "out": "r5-wed16-sr-patton-1912",
+   "slot": "late",
+   "start": 32.41,
+   "len": 165
+  },
+  {
+   "slug": "nb36h-reactor",
+   "ch": "ho",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r4-wed16-ho-nb36h-reactor.mp4",
+   "out": "r4-wed16-ho-nb36h-reactor"
+  }
+ ]
+}

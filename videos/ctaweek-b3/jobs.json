@@ -1,0 +1,39 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "slug": "apollo11-insurance-covers",
+   "ch": "ho",
+   "arm": "popup",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-ho-apollo11-insurance-covers.mp4",
+   "out": "r4-thu17-ho-apollo11-insurance-covers",
+   "slot": "late",
+   "start": 44.22,
+   "len": 165
+  },
+  {
+   "slug": "wilma-rudolph",
+   "ch": "sr",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-sr-wilma-rudolph.mp4",
+   "out": "r4-thu17-sr-wilma-rudolph"
+  },
+  {
+   "slug": "betty-lou-oliver",
+   "ch": "ho",
+   "arm": "popup",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-ho-betty-lou-oliver.mp4",
+   "out": "r4-thu17-ho-betty-lou-oliver",
+   "slot": "late",
+   "start": 27.93,
+   "len": 155
+  },
+  {
+   "slug": "honus-wagner-t206",
+   "ch": "sr",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-sr-honus-wagner-t206-v2.mp4",
+   "out": "r4-thu17-sr-honus-wagner-t206-v2"
+  }
+ ]
+}

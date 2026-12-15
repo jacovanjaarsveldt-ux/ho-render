@@ -1,0 +1,36 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "slug": "ivy-mike-elugelab",
+   "ch": "ho",
+   "arm": "popup",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-ho-ivy-mike-elugelab.mp4",
+   "out": "r4-thu17-ho-ivy-mike-elugelab",
+   "slot": "end",
+   "start": 38.83,
+   "len": 165
+  },
+  {
+   "slug": "shoeless-joe-375",
+   "ch": "sr",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-sr-shoeless-joe-375.mp4",
+   "out": "r4-thu17-sr-shoeless-joe-375"
+  },
+  {
+   "slug": "owens-raced-horses",
+   "ch": "sr",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-sr-owens-raced-horses.mp4",
+   "out": "r4-thu17-sr-owens-raced-horses"
+  },
+  {
+   "slug": "gasbuggy-1967",
+   "ch": "ho",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-ho-gasbuggy-1967.mp4",
+   "out": "r4-fri18-ho-gasbuggy-1967"
+  }
+ ]
+}

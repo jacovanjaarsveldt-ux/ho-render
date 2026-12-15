@@ -1,0 +1,39 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "slug": "glomar-azorian",
+   "ch": "ho",
+   "arm": "popup",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r5-wed16-ho-glomar-azorian.mp4",
+   "out": "r5-wed16-ho-glomar-azorian",
+   "slot": "late",
+   "start": 51.96,
+   "len": 165
+  },
+  {
+   "slug": "tr-boxing-eye",
+   "ch": "sr",
+   "arm": "popup",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r4-wed16-sr-tr-boxing-eye.mp4",
+   "out": "r4-wed16-sr-tr-boxing-eye",
+   "slot": "end",
+   "start": 44.47,
+   "len": 165
+  },
+  {
+   "slug": "marilyn-korea",
+   "ch": "ho",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r4-wed16-ho-marilyn-korea.mp4",
+   "out": "r4-wed16-ho-marilyn-korea"
+  },
+  {
+   "slug": "ruth-sale-1919",
+   "ch": "sr",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r4-wed16-sr-ruth-sale-1919.mp4",
+   "out": "r4-wed16-sr-ruth-sale-1919"
+  }
+ ]
+}

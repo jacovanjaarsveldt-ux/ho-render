@@ -1,0 +1,36 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "slug": "johnson-choynski-1901",
+   "ch": "sr",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r4-wed16-sr-johnson-choynski-1901.mp4",
+   "out": "r4-wed16-sr-johnson-choynski-1901"
+  },
+  {
+   "slug": "wasp-no-flag",
+   "ch": "ho",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-ho-wasp-no-flag.mp4",
+   "out": "r4-thu17-ho-wasp-no-flag"
+  },
+  {
+   "slug": "bill-pickett-bulldogging",
+   "ch": "sr",
+   "arm": "endcard",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r5-thu17-sr-bill-pickett-bulldogging.mp4",
+   "out": "r5-thu17-sr-bill-pickett-bulldogging"
+  },
+  {
+   "slug": "lazy-dog-darts",
+   "ch": "ho",
+   "arm": "popup",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r4-thu17-ho-lazy-dog-darts-v2.mp4",
+   "out": "r4-thu17-ho-lazy-dog-darts-v2",
+   "slot": "end",
+   "start": 39.37,
+   "len": 165
+  }
+ ]
+}
