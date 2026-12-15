@@ -1,0 +1,14 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "wed16",
+   "time": "11:12",
+   "ch": "sr",
+   "slug": "bleibtrey-1919",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r4-wed16-sr-bleibtrey-1919-v2.mp4",
+   "arm": "endcard",
+   "out": "r4-wed16-sr-bleibtrey-1919-v2"
+  }
+ ]
+}
