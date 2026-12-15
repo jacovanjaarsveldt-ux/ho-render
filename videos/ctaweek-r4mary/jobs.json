@@ -1,0 +1,13 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "tue15",
+   "time": "11:04",
+   "ch": "ho",
+   "slug": "mary-walker",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r4-tue15-ho-mary-walker.mp4",
+   "arm": "endcard"
+  }
+ ]
+}
