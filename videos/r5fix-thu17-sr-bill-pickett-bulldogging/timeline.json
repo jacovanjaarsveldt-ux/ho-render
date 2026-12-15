@@ -697,16 +697,11 @@
    "a": 3.7,
    "b": 6.6,
    "kind": "img",
-   "src": "img/pamphlet.jpg",
-   "spot": [
-    0.802,
-    0.015
-   ],
-   "spotE": 0.008,
-   "blur": 16,
-   "mv": "push",
-   "k": 0.04,
-   "o": "50% 80%"
+   "src": "img/statuepan.jpg",
+   "mv": "panx",
+   "ar": 1.5646,
+   "p0": 0.0,
+   "p1": 0.78
   },
   {
    "a": 6.6,
@@ -774,7 +769,7 @@
   },
   {
    "a": 34.3,
-   "b": 38.5,
+   "b": 39.3,
    "kind": "img",
    "src": "img/brothers.jpg",
    "mv": "push",
@@ -782,22 +777,23 @@
    "o": "50% 35%"
   },
   {
-   "a": 38.5,
-   "b": 41.1,
-   "kind": "img",
-   "src": "img/statue.jpg",
-   "mv": "push",
-   "k": 0.05,
-   "o": "50% 45%"
-  },
-  {
-   "a": 41.1,
-   "b": 45.79,
+   "a": 39.3,
+   "b": 42.7,
    "kind": "img",
    "src": "img/modern.jpg",
    "mv": "push",
    "k": 0.08,
    "o": "50% 50%"
+  },
+  {
+   "a": 42.7,
+   "b": 45.79,
+   "kind": "img",
+   "src": "img/poster.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "50% 38%",
+   "callback": true
   }
  ],
  "text": [
@@ -818,6 +814,16 @@
   }
  ],
  "tags": [
+  {
+   "a": 3.9,
+   "b": 5.9,
+   "top": "Statue, Taylor, Texas, today",
+   "bottom": "unveiled 2017",
+   "now": false,
+   "s": 1.3,
+   "x": 70,
+   "y": 1180
+  },
   {
    "a": 6.8,
    "b": 8.8,
@@ -857,16 +863,6 @@
    "s": 1.3,
    "x": 70,
    "y": 1180
-  },
-  {
-   "a": 38.7,
-   "b": 40.7,
-   "top": "Statue, Taylor, Texas, today",
-   "bottom": "unveiled 2017",
-   "now": false,
-   "s": 1.3,
-   "x": 70,
-   "y": 1180
   }
  ],
  "marks": [],
@@ -875,12 +871,6 @@
   6
  ],
  "capoff": [],
- "capup": [
-  {
-   "a": 3.7,
-   "b": 6.6
-  }
- ],
  "capband": [],
  "music": {
   "file": "../r4-thu17-common/music/kangaroo-hop-1915.wav",
