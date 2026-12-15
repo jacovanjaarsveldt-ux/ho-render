@@ -106,18 +106,18 @@ const POP_GEO: Geo = {
     { x: 242, cy: 146, fam: ANTON, wt: 400, max: 52, color: "acc" },
     { x: 242, cy: 198, fam: ANTON, wt: 400, max: 36, color: "w" },
   ],
-  avail: 552, stack: false, pillPad: [5, 12], cursorH: 54, rip: 44,
+  avail: 528, stack: false, pillPad: [5, 12], cursorH: 54, rip: 44,
 };
 const END_GEO: Geo = {
-  x: 140, y: 560, w: 800, h: 760, r: 34,
-  logo: { x: 260, y: 50, s: 280 },
+  x: 140, y: 560, w: 800, h: 790, r: 34,
+  logo: { x: 250, y: 46, s: 300 },
   lines: [
-    { cx: 400, cy: 392, fam: ARCH, wt: 900, max: 60, color: "w" },
-    { cx: 400, cy: 458, fam: ARCH, wt: 900, max: 40, color: "g" },
-    { cx: 400, cy: 544, fam: ANTON, wt: 400, max: 80, color: "acc" },
-    { cx: 400, cy: 660, fam: ANTON, wt: 400, max: 58, color: "w" },
+    { cx: 400, cy: 410, fam: ARCH, wt: 900, max: 66, color: "w" },
+    { cx: 400, cy: 478, fam: ARCH, wt: 900, max: 44, color: "g" },
+    { cx: 400, cy: 568, fam: ANTON, wt: 400, max: 88, color: "acc" },
+    { cx: 400, cy: 688, fam: ANTON, wt: 400, max: 62, color: "w" },
   ],
-  avail: 712, stack: true, pillPad: [10, 28], cursorH: 66, rip: 60,
+  avail: 704, stack: true, pillPad: [10, 28], cursorH: 66, rip: 60,
 };
 const POP_TM: Tm = { card: 0, logo: 4, line0: 7, step: 3, cur: { in0: 24, in1: 47, C: 52, off0: 64, off1: 76 }, from: [1130, 800], ctrlK: [0.42, 0.78], awayD: [46, 40] };
 const END_TM: Tm = { card: 3, logo: 7, line0: 10, step: 3, cur: { in0: 18, in1: 34, C: 38, off0: 48, off1: 58 }, from: [1130, 1560], ctrlK: [0.42, 0.78], awayD: [46, 40] };
@@ -152,7 +152,7 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm 
     const l = g.lines[i];
     const s = sp(fr - (tm.line0 + i * tm.step), 28, 210);
     const o = interpolate(fr - (tm.line0 + i * tm.step), [0, 7], [0, 1], { ...clamp, easing: outQuad });
-    const off = 18 * (1 - s);
+    const off = (g.stack ? 16 : 12) * (1 - s);
     const st: React.CSSProperties = {
       position: "absolute", top: l.cy - fs[i] * 0.6, height: fs[i] * 1.2, lineHeight: `${fs[i] * 1.2}px`, fontFamily: l.fam, fontWeight: l.wt,
       fontSize: fs[i], color: col(l.color), whiteSpace: "nowrap", opacity: o,
