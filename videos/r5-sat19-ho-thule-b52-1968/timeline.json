@@ -715,7 +715,7 @@
  "shots": [
   {
    "a": 0.0,
-   "b": 3.06,
+   "b": 2.9,
    "kind": "img",
    "src": "img/folks.jpg",
    "mv": "push",
@@ -723,7 +723,7 @@
    "o": "50% 30%"
   },
   {
-   "a": 3.06,
+   "a": 2.9,
    "b": 4.52,
    "kind": "img",
    "src": "img/towle.jpg",
@@ -738,15 +738,13 @@
    "ar": 1.5734,
    "p0": 0.12,
    "p1": 0.78,
-   "pz": 0.02,
-   "color": true
+   "pz": 0.02
   },
   {
    "a": 8.55,
    "b": 12.06,
    "kind": "img",
    "src": "img/lower.jpg",
-   "color": true,
    "mv": "push",
    "k": 0.07,
    "o": "50% 55%"
@@ -780,6 +778,7 @@
    "kind": "img",
    "src": "img/gear.jpg",
    "color": true,
+   "filter": "saturate(0.65)",
    "mv": "hold"
   },
   {
@@ -791,16 +790,17 @@
   },
   {
    "a": 26.42,
-   "b": 28.85,
+   "b": 28.53,
    "kind": "img",
    "src": "img/camp.jpg",
    "color": true,
+   "filter": "saturate(0.65)",
    "mv": "push",
    "k": 0.08,
    "o": "45% 55%"
   },
   {
-   "a": 28.85,
+   "a": 28.53,
    "b": 30.21,
    "kind": "img",
    "src": "img/heli.jpg",
@@ -813,6 +813,7 @@
    "kind": "img",
    "src": "img/loader.jpg",
    "color": true,
+   "filter": "saturate(0.65)",
    "mv": "hold"
   },
   {
@@ -821,6 +822,7 @@
    "kind": "img",
    "src": "img/weld.jpg",
    "color": true,
+   "filter": "saturate(0.65)",
    "mv": "hold"
   },
   {
@@ -838,6 +840,7 @@
    "kind": "img",
    "src": "img/sleds.jpg",
    "color": true,
+   "filter": "saturate(0.65)",
    "mv": "push",
    "k": 0.05,
    "o": "60% 45%"
@@ -847,7 +850,6 @@
    "b": 44.65,
    "kind": "img",
    "src": "img/b28.jpg",
-   "color": true,
    "mv": "hold"
   },
   {
@@ -885,7 +887,7 @@
  "text": [
   {
    "a": 0.0,
-   "b": 1.9,
+   "b": 1.5,
    "t": "RADIOACTIVE SNOW\n|INSIDE, 1968",
    "now": true,
    "y": 700,
@@ -921,15 +923,6 @@
    "y": 1170
   },
   {
-   "a": 36.74,
-   "b": 39.24,
-   "top": "Dog sled drivers near Thule",
-   "bottom": "Greenland, Danish territory",
-   "now": true,
-   "x": 140,
-   "y": 1170
-  },
-  {
    "a": 41.73,
    "b": 44.23,
    "top": "Same weapon type",
@@ -957,16 +950,6 @@
     340,
     280,
     165
-   ]
-  },
-  {
-   "a": 42.97,
-   "b": 44.6,
-   "ring": [
-    450,
-    545,
-    385,
-    205
    ]
   }
  ],
@@ -1016,19 +999,19 @@
   "segs": [
    {
     "a": 0.0,
-    "b": 36.19,
+    "b": 12.01,
     "from": 0.0,
     "db": -22,
     "fin": 0.05,
-    "fout": 0.5
+    "fout": 0.4
    },
    {
-    "a": 41.48,
-    "b": 44.55,
-    "from": 48.0,
-    "db": -24,
-    "fin": 0.4,
-    "fout": 0.4
+    "a": 14.73,
+    "b": 36.19,
+    "from": 14.73,
+    "db": -22,
+    "fin": 0.6,
+    "fout": 0.5
    }
   ]
  },
