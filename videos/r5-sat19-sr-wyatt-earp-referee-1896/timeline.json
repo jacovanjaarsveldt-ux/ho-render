@@ -907,7 +907,7 @@
   },
   {
    "a": 10.58,
-   "b": 13.92,
+   "b": 14.0,
    "kind": "page",
    "src": "img/pg_cap.jpg",
    "w": 2800,
@@ -925,7 +925,7 @@
    ]
   },
   {
-   "a": 13.92,
+   "a": 14.0,
    "b": 15.76,
    "kind": "img",
    "src": "img/fitz.jpg",
@@ -933,13 +933,13 @@
   },
   {
    "a": 15.76,
-   "b": 16.96,
+   "b": 17.24,
    "kind": "img",
    "src": "img/r7.jpg",
    "mv": "hold"
   },
   {
-   "a": 16.96,
+   "a": 17.24,
    "b": 19.11,
    "kind": "img",
    "src": "img/sharkey.jpg",
@@ -1050,7 +1050,7 @@
   },
   {
    "a": 42.2,
-   "b": 46.26,
+   "b": 46.06,
    "kind": "img",
    "src": "img/r5.jpg",
    "mv": "push",
@@ -1058,7 +1058,7 @@
    "o": "50% 45%"
   },
   {
-   "a": 46.26,
+   "a": 46.06,
    "b": 47.7,
    "kind": "img",
    "src": "img/head_f.jpg",
@@ -1148,7 +1148,7 @@
    "y": 1190
   },
   {
-   "a": 14.12,
+   "a": 14.2,
    "b": 15.66,
    "top": "Bob Fitzsimmons",
    "bottom": "boxer",
@@ -1157,7 +1157,7 @@
    "y": 1190
   },
   {
-   "a": 17.16,
+   "a": 17.44,
    "b": 19.01,
    "top": "Tom Sharkey",
    "bottom": "a later photo",
@@ -1168,7 +1168,7 @@
   {
    "a": 31.54,
    "b": 34.74,
-   "top": "Fitzsimmons in court",
+   "top": "Fitzsimmons, left",
    "bottom": "drawn for the Call, 1896",
    "now": true,
    "x": 140,
@@ -1187,7 +1187,7 @@
    ]
   },
   {
-   "a": 38.53,
+   "a": 37.81,
    "b": 39.44,
    "ring": [
     258,
