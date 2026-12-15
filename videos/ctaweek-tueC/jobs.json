@@ -1,0 +1,21 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "tue15",
+   "time": "17:12",
+   "ch": "sr",
+   "slug": "blankers-koen",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r4-tue15-sr-blankers-koen.mp4",
+   "arm": "popup"
+  },
+  {
+   "day": "tue15",
+   "time": "20:06",
+   "ch": "ho",
+   "slug": "bataan-nurses",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r4-tue15-ho-bataan-nurses.mp4",
+   "arm": "popup"
+  }
+ ]
+}

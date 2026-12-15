@@ -1,0 +1,68 @@
+{
+ "mode": "look",
+ "jobs": [
+  {
+   "day": "fri18",
+   "time": "05:09",
+   "ch": "sr",
+   "slug": "ruth-dead-1925",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-sr-ruth-dead-1925.mp4"
+  },
+  {
+   "day": "fri18",
+   "time": "08:06",
+   "ch": "ho",
+   "slug": "cia-robot-catfish",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-ho-cia-robot-catfish.mp4"
+  },
+  {
+   "day": "fri18",
+   "time": "11:04",
+   "ch": "ho",
+   "slug": "apollo11-1202",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-ho-apollo11-1202.mp4"
+  },
+  {
+   "day": "fri18",
+   "time": "11:12",
+   "ch": "sr",
+   "slug": "26-innings-1920",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-sr-26-innings-1920.mp4"
+  },
+  {
+   "day": "fri18",
+   "time": "14:05",
+   "ch": "ho",
+   "slug": "princess-elizabeth-ats",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-ho-princess-elizabeth-ats.mp4"
+  },
+  {
+   "day": "fri18",
+   "time": "17:11",
+   "ch": "sr",
+   "slug": "boxing-kangaroo-1895",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-sr-boxing-kangaroo-1895.mp4"
+  },
+  {
+   "day": "fri18",
+   "time": "20:05",
+   "ch": "ho",
+   "slug": "norad-chip-1980",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-ho-norad-chip-1980.mp4"
+  },
+  {
+   "day": "fri18",
+   "time": "20:12",
+   "ch": "sr",
+   "slug": "sonja-henie",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-sr-sonja-henie.mp4"
+  },
+  {
+   "day": "fri18",
+   "time": "23:10",
+   "ch": "sr",
+   "slug": "jeffries-arc-lamps-1899",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r4-fri18-sr-jeffries-arc-lamps-1899.mp4"
+  }
+ ]
+}

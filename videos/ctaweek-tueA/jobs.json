@@ -1,0 +1,21 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "tue15",
+   "time": "05:09",
+   "ch": "sr",
+   "slug": "shelby-dempsey",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r4-tue15-sr-shelby-dempsey.mp4",
+   "arm": "popup"
+  },
+  {
+   "day": "tue15",
+   "time": "08:06",
+   "ch": "ho",
+   "slug": "skyhook",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r4-tue15-ho-skyhook.mp4",
+   "arm": "popup"
+  }
+ ]
+}
