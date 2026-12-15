@@ -21,6 +21,7 @@ const LOGO_BASE = "cta/morning-replay-base.jpg";
 const ANTON = "CtaAnton, Anton, Impact, sans-serif", ARCH = "CtaArchivo, Archivo, 'Arial Black', sans-serif";
 const HEAD = "Liked this story?";
 const BTN = ["SIGN UP FOR OUR FREE", "5-MIN DAILY NEWSLETTER"];
+const LINK = "Link in profile";   // small grey line under the button, fades in right after the click (owner, 15 Dec)
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const outCubic = Easing.out(Easing.cubic);
 const outQuad = Easing.out(Easing.quad);
@@ -138,6 +139,7 @@ type Geo = {
   logo: { x: number; y: number; s: number };
   head: { x: number; cy: number; max: number; avail: number };     // stack: x = centre
   btn: { x: number; top: number; max: number; avail: number; padX: number; padY: number; lh: number; r: number };
+  link: { gap: number; k: number; padB: number };   // gap under the button, size = k x button text, card padding below it
   cursorH: number; rip: number;
 };
 type Tm = { card: number; logo: number; logoK: number; head: number; btn: number; cur: Omit<CurT, "from" | "ctrl" | "to" | "away">; from: Pt };
@@ -147,7 +149,8 @@ const POP_GEO: Geo = {
   x: 190, y: 250, w: 700, h: 240, r: 24, stack: false,
   logo: { x: 22, y: 22, s: 196 },
   head: { x: 236, cy: 50, max: 48, avail: 436 },
-  btn: { x: 240, top: 0, max: 42, avail: 436, padX: 24, padY: 16, lh: 1.08, r: 16 },
+  btn: { x: 240, top: 94, max: 42, avail: 436, padX: 24, padY: 16, lh: 1.08, r: 16 },
+  link: { gap: 10, k: 0.45, padB: 24 },
   cursorH: 54, rip: 46,
 };
 const END_GEO: Geo = {
@@ -155,6 +158,7 @@ const END_GEO: Geo = {
   logo: { x: 220, y: 50, s: 300 },
   head: { x: 370, cy: 418, max: 70, avail: 640 },
   btn: { x: 370, top: 480, max: 62, avail: 600, padX: 40, padY: 28, lh: 1.08, r: 24 },
+  link: { gap: 16, k: 0.45, padB: 58 },
   cursorH: 66, rip: 60,
 };
 const POP_TM: Tm = { card: 0, logo: 4, logoK: 1, head: 8, btn: 12, cur: { in0: 27, in1: 46, C: 50, off0: 58, off1: 68 }, from: [1150, 900] };
@@ -176,9 +180,11 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm 
   const bs = fitSize(BTN, ANTON, 400, g.btn.max, g.btn.avail - 2 * g.btn.padX);
   const tw = Math.max(...BTN.map((t) => measure(t, `400 ${bs}px ${ANTON}`))) || 380;
   const bw = tw + 2 * g.btn.padX, bh = 2 * bs * g.btn.lh + 2 * g.btn.padY;
-  const bx = g.stack ? g.btn.x - bw / 2 : g.btn.x, by = g.stack ? g.btn.top : g.logo.y + g.logo.s - bh;
-  const ch_ = g.stack ? by + bh + g.logo.y : g.h;   // end card: equal padding top and bottom
-  const cy_ = g.stack ? g.y + (g.h - ch_) / 2 : g.y;
+  const bx = g.stack ? g.btn.x - bw / 2 : g.btn.x, by = g.btn.top;
+  const ls = bs * g.link.k, ly = by + bh + g.link.gap;           // "Link in profile" line
+  const ch_ = ly + ls * 1.25 + g.link.padB;                       // card grows to fit
+  const cy_ = g.stack ? g.y + (g.h - ch_) / 2 : g.y;              // end card stays centred; pop-up grows down from y 250
+  const logoY = g.stack ? g.logo.y : (ch_ - g.logo.s) / 2;        // pop-up: logo square vertically centred
   // entrances
   const ent = (at: number) => {
     const s = sp(fr - at, 28, 210); const o = interpolate(fr - at, [0, 7], [0, 1], { ...clamp, easing: outQuad });
@@ -186,7 +192,7 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm 
     return { opacity: o, transform: g.stack ? `translateY(${off}px)` : `translateX(${off}px)` };
   };
   // cursor: lands on the button centre
-  const to: Pt = [g.x + bx + bw * 0.82, cy_ + by + bh - g.btn.padY * 0.5];
+  const to: Pt = [g.x + bx + bw - 14, cy_ + by + bh - 10];   // the button's lower right corner, off the words
   const ctrl: Pt = [tm.from[0] + (to[0] - tm.from[0]) * 0.42, tm.from[1] + (to[1] - tm.from[1]) * 0.78 + 40];
   const T: CurT = { ...tm.cur, from: tm.from, ctrl, to, away: [to[0] + 46, to[1] + 40] };
   // button states: hover lift, press, light sweep, glow
@@ -223,12 +229,15 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm 
       <div style={{ position: "absolute", inset: 0, borderRadius: g.r, opacity: op, boxShadow: "0 22px 60px rgba(0,0,0,.5), 0 4px 14px rgba(0,0,0,.35)" }} />
       <div style={{ position: "absolute", inset: 0, borderRadius: g.r, opacity: op, backdropFilter: "blur(14px) saturate(1.1)", WebkitBackdropFilter: "blur(14px) saturate(1.1)",
         background: "linear-gradient(180deg, rgba(22,22,26,.84) 0%, rgba(10,10,12,.82) 100%)", boxShadow: "inset 0 0 0 1.5px rgba(255,255,255,.08), inset 0 1.5px 0 rgba(255,255,255,.07)" }} />
-      <div style={{ position: "absolute", left: g.logo.x, top: g.logo.y, width: g.logo.s, height: g.logo.s, opacity: lop, transform: `scale(${0.88 + 0.12 * lg})`, transformOrigin: "50% 50%",
+      <div style={{ position: "absolute", left: g.logo.x, top: logoY, width: g.logo.s, height: g.logo.s, opacity: lop, transform: `scale(${0.88 + 0.12 * lg})`, transformOrigin: "50% 50%",
         borderRadius: g.stack ? 14 : 10, overflow: "hidden", boxShadow: "0 0 0 2.5px rgba(255,255,255,.92), 0 6px 18px rgba(0,0,0,.35)" }}>
         <Logo t={fr - tm.logo} size={g.logo.s} k={tm.logoK} />
       </div>
       {head}
       {btn}
+      <div style={{ position: "absolute", top: ly, height: ls * 1.25, lineHeight: `${ls * 1.25}px`, fontFamily: ARCH, fontWeight: 900, fontSize: ls, color: "#C8C8C8", whiteSpace: "nowrap",
+        ...(g.stack ? { left: g.btn.x - 600, width: 1200, textAlign: "center" as const } : { left: bx }),
+        opacity: interpolate(fr, [C + 3, C + 11], [0, 1], { ...clamp, easing: outQuad }), transform: `translateY(${(6 * (1 - interpolate(fr, [C + 3, C + 13], [0, 1], { ...clamp, easing: outCubic }))).toFixed(3)}px)` }}>{LINK}</div>
     </div>
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <Cursor fr={fr} T={T} h={g.cursorH} />
