@@ -25,8 +25,8 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const outCubic = Easing.out(Easing.cubic);
 const outQuad = Easing.out(Easing.quad);
 const ioQuad = Easing.inOut(Easing.quad);
-const glide = Easing.bezier(0.32, 0, 0.12, 1);   // quick start, long soft landing
-const rise = Easing.bezier(0.22, 1, 0.36, 1);
+const glide = Easing.bezier(0.42, 0, 0.14, 1);   // eased start, long soft landing
+const rise = Easing.bezier(0.33, 0, 0.18, 1);   // visible rise from behind the bar, soft landing
 
 // own font faces, loaded before any CTA frame is captured, so shrink-to-fit and the button size are measured with the real fonts
 let FONTS_OK = false;
@@ -64,8 +64,9 @@ const INK = "#16171C", SUN = "#E8A33C";
 const RAYS: [number, number, number, number][] = [   // inner (x, y) -> outer (x, y), logo px (1200), left to right
   [400, 440, 330, 440], [467, 327, 412, 272], [600, 267, 600, 191], [733, 327, 788, 272], [800, 440, 870, 440],
 ];
-const Logo: React.FC<{ t: number; size: number }> = ({ t, size }) => {
-  const up = interpolate(t, [1, 16], [0, 1], { ...clamp, easing: rise });
+const Logo: React.FC<{ t: number; size: number; k?: number }> = ({ t: t0, size, k = 1 }) => {
+  const t = t0 * k;   // k > 1 plays the same motion faster (end card)
+  const up = interpolate(t, [1, 15], [0, 1], { ...clamp, easing: rise });
   const sunY = 232 * (1 - up);
   const nudge = interpolate(t, [17, 20, 26], [0, -26, 0], { ...clamp, easing: ioQuad });
   return <div style={{ position: "relative", width: size, height: size }}>
@@ -106,23 +107,20 @@ type CurT = { in0: number; in1: number; C: number; off0: number; off1: number; f
 const curPos = (q: number, T: CurT): Pt => {
   const u = glide(Math.min(1, Math.max(0, (q - T.in0) / (T.in1 - T.in0))));
   const p = bez(u, T.from, T.ctrl, T.to);
-  const v = ioQuad(Math.min(1, Math.max(0, (q - T.off0) / (T.off1 - T.off0))));
+  const v = Easing.in(Easing.cubic)(Math.min(1, Math.max(0, (q - T.off0) / (T.off1 - T.off0))));
   return [p[0] + (T.away[0] - T.to[0]) * v, p[1] + (T.away[1] - T.to[1]) * v];
 };
 const Cursor: React.FC<{ fr: number; T: CurT; h: number }> = ({ fr, T, h }) => {
-  const op = interpolate(fr, [T.in0, T.in0 + 5, T.off0 + 2, T.off1], [0, 1, 1, 0], { ...clamp, easing: ioQuad });
+  const op = interpolate(fr, [T.in0, T.in0 + 4, T.off0 + 3, T.off1], [0, 1, 1, 0], { ...clamp, easing: ioQuad });
   if (op <= 0.001) return null;
   const press = interpolate(fr, [T.C - 2, T.C, T.C + 1, T.C + 7], [1, 0.84, 0.84, 1], { ...clamp, easing: ioQuad });
   const [x, y] = curPos(fr, T);
-  const [px, py] = curPos(fr - 1, T); const speed = Math.hypot(x - px, y - py);
-  const trail = Math.min(1, Math.max(0, (speed - 5) / 25));   // motion-blur feel only while moving fast
-  const smp = trail > 0 ? [0.75, 0.5, 0.25].map((d, i) => ({ p: curPos(fr - d, T), a: trail * [0.12, 0.2, 0.3][i] })) : [];
   const at = (p: Pt, a: number, k: string) => (
     <div key={k} style={{ position: "absolute", left: 0, top: 0, opacity: a * op, transform: `translate(${p[0] - h * 0.072}px, ${p[1] - h * 0.054}px) scale(${press})`, transformOrigin: `${h * 0.072}px ${h * 0.054}px` }}>
       <Arrow h={h} />
     </div>
   );
-  return <>{smp.map((s, i) => at(s.p, s.a, `t${i}`))}{at([x, y], 1, "c")}</>;
+  return at([x, y], 1, "c");
 };
 const Ripple: React.FC<{ fr: number; C: number; x: number; y: number; r: number }> = ({ fr, C, x, y, r }) => {
   if (fr < C) return null;
@@ -142,32 +140,32 @@ type Geo = {
   btn: { x: number; top: number; max: number; avail: number; padX: number; padY: number; lh: number; r: number };
   cursorH: number; rip: number;
 };
-type Tm = { card: number; logo: number; head: number; btn: number; cur: Omit<CurT, "from" | "ctrl" | "to" | "away">; from: Pt };
+type Tm = { card: number; logo: number; logoK: number; head: number; btn: number; cur: Omit<CurT, "from" | "ctrl" | "to" | "away">; from: Pt };
 
 // pop-up: compact, centred; headline and button share the left edge of the text column
 const POP_GEO: Geo = {
   x: 190, y: 250, w: 700, h: 240, r: 24, stack: false,
   logo: { x: 22, y: 22, s: 196 },
-  head: { x: 240, cy: 54, max: 48, avail: 436 },
-  btn: { x: 240, top: 98, max: 42, avail: 436, padX: 24, padY: 14, lh: 1.08, r: 16 },
+  head: { x: 236, cy: 50, max: 48, avail: 436 },
+  btn: { x: 240, top: 0, max: 42, avail: 436, padX: 24, padY: 16, lh: 1.08, r: 16 },
   cursorH: 54, rip: 46,
 };
 const END_GEO: Geo = {
   x: 170, y: 600, w: 740, h: 720, r: 34, stack: true,
   logo: { x: 220, y: 50, s: 300 },
   head: { x: 370, cy: 418, max: 70, avail: 640 },
-  btn: { x: 370, top: 480, max: 62, avail: 600, padX: 40, padY: 24, lh: 1.08, r: 24 },
+  btn: { x: 370, top: 480, max: 62, avail: 600, padX: 40, padY: 28, lh: 1.08, r: 24 },
   cursorH: 66, rip: 60,
 };
-const POP_TM: Tm = { card: 0, logo: 4, head: 8, btn: 12, cur: { in0: 24, in1: 47, C: 52, off0: 64, off1: 76 }, from: [1130, 820] };
-const END_TM: Tm = { card: 3, logo: 6, head: 10, btn: 14, cur: { in0: 18, in1: 34, C: 38, off0: 48, off1: 58 }, from: [1130, 1580] };
+const POP_TM: Tm = { card: 0, logo: 4, logoK: 1, head: 8, btn: 12, cur: { in0: 27, in1: 46, C: 50, off0: 58, off1: 68 }, from: [1150, 900] };
+const END_TM: Tm = { card: 1, logo: 3, logoK: 1.3, head: 6, btn: 9, cur: { in0: 15, in1: 30, C: 33, off0: 40, off1: 49 }, from: [1150, 1640] };
 
 const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm }) => {
   useCtaFonts();
   const acc = ACCENT[ch];
   const C = tm.cur.C;
   const e = sp(fr - tm.card, 26, 170);                       // near-critical: no cartoon overshoot
-  const op = interpolate(fr - tm.card, [0, 8], [0, 1], { ...clamp, easing: outQuad });
+  const op = interpolate(fr - tm.card, [0, g.stack ? 5 : 8], [0, 1], { ...clamp, easing: outQuad });
   const tap = interpolate(fr, [C - 1, C + 2, C + 12], [0, 1, 0], { ...clamp, easing: ioQuad });
   const scale = (0.92 + 0.08 * e) * (1 - 0.014 * tap);
   const ty = 26 * (1 - e);
@@ -178,7 +176,9 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm 
   const bs = fitSize(BTN, ANTON, 400, g.btn.max, g.btn.avail - 2 * g.btn.padX);
   const tw = Math.max(...BTN.map((t) => measure(t, `400 ${bs}px ${ANTON}`))) || 380;
   const bw = tw + 2 * g.btn.padX, bh = 2 * bs * g.btn.lh + 2 * g.btn.padY;
-  const bx = g.stack ? g.btn.x - bw / 2 : g.btn.x, by = g.btn.top;
+  const bx = g.stack ? g.btn.x - bw / 2 : g.btn.x, by = g.stack ? g.btn.top : g.logo.y + g.logo.s - bh;
+  const ch_ = g.stack ? by + bh + g.logo.y : g.h;   // end card: equal padding top and bottom
+  const cy_ = g.stack ? g.y + (g.h - ch_) / 2 : g.y;
   // entrances
   const ent = (at: number) => {
     const s = sp(fr - at, 28, 210); const o = interpolate(fr - at, [0, 7], [0, 1], { ...clamp, easing: outQuad });
@@ -186,25 +186,28 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm 
     return { opacity: o, transform: g.stack ? `translateY(${off}px)` : `translateX(${off}px)` };
   };
   // cursor: lands on the button centre
-  const to: Pt = [g.x + bx + bw * 0.55, g.y + by + bh * 0.56];
+  const to: Pt = [g.x + bx + bw * 0.82, cy_ + by + bh - g.btn.padY * 0.5];
   const ctrl: Pt = [tm.from[0] + (to[0] - tm.from[0]) * 0.42, tm.from[1] + (to[1] - tm.from[1]) * 0.78 + 40];
   const T: CurT = { ...tm.cur, from: tm.from, ctrl, to, away: [to[0] + 46, to[1] + 40] };
   // button states: hover lift, press, light sweep, glow
-  const hover = interpolate(fr, [tm.cur.in1 - 4, tm.cur.in1 + 2], [0, 1], { ...clamp, easing: ioQuad });
+  const hover = interpolate(fr, [tm.cur.in1 - 4, tm.cur.in1 + 2], [0, 1], { ...clamp, easing: ioQuad }) * interpolate(fr, [tm.cur.off0, tm.cur.off0 + 6], [1, 0], { ...clamp, easing: ioQuad });
   const press = interpolate(fr, [C - 1, C + 1, C + 9], [0, 1, 0], { ...clamp, easing: ioQuad });
-  const sweep = interpolate(fr, [C + 1, C + 13], [-0.4, 1.4], { ...clamp, easing: Easing.inOut(Easing.cubic) });
-  const flash = interpolate(fr, [C, C + 2, C + 12], [0, 1, 0], { ...clamp, easing: outQuad });
-  const glow = interpolate(fr, [C + 1, C + 7, C + 26], [0, 1, 0.4], { ...clamp, easing: ioQuad });
+  const sweep = interpolate(fr, [C + 1, C + 10], [-0.3, 1.3], { ...clamp, easing: Easing.inOut(Easing.cubic) });
+  const rip = interpolate(fr, [C, C + 12], [0, 1], { ...clamp, easing: outCubic });
+  const glow = interpolate(fr, [C + 1, C + 6, C + 16], [0, 1, 0], { ...clamp, easing: ioQuad });
   const lift = 3 * hover * (1 - press);
-  const bScale = 1 + 0.012 * hover - 0.045 * press;
+  const bScale = 1 + 0.012 * hover - 0.025 * press;
   const btn = <div key="btn" style={{ position: "absolute", left: bx, top: by, width: bw, height: bh, ...ent(tm.btn) }}>
     <div style={{ position: "absolute", inset: 0, transform: `translateY(${-lift}px) scale(${bScale})`, transformOrigin: "50% 50%" }}>
       <div style={{ position: "absolute", inset: 0, borderRadius: g.btn.r, overflow: "hidden",
         background: `linear-gradient(180deg, ${tint(acc, 0.12)} 0%, ${acc} 55%, ${acc} 100%)`,
         boxShadow: `inset 0 1.5px 0 rgba(255,255,255,.28), 0 ${4 + 6 * hover}px ${12 + 10 * hover}px rgba(0,0,0,.35), 0 0 ${30 * glow}px ${rgba(acc, 0.6 * glow)}` }}>
-        <div style={{ position: "absolute", inset: 0, background: `rgba(255,255,255,${(0.16 * flash + 0.05 * hover).toFixed(4)})` }} />
-        <div style={{ position: "absolute", top: -20, bottom: -20, width: bw * 0.35, left: bw * sweep - bw * 0.175, transform: "skewX(-18deg)",
-          background: "linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.38) 50%, rgba(255,255,255,0) 100%)", opacity: fr >= C + 1 && fr <= C + 14 ? 1 : 0 }} />
+        <div style={{ position: "absolute", inset: 0, background: `rgba(255,255,255,${(0.05 * hover).toFixed(4)})` }} />
+        <div style={{ position: "absolute", inset: 0, background: `rgba(0,0,0,${(0.1 * press).toFixed(4)})` }} />
+        {fr >= C && <div style={{ position: "absolute", left: to[0] - g.x - bx - bw * 0.6, top: to[1] - cy_ - by - bw * 0.6, width: bw * 1.2, height: bw * 1.2, borderRadius: 9999,
+          background: "rgba(255,255,255,.28)", opacity: 1 - rip, transform: `scale(${0.05 + 0.95 * rip})` }} />}
+        <div style={{ position: "absolute", top: -20, bottom: -20, width: bw * 0.45, left: bw * sweep - bw * 0.225, transform: "skewX(-18deg)",
+          background: "linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.45) 50%, rgba(255,255,255,0) 100%)", opacity: fr >= C + 1 && fr <= C + 11 ? 1 : 0 }} />
       </div>
       <div style={{ position: "absolute", left: g.btn.padX, right: g.btn.padX, top: g.btn.padY, fontFamily: ANTON, fontSize: bs, lineHeight: `${bs * g.btn.lh}px`,
         color: "#fff", whiteSpace: "nowrap", textAlign: g.stack ? "center" : "left", textShadow: "0 1px 0 rgba(0,0,0,.18)" }}>
@@ -215,20 +218,19 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm 
   const head = <div key="head" style={{ position: "absolute", top: g.head.cy - hs * 0.6, height: hs * 1.2, lineHeight: `${hs * 1.2}px`, fontFamily: ARCH, fontWeight: 900,
     fontSize: hs, color: "#fff", whiteSpace: "nowrap", ...(g.stack ? { left: g.head.x - 600, width: 1200, textAlign: "center" as const } : { left: g.head.x }), ...ent(tm.head) }}>{HEAD}</div>;
   return <>
-    <div style={{ position: "absolute", left: g.x, top: g.y, width: g.w, height: g.h, transform: `translateY(${ty}px) scale(${scale})`, transformOrigin: "50% 50%" }}>
+    <div style={{ position: "absolute", left: g.x, top: cy_, width: g.w, height: ch_, transform: `translateY(${ty}px) scale(${scale})`, transformOrigin: "50% 50%" }}>
       {/* shadow and glass are separate layers so the backdrop blur keeps working (no opacity on their parent) */}
       <div style={{ position: "absolute", inset: 0, borderRadius: g.r, opacity: op, boxShadow: "0 22px 60px rgba(0,0,0,.5), 0 4px 14px rgba(0,0,0,.35)" }} />
       <div style={{ position: "absolute", inset: 0, borderRadius: g.r, opacity: op, backdropFilter: "blur(14px) saturate(1.1)", WebkitBackdropFilter: "blur(14px) saturate(1.1)",
         background: "linear-gradient(180deg, rgba(22,22,26,.84) 0%, rgba(10,10,12,.82) 100%)", boxShadow: "inset 0 0 0 1.5px rgba(255,255,255,.08), inset 0 1.5px 0 rgba(255,255,255,.07)" }} />
       <div style={{ position: "absolute", left: g.logo.x, top: g.logo.y, width: g.logo.s, height: g.logo.s, opacity: lop, transform: `scale(${0.88 + 0.12 * lg})`, transformOrigin: "50% 50%",
         borderRadius: g.stack ? 14 : 10, overflow: "hidden", boxShadow: "0 0 0 2.5px rgba(255,255,255,.92), 0 6px 18px rgba(0,0,0,.35)" }}>
-        <Logo t={fr - tm.logo} size={g.logo.s} />
+        <Logo t={fr - tm.logo} size={g.logo.s} k={tm.logoK} />
       </div>
       {head}
       {btn}
     </div>
     <AbsoluteFill style={{ pointerEvents: "none" }}>
-      <Ripple fr={fr} C={C} x={to[0]} y={to[1]} r={g.rip} />
       <Cursor fr={fr} T={T} h={g.cursorH} />
     </AbsoluteFill>
   </>;
@@ -243,11 +245,11 @@ export const NewsletterPopup: React.FC<{ ch: Ch }> = ({ ch }) => {
 // end card: bg = the Short's last frame, frozen, picture only (Short.tsx passes <Freeze><Reel bare/></Freeze>); blurred, darkened, slow push
 export const NewsletterEndCard: React.FC<{ ch: Ch; bg: React.ReactNode }> = ({ ch, bg }) => {
   const fr = useCurrentFrame();
-  const k = interpolate(fr, [0, 14], [0, 1], { ...clamp, easing: outCubic });
+  const k = interpolate(fr, [0, 10], [0, 1], { ...clamp, easing: outCubic });
   const push = interpolate(fr, [0, END_FRAMES], [1, 1.05], { ...clamp, easing: Easing.out(Easing.sin) });
   return <AbsoluteFill style={{ background: "#08080a", overflow: "hidden" }}>
-    <AbsoluteFill style={{ filter: `blur(${(22 * k).toFixed(3)}px)`, transform: `scale(${push})` }}>{bg}</AbsoluteFill>
-    <AbsoluteFill style={{ background: `rgba(6,6,8,${(0.6 * k).toFixed(4)})` }} />
+    <AbsoluteFill style={{ filter: `blur(${(24 * k).toFixed(3)}px) saturate(${(1 - 0.85 * k).toFixed(3)})`, transform: `scale(${push})` }}>{bg}</AbsoluteFill>
+    <AbsoluteFill style={{ background: `rgba(6,6,8,${(0.62 * k).toFixed(4)})` }} />
     <AbsoluteFill style={{ opacity: k, background: "radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 40%, rgba(0,0,0,.45) 100%)" }} />
     <Card ch={ch} fr={fr} g={END_GEO} tm={END_TM} />
   </AbsoluteFill>;
