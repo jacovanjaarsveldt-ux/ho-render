@@ -837,7 +837,7 @@
    "src": "img/cartoon.jpg",
    "mv": "push",
    "k": 0.04,
-   "o": "50% 40%"
+   "o": "40% 45%"
   },
   {
    "a": 39.5,
@@ -883,30 +883,35 @@
    "a": 56.16,
    "b": 60.0,
    "kind": "img",
-   "src": "img/plaquespot.jpg",
+   "src": "img/plaque26.jpg",
    "spot": [
-    0.729,
-    0.061
+    0.5,
+    0.019
    ],
-   "o": "50% 73%",
+   "spote": 0.01,
+   "spotx": [
+    0.125,
+    0.895
+   ],
+   "o": "50% 50%",
    "mv": "push",
-   "k": 0.04
+   "k": 0.03
   }
  ],
  "text": [
   {
    "a": 0.0,
    "b": 3.5,
-   "t": "STILL THE\n|RECORD",
+   "t": "ALMOST 3 GAMES\n|IN ONE",
    "now": true,
    "y": 1030,
-   "fs": 110
+   "fs": 100
   }
  ],
  "tags": [
   {
    "a": 4.1,
-   "b": 6.4,
+   "b": 6.3,
    "top": "Robins at Braves Field",
    "bottom": "stand-in: a 1929 game",
    "now": true,
@@ -914,7 +919,7 @@
   },
   {
    "a": 16.71,
-   "b": 19.01,
+   "b": 18.91,
    "top": "Stand-in: Ebbets Field",
    "bottom": "October 1920",
    "now": true,
@@ -922,7 +927,7 @@
   },
   {
    "a": 23.46,
-   "b": 25.76,
+   "b": 25.66,
    "top": "Braves Field, Boston",
    "bottom": "photo 1916",
    "now": true,
@@ -930,7 +935,7 @@
   },
   {
    "a": 39.7,
-   "b": 42.0,
+   "b": 41.9,
    "top": "Ebbets Field, Brooklyn",
    "bottom": "October 1920",
    "now": true,
@@ -938,7 +943,7 @@
   },
   {
    "a": 46.37,
-   "b": 48.67,
+   "b": 48.57,
    "top": "Ted Lyons, White Sox",
    "bottom": "21 innings in 1929",
    "now": true,
@@ -946,9 +951,9 @@
   },
   {
    "a": 51.36,
-   "b": 53.66,
-   "top": "Mariano Rivera, Yankees",
-   "bottom": "ovation, 2013",
+   "b": 54.96,
+   "top": "Stand-in: Mariano Rivera",
+   "bottom": "closer, 2013 All-Star Game",
    "now": true,
    "y": 1170
   }
@@ -984,12 +989,7 @@
    "b": 60.0
   }
  ],
- "capup": [
-  {
-   "a": 56.16,
-   "b": 60.0
-  }
- ],
+ "capup": [],
  "extra": [
   0.0,
   0.5,
