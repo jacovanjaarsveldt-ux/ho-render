@@ -669,10 +669,10 @@
    "a": 26.86,
    "b": 30.35,
    "kind": "img",
-   "src": "img/chip3.jpg",
+   "src": "img/ncc1.jpg",
    "mv": "push",
    "k": 0.06,
-   "o": "50% 50%"
+   "o": "55% 50%"
   },
   {
    "a": 30.35,
@@ -681,7 +681,7 @@
    "src": "img/pacspot.jpg",
    "spot": [
     0.5,
-    0.032
+    0.016
    ],
    "o": "50% 50%",
    "mv": "push",
@@ -747,6 +747,14 @@
    "y": 1180
   },
   {
+   "a": 6.47,
+   "b": 9.07,
+   "top": "Cheyenne Mountain, NORAD",
+   "bottom": "photo 1968",
+   "now": false,
+   "y": 1180
+  },
+  {
    "a": 18.62,
    "b": 20.1,
    "top": "SAC alert drill, 1960s",
@@ -801,7 +809,7 @@
   "segs": [
    {
     "a": 0.0,
-    "b": 21.44,
+    "b": 26.759999999999998,
     "from": 20.0,
     "db": -22,
     "fin": 0.05,
@@ -836,11 +844,5 @@
  ],
  "cardFont": "archivo",
  "grade": "none",
- "capFrom": 2.9,
- "silence": [
-  {
-   "a": 21.44,
-   "b": 21.79
-  }
- ]
+ "capFrom": 2.9
 }
