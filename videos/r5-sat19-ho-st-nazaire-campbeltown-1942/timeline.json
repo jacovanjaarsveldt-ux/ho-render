@@ -824,6 +824,7 @@
    "kind": "img",
    "src": "img/p2403.jpg",
    "mv": "push",
+   "filter": "brightness(.86)",
    "k": 0.04,
    "o": "45% 48%",
    "vig": 0.3
@@ -878,6 +879,7 @@
    "kind": "img",
    "src": "img/ml.jpg",
    "mv": "hold",
+   "filter": "brightness(.78)",
    "vig": 0.3
   },
   {
