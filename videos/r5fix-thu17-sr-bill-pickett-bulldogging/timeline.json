@@ -699,13 +699,14 @@
    "kind": "img",
    "src": "img/pamphlet.jpg",
    "spot": [
-    0.698,
-    0.034
+    0.802,
+    0.015
    ],
+   "spotE": 0.008,
    "blur": 16,
    "mv": "push",
    "k": 0.04,
-   "o": "50% 70%"
+   "o": "50% 80%"
   },
   {
    "a": 6.6,
@@ -784,11 +785,10 @@
    "a": 38.5,
    "b": 41.1,
    "kind": "img",
-   "src": "img/title.jpg",
-   "mv": "panx",
-   "ar": 2.101,
-   "p0": 0.15,
-   "p1": 0.75
+   "src": "img/statue.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "50% 45%"
   },
   {
    "a": 41.1,
@@ -811,7 +811,7 @@
   },
   {
    "a": 35.2,
-   "b": 37.8,
+   "b": 37.6,
    "t": "INDUCTED |1972",
    "y": 880,
    "fs": 104
@@ -820,7 +820,7 @@
  "tags": [
   {
    "a": 6.8,
-   "b": 9.2,
+   "b": 8.8,
    "top": "Bulldogging, Cheyenne, 1910",
    "bottom": "cowboy Buffalo Vernon",
    "now": false,
@@ -830,7 +830,7 @@
   },
   {
    "a": 23.5,
-   "b": 25.9,
+   "b": 25.5,
    "top": "Film poster, 1922",
    "bottom": "Pickett fighting a wild Mexican bull",
    "now": false,
@@ -840,7 +840,7 @@
   },
   {
    "a": 29.5,
-   "b": 31.9,
+   "b": 31.5,
    "top": "The 101 Ranch, Oklahoma",
    "bottom": "what was left by the 1980s",
    "now": false,
@@ -850,9 +850,19 @@
   },
   {
    "a": 34.5,
-   "b": 36.9,
+   "b": 36.5,
    "top": "Pickett brothers, Texas, 1890s",
    "bottom": "Bill is one of these three",
+   "now": false,
+   "s": 1.3,
+   "x": 70,
+   "y": 1180
+  },
+  {
+   "a": 38.7,
+   "b": 40.7,
+   "top": "Statue, Taylor, Texas, today",
+   "bottom": "unveiled 2017",
    "now": false,
    "s": 1.3,
    "x": 70,
