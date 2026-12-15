@@ -71,7 +71,7 @@ def build(j, p, i):
     fc = (f"[0:v]trim=end_frame={keep},setpts=N/30/TB,format={i["pix"]},setsar=1[a];[1:v]scale=in_range=full:out_color_matrix={m}:out_range={r}:{FL},format={i["pix"]},setpts=N/30/TB,setsar=1[b];[a][b]concat=n=2:v=1:a=0[v]")
     ab = str(int(i["abr"] or 192000)); aud = ["-map", "0:a", "-c:a", "copy"]
     if not pop:
-        T = n / 30; fc += f";[0:a]atrim=end={T},afade=t=out:st={T-.25}:d=.25,apad=whole_dur={T+2}[au]"; aud = ["-map", "[au]", "-c:a", "aac", "-b:a", "192k", "-ar", i["ar"], "-ac", str(i["ach"])]
+        T = n / 30; fc += f";[0:a]atrim=end={T:.5f},afade=t=out:st={T-0.25:.4f}:d=0.25,apad=whole_dur={T+2:.4f}[au]"; aud = ["-map", "[au]", "-c:a", "aac", "-b:a", "192k", "-ar", i["ar"], "-ac", str(i["ach"])]
     tags = sum([[f, v] for f, v in (("-colorspace", i["space"]), ("-color_primaries", i["prim"]), ("-color_trc", i["trc"]), ("-color_range", i["range"])) if v and v != "unknown"], [])
     cmd = ["ffmpeg", "-y", "-v", "error", "-i", p, "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", "30", "-i", "-", "-filter_complex", fc, "-map", "[v]", *aud,
            "-r", "30", "-c:v", "libx264", "-preset", "slow", "-crf", "15", "-maxrate", "16000k", "-bufsize", "32000k", "-pix_fmt", i["pix"], *tags, "-movflags", "+faststart", dst]
