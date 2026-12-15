@@ -1,23 +1,34 @@
 import React, { useEffect, useState } from "react";
 import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, Easing, delayRender, continueRender } from "remotion";
 
-// Newsletter call-to-action for r5 Shorts (15 Dec 2026): "The Morning Replay", free daily email.
-// Two variants, switched in timeline.json by "cta": "popup" | "endcard" | "none" (default none) and "ch": "ho" | "sr".
-//   NewsletterPopup  : the approved D1 card (Desktop/files/newsletter-overlay/C3-both-channels.jpg + ho/sr-overlay-v3.jpg) in the top zone
-//                      (x 130-950, y 250-500) over the last ~2.7 s of the Short. Card springs in, logo settles, lines stagger, a cursor
-//                      glides on a curve to "SIGN UP FREE ON OUR PAGE", clicks (press, ripple, accent pill sweep, card tap), leaves, card holds.
-//   NewsletterEndCard: 2.0 s appended after the last frame: the frozen last frame blurred and darkened, the same card larger and centred.
-// Cursor shape and click grammar: r2-l-war-nucleartests/SubscribeKit.tsx (Cursor, press-scale, ripple). Fonts come from the host (Short.tsx).
-// Logo: public/cta/morning-replay-logo.jpg (cta.py copies it into the build). Planning (window, clashes, logging): r5-common/cta.py.
+// Newsletter call-to-action for r5 Shorts (15 Dec 2026, owner cut 15 Dec 03:00): "The Morning Replay", free daily email.
+// Switch in timeline.json: "cta": "popup" | "endcard" | "none" (default none), "ch": "ho" | "sr". Planning (window, clashes, log): cta.py.
+// Two text elements only: "Liked this story?" and the button "SIGN UP FOR OUR FREE / 5-MIN DAILY NEWSLETTER" (white on the channel accent).
+//   NewsletterPopup  : compact card in the top zone (y 250-490) over the last ~2.7 s of the Short.
+//   NewsletterEndCard: 2.0 s appended after the last frame: frozen last frame (picture only) blurred and darkened, the card larger and centred.
+// Motion: card springs in (no overshoot), logo animates (sun rises behind the horizon bar, rays pop out one by one, rewind arrows nudge
+// left; settled in about 0.8 s), headline and button stagger in, a cursor glides on a curved eased path to the button, hovers (button lifts),
+// clicks (cursor press, button press, light sweep, ripple, card tap), drifts off; the card holds to the end.
+// Cursor shape and click grammar: r2-l-war-nucleartests/SubscribeKit.tsx. Logo: public/cta/morning-replay-base.jpg (the real logo with the
+// sun area cleared: frame and lettering stay the original) + the sun, rays, arrows and bar redrawn as SVG from measured geometry.
 
 export const POP_FRAMES = 81;   // 2.7 s
 export const END_FRAMES = 60;   // 2.0 s
 export type Ch = "ho" | "sr";
 export const ACCENT: Record<Ch, string> = { ho: "#168AFF", sr: "#E5322D" };
 const FPS = 30;
-const LOGO = "cta/morning-replay-logo.jpg";
+const LOGO_BASE = "cta/morning-replay-base.jpg";
 const ANTON = "CtaAnton, Anton, Impact, sans-serif", ARCH = "CtaArchivo, Archivo, 'Arial Black', sans-serif";
-// own font faces, loaded before any CTA frame is captured, so the shrink-to-fit and the pill width are measured with the real fonts
+const HEAD = "Liked this story?";
+const BTN = ["SIGN UP FOR OUR FREE", "5-MIN DAILY NEWSLETTER"];
+const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+const outCubic = Easing.out(Easing.cubic);
+const outQuad = Easing.out(Easing.quad);
+const ioQuad = Easing.inOut(Easing.quad);
+const glide = Easing.bezier(0.32, 0, 0.12, 1);   // quick start, long soft landing
+const rise = Easing.bezier(0.22, 1, 0.36, 1);
+
+// own font faces, loaded before any CTA frame is captured, so shrink-to-fit and the button size are measured with the real fonts
 let FONTS_OK = false;
 const FONTS = typeof document === "undefined" ? Promise.resolve() : Promise.all([
   ["CtaAnton", "Anton.woff2", "400"], ["CtaArchivo", "Archivo-900.woff2", "900"],
@@ -29,18 +40,13 @@ const useCtaFonts = () => {
   useEffect(() => { if (ok && h !== null) continueRender(h); }, [ok, h]);
   return ok;
 };
-const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const outCubic = Easing.out(Easing.cubic);
-const outQuad = Easing.out(Easing.quad);
-const ioQuad = Easing.inOut(Easing.quad);
-const glide = Easing.bezier(0.32, 0, 0.12, 1);  // quick start, long soft landing (a hand slowing onto a target)
-const TEXT = ["Liked this story?", "Get one every morning in our", "FREE DAILY 5-MIN NEWSLETTER", "SIGN UP FREE ON OUR PAGE"];
 
-const rgba = (hex: string, a: number) => { const n = parseInt(hex.slice(1), 16); return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a})`; };
-const sp = (fr: number, damping: number, stiffness: number, mass = 1) =>
-  spring({ frame: fr, fps: FPS, config: { damping, stiffness, mass, overshootClamping: true } });
+const hex = (h: string) => { const n = parseInt(h.slice(1), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; };
+const rgba = (h: string, a: number) => `rgba(${hex(h).join(",")},${a})`;
+const tint = (h: string, k: number) => `rgb(${hex(h).map((v) => Math.round(v + (255 - v) * k)).join(",")})`;
+const sp = (fr: number, damping: number, stiffness: number, mass = 1, clampIt = true) =>
+  spring({ frame: fr, fps: FPS, config: { damping, stiffness, mass, overshootClamping: clampIt } });
 
-// shrink-to-fit on one line (never wraps): measured with the loaded fonts
 let CV: HTMLCanvasElement | null = null;
 const measure = (txt: string, font: string) => {
   if (typeof document === "undefined") return 0;
@@ -48,24 +54,54 @@ const measure = (txt: string, font: string) => {
   const c = CV.getContext("2d"); if (!c) return 0;
   c.font = font; return c.measureText(txt).width;
 };
-const fit = (txt: string, fam: string, wt: number, max: number, avail: number) => {
-  const w = measure(txt, `${wt} ${max}px ${fam}`);
+const fitSize = (lines: string[], fam: string, wt: number, max: number, avail: number) => {
+  const w = Math.max(...lines.map((t) => measure(t, `${wt} ${max}px ${fam}`)));
   return w > avail ? (max * avail) / w : max;
 };
 
-// SubscribeKit cursor (same arrow, same outline), drawn with its tip at (0, 0)
+// ---------- logo: the real logo (frame + lettering) with the sun, rays, arrows and horizon bar as animated SVG ----------
+const INK = "#16171C", SUN = "#E8A33C";
+const RAYS: [number, number, number, number][] = [   // inner (x, y) -> outer (x, y), logo px (1200), left to right
+  [400, 440, 330, 440], [467, 327, 412, 272], [600, 267, 600, 191], [733, 327, 788, 272], [800, 440, 870, 440],
+];
+const Logo: React.FC<{ t: number; size: number }> = ({ t, size }) => {
+  const up = interpolate(t, [1, 16], [0, 1], { ...clamp, easing: rise });
+  const sunY = 232 * (1 - up);
+  const nudge = interpolate(t, [17, 20, 26], [0, -26, 0], { ...clamp, easing: ioQuad });
+  return <div style={{ position: "relative", width: size, height: size }}>
+    <Img src={staticFile(LOGO_BASE)} style={{ position: "absolute", inset: 0, width: size, height: size, display: "block" }} />
+    <svg viewBox="0 0 1200 1200" width={size} height={size} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+      <defs><clipPath id="ctaSunClip"><rect x="0" y="0" width="1200" height="600" /></clipPath></defs>
+      {RAYS.map(([ix, iy, ox, oy], i) => {
+        const s = sp(t - (6 + 2 * i), 11, 210, 0.7, false);   // slight overshoot, settles
+        return <g key={i} transform={`translate(${ix} ${iy}) scale(${s.toFixed(4)}) translate(${-ix} ${-iy})`} opacity={Math.min(1, s * 3)}>
+          <line x1={ix} y1={iy} x2={ox} y2={oy} stroke={INK} strokeWidth={42} strokeLinecap="round" />
+        </g>;
+      })}
+      <g clipPath="url(#ctaSunClip)">
+        <g transform={`translate(0 ${sunY.toFixed(3)})`}>
+          <path d="M 384.5 592 L 384.5 579 A 215.5 215.5 0 0 1 815.5 579 L 815.5 592 Z" fill={SUN} />
+          <g transform={`translate(${nudge.toFixed(3)} 0)`} fill={INK}>
+            <polygon points="500,505 589,447 589,563" /><polygon points="613,505 702,447 702,563" />
+          </g>
+        </g>
+      </g>
+      <rect x="309" y="581" width="582" height="48" rx="24" fill={INK} />
+    </svg>
+  </div>;
+};
+
+// ---------- cursor (SubscribeKit arrow), tip at (0, 0) ----------
 const Arrow: React.FC<{ h: number }> = ({ h }) => (
   <svg width={h * 0.72} height={h} viewBox="0 0 20 28" style={{ display: "block", overflow: "visible", filter: "drop-shadow(0 3px 5px rgba(0,0,0,.45))" }}>
     <path d="M2 1.5 L2 21.5 L7 17 L10.4 25.5 L14 24 L10.6 15.8 L17.5 15.6 Z" fill="#fff" stroke="#0E0C0A" strokeWidth="1.5" strokeLinejoin="round" />
   </svg>
 );
-
 type Pt = [number, number];
 const bez = (u: number, a: Pt, c: Pt, b: Pt): Pt => [
   (1 - u) * (1 - u) * a[0] + 2 * (1 - u) * u * c[0] + u * u * b[0],
   (1 - u) * (1 - u) * a[1] + 2 * (1 - u) * u * c[1] + u * u * b[1],
 ];
-// cursor position at a (fractional) frame: curved eased glide in, rest, click, then a short eased drift off the text
 type CurT = { in0: number; in1: number; C: number; off0: number; off1: number; from: Pt; ctrl: Pt; to: Pt; away: Pt };
 const curPos = (q: number, T: CurT): Pt => {
   const u = glide(Math.min(1, Math.max(0, (q - T.in0) / (T.in1 - T.in0))));
@@ -78,9 +114,8 @@ const Cursor: React.FC<{ fr: number; T: CurT; h: number }> = ({ fr, T, h }) => {
   if (op <= 0.001) return null;
   const press = interpolate(fr, [T.C - 2, T.C, T.C + 1, T.C + 7], [1, 0.84, 0.84, 1], { ...clamp, easing: ioQuad });
   const [x, y] = curPos(fr, T);
-  // motion-blur feel: a short trail of sub-frame samples, only while the cursor is moving fast
   const [px, py] = curPos(fr - 1, T); const speed = Math.hypot(x - px, y - py);
-  const trail = Math.min(1, Math.max(0, (speed - 5) / 25));
+  const trail = Math.min(1, Math.max(0, (speed - 5) / 25));   // motion-blur feel only while moving fast
   const smp = trail > 0 ? [0.75, 0.5, 0.25].map((d, i) => ({ p: curPos(fr - d, T), a: trail * [0.12, 0.2, 0.3][i] })) : [];
   const at = (p: Pt, a: number, k: string) => (
     <div key={k} style={{ position: "absolute", left: 0, top: 0, opacity: a * op, transform: `translate(${p[0] - h * 0.072}px, ${p[1] - h * 0.054}px) scale(${press})`, transformOrigin: `${h * 0.072}px ${h * 0.054}px` }}>
@@ -89,7 +124,6 @@ const Cursor: React.FC<{ fr: number; T: CurT; h: number }> = ({ fr, T, h }) => {
   );
   return <>{smp.map((s, i) => at(s.p, s.a, `t${i}`))}{at([x, y], 1, "c")}</>;
 };
-
 const Ripple: React.FC<{ fr: number; C: number; x: number; y: number; r: number }> = ({ fr, C, x, y, r }) => {
   if (fr < C) return null;
   const k = interpolate(fr, [C, C + 16], [0, 1], { ...clamp, easing: outCubic });
@@ -100,98 +134,98 @@ const Ripple: React.FC<{ fr: number; C: number; x: number; y: number; r: number 
   </>;
 };
 
-// one card, two layouts. Geometry in 1080x1920 px.
+// ---------- the card, two layouts (1080x1920 px) ----------
 type Geo = {
-  x: number; y: number; w: number; h: number; r: number;
+  x: number; y: number; w: number; h: number; r: number; stack: boolean;
   logo: { x: number; y: number; s: number };
-  lines: { cx?: number; x?: number; cy: number; fam: string; wt: number; max: number; color: "w" | "g" | "acc" }[];
-  avail: number; stack: boolean; pillPad: [number, number]; cursorH: number; rip: number;
+  head: { x: number; cy: number; max: number; avail: number };     // stack: x = centre
+  btn: { x: number; top: number; max: number; avail: number; padX: number; padY: number; lh: number; r: number };
+  cursorH: number; rip: number;
 };
-type Tm = { card: number; logo: number; line0: number; step: number; cur: Omit<CurT, "from" | "ctrl" | "to" | "away">; from: Pt; ctrlK: Pt; awayD: Pt };
+type Tm = { card: number; logo: number; head: number; btn: number; cur: Omit<CurT, "from" | "ctrl" | "to" | "away">; from: Pt };
 
+// pop-up: compact, centred; headline and button share the left edge of the text column
 const POP_GEO: Geo = {
-  x: 130, y: 250, w: 820, h: 250, r: 22,
-  logo: { x: 20, y: 25, s: 200 },
-  lines: [
-    { x: 242, cy: 40, fam: ARCH, wt: 900, max: 40, color: "w" },
-    { x: 242, cy: 88, fam: ARCH, wt: 900, max: 28, color: "g" },
-    { x: 242, cy: 146, fam: ANTON, wt: 400, max: 52, color: "acc" },
-    { x: 242, cy: 198, fam: ANTON, wt: 400, max: 36, color: "w" },
-  ],
-  avail: 528, stack: false, pillPad: [5, 12], cursorH: 54, rip: 44,
+  x: 190, y: 250, w: 700, h: 240, r: 24, stack: false,
+  logo: { x: 22, y: 22, s: 196 },
+  head: { x: 240, cy: 54, max: 48, avail: 436 },
+  btn: { x: 240, top: 98, max: 42, avail: 436, padX: 24, padY: 14, lh: 1.08, r: 16 },
+  cursorH: 54, rip: 46,
 };
 const END_GEO: Geo = {
-  x: 140, y: 560, w: 800, h: 790, r: 34,
-  logo: { x: 250, y: 46, s: 300 },
-  lines: [
-    { cx: 400, cy: 410, fam: ARCH, wt: 900, max: 66, color: "w" },
-    { cx: 400, cy: 478, fam: ARCH, wt: 900, max: 44, color: "g" },
-    { cx: 400, cy: 568, fam: ANTON, wt: 400, max: 88, color: "acc" },
-    { cx: 400, cy: 688, fam: ANTON, wt: 400, max: 62, color: "w" },
-  ],
-  avail: 704, stack: true, pillPad: [10, 28], cursorH: 66, rip: 60,
+  x: 170, y: 600, w: 740, h: 720, r: 34, stack: true,
+  logo: { x: 220, y: 50, s: 300 },
+  head: { x: 370, cy: 418, max: 70, avail: 640 },
+  btn: { x: 370, top: 480, max: 62, avail: 600, padX: 40, padY: 24, lh: 1.08, r: 24 },
+  cursorH: 66, rip: 60,
 };
-const POP_TM: Tm = { card: 0, logo: 4, line0: 7, step: 3, cur: { in0: 24, in1: 47, C: 52, off0: 64, off1: 76 }, from: [1130, 800], ctrlK: [0.42, 0.78], awayD: [46, 40] };
-const END_TM: Tm = { card: 3, logo: 7, line0: 10, step: 3, cur: { in0: 18, in1: 34, C: 38, off0: 48, off1: 58 }, from: [1130, 1560], ctrlK: [0.42, 0.78], awayD: [46, 40] };
+const POP_TM: Tm = { card: 0, logo: 4, head: 8, btn: 12, cur: { in0: 24, in1: 47, C: 52, off0: 64, off1: 76 }, from: [1130, 820] };
+const END_TM: Tm = { card: 3, logo: 6, head: 10, btn: 14, cur: { in0: 18, in1: 34, C: 38, off0: 48, off1: 58 }, from: [1130, 1580] };
 
 const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm }) => {
   useCtaFonts();
   const acc = ACCENT[ch];
   const C = tm.cur.C;
-  // entrance: near-critically damped spring, no cartoon overshoot
-  const e = sp(fr - tm.card, 26, 170);
+  const e = sp(fr - tm.card, 26, 170);                       // near-critical: no cartoon overshoot
   const op = interpolate(fr - tm.card, [0, 8], [0, 1], { ...clamp, easing: outQuad });
   const tap = interpolate(fr, [C - 1, C + 2, C + 12], [0, 1, 0], { ...clamp, easing: ioQuad });
-  const scale = (0.92 + 0.08 * e) * (1 - 0.016 * tap);
+  const scale = (0.92 + 0.08 * e) * (1 - 0.014 * tap);
   const ty = 26 * (1 - e);
   const lg = sp(fr - tm.logo, 24, 190);
   const lop = interpolate(fr - tm.logo, [0, 6], [0, 1], { ...clamp, easing: outQuad });
-  // line sizes (shrink to fit, one line)
-  const fs = g.lines.map((l, i) => fit(TEXT[i], l.fam, l.wt, l.max, g.avail - (i === 3 ? 2 * g.pillPad[1] : 0)));
-  const l4w = measure(TEXT[3], `400 ${fs[3]}px ${ANTON}`) || 360;
-  const L4 = g.lines[3];
-  const pillW = l4w + 2 * g.pillPad[1], pillH = fs[3] * 1.18 + 2 * g.pillPad[0];
-  const pillX = g.stack ? (L4.cx as number) - pillW / 2 : (L4.x as number) - g.pillPad[1];
-  const pillY = L4.cy - pillH / 2;
-  // cursor target: line 4 centre, in screen px
-  const to: Pt = [g.x + pillX + pillW * 0.52, g.y + L4.cy + 4];
-  const ctrl: Pt = [tm.from[0] + (to[0] - tm.from[0]) * tm.ctrlK[0], tm.from[1] + (to[1] - tm.from[1]) * tm.ctrlK[1] + 40];
-  const T: CurT = { ...tm.cur, from: tm.from, ctrl, to, away: [to[0] + tm.awayD[0], to[1] + tm.awayD[1]] };
-  const hover = interpolate(fr, [tm.cur.in1 - 3, tm.cur.in1 + 3], [0, 1], { ...clamp, easing: ioQuad });
-  const sweep = interpolate(fr, [C, C + 10], [0, 1], { ...clamp, easing: outCubic });
-  const glow = interpolate(fr, [C + 2, C + 8, C + 26], [0, 1, 0.35], { ...clamp, easing: ioQuad });
-  const col = (c: "w" | "g" | "acc") => (c === "w" ? "#FFFFFF" : c === "g" ? "#C9CDD4" : acc);
-  const line = (i: number) => {
-    const l = g.lines[i];
-    const s = sp(fr - (tm.line0 + i * tm.step), 28, 210);
-    const o = interpolate(fr - (tm.line0 + i * tm.step), [0, 7], [0, 1], { ...clamp, easing: outQuad });
+  // sizes
+  const hs = fitSize([HEAD], ARCH, 900, g.head.max, g.head.avail);
+  const bs = fitSize(BTN, ANTON, 400, g.btn.max, g.btn.avail - 2 * g.btn.padX);
+  const tw = Math.max(...BTN.map((t) => measure(t, `400 ${bs}px ${ANTON}`))) || 380;
+  const bw = tw + 2 * g.btn.padX, bh = 2 * bs * g.btn.lh + 2 * g.btn.padY;
+  const bx = g.stack ? g.btn.x - bw / 2 : g.btn.x, by = g.btn.top;
+  // entrances
+  const ent = (at: number) => {
+    const s = sp(fr - at, 28, 210); const o = interpolate(fr - at, [0, 7], [0, 1], { ...clamp, easing: outQuad });
     const off = (g.stack ? 16 : 12) * (1 - s);
-    const st: React.CSSProperties = {
-      position: "absolute", top: l.cy - fs[i] * 0.6, height: fs[i] * 1.2, lineHeight: `${fs[i] * 1.2}px`, fontFamily: l.fam, fontWeight: l.wt,
-      fontSize: fs[i], color: col(l.color), whiteSpace: "nowrap", opacity: o,
-      transform: g.stack ? `translateY(${off}px)` : `translateX(${off}px)`,
-      ...(g.stack ? { left: (l.cx as number) - 600, width: 1200, textAlign: "center" } : { left: l.x }),
-    };
-    if (i < 3) return <div key={i} style={st}>{TEXT[i]}</div>;
-    // line 4 is the click target: hover tint, then an accent pill sweeps in under it on the click
-    return <div key={i} style={{ position: "absolute", left: pillX, top: pillY, width: pillW, height: pillH, opacity: o, transform: st.transform }}>
-      <div style={{ position: "absolute", inset: 0, borderRadius: pillH * 0.26, background: rgba(acc, 0.2 * hover * (1 - sweep)) }} />
-      <div style={{ position: "absolute", inset: 0, borderRadius: pillH * 0.26, background: acc, clipPath: `inset(0 ${(100 * (1 - sweep)).toFixed(3)}% 0 0 round ${pillH * 0.26}px)`,
-        boxShadow: `0 0 ${28 * glow}px ${rgba(acc, 0.55 * glow)}` }} />
-      <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: ANTON, fontSize: fs[3], color: "#fff", whiteSpace: "nowrap", lineHeight: 1 }}>{TEXT[3]}</div>
-    </div>;
+    return { opacity: o, transform: g.stack ? `translateY(${off}px)` : `translateX(${off}px)` };
   };
+  // cursor: lands on the button centre
+  const to: Pt = [g.x + bx + bw * 0.55, g.y + by + bh * 0.56];
+  const ctrl: Pt = [tm.from[0] + (to[0] - tm.from[0]) * 0.42, tm.from[1] + (to[1] - tm.from[1]) * 0.78 + 40];
+  const T: CurT = { ...tm.cur, from: tm.from, ctrl, to, away: [to[0] + 46, to[1] + 40] };
+  // button states: hover lift, press, light sweep, glow
+  const hover = interpolate(fr, [tm.cur.in1 - 4, tm.cur.in1 + 2], [0, 1], { ...clamp, easing: ioQuad });
+  const press = interpolate(fr, [C - 1, C + 1, C + 9], [0, 1, 0], { ...clamp, easing: ioQuad });
+  const sweep = interpolate(fr, [C + 1, C + 13], [-0.4, 1.4], { ...clamp, easing: Easing.inOut(Easing.cubic) });
+  const flash = interpolate(fr, [C, C + 2, C + 12], [0, 1, 0], { ...clamp, easing: outQuad });
+  const glow = interpolate(fr, [C + 1, C + 7, C + 26], [0, 1, 0.4], { ...clamp, easing: ioQuad });
+  const lift = 3 * hover * (1 - press);
+  const bScale = 1 + 0.012 * hover - 0.045 * press;
+  const btn = <div key="btn" style={{ position: "absolute", left: bx, top: by, width: bw, height: bh, ...ent(tm.btn) }}>
+    <div style={{ position: "absolute", inset: 0, transform: `translateY(${-lift}px) scale(${bScale})`, transformOrigin: "50% 50%" }}>
+      <div style={{ position: "absolute", inset: 0, borderRadius: g.btn.r, overflow: "hidden",
+        background: `linear-gradient(180deg, ${tint(acc, 0.12)} 0%, ${acc} 55%, ${acc} 100%)`,
+        boxShadow: `inset 0 1.5px 0 rgba(255,255,255,.28), 0 ${4 + 6 * hover}px ${12 + 10 * hover}px rgba(0,0,0,.35), 0 0 ${30 * glow}px ${rgba(acc, 0.6 * glow)}` }}>
+        <div style={{ position: "absolute", inset: 0, background: `rgba(255,255,255,${(0.16 * flash + 0.05 * hover).toFixed(4)})` }} />
+        <div style={{ position: "absolute", top: -20, bottom: -20, width: bw * 0.35, left: bw * sweep - bw * 0.175, transform: "skewX(-18deg)",
+          background: "linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.38) 50%, rgba(255,255,255,0) 100%)", opacity: fr >= C + 1 && fr <= C + 14 ? 1 : 0 }} />
+      </div>
+      <div style={{ position: "absolute", left: g.btn.padX, right: g.btn.padX, top: g.btn.padY, fontFamily: ANTON, fontSize: bs, lineHeight: `${bs * g.btn.lh}px`,
+        color: "#fff", whiteSpace: "nowrap", textAlign: g.stack ? "center" : "left", textShadow: "0 1px 0 rgba(0,0,0,.18)" }}>
+        {BTN.map((t, i) => <div key={i}>{t}</div>)}
+      </div>
+    </div>
+  </div>;
+  const head = <div key="head" style={{ position: "absolute", top: g.head.cy - hs * 0.6, height: hs * 1.2, lineHeight: `${hs * 1.2}px`, fontFamily: ARCH, fontWeight: 900,
+    fontSize: hs, color: "#fff", whiteSpace: "nowrap", ...(g.stack ? { left: g.head.x - 600, width: 1200, textAlign: "center" as const } : { left: g.head.x }), ...ent(tm.head) }}>{HEAD}</div>;
   return <>
     <div style={{ position: "absolute", left: g.x, top: g.y, width: g.w, height: g.h, transform: `translateY(${ty}px) scale(${scale})`, transformOrigin: "50% 50%" }}>
-      {/* shadow and glass are separate layers so the blur keeps working (no opacity on their parent) */}
+      {/* shadow and glass are separate layers so the backdrop blur keeps working (no opacity on their parent) */}
       <div style={{ position: "absolute", inset: 0, borderRadius: g.r, opacity: op, boxShadow: "0 22px 60px rgba(0,0,0,.5), 0 4px 14px rgba(0,0,0,.35)" }} />
       <div style={{ position: "absolute", inset: 0, borderRadius: g.r, opacity: op, backdropFilter: "blur(14px) saturate(1.1)", WebkitBackdropFilter: "blur(14px) saturate(1.1)",
         background: "linear-gradient(180deg, rgba(22,22,26,.84) 0%, rgba(10,10,12,.82) 100%)", boxShadow: "inset 0 0 0 1.5px rgba(255,255,255,.08), inset 0 1.5px 0 rgba(255,255,255,.07)" }} />
-      <div style={{ position: "absolute", left: g.logo.x, top: g.logo.y, width: g.logo.s, height: g.logo.s, opacity: lop, transform: `scale(${0.86 + 0.14 * lg})`, transformOrigin: "50% 50%",
+      <div style={{ position: "absolute", left: g.logo.x, top: g.logo.y, width: g.logo.s, height: g.logo.s, opacity: lop, transform: `scale(${0.88 + 0.12 * lg})`, transformOrigin: "50% 50%",
         borderRadius: g.stack ? 14 : 10, overflow: "hidden", boxShadow: "0 0 0 2.5px rgba(255,255,255,.92), 0 6px 18px rgba(0,0,0,.35)" }}>
-        <Img src={staticFile(LOGO)} style={{ width: "100%", height: "100%", display: "block" }} />
+        <Logo t={fr - tm.logo} size={g.logo.s} />
       </div>
-      {[0, 1, 2, 3].map(line)}
+      {head}
+      {btn}
     </div>
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <Ripple fr={fr} C={C} x={to[0]} y={to[1]} r={g.rip} />
@@ -206,7 +240,7 @@ export const NewsletterPopup: React.FC<{ ch: Ch }> = ({ ch }) => {
   return <AbsoluteFill style={{ pointerEvents: "none" }}><Card ch={ch} fr={fr} g={POP_GEO} tm={POP_TM} /></AbsoluteFill>;
 };
 
-// end card: bg = the Short's last frame, frozen (Short.tsx passes <Freeze>); blurred, darkened, a slow push; no voice; hard cut at the end
+// end card: bg = the Short's last frame, frozen, picture only (Short.tsx passes <Freeze><Reel bare/></Freeze>); blurred, darkened, slow push
 export const NewsletterEndCard: React.FC<{ ch: Ch; bg: React.ReactNode }> = ({ ch, bg }) => {
   const fr = useCurrentFrame();
   const k = interpolate(fr, [0, 14], [0, 1], { ...clamp, easing: outCubic });
