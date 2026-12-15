@@ -76,8 +76,11 @@ def build(j, p, i):
     cmd = ["ffmpeg", "-y", "-v", "error", "-i", p, "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", "30", "-i", "-", "-filter_complex", fc, "-map", "[v]", *aud,
            "-r", "30", "-c:v", "libx264", "-preset", "slow", "-crf", "15", "-maxrate", "16000k", "-bufsize", "32000k", "-pix_fmt", i["pix"], *tags, "-movflags", "+faststart", dst]
     q = sp.Popen(cmd, stdin=sp.PIPE, stderr=sp.PIPE)
-    for f in new: q.stdin.write(f.tobytes())
-    _, e = q.communicate(); assert q.returncode == 0, e.decode()[-800:]
+    try:
+        for f in new: q.stdin.write(f.tobytes())
+        q.stdin.close()
+    except BrokenPipeError: pass
+    e = q.stderr.read(); q.wait(); assert q.returncode == 0, e.decode()[-900:]
     return dst, keep, extra
 
 def qa(j, p, i, dst, keep, extra):
