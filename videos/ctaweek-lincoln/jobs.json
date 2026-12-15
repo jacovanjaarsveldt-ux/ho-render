@@ -1,0 +1,13 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "tue15",
+   "time": "23:09",
+   "ch": "sr",
+   "slug": "lincoln-wrestling",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/tue15-shorts/r5-tue15-sr-lincoln-wrestling.mp4",
+   "arm": "endcard"
+  }
+ ]
+}
