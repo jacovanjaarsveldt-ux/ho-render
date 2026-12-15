@@ -755,32 +755,46 @@
    "src": "img/f1.jpg",
    "mv": "push",
    "k": 0.07,
-   "o": "45% 42%"
+   "o": "45% 42%",
+   "vig": 0.4
   },
   {
    "a": 3.44,
    "b": 4.61,
    "kind": "img",
    "src": "img/p2401.jpg",
-   "mv": "hold"
+   "mv": "hold",
+   "vig": 0.3
   },
   {
    "a": 4.61,
-   "b": 10.42,
+   "b": 8.04,
    "kind": "img",
    "src": "img/dock.jpg",
    "mv": "panx",
    "ar": 1.5,
    "p0": 0.12,
-   "p1": 0.62,
-   "pz": 0.02
+   "p1": 0.55,
+   "pz": 0.02,
+   "vig": 0.4
+  },
+  {
+   "a": 8.04,
+   "b": 10.42,
+   "kind": "img",
+   "src": "img/tirpitz.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "50% 78%",
+   "vig": 0.4
   },
   {
    "a": 10.42,
    "b": 12.58,
    "kind": "img",
    "src": "img/loc.jpg",
-   "mv": "hold"
+   "mv": "hold",
+   "vig": 0.4
   },
   {
    "a": 12.58,
@@ -789,14 +803,16 @@
    "src": "img/conv.jpg",
    "mv": "push",
    "k": 0.05,
-   "o": "68% 22%"
+   "o": "68% 22%",
+   "vig": 0.3
   },
   {
    "a": 14.31,
    "b": 17.62,
    "kind": "img",
    "src": "img/a952.jpg",
-   "mv": "hold"
+   "mv": "hold",
+   "vig": 0.3
   },
   {
    "a": 17.62,
@@ -804,8 +820,9 @@
    "kind": "img",
    "src": "img/p1924.jpg",
    "mv": "push",
-   "k": 0.05,
-   "o": "24% 48%"
+   "k": 0.04,
+   "o": "24% 48%",
+   "vig": 0.3
   },
   {
    "a": 21.88,
@@ -814,57 +831,60 @@
    "src": "img/p2210.jpg",
    "mv": "push",
    "k": 0.04,
-   "o": "50% 45%"
+   "o": "50% 45%",
+   "vig": 0.3
   },
   {
    "a": 27.11,
    "b": 30.57,
    "kind": "img",
    "src": "img/p2217.jpg",
-   "mv": "hold"
+   "mv": "hold",
+   "vig": 0.3
   },
   {
    "a": 30.57,
-   "b": 32.96,
+   "b": 31.6,
+   "kind": "img",
+   "src": "img/p2222.jpg",
+   "mv": "hold",
+   "vig": 0.3
+  },
+  {
+   "a": 31.6,
+   "b": 34.88,
    "kind": "img",
    "src": "img/p2415.jpg",
    "mv": "push",
    "k": 0.03,
-   "o": "55% 42%"
+   "o": "55% 42%",
+   "vig": 0.3
   },
   {
-   "a": 32.96,
-   "b": 34.65,
-   "kind": "img",
-   "src": "img/p2222.jpg",
-   "mv": "hold"
-  },
-  {
-   "a": 34.65,
-   "b": 39.18,
+   "a": 34.88,
+   "b": 38.96,
    "kind": "img",
    "src": "img/p2403.jpg",
-   "mv": "push",
-   "k": 0.02,
-   "o": "50% 45%"
+   "mv": "hold",
+   "vig": 0.3
   },
   {
-   "a": 39.18,
+   "a": 38.96,
    "b": 44.88,
    "kind": "img",
    "src": "img/mtb.jpg",
    "mv": "push",
    "k": 0.04,
-   "o": "60% 55%"
+   "o": "60% 55%",
+   "vig": 0.3
   },
   {
    "a": 44.88,
    "b": 50.52,
    "kind": "img",
    "src": "img/pows.jpg",
-   "mv": "push",
-   "k": 0.03,
-   "o": "50% 50%"
+   "mv": "hold",
+   "vig": 0.3
   },
   {
    "a": 50.52,
@@ -873,7 +893,8 @@
    "src": "img/aerial.jpg",
    "mv": "push",
    "k": 0.04,
-   "o": "48% 55%"
+   "o": "48% 55%",
+   "vig": 0.3
   }
  ],
  "text": [
@@ -889,12 +910,21 @@
  "tags": [
   {
    "a": 4.81,
-   "b": 8.01,
+   "b": 7.94,
    "top": "The same dock today",
    "bottom": "St Nazaire (stand-in)",
    "now": true,
    "x": 140,
    "y": 1170
+  },
+  {
+   "a": 8.24,
+   "b": 10.32,
+   "top": "Tirpitz under attack",
+   "bottom": "Norway, April 1944",
+   "now": true,
+   "x": 140,
+   "y": 1000
   },
   {
    "a": 10.62,
@@ -915,19 +945,10 @@
    "y": 1170
   },
   {
-   "a": 39.38,
-   "b": 42.58,
+   "a": 39.16,
+   "b": 42.36,
    "top": "Royal Navy MTB 74",
    "bottom": "It fired the torpedoes",
-   "now": true,
-   "x": 140,
-   "y": 1292
-  },
-  {
-   "a": 45.08,
-   "b": 48.28,
-   "top": "British prisoners",
-   "bottom": "St Nazaire, 28 March 1942",
    "now": true,
    "x": 140,
    "y": 1292
@@ -959,8 +980,8 @@
  "capband": [],
  "capup": [
   {
-   "a": 10.42,
-   "b": 12.58
+   "a": 8.04,
+   "b": 10.42
   }
  ],
  "extra": [
