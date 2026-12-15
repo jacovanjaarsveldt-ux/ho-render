@@ -791,10 +791,10 @@
    "a": 16.51,
    "b": 19.71,
    "kind": "img",
-   "src": "img/umps.jpg",
+   "src": "img/ebbscore.jpg",
    "mv": "push",
-   "k": 0.04,
-   "o": "50% 35%"
+   "k": 0.05,
+   "o": "60% 35%"
   },
   {
    "a": 19.71,
@@ -825,10 +825,10 @@
    "a": 30.76,
    "b": 35.55,
    "kind": "img",
-   "src": "img/mccormick.jpg",
+   "src": "img/mccumps.jpg",
    "mv": "push",
-   "k": 0.07,
-   "o": "50% 45%"
+   "k": 0.05,
+   "o": "50% 20%"
   },
   {
    "a": 35.55,
@@ -874,10 +874,10 @@
    "a": 51.16,
    "b": 56.16,
    "kind": "img",
-   "src": "img/mound.jpg",
+   "src": "img/rivera.jpg",
    "mv": "push",
    "k": 0.05,
-   "o": "60% 50%"
+   "o": "50% 35%"
   },
   {
    "a": 56.16,
@@ -906,39 +906,39 @@
  "tags": [
   {
    "a": 4.1,
-   "b": 6.7,
+   "b": 6.4,
    "top": "Robins at Braves Field",
    "bottom": "stand-in: a 1929 game",
    "now": true,
    "y": 1170
   },
   {
-   "a": 8.21,
-   "b": 10.18,
-   "top": "Leon Cadore",
-   "bottom": "Brooklyn pitcher",
+   "a": 16.71,
+   "b": 19.01,
+   "top": "Stand-in: Ebbets Field",
+   "bottom": "October 1920",
    "now": true,
    "y": 1170
   },
   {
-   "a": 10.48,
-   "b": 12.46,
-   "top": "Joe Oeschger",
-   "bottom": "Boston pitcher",
+   "a": 23.46,
+   "b": 25.76,
+   "top": "Braves Field, Boston",
+   "bottom": "photo 1916",
    "now": true,
    "y": 1170
   },
   {
-   "a": 30.96,
-   "b": 33.56,
-   "top": "Umpire Barry McCormick",
-   "bottom": "he called the game",
+   "a": 39.7,
+   "b": 42.0,
+   "top": "Ebbets Field, Brooklyn",
+   "bottom": "October 1920",
    "now": true,
-   "y": 1385
+   "y": 1170
   },
   {
    "a": 46.37,
-   "b": 48.97,
+   "b": 48.67,
    "top": "Ted Lyons, White Sox",
    "bottom": "21 innings in 1929",
    "now": true,
@@ -946,9 +946,9 @@
   },
   {
    "a": 51.36,
-   "b": 53.96,
-   "top": "Today",
-   "bottom": "Oakland A's, 2010",
+   "b": 53.66,
+   "top": "Mariano Rivera, Yankees",
+   "bottom": "ovation, 2013",
    "now": true,
    "y": 1170
   }
