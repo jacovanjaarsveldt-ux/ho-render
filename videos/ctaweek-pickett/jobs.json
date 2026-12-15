@@ -1,0 +1,13 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "thu17",
+   "time": "05:09",
+   "ch": "sr",
+   "slug": "bill-pickett-bulldogging",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/thu17-shorts/r5-thu17-sr-bill-pickett-bulldogging.mp4",
+   "arm": "popup"
+  }
+ ]
+}
