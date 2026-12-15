@@ -758,11 +758,20 @@
   },
   {
    "a": 8.01,
-   "b": 12.56,
+   "b": 10.28,
    "kind": "img",
    "src": "img/cadoregrp.jpg",
    "mv": "push",
    "k": 0.05,
+   "o": "50% 25%"
+  },
+  {
+   "a": 10.28,
+   "b": 12.56,
+   "kind": "img",
+   "src": "img/oeschgrp.jpg",
+   "mv": "pull",
+   "k": 0.04,
    "o": "50% 25%"
   },
   {
@@ -874,12 +883,14 @@
    "a": 56.16,
    "b": 60.0,
    "kind": "img",
-   "src": "img/plaquew.jpg",
-   "mv": "panx",
-   "ar": 1.501,
-   "p0": 0.02,
-   "p1": 0.55,
-   "pz": 0.02
+   "src": "img/plaquespot.jpg",
+   "spot": [
+    0.729,
+    0.061
+   ],
+   "o": "50% 73%",
+   "mv": "push",
+   "k": 0.04
   }
  ],
  "text": [
@@ -903,17 +914,17 @@
   },
   {
    "a": 8.21,
-   "b": 10.81,
+   "b": 10.18,
    "top": "Leon Cadore",
    "bottom": "Brooklyn pitcher",
    "now": true,
    "y": 1170
   },
   {
-   "a": 23.46,
-   "b": 26.06,
-   "top": "Braves Field, Boston",
-   "bottom": "photo 1916",
+   "a": 10.48,
+   "b": 12.46,
+   "top": "Joe Oeschger",
+   "bottom": "Boston pitcher",
    "now": true,
    "y": 1170
   },
@@ -923,7 +934,7 @@
    "top": "Umpire Barry McCormick",
    "bottom": "he called the game",
    "now": true,
-   "y": 1170
+   "y": 1440
   },
   {
    "a": 46.37,
@@ -973,12 +984,7 @@
    "b": 60.0
   }
  ],
- "capup": [
-  {
-   "a": 56.16,
-   "b": 60.0
-  }
- ],
+ "capup": [],
  "extra": [
   0.0,
   0.5,
