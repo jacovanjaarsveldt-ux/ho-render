@@ -1,0 +1,13 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "fri18",
+   "time": "05:09",
+   "ch": "sr",
+   "slug": "ruth-dead-1925",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/fri18-shorts/r5-fri18-sr-ruth-dead-1925.mp4",
+   "arm": "popup"
+  }
+ ]
+}
