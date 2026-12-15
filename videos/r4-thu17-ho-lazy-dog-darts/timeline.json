@@ -799,7 +799,20 @@
  ],
  "capFrom": 3.9,
  "capoff": [],
- "capband": [],
+ "capband": [
+  {
+   "a": 8.4,
+   "b": 11.1
+  },
+  {
+   "a": 30.8,
+   "b": 35.0
+  },
+  {
+   "a": 35.0,
+   "b": 38.9
+  }
+ ],
  "music": {
   "file": "../r4-thu17-common/music/usaf-in-pursuit.wav",
   "segs": [
