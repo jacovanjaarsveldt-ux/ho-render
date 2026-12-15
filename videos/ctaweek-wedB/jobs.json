@@ -1,0 +1,21 @@
+{
+ "mode": "build",
+ "jobs": [
+  {
+   "day": "wed16",
+   "time": "08:06",
+   "ch": "ho",
+   "slug": "apollo12-camera",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r4-wed16-ho-apollo12-camera.mp4",
+   "arm": "popup"
+  },
+  {
+   "day": "wed16",
+   "time": "11:04",
+   "ch": "ho",
+   "slug": "nb36h-reactor",
+   "src": "https://github.com/jacovanjaarsveldt-ux/ho-render/releases/download/wed16-shorts/r4-wed16-ho-nb36h-reactor.mp4",
+   "arm": "endcard"
+  }
+ ]
+}
