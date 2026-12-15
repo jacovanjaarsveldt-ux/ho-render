@@ -9,6 +9,7 @@ on:
       vbitrate: { description: "upload video bitrate", required: false, default: "3000k" }
       mode: { description: "video = full render, final = silent render + mux videos/<v>/mix.wav (own mix, no loudnorm), stills = QA frames only, clips = 2 fps strips of AI clips only", required: false, default: "video" }
       venc: { description: "x264 (default) or hevc, or x264-2pass", required: false, default: "x264" }
+permissions: { contents: write, actions: read }
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -32,6 +33,7 @@ jobs:
       - name: Clip strips
         if: inputs.mode == 'clips'
         run: bash scripts/clipstrips.sh videos/${{ inputs.video }}/public/clips
+        env: { GH_TOKEN: "${{ github.token }}" }
       - uses: actions/upload-artifact@v4
         if: inputs.mode == 'clips'
         with:
