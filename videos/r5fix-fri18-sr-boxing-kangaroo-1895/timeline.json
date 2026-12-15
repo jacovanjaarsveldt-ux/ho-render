@@ -546,30 +546,46 @@
    "a": 5.96,
    "b": 9.25,
    "kind": "img",
-   "src": "img/wg.jpg",
+   "src": "img/gl.jpg",
    "mv": "push",
    "k": 0.05,
-   "o": "50% 45%"
+   "o": "45% 80%"
   },
   {
    "a": 9.25,
+   "b": 10.83,
+   "kind": "img",
+   "src": "img/brosmax.jpg",
+   "mv": "push",
+   "k": 0.04,
+   "o": "50% 20%"
+  },
+  {
+   "a": 10.83,
+   "b": 12.27,
+   "kind": "img",
+   "src": "img/brosemil.jpg",
+   "mv": "push",
+   "k": 0.04,
+   "o": "50% 20%"
+  },
+  {
+   "a": 12.27,
    "b": 13.92,
    "kind": "img",
-   "src": "img/brosw.jpg",
-   "mv": "panx",
-   "ar": 1.1693,
-   "p0": 0.9,
-   "p1": 0.1,
-   "pz": 0.03
+   "src": "img/brosmach.jpg",
+   "mv": "push",
+   "k": 0.05,
+   "o": "50% 35%"
   },
   {
    "a": 13.92,
    "b": 18.54,
    "kind": "img",
-   "src": "img/gl.jpg",
+   "src": "img/wg.jpg",
    "mv": "push",
-   "k": 0.06,
-   "o": "45% 40%"
+   "k": 0.05,
+   "o": "50% 45%"
   },
   {
    "a": 18.54,
@@ -584,10 +600,21 @@
   },
   {
    "a": 20.08,
-   "b": 22.33,
+   "b": 21.05,
    "kind": "clip",
    "src": "clips/ringkampf.webm",
    "from": 10.0,
+   "fit": "contain",
+   "bg": true,
+   "zoom": 0.94,
+   "push": 0.03
+  },
+  {
+   "a": 21.05,
+   "b": 22.33,
+   "kind": "clip",
+   "src": "clips/serp.mp4",
+   "from": 2.0,
    "fit": "contain",
    "bg": true,
    "zoom": 0.94,
@@ -646,10 +673,10 @@
   {
    "a": 0.0,
    "b": 1.85,
-   "t": "ROUND ONE,\n|1895",
+   "t": "BOXING KANGAROO,\n|ON FILM",
    "now": true,
    "y": 1230,
-   "fs": 116
+   "fs": 100
   }
  ],
  "tags": [
@@ -663,15 +690,23 @@
   },
   {
    "a": 3.75,
-   "b": 5.86,
+   "b": 5.85,
    "top": "Friedrichstrasse, Berlin",
    "bottom": "photo 1898",
    "now": true,
    "y": 1180
   },
   {
+   "a": 6.16,
+   "b": 8.26,
+   "top": "The Wintergarten, Berlin",
+   "bottom": "engraving 1888",
+   "now": true,
+   "y": 1180
+  },
+  {
    "a": 9.45,
-   "b": 12.05,
+   "b": 10.73,
    "top": "Max and Emil Skladanowsky",
    "bottom": "with their Bioscop, 1930s",
    "now": true,
@@ -679,17 +714,17 @@
   },
   {
    "a": 14.12,
-   "b": 16.72,
+   "b": 16.22,
    "top": "Wintergarten music hall",
-   "bottom": "Berlin, engraving 1888",
+   "bottom": "photo 1881",
    "now": true,
    "y": 1180
   },
   {
-   "a": 33.7,
-   "b": 36.3,
-   "top": "Auguste and Louis Lumiere",
-   "bottom": "about 1895",
+   "a": 29.28,
+   "b": 31.38,
+   "top": "Folies Bergere",
+   "bottom": "poster 1893",
    "now": true,
    "y": 1180
   }
