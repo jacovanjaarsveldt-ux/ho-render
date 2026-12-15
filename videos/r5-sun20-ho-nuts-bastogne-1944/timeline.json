@@ -701,8 +701,12 @@
    "a": 3.12,
    "b": 5.05,
    "kind": "img",
-   "src": "img/gtroops.jpg",
-   "mv": "hold"
+   "src": "img/refugees.jpg",
+   "mv": "panx",
+   "ar": 1.3219,
+   "p0": 0.42,
+   "p1": 0.56,
+   "pz": 0.0
   },
   {
    "a": 5.05,
@@ -742,12 +746,8 @@
    "a": 10.48,
    "b": 13.0,
    "kind": "img",
-   "src": "img/refugees.jpg",
-   "mv": "panx",
-   "ar": 1.3219,
-   "p0": 0.4,
-   "p1": 0.62,
-   "pz": 0.0
+   "src": "img/gtroops.jpg",
+   "mv": "hold"
   },
   {
    "a": 13.0,
@@ -763,8 +763,9 @@
     780
    ],
    "litAt": 2.1799999999999997,
-   "sc": 2.3,
+   "sc": 2.0,
    "dy": -40,
+   "blur0": 8,
    "pad": 3,
    "dim": 0.42,
    "blur": 9,
@@ -838,17 +839,17 @@
    "a": 44.21,
    "b": 46.28,
    "kind": "img",
-   "src": "img/resupply.jpg",
+   "src": "img/moveout.jpg",
    "mv": "hold"
   },
   {
    "a": 46.28,
    "b": 49.59,
    "kind": "img",
-   "src": "img/moveout.jpg",
+   "src": "img/resupply.jpg",
    "mv": "push",
    "k": 0.05,
-   "o": "50% 55%"
+   "o": "50% 75%"
   },
   {
    "a": 49.59,
@@ -864,13 +865,14 @@
     1164
    ],
    "litAt": 0.9599999999999937,
-   "sc": 3.0,
+   "sc": 2.0,
    "dy": 60,
+   "blur0": 8,
    "dim": 0.42,
    "blur": 9,
    "z": [
     1,
-    1.06
+    1.04
    ]
   }
  ],
@@ -890,6 +892,15 @@
    "b": 3.02,
    "top": "General McAuliffe",
    "bottom": "1951 portrait",
+   "now": true,
+   "x": 140,
+   "y": 1130
+  },
+  {
+   "a": 10.68,
+   "b": 12.9,
+   "top": "German troops",
+   "bottom": "for illustration",
    "now": true,
    "x": 140,
    "y": 1130
@@ -936,11 +947,22 @@
    "a": 51.91,
    "b": 54.13,
    "underline": [
-    395,
-    1106,
-    685
+    425,
+    1078,
+    655
    ],
-   "w": 10
+   "w": 9
+  },
+  {
+   "a": 23.97,
+   "b": 27.57,
+   "ring": [
+    600,
+    385,
+    165,
+    165
+   ],
+   "w": 9
   }
  ],
  "capoff": [],
