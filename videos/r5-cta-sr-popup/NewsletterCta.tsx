@@ -6,7 +6,10 @@ import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, Ea
 // Two text elements only: "Liked this story?" and the button "SIGN UP FOR OUR FREE / 5-MIN DAILY NEWSLETTER" (white on the channel accent).
 //   NewsletterPopup  : compact card in the top zone (y 250-490) over the last ~2.7 s of the Short.
 //   NewsletterEndCard: 2.0 s appended after the last frame: frozen last frame (picture only) blurred and darkened, the card larger and centred.
-// Motion: card springs in (no overshoot), logo animates (sun rises behind the horizon bar, rays pop out one by one, rewind arrows nudge
+// ctaFx (timeline): "envelope" (default, owner 15 Dec) | "cursor" (the earlier click version, kept as a fallback).
+// Envelope: the button starts dark with an accent outline; an envelope glides along it, the accent fill wipes in behind it under the white text
+// (text readable throughout), the flap snaps shut, a small bounce, it whooshes off up-right with a short trail; then "Link in profile".
+// Cursor motion: card springs in (no overshoot), logo animates (sun rises behind the horizon bar, rays pop out one by one, rewind arrows nudge
 // left; settled in about 0.8 s), headline and button stagger in, a cursor glides on a curved eased path to the button, hovers (button lifts),
 // clicks (cursor press, button press, light sweep, ripple, card tap), drifts off; the card holds to the end.
 // Cursor shape and click grammar: r2-l-war-nucleartests/SubscribeKit.tsx. Logo: public/cta/morning-replay-base.jpg (the real logo with the
@@ -93,6 +96,16 @@ const Logo: React.FC<{ t: number; size: number; k?: number }> = ({ t: t0, size, 
   </div>;
 };
 
+// ---------- envelope (flat, cream with the logo's ink outline); flap: 0 = open (tip up), 1 = shut ----------
+const Envelope: React.FC<{ w: number; flap: number }> = ({ w, flap }) => {
+  const tip = -14 + 44 * flap;
+  return <svg width={w} height={w * 62 / 68} viewBox="-2 -16 68 62" style={{ display: "block", overflow: "visible", filter: "drop-shadow(0 4px 7px rgba(0,0,0,.4))" }}>
+    <rect x="2" y="8" width="60" height="36" rx="4" fill="#FAF6ED" stroke={INK} strokeWidth="3.2" />
+    <path d="M3.5 42.5 L26 25 M60.5 42.5 L38 25" fill="none" stroke={INK} strokeWidth="2.4" strokeLinecap="round" opacity={0.55} />
+    <polygon points={`3,9 32,${tip.toFixed(2)} 61,9`} fill={tip < 9 ? "#ECE3CF" : "#FAF6ED"} stroke={INK} strokeWidth="3.2" strokeLinejoin="round" />
+  </svg>;
+};
+
 // ---------- cursor (SubscribeKit arrow), tip at (0, 0) ----------
 const Arrow: React.FC<{ h: number }> = ({ h }) => (
   <svg width={h * 0.72} height={h} viewBox="0 0 20 28" style={{ display: "block", overflow: "visible", filter: "drop-shadow(0 3px 5px rgba(0,0,0,.45))" }}>
@@ -142,7 +155,8 @@ type Geo = {
   link: { gap: number; k: number; padB: number };   // gap under the button, size = k x button text, card padding below it
   cursorH: number; rip: number;
 };
-type Tm = { card: number; logo: number; logoK: number; head: number; btn: number; cur: Omit<CurT, "from" | "ctrl" | "to" | "away">; from: Pt };
+type Env = { a: number; s1: number; f: number; b: number; o0: number; o1: number };   // enter, sweep end, flap shut, bounce, whoosh off
+type Tm = { env: Env; card: number; logo: number; logoK: number; head: number; btn: number; cur: Omit<CurT, "from" | "ctrl" | "to" | "away">; from: Pt };
 
 // pop-up: compact, centred; headline and button share the left edge of the text column
 const POP_GEO: Geo = {
@@ -161,13 +175,16 @@ const END_GEO: Geo = {
   link: { gap: 16, k: 0.45, padB: 58 },
   cursorH: 66, rip: 60,
 };
-const POP_TM: Tm = { card: 0, logo: 4, logoK: 1, head: 8, btn: 12, cur: { in0: 27, in1: 46, C: 50, off0: 58, off1: 68 }, from: [1150, 900] };
-const END_TM: Tm = { card: 1, logo: 3, logoK: 1.3, head: 6, btn: 9, cur: { in0: 15, in1: 30, C: 33, off0: 40, off1: 49 }, from: [1150, 1640] };
+const POP_TM: Tm = { env: { a: 28, s1: 47, f: 47, b: 50, o0: 55, o1: 64 }, card: 0, logo: 4, logoK: 1, head: 8, btn: 12, cur: { in0: 27, in1: 46, C: 50, off0: 58, off1: 68 }, from: [1150, 900] };
+const END_TM: Tm = { env: { a: 15, s1: 29, f: 29, b: 32, o0: 36, o1: 44 }, card: 1, logo: 3, logoK: 1.3, head: 6, btn: 9, cur: { in0: 15, in1: 30, C: 33, off0: 40, off1: 49 }, from: [1150, 1640] };
 
-const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm }) => {
+export type Fx = "envelope" | "cursor";
+const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm; fx: Fx }> = ({ ch, fr, g, tm, fx }) => {
   useCtaFonts();
   const acc = ACCENT[ch];
-  const C = tm.cur.C;
+  const ENV = fx !== "cursor";
+  const E_ = tm.env;
+  const C = ENV ? E_.f : tm.cur.C;   // the 'action' frame: click (cursor) or flap shut (envelope)
   const e = sp(fr - tm.card, 26, 170);                       // near-critical: no cartoon overshoot
   const op = interpolate(fr - tm.card, [0, g.stack ? 5 : 8], [0, 1], { ...clamp, easing: outQuad });
   const tap = interpolate(fr, [C - 1, C + 2, C + 12], [0, 1, 0], { ...clamp, easing: ioQuad });
@@ -195,9 +212,30 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm 
   const to: Pt = [g.x + bx + bw - 14, cy_ + by + bh - 10];   // the button's lower right corner, off the words
   const ctrl: Pt = [tm.from[0] + (to[0] - tm.from[0]) * 0.42, tm.from[1] + (to[1] - tm.from[1]) * 0.78 + 40];
   const T: CurT = { ...tm.cur, from: tm.from, ctrl, to, away: [to[0] + 46, to[1] + 40] };
-  // button states: hover lift, press, light sweep, glow
-  const hover = interpolate(fr, [tm.cur.in1 - 4, tm.cur.in1 + 2], [0, 1], { ...clamp, easing: ioQuad }) * interpolate(fr, [tm.cur.off0, tm.cur.off0 + 6], [1, 0], { ...clamp, easing: ioQuad });
-  const press = interpolate(fr, [C - 1, C + 1, C + 9], [0, 1, 0], { ...clamp, easing: ioQuad });
+  // envelope: glides along the button (eased), the accent wipes in behind it under the text, flap snaps shut, small bounce, whooshes off up-right
+  const eh = bh * 0.5, ew = eh * 68 / 62;
+  const u = interpolate(fr, [E_.a, E_.s1], [0, 1], { ...clamp, easing: Easing.bezier(0.45, 0, 0.2, 1) });
+  const ex0 = bx - ew * 0.25, ex1 = bx + bw - ew * 0.6;
+  const ecx = ex0 + (ex1 - ex0) * u, ecy = by + bh / 2 - 8 * Math.sin(Math.PI * u);
+  const wipe = Math.max(Math.min(1, Math.max(0, (ecx - bx) / bw)), interpolate(fr, [E_.s1, E_.f + 4], [Math.max(0, (ex1 - bx) / bw), 1], { ...clamp, easing: outCubic }) * (fr >= E_.s1 ? 1 : 0));
+  const flapK = interpolate(fr, [E_.f, E_.f + 3], [0, 1], { ...clamp, easing: Easing.in(Easing.quad) });
+  const bounce = interpolate(fr, [E_.b, E_.b + 2, E_.b + 4, E_.b + 6], [1, 0.9, 1.05, 1], { ...clamp, easing: ioQuad });
+  const wq = (q: number) => Easing.in(Easing.cubic)(Math.min(1, Math.max(0, (q - E_.o0) / (E_.o1 - E_.o0))));
+  const whoosh = (q: number): Pt => { const w = wq(q); return [ecx + 420 * w, ecy - 300 * w - 50 * Math.sin(Math.PI * w)]; };
+  const w = wq(fr), [wx, wy] = whoosh(fr), [px0, py0] = whoosh(fr - 2.5);
+  const eOp = interpolate(fr, [E_.a, E_.a + 4], [0, 1], { ...clamp, easing: outQuad }) * (1 - interpolate(w, [0.55, 1], [0, 1], clamp));
+  const eSc = interpolate(fr, [E_.a, E_.a + 5], [0.7, 1], { ...clamp, easing: outCubic }) * bounce * (1 - 0.45 * w);
+  const trailL = Math.hypot(wx - px0, wy - py0), trailA = Math.atan2(wy - py0, wx - px0);
+  const envelope = ENV && fr >= E_.a && eOp > 0.002 && <>
+    {trailL > 4 && <div style={{ position: "absolute", left: wx - trailL, top: wy - eh * 0.22, width: trailL, height: eh * 0.44, borderRadius: 999, opacity: eOp * 0.8,
+      transformOrigin: "100% 50%", transform: `rotate(${trailA}rad)`, background: "linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.55) 100%)", filter: "blur(2px)" }} />}
+    <div style={{ position: "absolute", left: wx - ew / 2, top: wy - eh / 2, width: ew, height: eh, opacity: eOp, transform: `rotate(${-16 * w}deg) scale(${eSc})`, transformOrigin: "50% 50%" }}>
+      <Envelope w={ew} flap={flapK} />
+    </div>
+  </>;
+  // button states: hover lift, press, light sweep, glow (cursor version)
+  const hover = ENV ? 0 : interpolate(fr, [tm.cur.in1 - 4, tm.cur.in1 + 2], [0, 1], { ...clamp, easing: ioQuad }) * interpolate(fr, [tm.cur.off0, tm.cur.off0 + 6], [1, 0], { ...clamp, easing: ioQuad });
+  const press = ENV ? 0 : interpolate(fr, [C - 1, C + 1, C + 9], [0, 1, 0], { ...clamp, easing: ioQuad });
   const sweep = interpolate(fr, [C + 1, C + 10], [-0.3, 1.3], { ...clamp, easing: Easing.inOut(Easing.cubic) });
   const rip = interpolate(fr, [C, C + 12], [0, 1], { ...clamp, easing: outCubic });
   const glow = interpolate(fr, [C + 1, C + 6, C + 16], [0, 1, 0], { ...clamp, easing: ioQuad });
@@ -205,15 +243,17 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm 
   const bScale = 1 + 0.012 * hover - 0.025 * press;
   const btn = <div key="btn" style={{ position: "absolute", left: bx, top: by, width: bw, height: bh, ...ent(tm.btn) }}>
     <div style={{ position: "absolute", inset: 0, transform: `translateY(${-lift}px) scale(${bScale})`, transformOrigin: "50% 50%" }}>
+      {ENV && <div style={{ position: "absolute", inset: 0, borderRadius: g.btn.r, background: "rgba(30,30,35,.96)", boxShadow: `inset 0 0 0 2.5px ${acc}, 0 4px 12px rgba(0,0,0,.3)` }} />}
       <div style={{ position: "absolute", inset: 0, borderRadius: g.btn.r, overflow: "hidden",
+        ...(ENV ? { clipPath: `inset(0 ${(100 * (1 - wipe)).toFixed(3)}% 0 0)` } : {}),
         background: `linear-gradient(180deg, ${tint(acc, 0.12)} 0%, ${acc} 55%, ${acc} 100%)`,
         boxShadow: `inset 0 1.5px 0 rgba(255,255,255,.28), 0 ${4 + 6 * hover}px ${12 + 10 * hover}px rgba(0,0,0,.35), 0 0 ${30 * glow}px ${rgba(acc, 0.6 * glow)}` }}>
         <div style={{ position: "absolute", inset: 0, background: `rgba(255,255,255,${(0.05 * hover).toFixed(4)})` }} />
         <div style={{ position: "absolute", inset: 0, background: `rgba(0,0,0,${(0.1 * press).toFixed(4)})` }} />
-        {fr >= C && <div style={{ position: "absolute", left: to[0] - g.x - bx - bw * 0.6, top: to[1] - cy_ - by - bw * 0.6, width: bw * 1.2, height: bw * 1.2, borderRadius: 9999,
+        {!ENV && fr >= C && <div style={{ position: "absolute", left: to[0] - g.x - bx - bw * 0.6, top: to[1] - cy_ - by - bw * 0.6, width: bw * 1.2, height: bw * 1.2, borderRadius: 9999,
           background: "rgba(255,255,255,.28)", opacity: 1 - rip, transform: `scale(${0.05 + 0.95 * rip})` }} />}
         <div style={{ position: "absolute", top: -20, bottom: -20, width: bw * 0.45, left: bw * sweep - bw * 0.225, transform: "skewX(-18deg)",
-          background: "linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.45) 50%, rgba(255,255,255,0) 100%)", opacity: fr >= C + 1 && fr <= C + 11 ? 1 : 0 }} />
+          background: "linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.45) 50%, rgba(255,255,255,0) 100%)", opacity: !ENV && fr >= C + 1 && fr <= C + 11 ? 1 : 0 }} />
       </div>
       <div style={{ position: "absolute", left: g.btn.padX, right: g.btn.padX, top: g.btn.padY, fontFamily: ANTON, fontSize: bs, lineHeight: `${bs * g.btn.lh}px`,
         color: "#fff", whiteSpace: "nowrap", textAlign: g.stack ? "center" : "left", textShadow: "0 1px 0 rgba(0,0,0,.18)" }}>
@@ -235,24 +275,25 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm }> = ({ ch, fr, g, tm 
       </div>
       {head}
       {btn}
+      {envelope}
       <div style={{ position: "absolute", top: ly, height: ls * 1.25, lineHeight: `${ls * 1.25}px`, fontFamily: ARCH, fontWeight: 900, fontSize: ls, color: "#C8C8C8", whiteSpace: "nowrap",
         ...(g.stack ? { left: g.btn.x - 600, width: 1200, textAlign: "center" as const } : { left: bx }),
-        opacity: interpolate(fr, [C + 3, C + 11], [0, 1], { ...clamp, easing: outQuad }), transform: `translateY(${(6 * (1 - interpolate(fr, [C + 3, C + 13], [0, 1], { ...clamp, easing: outCubic }))).toFixed(3)}px)` }}>{LINK}</div>
+        opacity: interpolate(fr, [(ENV ? E_.o0 + 2 : C + 3), (ENV ? E_.o0 + 10 : C + 11)], [0, 1], { ...clamp, easing: outQuad }), transform: `translateY(${(6 * (1 - interpolate(fr, [(ENV ? E_.o0 + 2 : C + 3), (ENV ? E_.o0 + 12 : C + 13)], [0, 1], { ...clamp, easing: outCubic }))).toFixed(3)}px)` }}>{LINK}</div>
     </div>
     <AbsoluteFill style={{ pointerEvents: "none" }}>
-      <Cursor fr={fr} T={T} h={g.cursorH} />
+      {!ENV && <Cursor fr={fr} T={T} h={g.cursorH} />}
     </AbsoluteFill>
   </>;
 };
 
 // pop-up: lives only in the Short's tail (its own Sequence), so a looped Short starts clean
-export const NewsletterPopup: React.FC<{ ch: Ch }> = ({ ch }) => {
+export const NewsletterPopup: React.FC<{ ch: Ch; fx?: Fx }> = ({ ch, fx = "envelope" }) => {
   const fr = useCurrentFrame();
-  return <AbsoluteFill style={{ pointerEvents: "none" }}><Card ch={ch} fr={fr} g={POP_GEO} tm={POP_TM} /></AbsoluteFill>;
+  return <AbsoluteFill style={{ pointerEvents: "none" }}><Card ch={ch} fr={fr} g={POP_GEO} tm={POP_TM} fx={fx} /></AbsoluteFill>;
 };
 
 // end card: bg = the Short's last frame, frozen, picture only (Short.tsx passes <Freeze><Reel bare/></Freeze>); blurred, darkened, slow push
-export const NewsletterEndCard: React.FC<{ ch: Ch; bg: React.ReactNode }> = ({ ch, bg }) => {
+export const NewsletterEndCard: React.FC<{ ch: Ch; bg: React.ReactNode; fx?: Fx }> = ({ ch, bg, fx = "envelope" }) => {
   const fr = useCurrentFrame();
   const k = interpolate(fr, [0, 10], [0, 1], { ...clamp, easing: outCubic });
   const push = interpolate(fr, [0, END_FRAMES], [1, 1.05], { ...clamp, easing: Easing.out(Easing.sin) });
@@ -260,6 +301,6 @@ export const NewsletterEndCard: React.FC<{ ch: Ch; bg: React.ReactNode }> = ({ c
     <AbsoluteFill style={{ filter: `blur(${(24 * k).toFixed(3)}px) saturate(${(1 - 0.85 * k).toFixed(3)})`, transform: `scale(${push})` }}>{bg}</AbsoluteFill>
     <AbsoluteFill style={{ background: `rgba(6,6,8,${(0.62 * k).toFixed(4)})` }} />
     <AbsoluteFill style={{ opacity: k, background: "radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 40%, rgba(0,0,0,.45) 100%)" }} />
-    <Card ch={ch} fr={fr} g={END_GEO} tm={END_TM} />
+    <Card ch={ch} fr={fr} g={END_GEO} tm={END_TM} fx={fx} />
   </AbsoluteFill>;
 };
