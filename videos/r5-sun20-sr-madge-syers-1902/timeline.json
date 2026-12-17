@@ -686,13 +686,13 @@
   },
   {
    "a": 4.64,
-   "b": 6.58,
+   "b": 6.78,
    "kind": "img",
    "src": "img/pair1.jpg",
    "mv": "hold"
   },
   {
-   "a": 6.58,
+   "a": 6.78,
    "b": 11.35,
    "kind": "img",
    "src": "img/austria.jpg",
@@ -733,13 +733,13 @@
   },
   {
    "a": 18.49,
-   "b": 21.91,
+   "b": 22.03,
    "kind": "img",
    "src": "img/salchow.jpg",
    "mv": "hold"
   },
   {
-   "a": 21.91,
+   "a": 22.03,
    "b": 25.09,
    "kind": "img",
    "src": "img/balck.jpg",
@@ -801,8 +801,8 @@
  ],
  "tags": [
   {
-   "a": 4.84,
-   "b": 6.48,
+   "a": 4.64,
+   "b": 6.74,
    "top": "Madge Syers",
    "bottom": "From her own 1908 book",
    "now": true,
@@ -810,8 +810,8 @@
    "y": 1130
   },
   {
-   "a": 6.78,
-   "b": 9.38,
+   "a": 6.98,
+   "b": 9.58,
    "top": "Skating costume",
    "bottom": "For illustration",
    "now": true,
@@ -837,8 +837,8 @@
    "y": 1130
   },
   {
-   "a": 22.11,
-   "b": 24.71,
+   "a": 22.23,
+   "b": 24.83,
    "top": "Viktor Balck",
    "bottom": "Union president, 1895-1925",
    "now": true,
