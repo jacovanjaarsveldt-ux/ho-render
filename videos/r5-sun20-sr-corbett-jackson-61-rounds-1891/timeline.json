@@ -797,15 +797,9 @@
   28.0,
   30.0,
   32.0,
-  33.06,
   34.0,
-  34.31,
-  35.56,
   36.0,
-  37.61,
-  37.89,
   38.0,
-  38.16,
   40.64
  ],
  "stillScale": 0.5,
@@ -870,21 +864,7 @@
   105,
   107
  ],
- "cta": "popup",
+ "cta": "none",
  "ch": "sr",
- "ctaSlotAsk": "late",
- "ctaWin": [
-  32.56,
-  38.06
- ],
- "ctaSlot": "late",
- "ctaExtra": [
-  33.06,
-  34.31,
-  35.56,
-  37.61,
-  37.89,
-  38.16
- ],
- "ctaLog": "popup slot late 32.56-38.06 s (5.50 s, starts at 80%), moved or cut for: kept clear (the two faces)"
+ "ctaLog": "none"
 }
