@@ -1,5 +1,5 @@
 // SR long: Jack Dempsey (Dec 2026). Built from sr-burns-1908/sample-v2/Sample.tsx (the approved style): real film, photos, the Bellows
-// painting and at most 6 real newspaper moments. Nothing typed on screen except the SPORTSROOM end card and the subscribe button.
+// painting and at most 6 real newspaper moments. Nothing typed on screen except the HISTORY OUTSCALED end card and the subscribe button.
 // Reads timeline.json (build_tl.py). Films are fetched onto the render runner by films.json (scripts/fetch-films.mjs).
 import React from "react";
 import { AbsoluteFill, Composition, Easing, Freeze, Img, interpolate, OffthreadVideo, registerRoot, Sequence, staticFile, useCurrentFrame, random } from "remotion";
@@ -150,7 +150,7 @@ const End: React.FC<{ subAt: number; dur: number }> = ({ subAt, dur }) => {
   const out = interpolate(t, [dur - 0.5, dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return <AbsoluteFill style={{ background: "#000", opacity: out }}>
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", opacity: wm }}>
-      <div style={{ fontFamily: "Anton", fontSize: 64, letterSpacing: 6, color: "#f2efe8" }}>SPORTS<span style={{ color: "#e8231f" }}>ROOM</span></div>
+      <div style={{ fontFamily: "Anton", fontSize: 64, letterSpacing: 6, color: "#f2efe8" }}>HISTORY <span style={{ color: "#168AFF" }}>OUTSCALED</span></div>
     </AbsoluteFill>
     {u > 0 && <SubButton u={u} x={300} y={920} />}
   </AbsoluteFill>;
@@ -161,7 +161,7 @@ const Name: React.FC<{ dur: number }> = ({ dur }) => {
   const t = useCurrentFrame() / FPS;
   const o = interpolate(t, [0.2, 0.7, dur - 0.5, dur], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return <AbsoluteFill style={{ background: "#000", alignItems: "center", justifyContent: "center", opacity: o }}>
-    <div style={{ fontFamily: "Anton", fontSize: 44, letterSpacing: 5, color: "#f2efe8" }}>SPORTS<span style={{ color: "#e8231f" }}>ROOM</span></div>
+    <div style={{ fontFamily: "Anton", fontSize: 44, letterSpacing: 5, color: "#f2efe8" }}>HISTORY <span style={{ color: "#168AFF" }}>OUTSCALED</span></div>
   </AbsoluteFill>;
 };
 
