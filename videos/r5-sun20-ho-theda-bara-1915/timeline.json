@@ -1001,7 +1001,7 @@
   },
   {
    "a": 51.24,
-   "b": 52.4,
+   "b": 53.2,
    "top": "Forest Lawn, Glendale",
    "bottom": "Today",
    "now": true,
@@ -1085,8 +1085,14 @@
   28.0,
   30.0,
   32.0,
+  32.84,
   34.0,
+  34.09,
+  35.34,
   36.0,
+  37.39,
+  37.67,
+  37.94,
   38.0,
   40.0,
   42.0,
@@ -1095,11 +1101,8 @@
   48.0,
   50.0,
   52.0,
-  52.98,
   54.0,
-  54.23,
-  54.88,
-  55.13
+  54.88
  ],
  "stillScale": 0.5,
  "sfx": [],
@@ -1173,11 +1176,28 @@
  "capFrom": 2.5,
  "cta": "popup",
  "ch": "ho",
- "ctaWin": [
-  52.48,
-  55.18
+ "ctaAvoid": [
+  {
+   "a": 0,
+   "b": 32.3,
+   "why": "faces and the studio claim line"
+  }
  ],
- "ctaLog": "popup 52.48-55.18 s (2.70 s)",
+ "ctaSlotAsk": "mid",
+ "ctaWin": [
+  32.34,
+  37.84
+ ],
+ "ctaSlot": "mid",
+ "ctaExtra": [
+  32.84,
+  34.09,
+  35.34,
+  37.39,
+  37.67,
+  37.94
+ ],
+ "ctaLog": "popup slot mid 32.34-37.84 s (5.50 s, starts at 59%), moved or cut for: kept clear (faces and the studio claim line)",
  "capbreak": [
   69,
   117
