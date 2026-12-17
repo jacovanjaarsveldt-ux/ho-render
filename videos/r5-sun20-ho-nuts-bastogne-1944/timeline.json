@@ -1008,12 +1008,12 @@
   40.0,
   42.0,
   44.0,
-  44.6,
+  44.8,
   46.0,
-  46.6,
+  46.05,
+  47.3,
   48.0,
-  48.3,
-  49.35,
+  49.33,
   49.6,
   50.0,
   51.43,
@@ -1105,16 +1105,16 @@
  ],
  "ctaSlotAsk": "late",
  "ctaWin": [
-  44.1,
+  44.3,
   49.5
  ],
  "ctaSlot": "late",
  "ctaExtra": [
-  44.6,
-  46.6,
-  48.3,
-  49.35,
+  44.8,
+  46.05,
+  47.3,
+  49.33,
   49.6
  ],
- "ctaLog": "popup set by hand 44.10-49.50: mid and late slots put the card over faces or the punchline"
+ "ctaLog": "popup set by hand 44.30-49.50: faces in the mid slot, punchline in the late slot"
 }
