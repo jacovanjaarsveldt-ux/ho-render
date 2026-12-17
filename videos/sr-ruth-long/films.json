@@ -1,0 +1,7 @@
+[
+ {"url": "https://archive.org/download/silent-headin-home/Headin%27%20Home.mp4", "out": "film/hh.mp4"},
+ {"url": "https://archive.org/download/xd-11994b-babe-ruth-mos-vwr_202306/XD11994b+Babe+Ruth_mos_vwr.mp4", "out": "film/peri.mp4"},
+ {"url": "https://archive.org/download/world-series-1924/World%20Series%20%281924%29.mp4", "out": "film/ws24.mp4"},
+ {"url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7c/Speedy_%281928%29.webm/Speedy_%281928%29.webm.720p.vp9.webm", "out": "film/speedy.webm"},
+ {"url": "https://archive.org/download/55254Manhatta/55254%20Manhatta.mp4", "out": "film/manhatta.mp4"}
+]
