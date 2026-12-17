@@ -1,22 +1,29 @@
 import React, { useEffect, useState } from "react";
-import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, Easing, delayRender, continueRender } from "remotion";
+import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing, delayRender, continueRender } from "remotion";
 
 // Newsletter call-to-action for r5 Shorts (15 Dec 2026, owner cut 15 Dec 03:00): "The Morning Replay", free daily email.
 // Switch in timeline.json: "cta": "popup" | "endcard" | "none" (default none), "ch": "ho" | "sr". Planning (window, clashes, log): cta.py.
 // Two text elements only: "Liked this story?" and the button "SIGN UP FOR OUR FREE / 5-MIN DAILY NEWSLETTER" (white on the channel accent).
-//   NewsletterPopup  : compact card in the top zone (y 250-490) over the last ~2.7 s of the Short.
-//   NewsletterEndCard: 2.0 s appended after the last frame: frozen last frame (picture only) blurred and darkened, the card larger and centred.
+//   NewsletterPopup  : compact card in the top zone (y 250-525), 5.5 s, in the slot cta.py picked (ctaSlot mid | late | end). Mid and late fade out
+//                      over the last 9 frames of their window and the Short carries on; end holds to the last frame.
+//   NewsletterEndCard: 5.0 s appended after the last frame: frozen last frame (picture only) blurred and darkened, the card larger and centred.
 // ctaFx (timeline): "envelope" (default, owner 15 Dec) | "cursor" (the earlier click version, kept as a fallback).
 // Envelope: the button starts dark with an accent outline; an envelope glides along it, the accent fill wipes in behind it under the white text
-// (text readable throughout), the flap snaps shut, a small bounce, it whooshes off up-right with a short trail; then "Link in profile".
+// (text readable throughout), the flap snaps shut, a small bounce, it whooshes off up-right with a short trail. "Link in profile" comes in with the button.
 // Cursor motion: card springs in (no overshoot), logo animates (sun rises behind the horizon bar, rays pop out one by one, rewind arrows nudge
 // left; settled in about 0.8 s), headline and button stagger in, a cursor glides on a curved eased path to the button, hovers (button lifts),
 // clicks (cursor press, button press, light sweep, ripple, card tap), drifts off; the card holds to the end.
 // Cursor shape and click grammar: r2-l-war-nucleartests/SubscribeKit.tsx. Logo: public/cta/morning-replay-base.jpg (the real logo with the
 // sun area cleared: frame and lettering stay the original) + the sun, rays, arrows and bar redrawn as SVG from measured geometry.
 
-export const POP_FRAMES = 81;   // 2.7 s
-export const END_FRAMES = 60;   // 2.0 s
+export const POP_FRAMES = 165;   // 5.5 s (17 Dec 2026; was 81)
+export const END_FRAMES = 150;   // 5.0 s (17 Dec 2026; was 60)
+const EXIT_FRAMES = 9;           // mid / late pop-up: fade out, fully gone on the window's last frame
+// the planned slot is read from the build's own timeline, so a build with an older Short.tsx also gets the exit (no timeline: no exit)
+declare const require: any;
+const TLCTX = require.context(".", false, /^\.\/timeline\.json$/);
+const TLJ: any = TLCTX.keys().length ? TLCTX(TLCTX.keys()[0]) : {};
+const EXITS = (TLJ.ctaSlot === "mid" || TLJ.ctaSlot === "late") && !!TLJ.ctaWin && TLJ.ctaWin[1] < TLJ.end - 0.02;
 export type Ch = "ho" | "sr";
 export const ACCENT: Record<Ch, string> = { ho: "#168AFF", sr: "#E5322D" };
 const FPS = 30;
@@ -24,7 +31,7 @@ const LOGO_BASE = "cta/morning-replay-base.jpg";
 const ANTON = "CtaAnton, Anton, Impact, sans-serif", ARCH = "CtaArchivo, Archivo, 'Arial Black', sans-serif";
 const HEAD = "Liked this story?";
 const BTN = ["SIGN UP FOR OUR FREE", "5-MIN DAILY NEWSLETTER"];
-const LINK = "Link in profile";   // small grey line under the button, fades in right after the click (owner, 15 Dec)
+const LINK = "Link in profile";   // small grey line under the button, comes in with the button (owner, 15 Dec evening)
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const outCubic = Easing.out(Easing.cubic);
 const outQuad = Easing.out(Easing.quad);
@@ -179,19 +186,19 @@ const POP_TM: Tm = { env: { a: 28, s1: 47, f: 47, b: 50, o0: 55, o1: 64 }, card:
 const END_TM: Tm = { env: { a: 15, s1: 29, f: 29, b: 32, o0: 36, o1: 44 }, card: 1, logo: 3, logoK: 1.3, head: 6, btn: 9, cur: { in0: 15, in1: 30, C: 33, off0: 40, off1: 49 }, from: [1150, 1640] };
 
 export type Fx = "envelope" | "cursor";
-const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm; fx: Fx; matte?: boolean }> = ({ ch, fr, g, tm, fx, matte }) => {
+const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm; fx: Fx; matte?: boolean; vis?: number }> = ({ ch, fr, g, tm, fx, matte, vis = 1 }) => {   // vis = exit fade, applied per layer (an opacity on the parent would break the glass blur)
   useCtaFonts();
   const acc = ACCENT[ch];
   const ENV = fx !== "cursor";
   const E_ = tm.env;
   const C = ENV ? E_.f : tm.cur.C;   // the 'action' frame: click (cursor) or flap shut (envelope)
   const e = sp(fr - tm.card, 26, 170);                       // near-critical: no cartoon overshoot
-  const op = interpolate(fr - tm.card, [0, g.stack ? 5 : 8], [0, 1], { ...clamp, easing: outQuad });
+  const op = vis * interpolate(fr - tm.card, [0, g.stack ? 5 : 8], [0, 1], { ...clamp, easing: outQuad });
   const tap = interpolate(fr, [C - 1, C + 2, C + 12], [0, 1, 0], { ...clamp, easing: ioQuad });
   const scale = (0.92 + 0.08 * e) * (1 - 0.014 * tap);
   const ty = 26 * (1 - e);
   const lg = sp(fr - tm.logo, 24, 190);
-  const lop = interpolate(fr - tm.logo, [0, 6], [0, 1], { ...clamp, easing: outQuad });
+  const lop = vis * interpolate(fr - tm.logo, [0, 6], [0, 1], { ...clamp, easing: outQuad });
   // sizes
   const hs = fitSize([HEAD], ARCH, 900, g.head.max, g.head.avail);
   const bs = fitSize(BTN, ANTON, 400, g.btn.max, g.btn.avail - 2 * g.btn.padX);
@@ -204,7 +211,7 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm; fx: Fx; matte?: boole
   const logoY = g.stack ? g.logo.y : (ch_ - g.logo.s) / 2;        // pop-up: logo square vertically centred
   // entrances
   const ent = (at: number) => {
-    const s = sp(fr - at, 28, 210); const o = interpolate(fr - at, [0, 7], [0, 1], { ...clamp, easing: outQuad });
+    const s = sp(fr - at, 28, 210); const o = vis * interpolate(fr - at, [0, 7], [0, 1], { ...clamp, easing: outQuad });
     const off = (g.stack ? 16 : 12) * (1 - s);
     return { opacity: o, transform: g.stack ? `translateY(${off}px)` : `translateX(${off}px)` };
   };
@@ -280,7 +287,7 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm; fx: Fx; matte?: boole
       {envelope}
       <div style={{ position: "absolute", top: ly, height: ls * 1.25, lineHeight: `${ls * 1.25}px`, fontFamily: ARCH, fontWeight: 900, fontSize: ls, color: "#C8C8C8", whiteSpace: "nowrap",
         ...(g.stack ? { left: g.btn.x - 600, width: 1200, textAlign: "center" as const } : { left: bx }),
-        opacity: interpolate(fr, [(ENV ? E_.o0 + 2 : C + 3), (ENV ? E_.o0 + 10 : C + 11)], [0, 1], { ...clamp, easing: outQuad }), transform: `translateY(${(6 * (1 - interpolate(fr, [(ENV ? E_.o0 + 2 : C + 3), (ENV ? E_.o0 + 12 : C + 13)], [0, 1], { ...clamp, easing: outCubic }))).toFixed(3)}px)` }}>{LINK}</div>
+        ...ent(tm.btn) }}>{LINK}</div>
     </div>
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       {!ENV && <Cursor fr={fr} T={T} h={g.cursorH} />}
@@ -288,10 +295,11 @@ const Card: React.FC<{ ch: Ch; fr: number; g: Geo; tm: Tm; fx: Fx; matte?: boole
   </>;
 };
 
-// pop-up: lives only in the Short's tail (its own Sequence), so a looped Short starts clean
+// pop-up: lives only in its planned window (its own Sequence, never the first 8 s), so a looped Short starts clean
 export const NewsletterPopup: React.FC<{ ch: Ch; fx?: Fx }> = ({ ch, fx = "envelope" }) => {
-  const fr = useCurrentFrame();
-  return <AbsoluteFill style={{ pointerEvents: "none" }}><Card ch={ch} fr={fr} g={POP_GEO} tm={POP_TM} fx={fx} /></AbsoluteFill>;
+  const fr = useCurrentFrame(); const { durationInFrames: D } = useVideoConfig();   // inside its Sequence: the window's own length
+  const vis = EXITS ? interpolate(fr, [D - 1 - EXIT_FRAMES, D - 1], [1, 0], { ...clamp, easing: ioQuad }) : 1;
+  return <AbsoluteFill style={{ pointerEvents: "none" }}><Card ch={ch} fr={fr} g={POP_GEO} tm={POP_TM} fx={fx} vis={vis} /></AbsoluteFill>;
 };
 
 // end card: bg = the Short's last frame, frozen, picture only (Short.tsx passes <Freeze><Reel bare/></Freeze>); blurred, darkened, slow push
