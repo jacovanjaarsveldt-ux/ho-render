@@ -633,29 +633,22 @@
   },
   {
    "a": 10.37,
-   "b": 12.06,
-   "kind": "img",
-   "src": "img/softprint.jpg",
-   "mv": "hold"
-  },
-  {
-   "a": 12.06,
    "b": 13.34,
    "kind": "img",
    "src": "img/brick.jpg",
-   "mv": "hold"
+   "mv": "push",
+   "k": 0.05,
+   "o": "60% 60%"
   },
   {
    "a": 13.34,
-   "b": 16.99,
+   "b": 16.86,
    "kind": "img",
    "src": "img/cansprint.jpg",
-   "mv": "push",
-   "k": 0.03,
-   "o": "50% 40%"
+   "mv": "hold"
   },
   {
-   "a": 16.99,
+   "a": 16.86,
    "b": 18.44,
    "kind": "img",
    "src": "img/trench.jpg",
@@ -695,11 +688,9 @@
    "b": 30.03,
    "kind": "img",
    "src": "img/lunch.jpg",
-   "mv": "panx",
-   "ar": 1.2781,
-   "p0": 0.2,
-   "p1": 0.62,
-   "pz": 0.0
+   "mv": "push",
+   "k": 0.06,
+   "o": "45% 60%"
   },
   {
    "a": 30.03,
@@ -722,56 +713,56 @@
    "b": 38.78,
    "kind": "page",
    "src": "img/pg_verdict.jpg",
-   "w": 1399,
+   "w": 1542,
    "h": 2300,
    "line": [
-    203,
+    289,
     1133,
     1195,
     1167
    ],
    "litAt": 0.29999999999999716,
-   "sc": 1.02,
-   "dy": -40,
+   "sc": 0.95,
+   "dy": -200,
    "blur0": 8,
    "pad": 2,
    "dim": 0.42,
    "blur": 5,
    "z": [
     1,
-    1.03
+    1.015
    ]
   },
   {
    "a": 38.78,
-   "b": 42.04,
+   "b": 40.84,
    "kind": "img",
    "src": "img/houseafter.jpg",
    "mv": "hold"
   },
   {
-   "a": 42.04,
+   "a": 40.84,
    "b": 44.18,
    "kind": "page",
    "src": "img/pg_potable.jpg",
-   "w": 1351,
+   "w": 1600,
    "h": 2300,
    "line": [
-    203,
+    407,
     1133,
-    1100,
+    1193,
     1167
    ],
-   "litAt": 0.25,
-   "sc": 1.12,
-   "dy": -40,
+   "litAt": 0.1,
+   "sc": 1.1,
+   "dy": -200,
    "blur0": 6,
    "pad": 2,
    "dim": 0.42,
    "blur": 5,
    "z": [
     1,
-    1.03
+    1.015
    ]
   }
  ],
@@ -798,8 +789,8 @@
   {
    "a": 4.69,
    "b": 7.19,
-   "top": "Louisiana bar",
-   "bottom": "1938",
+   "top": "For illustration",
+   "bottom": "Louisiana, 1938",
    "now": true,
    "x": 140,
    "y": 300
@@ -807,8 +798,8 @@
   {
    "a": 21.0,
    "b": 22.91,
-   "top": "Operation Cue food test",
-   "bottom": "same shot",
+   "top": "Food test",
+   "bottom": "same blast, 1955",
    "now": true,
    "x": 140,
    "y": 300
@@ -816,8 +807,8 @@
   {
    "a": 30.23,
    "b": 32.17,
-   "top": "Louisiana",
-   "bottom": "1938",
+   "top": "For illustration",
+   "bottom": "Louisiana, 1938",
    "now": true,
    "x": 140,
    "y": 300
@@ -840,7 +831,7 @@
    "b": 38.78
   },
   {
-   "a": 42.04,
+   "a": 40.84,
    "b": 44.18
   }
  ],
@@ -884,10 +875,18 @@
   "segs": [
    {
     "a": 0.0,
-    "b": 27.49,
+    "b": 16.869999999999997,
     "from": 2.0,
     "db": -22,
     "fin": 0.05,
+    "fout": 0.4
+   },
+   {
+    "a": 20.78,
+    "b": 27.49,
+    "from": 22.8,
+    "db": -22,
+    "fin": 0.2,
     "fout": 0.5
    },
    {
@@ -950,8 +949,7 @@
   70,
   72,
   75,
-  76,
-  78,
+  77,
   80,
   83,
   86,
