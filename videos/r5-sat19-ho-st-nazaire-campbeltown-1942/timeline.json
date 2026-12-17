@@ -1007,9 +1007,15 @@
   34.0,
   36.0,
   38.0,
+  39.77,
   40.0,
+  41.02,
   42.0,
+  42.27,
   44.0,
+  44.32,
+  44.6,
+  44.87,
   46.0,
   48.0,
   50.0,
@@ -1114,11 +1120,33 @@
    "b": 50.54
   }
  ],
- "cta": "none",
+ "cta": "popup",
  "ch": "ho",
- "ctaWin": [
-  52.82,
-  55.52
+ "ctaAvoid": [
+  {
+   "a": 34.5,
+   "b": 39.2,
+   "why": "death line"
+  },
+  {
+   "a": 44.95,
+   "b": 50.4,
+   "why": "casualty line"
+  }
  ],
- "ctaLog": "popup 52.82-55.52 s (2.70 s)"
+ "ctaSlotAsk": "late",
+ "ctaWin": [
+  39.27,
+  44.77
+ ],
+ "ctaSlot": "late",
+ "ctaExtra": [
+  39.77,
+  41.02,
+  42.27,
+  44.32,
+  44.6,
+  44.87
+ ],
+ "ctaLog": "popup slot late 39.27-44.77 s (5.50 s, starts at 71%), moved or cut for: kept clear (death line); kept clear (casualty line)"
 }
