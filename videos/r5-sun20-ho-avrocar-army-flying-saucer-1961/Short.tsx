@@ -38,9 +38,9 @@ import TL from "./timeline.json";
 // marks: {a, b, ring:[cx,cy,rx,ry]} | {a, b, underline:[x0,y,x1]} | {a, b, arrow:[x0,y0,x1,y1]} (r4 SVG path strings still draw), seed
 // newsletter CTA (15 Dec 2026, The Morning Replay): cta "popup" | "endcard" | "none" (default none = the Short renders exactly as before), ch "ho" | "sr",
 //   ctaFx "envelope" (default) | "cursor" (fallback: a cursor clicks the button).
-//   Set it with `python3 ../r5-common/cta.py popup|endcard|none ho|sr` in the build folder (or bt.finish(..., cta=, ch=)): it plans the pop-up
-//   window (ctaWin, shifted or skipped when a top-of-frame card, tag, mark or raised caption is on screen; logged to cta.log and ctaLog), and copies
-//   NewsletterCta.tsx + public/cta/morning-replay-logo.jpg into the build. endcard adds 2.0 s after "end" (mix.py pads the mix to match).
+//   Set it with `python3 ../r5-common/cta.py popup|endcard|none ho|sr mid|late|end` in the build folder (or bt.finish(..., cta=, ch=, cta_slot=)): it plans the pop-up
+//   window (ctaWin, ctaSlot; 5.5 s, at least 4.0 s; moved or skipped when a top-of-frame card, tag, mark or raised caption is on screen; logged to cta.log and ctaLog), and copies
+//   NewsletterCta.tsx + public/cta/morning-replay-logo.jpg into the build. endcard adds 5.0 s after "end" (mix.py pads the mix to match).
 //   Composition "Tail" = the last tailSec (default 9) s, for CTA previews.
 const FPS = 30;
 const W = 1080, H = 1920;
@@ -407,7 +407,7 @@ const CH = tl.ch ?? (LOOK === "sr" ? "sr" : "ho");
 const ENDF = f(END);
 const XF = CTA === "endcard" ? CTAMOD.END_FRAMES : 0;
 const TOTALF = ENDF + XF;
-const WIN: number[] = tl.ctaWin ?? [Math.max(0, END - 2.7), END];
+const WIN: number[] = tl.ctaWin ?? [Math.max(0, END - (CTAMOD?.POP_FRAMES ?? 165) / FPS), END];
 const Root: React.FC = () => CTA === "none" ? <Reel /> : <AbsoluteFill style={{ background: INK }}>
   <Sequence durationInFrames={ENDF}><Reel /></Sequence>
   {CTA === "popup" && <Sequence from={f(WIN[0])} durationInFrames={Math.max(1, Math.min(ENDF, f(WIN[1])) - f(WIN[0]))}><CTAMOD.NewsletterPopup ch={CH} fx={tl.ctaFx ?? "envelope"} /></Sequence>}
