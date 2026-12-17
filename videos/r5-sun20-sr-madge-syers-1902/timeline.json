@@ -681,7 +681,7 @@
    "a": 2.88,
    "b": 4.64,
    "kind": "img",
-   "src": "img/waltz.jpg",
+   "src": "img/women.jpg",
    "mv": "hold"
   },
   {
@@ -758,34 +758,26 @@
    "a": 27.14,
    "b": 31.91,
    "kind": "img",
-   "src": "img/skirts.jpg",
+   "src": "img/waltz.jpg",
    "mv": "push",
    "k": 0.04,
-   "o": "50% 44%"
+   "o": "50% 38%"
   },
   {
    "a": 31.91,
    "b": 35.63,
    "kind": "img",
    "src": "img/feet.jpg",
-   "mv": "pany",
-   "ar": 0.4841,
-   "p0": 0.45,
-   "p1": 1.0,
-   "pz": 0,
-   "pd": 2.0
+   "mv": "hold"
   },
   {
    "a": 35.63,
    "b": 41.57,
    "kind": "img",
-   "src": "img/pair2_w.jpg",
-   "mv": "panx",
-   "ar": 1.3375,
-   "p0": 0.2,
-   "p1": 0.52,
-   "pz": 0,
-   "pd": 4.4
+   "src": "img/pair2.jpg",
+   "mv": "push",
+   "k": 0.04,
+   "o": "50% 40%"
   },
   {
    "a": 41.57,
@@ -848,7 +840,7 @@
    "a": 22.11,
    "b": 24.71,
    "top": "Viktor Balck",
-   "bottom": "Skating union president",
+   "bottom": "Union president, 1895-1925",
    "now": true,
    "x": 140,
    "y": 1130
@@ -860,7 +852,7 @@
    "bottom": "For illustration",
    "now": true,
    "x": 140,
-   "y": 1235
+   "y": 1130
   }
  ],
  "marks": [
@@ -868,10 +860,10 @@
    "a": 33.64,
    "b": 35.48,
    "ring": [
-    542,
-    1742,
-    225,
-    112
+    392,
+    1150,
+    296,
+    122
    ]
   }
  ],
