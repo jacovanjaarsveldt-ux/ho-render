@@ -668,7 +668,8 @@
    "kind": "img",
    "src": "img/quits.jpg",
    "mv": "hold",
-   "vig": 0.35
+   "vig": 0.15,
+   "filter": "brightness(1.5) contrast(0.88)"
   },
   {
    "a": 5.16,
@@ -904,7 +905,7 @@
    "bottom": "a later photo",
    "now": true,
    "x": 140,
-   "y": 1170
+   "y": 1235
   },
   {
    "a": 34.32,
