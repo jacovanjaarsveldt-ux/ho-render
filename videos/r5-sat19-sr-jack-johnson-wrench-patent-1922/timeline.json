@@ -793,17 +793,15 @@
    "a": 16.71,
    "b": 19.39,
    "kind": "img",
-   "src": "img/car.jpg",
+   "src": "img/arms.jpg",
    "mv": "hold"
   },
   {
    "a": 19.39,
    "b": 22.71,
    "kind": "img",
-   "src": "img/coat.jpg",
-   "mv": "push",
-   "k": 0.05,
-   "o": "50% 30%"
+   "src": "img/bowler.jpg",
+   "mv": "hold"
   },
   {
    "a": 22.71,
@@ -863,14 +861,19 @@
    "b": 45.62,
    "kind": "img",
    "src": "img/smile.jpg",
-   "mv": "hold"
+   "mv": "push",
+   "k": 0.05,
+   "o": "50% 40%"
   },
   {
    "a": 45.62,
    "b": 48.15,
    "kind": "img",
-   "src": "img/p1914.jpg",
-   "mv": "hold"
+   "src": "img/coes.jpg",
+   "mv": "push",
+   "k": 0.06,
+   "o": "50% 45%",
+   "vig": 0.3
   },
   {
    "a": 48.15,
@@ -914,24 +917,6 @@
  ],
  "tags": [
   {
-   "a": 12.03,
-   "b": 15.23,
-   "top": "Jack Johnson",
-   "bottom": "about 1910",
-   "now": true,
-   "x": 140,
-   "y": 1170
-  },
-  {
-   "a": 16.91,
-   "b": 19.29,
-   "top": "At the wheel",
-   "bottom": "1910",
-   "now": true,
-   "x": 140,
-   "y": 1170
-  },
-  {
    "a": 8.38,
    "b": 11.58,
    "top": "US Penitentiary, Leavenworth",
@@ -950,6 +935,15 @@
    "y": 1170
   },
   {
+   "a": 29.12,
+   "b": 31.56,
+   "top": "US Patent Office",
+   "bottom": "Washington, about 1919",
+   "now": true,
+   "x": 140,
+   "y": 1170
+  },
+  {
    "a": 36.02,
    "b": 39.22,
    "top": "With his wife, Lucille",
@@ -959,10 +953,10 @@
    "y": 1170
   },
   {
-   "a": 40.05,
-   "b": 41.93,
-   "top": "Jack Johnson",
-   "bottom": "1922",
+   "a": 45.82,
+   "b": 48.05,
+   "top": "Coes screw wrench",
+   "bottom": "Patented 1841",
    "now": true,
    "x": 140,
    "y": 1170
@@ -973,10 +967,19 @@
    "a": 32.67,
    "b": 35.72,
    "ring": [
-    232,
+    228,
     1325,
-    125,
-    290
+    92,
+    262
+   ]
+  },
+  {
+   "a": 49.05,
+   "b": 51.91,
+   "underline": [
+    150,
+    938,
+    930
    ]
   }
  ],
@@ -998,6 +1001,10 @@
   {
    "a": 31.66,
    "b": 35.82
+  },
+  {
+   "a": 45.62,
+   "b": 48.15
   },
   {
    "a": 52.06,
