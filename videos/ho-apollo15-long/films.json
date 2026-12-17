@@ -1,0 +1,6 @@
+[
+ {"url": "https://archive.org/download/Jsc-572Apollo15-InTheMountainsOfTheMoon/Jsc-572Apollo15-InTheMountainsOfTheMoon.mp4", "out": "film/jsc.mp4"},
+ {"url": "https://archive.org/download/FeatherHammerDropOnMoon/Feather%20%26%20Hammer%20Drop%20on%20Moon.mp4", "out": "film/ham.mp4"},
+ {"url": "https://archive.org/download/88484-apollo-15/88484%20Apollo%2015.mp4", "out": "film/pf.mp4"},
+ {"url": "https://archive.org/download/pKMLNgfxd8bzvWYKdvwmg3s0tNglTF/tmpybxefy8m.mp4", "out": "film/xd.mp4"}
+]
