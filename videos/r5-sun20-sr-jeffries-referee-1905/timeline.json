@@ -769,11 +769,10 @@
    "b": 25.3,
    "kind": "img",
    "src": "img/hat.jpg",
-   "mv": "panx",
-   "ar": 0.9042,
-   "p0": 0.02,
-   "p1": 0.66,
-   "pz": 0.0
+   "mv": "push",
+   "k": 0.05,
+   "o": "68% 42%",
+   "vig": 0.35
   },
   {
    "a": 25.3,
@@ -804,11 +803,12 @@
    "h": 2300,
    "line": [
     426,
-    1086,
+    1096,
     1175,
-    1214
+    1204
    ],
    "litAt": 0.3,
+   "pad": 5,
    "z": [
     1,
     1.04
@@ -821,8 +821,8 @@
    "src": "img/station.jpg",
    "mv": "panx",
    "ar": 1.2172,
-   "p0": 1.0,
-   "p1": 0.25,
+   "p0": 0.85,
+   "p1": 0.3,
    "pz": 0.0
   },
   {
@@ -852,7 +852,7 @@
  "text": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 2.9,
    "t": "THE CHAMPION\n|AS REFEREE|",
    "now": true,
    "y": 1090,
@@ -873,7 +873,7 @@
  "tags": [
   {
    "a": 11.15,
-   "b": 14.35,
+   "b": 13.55,
    "top": "Near Reno, Nevada",
    "bottom": "3 July 1905",
    "now": true,
@@ -882,7 +882,7 @@
   },
   {
    "a": 25.5,
-   "b": 28.7,
+   "b": 27.9,
    "top": "Marvin Hart",
    "bottom": "the winner",
    "now": true,
@@ -891,8 +891,8 @@
   },
   {
    "a": 34.32,
-   "b": 37.52,
-   "top": "Jeffries in a crowd",
+   "b": 36.72,
+   "top": "Jeffries, white hat",
    "bottom": "a later photo",
    "now": true,
    "x": 140,
@@ -900,7 +900,7 @@
   },
   {
    "a": 38.1,
-   "b": 40.62,
+   "b": 40.5,
    "top": "Tommy Burns",
    "bottom": "the next champion",
    "now": true,
@@ -913,9 +913,9 @@
    "a": 6.95,
    "b": 8.53,
    "underline": [
-    75,
-    352,
-    350
+    80,
+    370,
+    345
    ]
   },
   {
@@ -1021,7 +1021,7 @@
  "cap": "anton",
  "hi": "karaoke",
  "cardFont": "anton",
- "capFrom": 3.3,
+ "capFrom": 2.9,
  "silence": [
   {
    "a": 40.49,
