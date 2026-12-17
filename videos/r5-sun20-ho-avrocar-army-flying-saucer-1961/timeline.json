@@ -817,7 +817,6 @@
    "mv": "push",
    "k": 0.03,
    "o": "50% 60%",
-   "filter": "brightness(.84)",
    "vig": 0.35
   },
   {
@@ -875,32 +874,24 @@
    "b": 38.58,
    "kind": "img",
    "src": "img/tail.jpg",
-   "mv": "hold",
+   "mv": "push",
+   "k": 0.03,
+   "o": "35% 38%",
    "vig": 0.35
   },
   {
    "a": 38.58,
-   "b": 41.52,
+   "b": 41.92,
    "kind": "img",
-   "src": "img/aerial.jpg",
-   "mv": "push",
-   "k": 0.04,
-   "o": "40% 55%",
-   "vig": 0.35
-  },
-  {
-   "a": 41.52,
-   "b": 43.44,
-   "kind": "img",
-   "src": "img/bomber.jpg",
+   "src": "img/watch.jpg",
    "mv": "hold",
    "vig": 0.35
   },
   {
-   "a": 43.44,
+   "a": 41.92,
    "b": 45.15,
    "kind": "img",
-   "src": "img/watch.jpg",
+   "src": "img/aerial.jpg",
    "mv": "hold",
    "vig": 0.35
   },
@@ -909,11 +900,7 @@
    "b": 48.61,
    "kind": "img",
    "src": "img/museum.jpg",
-   "mv": "panx",
-   "ar": 1.2026,
-   "p0": 0.0,
-   "p1": 0.22,
-   "pz": 0.0,
+   "mv": "hold",
    "color": true,
    "vig": 0.35
   },
@@ -922,9 +909,7 @@
    "b": 52.5,
    "kind": "img",
    "src": "img/ground.jpg",
-   "mv": "push",
-   "k": 0.04,
-   "o": "70% 58%",
+   "mv": "hold",
    "vig": 0.35
   },
   {
@@ -932,7 +917,9 @@
    "b": 57.21,
    "kind": "img",
    "src": "img/man.jpg",
-   "mv": "hold",
+   "mv": "push",
+   "k": 0.035,
+   "o": "65% 55%",
    "vig": 0.35
   }
  ],
@@ -966,19 +953,10 @@
    "y": 1170
   },
   {
-   "a": 38.78,
-   "b": 41.42,
+   "a": 42.12,
+   "b": 45.05,
    "top": "The tunnel, NASA Ames",
    "bottom": "1943, still being built",
-   "now": true,
-   "x": 140,
-   "y": 1170
-  },
-  {
-   "a": 41.72,
-   "b": 43.34,
-   "top": "The same tunnel",
-   "bottom": "With a Navy bomber inside",
    "now": true,
    "x": 140,
    "y": 1170
@@ -1048,10 +1026,12 @@
   48.0,
   50.0,
   52.0,
+  52.21,
+  53.46,
   54.0,
-  55.01,
+  54.71,
   56.0,
-  56.26,
+  56.76,
   56.91,
   57.16
  ],
@@ -1152,9 +1132,18 @@
  ],
  "cta": "popup",
  "ch": "ho",
+ "ctaSlotAsk": "end",
  "ctaWin": [
-  54.51,
+  51.71,
   57.21
  ],
- "ctaLog": "popup 54.51-57.21 s (2.70 s)"
+ "ctaSlot": "end",
+ "ctaExtra": [
+  52.21,
+  53.46,
+  54.71,
+  56.76,
+  57.16
+ ],
+ "ctaLog": "popup slot end 51.71-57.21 s (5.50 s, starts at 90%)"
 }
