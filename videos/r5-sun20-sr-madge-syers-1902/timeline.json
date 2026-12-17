@@ -674,14 +674,14 @@
    "kind": "img",
    "src": "img/portrait.jpg",
    "mv": "push",
-   "k": 0.06,
+   "k": 0.04,
    "o": "45% 22%"
   },
   {
    "a": 2.88,
    "b": 4.64,
    "kind": "img",
-   "src": "img/medals.jpg",
+   "src": "img/waltz.jpg",
    "mv": "hold"
   },
   {
@@ -697,7 +697,7 @@
    "kind": "img",
    "src": "img/austria.jpg",
    "mv": "push",
-   "k": 0.08,
+   "k": 0.04,
    "o": "40% 18%"
   },
   {
@@ -744,7 +744,7 @@
    "kind": "img",
    "src": "img/balck.jpg",
    "mv": "push",
-   "k": 0.08,
+   "k": 0.04,
    "o": "52% 18%"
   },
   {
@@ -758,12 +758,10 @@
    "a": 27.14,
    "b": 31.91,
    "kind": "img",
-   "src": "img/skirts_w.jpg",
-   "mv": "panx",
-   "ar": 1.4812,
-   "p0": 0.08,
-   "p1": 0.78,
-   "pz": 0
+   "src": "img/skirts.jpg",
+   "mv": "push",
+   "k": 0.04,
+   "o": "50% 44%"
   },
   {
    "a": 31.91,
@@ -784,10 +782,10 @@
    "src": "img/pair2_w.jpg",
    "mv": "panx",
    "ar": 1.3375,
-   "p0": 0.24,
-   "p1": 0.46,
+   "p0": 0.2,
+   "p1": 0.52,
    "pz": 0,
-   "pd": 5.3
+   "pd": 4.4
   },
   {
    "a": 41.57,
@@ -820,10 +818,19 @@
    "y": 1130
   },
   {
+   "a": 6.78,
+   "b": 9.38,
+   "top": "Skating costume",
+   "bottom": "For illustration",
+   "now": true,
+   "x": 140,
+   "y": 1130
+  },
+  {
    "a": 11.55,
    "b": 14.15,
    "top": "World championship, London",
-   "bottom": "Drawn in 1898",
+   "bottom": "An earlier year",
    "now": true,
    "x": 140,
    "y": 1130
@@ -853,7 +860,7 @@
    "bottom": "For illustration",
    "now": true,
    "x": 140,
-   "y": 1130
+   "y": 1235
   }
  ],
  "marks": [
@@ -930,7 +937,7 @@
    },
    {
     "a": 35.53,
-    "b": 45.839999999999996,
+    "b": 41.5,
     "from": 48.0,
     "db": -22,
     "fin": 0.4,
