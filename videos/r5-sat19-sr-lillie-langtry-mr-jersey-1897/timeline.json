@@ -927,8 +927,14 @@
   22.0,
   24.0,
   26.0,
+  26.53,
+  27.78,
   28.0,
+  29.03,
+  29.6,
+  29.88,
   30.0,
+  30.15,
   32.0,
   34.0,
   36.0,
@@ -997,9 +1003,26 @@
  ],
  "cta": "popup",
  "ch": "sr",
- "ctaWin": [
-  49.39,
-  52.09
+ "ctaAvoid": [
+  {
+   "a": 30.15,
+   "b": 33.2,
+   "why": "riders' faces in the top zone of the finish drawing"
+  }
  ],
- "ctaLog": "popup 49.39-52.09 s (2.70 s)"
+ "ctaSlotAsk": "mid",
+ "ctaWin": [
+  26.03,
+  30.05
+ ],
+ "ctaSlot": "mid",
+ "ctaExtra": [
+  26.53,
+  27.78,
+  29.03,
+  29.6,
+  29.88,
+  30.15
+ ],
+ "ctaLog": "popup slot mid 26.03-30.05 s (4.02 s, starts at 50%), moved or cut for: kept clear (riders' faces in the top zone of the finish drawing)"
 }
