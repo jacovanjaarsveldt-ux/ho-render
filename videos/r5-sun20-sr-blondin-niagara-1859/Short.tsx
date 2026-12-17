@@ -196,7 +196,7 @@ const Page: React.FC<{ s: any; dur: number }> = ({ s, dur }) => {
   const pad = s.pad ?? 8;
   const Y0 = ay + (y0 - cy) * sc - pad, Y1 = ay + (y1 - cy) * sc + pad;
   const X0 = W / 2 + (x0 - cx) * sc - pad * 1.5, X1 = W / 2 + (x1 - cx) * sc + pad * 1.5;
-  const soft = 10;
+  const soft = 4;  // local edit (blondin): tight lit line, no slivers of the lines above and below
   const vmask = `linear-gradient(to bottom, transparent ${Y0 - soft}px, #000 ${Y0 + soft * 0.4}px, #000 ${Y1 - soft * 0.4}px, transparent ${Y1 + soft}px)`;
   const blur = interpolate(lit, [0, 1], [s.blur0 ?? 5, s.blur ?? 12]);
   const bright = interpolate(lit, [0, 1], [0.62, s.dim ?? 0.28]);
