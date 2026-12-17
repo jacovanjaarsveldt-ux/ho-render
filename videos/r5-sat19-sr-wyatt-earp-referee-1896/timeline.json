@@ -1247,10 +1247,14 @@
   50.0,
   52.0,
   54.0,
+  54.54,
+  55.79,
   56.0,
+  57.04,
   57.34,
   58.0,
   58.59,
+  59.09,
   59.24,
   59.49
  ],
@@ -1344,9 +1348,29 @@
  ],
  "cta": "popup",
  "ch": "sr",
+ "ctaAvoid": [
+  {
+   "a": 44.9,
+   "b": 47.7,
+   "why": "court faces in the card zone"
+  },
+  {
+   "a": 47.7,
+   "b": 49.3,
+   "why": "Sharkey's face in the card zone"
+  }
+ ],
+ "ctaSlotAsk": "late",
  "ctaWin": [
-  56.84,
+  54.04,
   59.54
  ],
- "ctaLog": "popup 56.84-59.54 s (2.70 s)"
+ "ctaSlot": "end",
+ "ctaExtra": [
+  54.54,
+  55.79,
+  57.04,
+  59.09
+ ],
+ "ctaLog": "popup slot end 54.04-59.54 s (5.50 s, starts at 91%), asked late, no room there (late: kept clear (court faces in the card zone); kept clear (Sharkey's face in the card zone))"
 }
