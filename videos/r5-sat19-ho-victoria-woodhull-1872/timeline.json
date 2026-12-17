@@ -842,12 +842,22 @@
   },
   {
    "a": 25.63,
-   "b": 30.94,
+   "b": 28.03,
    "kind": "img",
    "src": "img/beecher.jpg",
    "mv": "push",
    "k": 0.06,
    "o": "50% 17%",
+   "vig": 0.35
+  },
+  {
+   "a": 28.03,
+   "b": 30.94,
+   "kind": "img",
+   "src": "img/plymouth.jpg",
+   "mv": "push",
+   "k": 0.04,
+   "o": "45% 35%",
    "vig": 0.35
   },
   {
@@ -902,22 +912,22 @@
   },
   {
    "a": 46.55,
-   "b": 48.52,
+   "b": 48.3,
    "kind": "img",
    "src": "img/beecher75.jpg",
    "mv": "hold",
    "vig": 0.35
   },
   {
-   "a": 48.52,
-   "b": 49.46,
+   "a": 48.3,
+   "b": 49.83,
    "kind": "img",
    "src": "img/tennie2.jpg",
    "mv": "hold",
    "vig": 0.35
   },
   {
-   "a": 49.46,
+   "a": 49.83,
    "b": 52.18,
    "kind": "img",
    "src": "img/jailend.jpg",
@@ -940,7 +950,7 @@
  "tags": [
   {
    "a": 6.82,
-   "b": 10.02,
+   "b": 9.22,
    "top": "Woodhull at the polls",
    "bottom": "Harper's Weekly, 1871",
    "now": true,
@@ -949,7 +959,7 @@
   },
   {
    "a": 10.93,
-   "b": 13.7,
+   "b": 13.33,
    "top": "Tennessee Claflin",
    "bottom": "Her sister",
    "now": true,
@@ -958,9 +968,18 @@
   },
   {
    "a": 25.83,
-   "b": 29.03,
+   "b": 27.93,
    "top": "Henry Ward Beecher",
    "bottom": "Brooklyn preacher",
+   "now": true,
+   "x": 140,
+   "y": 1170
+  },
+  {
+   "a": 28.23,
+   "b": 30.63,
+   "top": "Plymouth Church",
+   "bottom": "Beecher's church, 1863",
    "now": true,
    "x": 140,
    "y": 1170
@@ -970,15 +989,6 @@
    "b": 33.29,
    "top": "Elizabeth Tilton",
    "bottom": "Engraving, 1874",
-   "now": true,
-   "x": 140,
-   "y": 1170
-  },
-  {
-   "a": 37.7,
-   "b": 39.37,
-   "top": "Ludlow Street Jail",
-   "bottom": "New York, 1870",
    "now": true,
    "x": 140,
    "y": 1170
@@ -1047,11 +1057,18 @@
   24.0,
   25.51,
   26.0,
+  27.91,
   28.0,
+  28.54,
+  29.79,
   30.0,
   30.82,
+  31.04,
   32.0,
+  33.09,
   33.27,
+  33.37,
+  33.64,
   34.0,
   36.0,
   37.38,
@@ -1064,14 +1081,11 @@
   46.0,
   46.43,
   48.0,
-  48.4,
-  49.34,
-  49.98,
+  48.18,
+  49.71,
   50.0,
-  51.23,
   51.88,
-  52.06,
-  52.13
+  52.06
  ],
  "stillScale": 0.5,
  "sfx": [],
@@ -1197,9 +1211,19 @@
  ],
  "cta": "popup",
  "ch": "ho",
+ "ctaSlotAsk": "mid",
  "ctaWin": [
-  49.48,
-  52.18
+  28.04,
+  33.54
  ],
- "ctaLog": "popup 49.48-52.18 s (2.70 s)"
+ "ctaSlot": "mid",
+ "ctaExtra": [
+  28.54,
+  29.79,
+  31.04,
+  33.09,
+  33.37,
+  33.64
+ ],
+ "ctaLog": "popup slot mid 28.04-33.54 s (5.50 s, starts at 54%)"
 }
