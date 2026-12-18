@@ -20,7 +20,8 @@ for (const f of JSON.parse(fs.readFileSync(list, "utf8"))) {
       catch { console.log(`retry ${i + 1} ${u}`); execFileSync("sleep", ["20"]); }
     }
     if (!ok) continue;
-    const args = ["-nostdin", "-v", "error", "-y", "-i", "/tmp/film.src", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-g", "5", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out];
+    const cut = f.ss != null ? ["-ss", String(f.ss), ...(f.t ? ["-t", String(f.t)] : [])] : []; // optional trim (18 Dec 2026): long films seek too slowly on the runner
+    const args = ["-nostdin", "-v", "error", "-y", ...cut, "-i", "/tmp/film.src", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-g", "5", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out];
     try { sh("npx", ["remotion", "ffmpeg", ...args]); }
     catch { try { sh("ffmpeg", args); } catch { ok = false; console.log(`transcode failed for ${u}`); } }
     if (ok) break;
