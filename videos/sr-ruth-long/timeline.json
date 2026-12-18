@@ -147,7 +147,7 @@
   {
    "kind": "film",
    "film": "speedy",
-   "at": 2800,
+   "at": 100,
    "crop": [
     0.04,
     0.04,
@@ -173,7 +173,7 @@
   {
    "kind": "film",
    "film": "speedy",
-   "at": 2809,
+   "at": 109,
    "crop": [
     0.04,
     0.04,
@@ -186,7 +186,7 @@
   {
    "kind": "film",
    "film": "speedy",
-   "at": 2740,
+   "at": 40,
    "crop": [
     0.04,
     0.04,
@@ -213,7 +213,7 @@
   {
    "kind": "film",
    "film": "speedy",
-   "at": 2752,
+   "at": 52,
    "crop": [
     0.04,
     0.04,
@@ -226,7 +226,7 @@
   {
    "kind": "film",
    "film": "speedy",
-   "at": 2746,
+   "at": 46,
    "crop": [
     0.04,
     0.04,
@@ -288,7 +288,7 @@
   {
    "kind": "film",
    "film": "speedy",
-   "at": 2760,
+   "at": 60,
    "crop": [
     0.04,
     0.04,
@@ -635,7 +635,7 @@
   {
    "kind": "film",
    "film": "speedy",
-   "at": 2824,
+   "at": 124,
    "crop": [
     0.04,
     0.04,
@@ -661,7 +661,7 @@
   {
    "kind": "film",
    "film": "speedy",
-   "at": 3124,
+   "at": 424,
    "crop": [
     0.04,
     0.04,
@@ -687,7 +687,7 @@
   {
    "kind": "film",
    "film": "speedy",
-   "at": 3008,
+   "at": 308,
    "crop": [
     0.04,
     0.04,
@@ -700,7 +700,7 @@
   {
    "kind": "film",
    "film": "speedy",
-   "at": 3064,
+   "at": 364,
    "crop": [
     0.04,
     0.04,
@@ -713,7 +713,7 @@
   {
    "kind": "film",
    "film": "speedy",
-   "at": 3080,
+   "at": 380,
    "crop": [
     0.04,
     0.04,
@@ -726,7 +726,7 @@
   {
    "kind": "film",
    "film": "speedy",
-   "at": 3108,
+   "at": 408,
    "crop": [
     0.04,
     0.04,
@@ -1477,7 +1477,7 @@
   {
    "kind": "film",
    "film": "speedy",
-   "at": 3130,
+   "at": 430,
    "crop": [
     0.04,
     0.04,
@@ -1565,7 +1565,7 @@
   {
    "kind": "film",
    "film": "speedy",
-   "at": 3152,
+   "at": 452,
    "crop": [
     0.04,
     0.04,
