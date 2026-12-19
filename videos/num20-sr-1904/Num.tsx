@@ -125,7 +125,7 @@ const Route: React.FC<{ c: any; fr: number }> = ({ c, fr }) => {
     return [u*u*u*px[0] + 3*u*u*t*px[1] + 3*u*t*t*px[2] + t*t*t*px[3], u*u*u*py[0] + 3*u*u*t*py[1] + 3*u*t*t*py[2] + t*t*t*py[3]]; };
   const [mx, my] = P(k); const dk = dark(c);
   return <>
-    {c.over && <Label t={c.over} c={c} fr={fr} at={0} y={330} size={56} />}
+    {c.over && <Label t={c.over} c={c} fr={fr} at={0} y={330} size={c.overSize ?? 56} />}
     <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
       <path d={d} fill="none" stroke={dk ? SLATE : RULE} strokeWidth={12} strokeLinecap="round" />
       <path d={d} fill="none" stroke={ACC} strokeWidth={12} strokeLinecap="round" pathLength={1} strokeDasharray={`${k} 1`} />
@@ -279,8 +279,10 @@ const Captions: React.FC = () => {
   if (cur.length) groups.push(cur);
   const gi = groups.findIndex((g, i) => t >= g[0].s - 0.06 && t < Math.min(groups[i + 1]?.[0].s ?? 1e9, g[g.length - 1].e + 0.4));
   if (gi < 0) return null; const g = groups[gi];
-  return <div style={{ position: "absolute", left: 90, right: 90, top: 1300, textAlign: "center", fontFamily: INT, fontWeight: 800, fontSize: 52, lineHeight: 1.18, color: "#fff", WebkitTextStroke: "9px #000", paintOrder: "stroke fill", textShadow: "0 4px 14px rgba(0,0,0,.6)" }}>
-    {g.map((w, k) => <span key={k} style={{ color: t >= w.s - 0.03 && t < w.e + 0.08 ? AMBER : "#fff" }}>{w.w}{k < g.length - 1 ? " " : ""}</span>)}
+  const cc = cards.find((c) => t >= c.a && t < c.b); const lite = cc && !dark(cc);
+  const hiC = lite ? ACC : AMBER, base = lite ? INK : "#fff";
+  return <div style={{ position: "absolute", left: 90, right: 90, top: 1300, textAlign: "center", fontFamily: INT, fontWeight: 800, fontSize: 52, lineHeight: 1.18, color: base, ...(lite ? {} : { WebkitTextStroke: "9px #000", paintOrder: "stroke fill", textShadow: "0 4px 14px rgba(0,0,0,.6)" }) }}>
+    {g.map((w, k) => <span key={k} style={{ color: t >= w.s - 0.03 && t < w.e + 0.08 ? hiC : base }}>{w.w}{k < g.length - 1 ? " " : ""}</span>)}
   </div>;
 };
 
@@ -288,17 +290,17 @@ const Captions: React.FC = () => {
 const EndQ: React.FC = () => {
   const fr = useCurrentFrame(); const q = tl.endq; const opts: string[] = q.opts; const t = fr / FPS;
   const pin = 1 - k01(fr, 0, 12, Easing.bezier(0.22, 1, 0.36, 1));
-  const ys = opts.map((_, i) => 560 + i * 150);
+  const qn = Math.ceil(q.q.length / 21); const oy = 290 + qn * 98 + 60; const ys = opts.map((_, i) => oy + i * 150);
   const hov = q.hov ?? [0, 2, 1, opts.length - 1, 1]; const t0 = 1.1, step = 0.45;
   const seg = Math.min(Math.max((t - t0) / step, 0), hov.length - 1); const i0 = Math.floor(seg), i1 = Math.min(i0 + 1, hov.length - 1);
   const ff = Easing.bezier(0.65, 0, 0.35, 1)(Math.min(1, (seg - i0) / 0.7));
   const hy = ys[hov[i0]] + (ys[hov[i1]] - ys[hov[i0]]) * ff;
   const hk = k01(fr, f(t0) - 6, f(t0) + 2) * (1 - k01(fr, f(t0 + step * (hov.length - 1)) + 4, f(t0 + step * (hov.length - 1)) + 14));
-  const by = 560 + opts.length * 150 + 30; const bk = k01(fr, f(3.4), f(3.4) + 14, Easing.bezier(0.34, 1.56, 0.64, 1));
+  const by = oy + opts.length * 150 + 30; const bk = k01(fr, f(3.4), f(3.4) + 14, Easing.bezier(0.34, 1.56, 0.64, 1));
   const gx = ((t - 4.0) % 1.6) / 1.1;
   return <AbsoluteFill style={{ background: INK, transform: `translateY(${pin * 1920}px)` }}>
     <div style={{ position: "absolute", left: 72, top: 196, display: "flex", alignItems: "center", gap: 14 }}><Rewind s={26} /><div style={{ fontFamily: INT, fontWeight: 800, fontSize: 28, letterSpacing: "0.16em", color: AMBER }}>QUICK QUESTION</div></div>
-    <div style={{ position: "absolute", left: 72, top: 280, width: 900, fontFamily: OSW, fontWeight: 700, fontSize: 96, lineHeight: 1.08, color: "#fff", opacity: k01(fr, 4, 16), transform: `translateY(${(1 - k01(fr, 4, 20)) * 30}px)` }}>{q.q}</div>
+    <div style={{ position: "absolute", left: 72, top: 280, width: 900, fontFamily: OSW, fontWeight: 700, fontSize: 88, lineHeight: 1.1, color: "#fff", opacity: k01(fr, 4, 16), transform: `translateY(${(1 - k01(fr, 4, 20)) * 30}px)` }}>{q.q}</div>
     {hk > 0 && <div style={{ position: "absolute", left: 72, top: hy, width: 820, height: 120, borderRadius: 22, background: ACC, opacity: hk }} />}
     {opts.map((o, i) => { const a = k01(fr, 10 + i * 5, 24 + i * 5);
       return <div key={i} style={{ position: "absolute", left: 72, top: ys[i], width: 820, height: 120, borderRadius: 22, border: "4px solid rgba(255,255,255,.16)", boxSizing: "border-box", display: "flex", alignItems: "center", paddingLeft: 40, opacity: a, transform: `translateX(${(1 - a) * 90}px)`, fontFamily: OSW, fontWeight: 500, fontSize: 60, color: "#fff" }}>{o}</div>; })}

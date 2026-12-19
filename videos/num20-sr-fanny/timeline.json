@@ -824,23 +824,26 @@
   {
    "a": 29.0,
    "b": 33.2,
-   "type": "bars",
+   "type": "list",
    "bg": "ink",
-   "y": 420,
-   "rows": [
+   "y": 430,
+   "items": [
     {
-     "label": "WORLD RECORDS SHE HELD",
-     "v": 2,
-     "t": "High jump, long jump"
+     "t": "HIGH JUMP",
+     "x": true,
+     "at": 0.1
     },
     {
-     "label": "EVENTS SHE COULD ENTER",
-     "v": 3,
-     "t": "3 individual",
-     "hi": true
+     "t": "LONG JUMP",
+     "x": true,
+     "at": 0.5
+    },
+    {
+     "t": "LIMIT: 3",
+     "hi": true,
+     "at": 2.05
     }
-   ],
-   "label": "So no high jump, no long jump."
+   ]
   }
  ],
  "stats": [],

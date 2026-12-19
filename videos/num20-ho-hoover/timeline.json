@@ -768,7 +768,8 @@
    "b": 13.75,
    "type": "route",
    "bg": "paper",
-   "over": "Enough concrete to pave a road from",
+   "over": "Enough concrete for a road from",
+   "overSize": 46,
    "from": "SAN FRANCISCO",
    "to": "NEW YORK",
    "big": "2,900 MI"
