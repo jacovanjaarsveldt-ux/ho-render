@@ -396,14 +396,16 @@ const Shot: React.FC<{ s: any; fadeIn: boolean }> = ({ s, fadeIn }) => {
   const fr = useCurrentFrame(); const D = f(s.b - s.a) + XF;
   const t = interpolate(fr, [0, D], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
   const mv = s.mv ?? "push";
-  const sc = (s.zoom ?? 1) * (mv === "pull" ? 1 + (s.k ?? 0.08) * (1 - t) : mv === "hold" ? 1 : 1 + (s.k ?? 0.08) * t);
+  const pan = mv === "left" || mv === "right";
+  const sc0 = (s.zoom ?? 1) * (mv === "pull" ? 1 + (s.k ?? 0.08) * (1 - t) : mv === "hold" ? 1 : 1 + (s.k ?? 0.08) * t);
+  const sc = pan ? Math.max(sc0, 1.08) : sc0;
   const dx = mv === "left" ? 30 - 60 * t : mv === "right" ? -30 + 60 * t : 0;
   const op = fadeIn ? interpolate(fr, [0, XF], [0, 1], clamp) : 1;
   const st: any = { position: "absolute", width: "100%", height: "100%", objectFit: "cover", objectPosition: s.pos ?? "50% 50%", transformOrigin: s.o ?? "50% 45%", transform: `translateX(${dx}px) scale(${sc})`, filter: LOOK };
   const src = staticFile(s.src);
   const media = (x: any) => s.kind === "clip" ? <OffthreadVideo src={src} startFrom={0} muted style={x} /> : <Img src={src} style={x} />;
   if (s.fit === "top" || s.fit === "frame") {
-    const fw = s.w ?? 1080, fh = s.h ?? 900, fx = (1080 - fw) / 2, fy = s.y ?? 300;
+    const fw = s.w ?? 1080, fh = s.h ?? 900, fx = s.x ?? (1080 - fw) / 2, fy = s.y ?? 300;
     const bs = 1 + 0.04 * t;
     return <AbsoluteFill style={{ background: INK, opacity: op, overflow: "hidden" }}>
       {media({ ...st, filter: "grayscale(1) blur(34px) brightness(.36)", transform: "scale(1.25)" })}
