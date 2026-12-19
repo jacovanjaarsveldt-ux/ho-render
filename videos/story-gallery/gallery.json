@@ -1,0 +1,452 @@
+{
+ "items": [
+  {
+   "t": "versus",
+   "name": "01 VERSUS",
+   "bg": "img/car.jpg",
+   "kicker": "TWO WINNERS",
+   "a": {
+    "src": "img/lorz.jpg",
+    "cy": 0.25,
+    "name": "FRED LORZ",
+    "line": "Crossed the line first"
+   },
+   "b": {
+    "src": "img/hicks.jpg",
+    "cy": 0.15,
+    "name": "THOMAS HICKS",
+    "line": "Ran the whole way"
+   },
+   "cap": "Only one of them ran the whole way.",
+   "hi": [
+    "whole",
+    "way."
+   ],
+   "dur": 4.6,
+   "at": 0.0
+  },
+  {
+   "t": "stack",
+   "name": "02 STACK",
+   "top": {
+    "src": "clips/takeoff.mp4",
+    "chip": "NEW YORK, 20 MAY"
+   },
+   "bot": {
+    "src": "clips/crowd.mp4",
+    "chip": "PARIS, 21 MAY"
+   },
+   "cap": "Thirty-three hours later, Paris.",
+   "hi": [
+    "Paris."
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 4.6
+  },
+  {
+   "t": "dateline",
+   "name": "03 DATELINE",
+   "src": "clips/takeoff.mp4",
+   "kicker": "100 YEARS AGO TODAY",
+   "place": "ROOSEVELT FIELD, NEW YORK",
+   "date": "20 MAY",
+   "sub": "1927  \u00b7  7:52 AM",
+   "cap": "He took off with 450 gallons of fuel.",
+   "hi": [
+    "450"
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 9.2
+  },
+  {
+   "t": "clipping",
+   "name": "04 CLIPPING",
+   "bg": "img/arena.jpg",
+   "src": "img/clip.jpg",
+   "hl": [
+    9,
+    132,
+    891,
+    194
+   ],
+   "chip": "Newspaper, 3 December 1896",
+   "cap": "The papers said it out loud.",
+   "hi": [
+    "out",
+    "loud."
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 13.8
+  },
+  {
+   "t": "spotlight",
+   "name": "05 SPOTLIGHT",
+   "src": "img/hicksup.jpg",
+   "pos": "50% 35%",
+   "cx": 430,
+   "cy": 700,
+   "r": 230,
+   "nm": "THOMAS HICKS",
+   "line": "the winner, barely standing",
+   "cap": "His own team was holding him up.",
+   "hi": [
+    "holding",
+    "up."
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 18.4
+  },
+  {
+   "t": "quote",
+   "name": "06 QUOTE",
+   "src": "img/post.jpg",
+   "pos": "50% 25%",
+   "kicker": "IN HER WORDS",
+   "q": "All I\u2019ve done is run fast. I don\u2019t see why people should make much fuss about that.",
+   "who": "FANNY BLANKERS-KOEN",
+   "cap": "Four gold medals. She shrugged.",
+   "hi": [
+    "shrugged."
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 23.0
+  },
+  {
+   "t": "prints",
+   "name": "07 PRINTS",
+   "bg": "img/hv5.jpg",
+   "p": [
+    "img/hv1.jpg",
+    "img/hv3.jpg",
+    "img/hv5.jpg"
+   ],
+   "label": "Black Canyon, 1933",
+   "cap": "Every block was poured and cooled one at a time.",
+   "hi": [
+    "one",
+    "at",
+    "a",
+    "time."
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 27.6
+  },
+  {
+   "t": "yearline",
+   "name": "08 YEAR LINE",
+   "src": "img/hurdle.jpg",
+   "kicker": "THE YEARS SHE LOST",
+   "title": "Olympics she could run in",
+   "years": [
+    [
+     1936,
+     0
+    ],
+    [
+     1940,
+     1
+    ],
+    [
+     1944,
+     1
+    ],
+    [
+     1948,
+     2
+    ]
+   ],
+   "cap": "The war took two Olympics from her.",
+   "hi": [
+    "two",
+    "Olympics"
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 32.2
+  },
+  {
+   "t": "chapter",
+   "name": "09 CHAPTER",
+   "src": "clips/crowd.mp4",
+   "small": "MEANWHILE,",
+   "big": "IN PARIS",
+   "cap": "A hundred thousand people were waiting.",
+   "hi": [
+    "hundred",
+    "thousand"
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 36.8
+  },
+  {
+   "t": "route",
+   "name": "10 ROUTE",
+   "src": "clips/takeoff.mp4",
+   "kicker": "THE ROUTE",
+   "from_": "NEW YORK",
+   "to": "PARIS",
+   "label": "about 3,600 miles, alone",
+   "cap": "No stops. No radio. Just the ocean.",
+   "hi": [
+    "ocean."
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 41.4
+  },
+  {
+   "t": "zoom",
+   "name": "11 ZOOM",
+   "src": "img/hv3.jpg",
+   "kicker": "LOOK CLOSER",
+   "box": [
+    600,
+    330,
+    180,
+    180
+   ],
+   "cap": "Each bucket held eight cubic yards of concrete.",
+   "hi": [
+    "eight",
+    "cubic",
+    "yards"
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 46.0
+  },
+  {
+   "t": "split",
+   "name": "12 BEFORE / AFTER",
+   "a": "img/hv1.jpg",
+   "b": "img/hv5.jpg",
+   "la": "BEFORE",
+   "lb": "AFTER",
+   "cap": "Same canyon. Four years apart.",
+   "hi": [
+    "Four",
+    "years"
+   ],
+   "dur": 4.6,
+   "at": 50.6
+  },
+  {
+   "t": "film",
+   "name": "13 FILM STRIP",
+   "bg": "clips/crowd.mp4",
+   "kicker": "THE FLIGHT IN 3 FRAMES",
+   "p": [
+    "clips/takeoff.mp4",
+    "clips/face.mp4",
+    "clips/crowd.mp4"
+   ],
+   "cap": "Then, thirty-three hours of fighting sleep.",
+   "hi": [
+    "fighting",
+    "sleep."
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 55.2
+  },
+  {
+   "t": "cast",
+   "name": "14 CAST",
+   "bg": "img/start.jpg",
+   "kicker": "THE RUNNERS",
+   "p": [
+    [
+     "img/lorz.jpg",
+     0.2,
+     "FRED LORZ",
+     "the car"
+    ],
+    [
+     "img/hicks.jpg",
+     0.12,
+     "THOMAS HICKS",
+     "the poison"
+    ],
+    [
+     "img/carvajal.jpg",
+     0.2,
+     "ANDARIN CARVAJAL",
+     "the apples"
+    ],
+    [
+     null,
+     0,
+     "+ 28 MORE",
+     ""
+    ]
+   ],
+   "cap": "Thirty-two men started. Meet the strange ones.",
+   "hi": [
+    "strange"
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 59.8
+  },
+  {
+   "t": "marker",
+   "name": "15 MARKER",
+   "src": "img/gun.jpg",
+   "kicker": "IN THE RING",
+   "label": "the Colt",
+   "cap": "Police found it before the first round.",
+   "hi": [
+    "first",
+    "round."
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 64.4
+  },
+  {
+   "t": "oneword",
+   "name": "16 ONE WORD",
+   "src": "img/lorz.jpg",
+   "pos": "50% 30%",
+   "word": "BANNED",
+   "sub": "FOR LIFE",
+   "cap": "A year later he won the Boston Marathon.",
+   "hi": [
+    "Boston"
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 69.0
+  },
+  {
+   "t": "stamp",
+   "name": "17 STAMP",
+   "src": "clips/crowd.mp4",
+   "l1": "LE BOURGET",
+   "l2": "21 MAY 1927",
+   "l3": "10:22 PM",
+   "cap": "He landed in the dark, to a waiting crowd.",
+   "hi": [
+    "waiting",
+    "crowd."
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 73.6
+  },
+  {
+   "t": "ticker",
+   "name": "18 TICKER",
+   "src": "img/four.jpg",
+   "kicker": "BACK HOME",
+   "tag": "1948",
+   "text": "AMSTERDAM  \u00b7  FANNY BLANKERS-KOEN COMES HOME WITH FOUR GOLD MEDALS  \u00b7  ",
+   "cap": "The whole city came out.",
+   "hi": [
+    "whole",
+    "city"
+   ],
+   "dur": 4.6,
+   "a": null,
+   "at": 78.2
+  },
+  {
+   "t": "e_locked",
+   "name": "E1 LOCKED",
+   "bg": "clips/crowd.mp4",
+   "q": "Which of these happened first?",
+   "dur": 6.0,
+   "a": null,
+   "at": 82.8
+  },
+  {
+   "t": "e_score",
+   "name": "E2 SCORE",
+   "bg": "img/start.jpg",
+   "dur": 6.0,
+   "a": null,
+   "at": 88.8
+  },
+  {
+   "t": "e_tf",
+   "name": "E3 TRUE OR FALSE",
+   "bg": "clips/takeoff.mp4",
+   "claim": "Lindbergh flew with a parachute.",
+   "dur": 6.0,
+   "a": null,
+   "at": 94.8
+  },
+  {
+   "t": "e_year",
+   "name": "E4 GUESS THE YEAR",
+   "bg": "img/car.jpg",
+   "src": "img/car.jpg",
+   "digits": "19",
+   "dur": 6.0,
+   "a": null,
+   "at": 100.8
+  },
+  {
+   "t": "e_who",
+   "name": "E5 WHO IS THIS",
+   "bg": "img/hurdle.jpg",
+   "src": "img/hurdle.jpg",
+   "hint": "Hint: 4 gold medals at one Olympics.",
+   "dur": 6.0,
+   "a": null,
+   "at": 106.8
+  },
+  {
+   "t": "e_week",
+   "name": "E6 EVERY MORNING",
+   "bg": "clips/hv5.mp4",
+   "date": "2026-12-21",
+   "dur": 6.0,
+   "a": null,
+   "at": 112.8
+  },
+  {
+   "t": "e_clean",
+   "name": "E7 CLEAN",
+   "src": "img/four.jpg",
+   "dur": 6.0,
+   "a": null,
+   "at": 118.8
+  },
+  {
+   "t": "e_odd",
+   "name": "E8 ODD ONE OUT",
+   "bg": "img/relay.jpg",
+   "p": [
+    [
+     "img/hurdle.jpg",
+     0.3
+    ],
+    [
+     "img/hicks.jpg",
+     0.15
+    ],
+    [
+     "img/lorz.jpg",
+     0.2
+    ],
+    [
+     "img/hayes.jpg",
+     0.2
+    ]
+   ],
+   "line": "One of these never won Olympic gold.",
+   "dur": 6.0,
+   "a": null,
+   "at": 124.8
+  }
+ ],
+ "end": 130.8
+}
