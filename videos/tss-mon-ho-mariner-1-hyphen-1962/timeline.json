@@ -805,12 +805,12 @@
    "a": 8.0,
    "b": 11.0,
    "fit": "frame",
-   "w": 800,
-   "y": 520,
+   "w": 700,
+   "y": 380,
    "k": 0.04,
    "kind": "img",
    "src": "img/i3.jpg",
-   "h": 594
+   "h": 875
   },
   {
    "a": 11.0,
@@ -953,7 +953,7 @@
    "a": 8.3,
    "b": 10.8,
    "kind": "chip",
-   "t": "Range safety destruct, NASA",
+   "t": "Mariner 1 launch, NASA",
    "x": 72,
    "y": 1130
   },
@@ -985,7 +985,7 @@
    "a": 46.5,
    "b": 49.9,
    "kind": "chip",
-   "t": "Kennedy with a Mariner 2 model, 1963",
+   "t": "Mariner 2 model at the White House, 1963",
    "x": 72,
    "y": 1150
   },
