@@ -195,7 +195,7 @@ const Route: React.FC<{ it: any }> = ({ it }) => {
     {[[a, it.from_, a[0] < W / 2 ? "left" : "right", 6], [b, it.to, b[0] < W / 2 ? "left" : "right", 46]].map(([q, t, al, at]: any, i) =>
       <React.Fragment key={i}>
         <div style={{ position: "absolute", left: q[0] - 18, top: q[1] - 18, width: 36, height: 36, borderRadius: 18, background: AMBER, transform: `scale(${k(fr, at, at + 10, BACK)})` }} />
-        <div style={{ position: "absolute", top: q[1] + 36, ...(al === "left" ? { left: q[0] } : { right: W - q[0] }), fontFamily: OSW, fontWeight: 700, fontSize: 56, color: WHITE, opacity: k(fr, at, at + 12) }}>{t}</div>
+        <div style={{ position: "absolute", top: i === 0 && b[1] > a[1] + 60 ? q[1] - 100 : q[1] + 36, ...(al === "left" ? { left: q[0] } : { right: W - q[0] }), fontFamily: OSW, fontWeight: 700, fontSize: 56, color: WHITE, opacity: k(fr, at, at + 12) }}>{t}</div>
       </React.Fragment>)}
     <div style={{ position: "absolute", left: L, width: R - L, top: it.ly ?? 600, textAlign: "center", fontFamily: INT, fontWeight: 800, fontSize: 32, color: "#e8e8e8", opacity: k(fr, 50, 62) }}>{it.label}</div>
   </AbsoluteFill>;
