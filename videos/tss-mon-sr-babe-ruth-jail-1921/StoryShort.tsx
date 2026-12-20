@@ -411,7 +411,7 @@ const Shot: React.FC<{ s: any; fadeIn: boolean }> = ({ s, fadeIn }) => {
     const fw = s.w ?? 1080, fh = s.h ?? 900, fx = s.x ?? (1080 - fw) / 2, fy = s.y ?? 300;
     const bs = 1 + 0.04 * t;
     return <AbsoluteFill style={{ background: INK, opacity: op, overflow: "hidden" }}>
-      {media({ ...st, filter: "grayscale(1) blur(34px) brightness(.36)", transform: "scale(1.25)" })}
+      {s.bg ? <Img src={staticFile(s.bg)} style={{ ...st, filter: "grayscale(1) blur(30px) brightness(.4)", transform: "scale(1.2)" }} /> : media({ ...st, filter: "grayscale(1) blur(34px) brightness(.36)", transform: "scale(1.25)" })}
       <div style={{ position: "absolute", left: fx, top: fy, width: fw, height: fh, overflow: "hidden", boxShadow: "0 24px 70px rgba(0,0,0,.6)", transform: `scale(${bs})`, border: s.fit === "frame" ? "14px solid #F4F0E6" : undefined, boxSizing: "border-box" }}>
         {media({ ...st, transform: `translateX(${dx * 0.5}px) scale(${1 + (sc - 1) * 0.6})` })}
       </div>

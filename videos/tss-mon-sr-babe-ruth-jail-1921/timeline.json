@@ -731,6 +731,7 @@
    "k": 0.04,
    "kind": "img",
    "src": "img/i8.jpg",
+   "bg": "img/i9.jpg",
    "h": 163
   },
   {
@@ -740,7 +741,7 @@
    "zoom": 1.2,
    "mv": "pull",
    "kind": "img",
-   "src": "img/i9.jpg"
+   "src": "img/i10.jpg"
   },
   {
    "a": 27.95,
@@ -748,7 +749,7 @@
    "pos": "40% 50%",
    "mv": "left",
    "kind": "img",
-   "src": "img/i10.jpg"
+   "src": "img/i11.jpg"
   },
   {
    "a": 32.25,
@@ -756,7 +757,7 @@
    "pos": "45% 50%",
    "mv": "pull",
    "kind": "img",
-   "src": "img/i11.jpg"
+   "src": "img/i12.jpg"
   },
   {
    "a": 36.05,
@@ -764,7 +765,7 @@
    "pos": "50% 55%",
    "mv": "pull",
    "kind": "img",
-   "src": "img/i12.jpg"
+   "src": "img/i13.jpg"
   }
  ],
  "segs": [
@@ -772,18 +773,18 @@
    "t0": 3.9,
    "t1": 8.6,
    "t": "dateline",
-   "src": "img/i13.jpg",
+   "src": "img/i14.jpg",
    "kicker": "THE CHARGE",
-   "place": "RIVERSIDE DRIVE, NEW YORK",
+   "place": "NEW YORK, JUNE 1921",
    "date": "28 MPH",
-   "sub": "Speeding"
+   "sub": "Riverside Drive"
   },
   {
    "t0": 10.6,
    "t1": 14.3,
    "t": "clipping",
-   "bg": "img/i15.jpg",
-   "src": "img/i14.jpg",
+   "bg": "img/i16.jpg",
+   "src": "img/i15.jpg",
    "hl": [
     388,
     276,
