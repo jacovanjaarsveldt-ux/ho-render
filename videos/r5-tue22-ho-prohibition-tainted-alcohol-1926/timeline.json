@@ -755,9 +755,9 @@
    "t": "dateline",
    "src": "img/i13.jpg",
    "kicker": "CHRISTMAS 1926",
-   "place": "BELLEVUE HOSPITAL",
-   "date": "NEW YORK",
-   "sub": "Earlier photo, 1893"
+   "place": "NEW YORK",
+   "date": "BELLEVUE",
+   "sub": "Bellevue Hospital, photo from 1893"
   },
   {
    "t0": 26.4,
@@ -816,7 +816,7 @@
   {
    "a": 17.7,
    "b": 21.0,
-   "t": "BELLEVUE HOSPITAL"
+   "t": "NEW YORK"
   },
   {
    "a": 27.0,
