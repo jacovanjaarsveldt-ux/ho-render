@@ -858,8 +858,8 @@
    "sub": "About 18 days from Japan"
   },
   {
-   "t0": 44.8,
-   "t1": 51.14,
+   "t0": 45.2,
+   "t1": 49.6,
    "t": "stamp",
    "src": "img/i15.jpg",
    "l1": "OFFICIAL TIME",
@@ -870,13 +870,13 @@
  "chips": [
   {
    "a": 0.3,
-   "b": 4.7,
+   "b": 2.6,
    "kind": "kicker",
    "t": "STOCKHOLM, 1912"
   },
   {
    "a": 5.25,
-   "b": 9.5,
+   "b": 7.6,
    "kind": "chip",
    "t": "Shizo Kanakuri, 1924",
    "x": 72,
@@ -884,21 +884,15 @@
   },
   {
    "a": 14.6,
-   "b": 17.9,
+   "b": 16.8,
    "kind": "chip",
    "t": "The marathon start, 14 July 1912",
    "x": 72,
    "y": 1150
   },
   {
-   "a": 18.3,
-   "b": 22.7,
-   "kind": "kicker",
-   "t": "THE 1912 MARATHON COURSE"
-  },
-  {
    "a": 26.8,
-   "b": 30.3,
+   "b": 29.0,
    "kind": "chip",
    "t": "Kanakuri, number 51, in 1911",
    "x": 72,
@@ -911,51 +905,46 @@
    "t": "Japanese marathon runners, 1920",
    "x": 72,
    "y": 1150
-  },
-  {
-   "a": 40.2,
-   "b": 44.5,
-   "kind": "kicker",
-   "t": "THE OLYMPIC STADIUM, STOCKHOLM"
   }
  ],
  "endcard": null,
  "text": [
   {
    "a": 10.35,
-   "b": 14.3
+   "b": 14.3,
+   "t": "STOCKHOLM, SWEDEN"
   },
   {
-   "a": 45.4,
-   "b": 51.14
-  },
+   "a": 45.8,
+   "b": 49.6,
+   "t": "54 YEARS"
+  }
+ ],
+ "tags": [
   {
    "a": 0.3,
-   "b": 4.7
+   "b": 2.6,
+   "top": "STOCKHOLM, 1912"
   },
   {
    "a": 5.25,
-   "b": 9.5
+   "b": 7.6,
+   "top": "Shizo Kanakuri, 1924"
   },
   {
    "a": 14.6,
-   "b": 17.9
-  },
-  {
-   "a": 18.3,
-   "b": 22.7
+   "b": 16.8,
+   "top": "The marathon start, 14 July 1912"
   },
   {
    "a": 26.8,
-   "b": 30.3
+   "b": 29.0,
+   "top": "Kanakuri, number 51, in 1911"
   },
   {
    "a": 34.9,
-   "b": 37.2
-  },
-  {
-   "a": 40.2,
-   "b": 44.5
+   "b": 37.2,
+   "top": "Japanese marathon runners, 1920"
   }
  ],
  "extra": [
