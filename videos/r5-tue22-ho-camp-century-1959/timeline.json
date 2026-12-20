@@ -763,7 +763,7 @@
    "k": 0.08,
    "kind": "img",
    "src": "img/i1.jpg",
-   "h": 906,
+   "h": 857,
    "y": 300
   },
   {
@@ -777,12 +777,12 @@
    "a": 11.3,
    "b": 16.3,
    "fit": "frame",
-   "w": 700,
-   "y": 300,
+   "w": 760,
+   "y": 330,
    "k": 0.05,
    "kind": "img",
    "src": "img/i3.jpg",
-   "h": 1014
+   "h": 593
   },
   {
    "a": 16.3,
@@ -862,13 +862,25 @@
   },
   {
    "a": 48.3,
-   "b": 51.6,
-   "fit": "top",
-   "k": 0.06,
+   "b": 50.0,
+   "fit": "frame",
+   "w": 900,
+   "y": 280,
+   "k": 0.04,
    "kind": "img",
    "src": "img/i12.jpg",
-   "h": 991,
-   "y": 300
+   "h": 826
+  },
+  {
+   "a": 50.0,
+   "b": 51.6,
+   "fit": "frame",
+   "w": 820,
+   "y": 330,
+   "k": 0.06,
+   "kind": "img",
+   "src": "img/i13.jpg",
+   "h": 683
   },
   {
    "a": 51.6,
@@ -876,7 +888,7 @@
    "fit": "top",
    "k": 0.05,
    "kind": "img",
-   "src": "img/i13.jpg",
+   "src": "img/i14.jpg",
    "h": 1366,
    "y": 230
   }
@@ -886,7 +898,7 @@
    "t0": 5.4,
    "t1": 9.3,
    "t": "dateline",
-   "src": "img/i14.jpg",
+   "src": "img/i15.jpg",
    "kicker": "GREENLAND ICE CAP",
    "place": "GREENLAND",
    "date": "CAMP CENTURY",
@@ -896,7 +908,7 @@
    "t0": 26.2,
    "t1": 30.6,
    "t": "stamp",
-   "src": "img/i15.jpg",
+   "src": "img/i16.jpg",
    "l1": "PROJECT ICEWORM",
    "l2": "600",
    "l3": "missiles, planned"
