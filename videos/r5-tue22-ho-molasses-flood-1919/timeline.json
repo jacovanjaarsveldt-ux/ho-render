@@ -718,7 +718,7 @@
    "k": 0.06,
    "kind": "img",
    "src": "img/i5.jpg",
-   "h": 766,
+   "h": 879,
    "y": 300
   },
   {
@@ -804,7 +804,7 @@
    "bg": "ink",
    "big": "35 MPH",
    "over": "Its speed:",
-   "label": "about 35 miles an hour",
+   "label": "faster than a man can run",
    "size": 260,
    "y": 520
   },
@@ -815,7 +815,7 @@
    "bg": "paper",
    "big": "150",
    "over": "Hurt:",
-   "label": "about 150 people",
+   "label": "people, on top of the 21 who died",
    "size": 420,
    "y": 480
   },
