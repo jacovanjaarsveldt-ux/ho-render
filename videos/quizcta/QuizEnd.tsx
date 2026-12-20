@@ -20,7 +20,7 @@ const sp = (fr: number, damping: number, stiffness: number, mass = 1, clampIt = 
 type Wd = [string, number, number];
 const UP = (w: [string, number, number][]): Wd[] => w.map(([t, a, b]) => [t.toUpperCase(), a, b]);
 const CFG: Record<string, { acc: string; W: Wd[] }> = {
-  sr: { acc: "#E5322D", W: UP([["Want", 0.14, 0.28], ["today's", 0.32, 0.66], ["quiz", 0.72, 1.04], ["to", 1.12, 1.22], ["test", 1.26, 1.48], ["your", 1.52, 1.6], ["knowledge?", 1.64, 2.0], ["Comment", 2.5, 2.76], ["quiz,", 2.86, 3.18], ["and", 3.56, 3.7], ["we'll", 3.72, 3.84], ["send", 3.9, 4.04], ["it", 4.06, 4.14], ["to", 4.2, 4.3], ["you.", 4.34, 4.44]]) }, },  // Voice 5 fast, same end as HO (Jaco 20 Dec: John retired)
+  sr: { acc: "#E5322D", W: UP([["Want", 0.14, 0.28], ["today's", 0.32, 0.66], ["quiz", 0.72, 1.04], ["to", 1.12, 1.22], ["test", 1.26, 1.48], ["your", 1.52, 1.6], ["knowledge?", 1.64, 2.0], ["Comment", 2.5, 2.76], ["quiz,", 2.86, 3.18], ["and", 3.56, 3.7], ["we'll", 3.72, 3.84], ["send", 3.9, 4.04], ["it", 4.06, 4.14], ["to", 4.2, 4.3], ["you.", 4.34, 4.44]]) },  // Voice 5 fast, same end as HO (Jaco 20 Dec: John retired)
   ho: { acc: "#168AFF", W: UP([["Want", 0.14, 0.28], ["today's", 0.32, 0.66], ["quiz", 0.72, 1.04], ["to", 1.12, 1.22], ["test", 1.26, 1.48], ["your", 1.52, 1.6], ["knowledge?", 1.64, 2.0], ["Comment", 2.5, 2.76], ["quiz,", 2.86, 3.18], ["and", 3.56, 3.7], ["we'll", 3.72, 3.84], ["send", 3.9, 4.04], ["it", 4.06, 4.14], ["to", 4.2, 4.3], ["you.", 4.34, 4.44]]) },  // Voice 5 fast, 20 Dec
 };
 const wf = (s: number) => VO_AT + Math.round(s * FPS);
