@@ -743,9 +743,12 @@
   {
    "a": 30.75,
    "b": 33.05,
-   "k": 0.08,
+   "fit": "top",
+   "k": 0.06,
    "kind": "img",
-   "src": "img/i8.jpg"
+   "src": "img/i8.jpg",
+   "h": 836,
+   "y": 300
   },
   {
    "a": 33.05,
@@ -883,8 +886,8 @@
   {
    "a": 30.95,
    "b": 32.85,
-   "t": "Felix Carvajal of Cuba",
-   "y": 1150
+   "t": "Felix Carvajal of Cuba, number 3",
+   "y": 1080
   },
   {
    "a": 33.25,
