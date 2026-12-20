@@ -693,7 +693,7 @@
   },
   {
    "a": 17.1,
-   "b": 24.1,
+   "b": 21.0,
    "fit": "top",
    "k": 0.04,
    "kind": "img",
@@ -702,18 +702,25 @@
    "y": 300
   },
   {
+   "a": 21.0,
+   "b": 24.1,
+   "k": 0.06,
+   "kind": "img",
+   "src": "img/i7.jpg"
+  },
+  {
    "a": 24.1,
    "b": 29.0,
    "k": 0.08,
    "kind": "img",
-   "src": "img/i7.jpg"
+   "src": "img/i8.jpg"
   },
   {
    "a": 29.0,
    "b": 33.4,
    "k": 0.08,
    "kind": "img",
-   "src": "img/i8.jpg"
+   "src": "img/i9.jpg"
   },
   {
    "a": 33.4,
@@ -723,7 +730,7 @@
    "y": 300,
    "k": 0.04,
    "kind": "img",
-   "src": "img/i9.jpg",
+   "src": "img/i10.jpg",
    "h": 761
   },
   {
@@ -731,22 +738,22 @@
    "b": 43.0,
    "k": 0.08,
    "kind": "img",
-   "src": "img/i10.jpg"
+   "src": "img/i11.jpg"
   },
   {
    "a": 43.0,
    "b": 48.96,
    "mv": "pull",
    "kind": "img",
-   "src": "img/i11.jpg"
+   "src": "img/i12.jpg"
   }
  ],
  "segs": [
   {
    "t0": 17.1,
-   "t1": 24.1,
+   "t1": 21.0,
    "t": "dateline",
-   "src": "img/i12.jpg",
+   "src": "img/i13.jpg",
    "kicker": "CHRISTMAS 1926",
    "place": "BELLEVUE HOSPITAL",
    "date": "NEW YORK",
@@ -756,7 +763,7 @@
    "t0": 26.4,
    "t1": 29.0,
    "t": "stamp",
-   "src": "img/i13.jpg",
+   "src": "img/i14.jpg",
    "l1": "30 DECEMBER 1926",
    "l2": "DOUBLE",
    "l3": "the new formula"
@@ -765,21 +772,15 @@
  "chips": [
   {
    "a": 0.3,
-   "b": 5.0,
+   "b": 2.6,
    "kind": "chip",
    "t": "Federal lab, 1920",
    "x": 72,
    "y": 1180
   },
   {
-   "a": 5.55,
-   "b": 7.4,
-   "kind": "kicker",
-   "t": "PROHIBITION"
-  },
-  {
    "a": 7.8,
-   "b": 11.8,
+   "b": 10.0,
    "kind": "chip",
    "t": "A seized still, 1922",
    "x": 72,
@@ -787,23 +788,15 @@
   },
   {
    "a": 13.95,
-   "b": 16.8,
+   "b": 16.0,
    "kind": "chip",
    "t": "New York, about 1921",
    "x": 72,
    "y": 1150
   },
   {
-   "a": 29.35,
-   "b": 33.2,
-   "kind": "chip",
-   "t": "Washington, 1921",
-   "x": 72,
-   "y": 1150
-  },
-  {
    "a": 33.6,
-   "b": 36.4,
+   "b": 35.8,
    "kind": "chip",
    "t": "Sen. Edward Edwards",
    "x": 72,
@@ -811,9 +804,9 @@
   },
   {
    "a": 36.8,
-   "b": 42.8,
+   "b": 39.2,
    "kind": "chip",
-   "t": "Wayne Wheeler, Anti-Saloon League",
+   "t": "Wayne Wheeler, dry lobby",
    "x": 72,
    "y": 1150
   }
@@ -822,39 +815,40 @@
  "text": [
   {
    "a": 17.7,
-   "b": 24.1
+   "b": 21.0,
+   "t": "BELLEVUE HOSPITAL"
   },
   {
    "a": 27.0,
-   "b": 29.0
-  },
+   "b": 29.0,
+   "t": "DOUBLE"
+  }
+ ],
+ "tags": [
   {
    "a": 0.3,
-   "b": 5.0
-  },
-  {
-   "a": 5.55,
-   "b": 7.4
+   "b": 2.6,
+   "top": "Federal lab, 1920"
   },
   {
    "a": 7.8,
-   "b": 11.8
+   "b": 10.0,
+   "top": "A seized still, 1922"
   },
   {
    "a": 13.95,
-   "b": 16.8
-  },
-  {
-   "a": 29.35,
-   "b": 33.2
+   "b": 16.0,
+   "top": "New York, about 1921"
   },
   {
    "a": 33.6,
-   "b": 36.4
+   "b": 35.8,
+   "top": "Sen. Edward Edwards"
   },
   {
    "a": 36.8,
-   "b": 42.8
+   "b": 39.2,
+   "top": "Wayne Wheeler, dry lobby"
   }
  ],
  "extra": [
